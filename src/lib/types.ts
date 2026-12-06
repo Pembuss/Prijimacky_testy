@@ -1,0 +1,81 @@
+export type Cat = 'sj' | 'bio' | 'uk' | 'en' | 'sci' | 'mat' | 'civ';
+
+export interface Q {
+  id: string;
+  cat: Cat;
+  sub?: string;
+  lang: 'sk' | 'en';
+  diff: 1 | 2 | 3;
+  pid?: string;
+  q: string;
+  opts: string[];
+  a: number;
+  why: string;
+}
+
+export interface Bank {
+  passages: Record<string, string>;
+  questions: Q[];
+}
+
+/** Jedna otázka v teste: order[i] = index pôvodnej možnosti zobrazenej na pozícii i */
+export interface TestItem {
+  id: string;
+  order: number[];
+}
+
+export type CatScores = Partial<Record<Cat, [number, number]>>;
+
+export interface Attempt {
+  id: string;
+  user_id?: string;
+  username?: string;
+  display_name?: string | null;
+  mode: number; // minúty: 10, 15, 20, 30, 40, 60
+  started_at: string;
+  finished_at: string;
+  duration_sec: number;
+  time_limit_sec: number;
+  score: number;
+  max_score: number;
+  auto_submitted: boolean;
+  cat_scores: CatScores;
+  items?: TestItem[];
+  answers?: (number | null)[]; // zobrazený index, null = nezodpovedané
+}
+
+export interface ActiveTest {
+  mode: number;
+  items: TestItem[];
+  answers: (number | null)[];
+  flags: boolean[];
+  idx: number;
+  started: number; // epoch ms
+  limitSec: number;
+  userKey: string;
+}
+
+export interface Profile {
+  id: string;
+  username: string;
+  display_name: string | null;
+  role: 'user' | 'admin';
+  created_at?: string;
+}
+
+export const CAT_NAMES: Record<Cat, string> = {
+  sj: 'Slovenský jazyk a literatúra',
+  bio: 'Biológia',
+  uk: 'Reálie UK a USA',
+  en: 'English (grammar & reading)',
+  sci: 'Geografia, chémia, fyzika',
+  mat: 'Mathematics',
+  civ: 'Občianska náuka a všeobecné znalosti'
+};
+
+/** Poradie a váhy podľa predlohy (spolu 70) */
+export const CAT_ORDER: Cat[] = ['sj', 'bio', 'uk', 'en', 'sci', 'mat', 'civ'];
+export const CAT_WEIGHTS: Record<Cat, number> = { sj: 20, bio: 5, uk: 5, en: 20, sci: 10, mat: 5, civ: 5 };
+export const MODES = [10, 15, 20, 30, 40, 60] as const;
+export const FULL_Q = 70;
+export const FULL_MIN = 60;

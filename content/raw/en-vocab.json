@@ -1,0 +1,1606 @@
+{
+ "batch": "en-vocab",
+ "passages": {},
+ "questions": [
+  {
+   "id": "en-vocab-001",
+   "cat": "en",
+   "sub": "frázové slovesá",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  Please ...... your shoes before you come into the house.",
+   "opts": [
+    "take off",
+    "put on",
+    "give up",
+    "look after"
+   ],
+   "a": 0,
+   "why": "take off = vyzuť, vyzliecť."
+  },
+  {
+   "id": "en-vocab-002",
+   "cat": "en",
+   "sub": "frázové slovesá",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  It is very cold outside, so ...... your warm jacket.",
+   "opts": [
+    "take off",
+    "put on",
+    "give up",
+    "look at"
+   ],
+   "a": 1,
+   "why": "put on = obliecť si."
+  },
+  {
+   "id": "en-vocab-003",
+   "cat": "en",
+   "sub": "frázové slovesá",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  Could you ...... my cat while I am on holiday?",
+   "opts": [
+    "look for",
+    "look at",
+    "look after",
+    "look up"
+   ],
+   "a": 2,
+   "why": "look after = starať sa o niekoho."
+  },
+  {
+   "id": "en-vocab-004",
+   "cat": "en",
+   "sub": "frázové slovesá",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  My father decided to ...... smoking last year.",
+   "opts": [
+    "give in",
+    "give out",
+    "give away",
+    "give up"
+   ],
+   "a": 3,
+   "why": "give up = vzdať sa, prestať s niečím."
+  },
+  {
+   "id": "en-vocab-005",
+   "cat": "en",
+   "sub": "frázové slovesá",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  It is dark in here. Please ...... the light.",
+   "opts": [
+    "turn on",
+    "turn into",
+    "turn over",
+    "turn round"
+   ],
+   "a": 0,
+   "why": "turn on = zapnúť, rozsvietiť."
+  },
+  {
+   "id": "en-vocab-006",
+   "cat": "en",
+   "sub": "frázové slovesá",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  I do not know this word, so I will ...... it up in a dictionary.",
+   "opts": [
+    "take",
+    "look",
+    "put",
+    "give"
+   ],
+   "a": 1,
+   "why": "look up = vyhľadať (v slovníku)."
+  },
+  {
+   "id": "en-vocab-007",
+   "cat": "en",
+   "sub": "frázové slovesá",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  The bus ...... on the way to school, so we had to walk.",
+   "opts": [
+    "broke off",
+    "broke out",
+    "broke down",
+    "broke in"
+   ],
+   "a": 2,
+   "why": "break down = pokaziť sa (o stroji, vozidle)."
+  },
+  {
+   "id": "en-vocab-008",
+   "cat": "en",
+   "sub": "frázové slovesá",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  The football match was ...... until Saturday because of heavy rain.",
+   "opts": [
+    "put on",
+    "put up",
+    "put in",
+    "put off"
+   ],
+   "a": 3,
+   "why": "put off = odložiť na neskôr."
+  },
+  {
+   "id": "en-vocab-009",
+   "cat": "en",
+   "sub": "paronymá a homofóny",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  Ann and Tom said ...... coming to the party tonight.",
+   "opts": [
+    "they're",
+    "their",
+    "there",
+    "them"
+   ],
+   "a": 0,
+   "why": "they're = they are; their = ich; there = tam."
+  },
+  {
+   "id": "en-vocab-010",
+   "cat": "en",
+   "sub": "paronymá a homofóny",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  I need a cup of ...... to bake a cake.",
+   "opts": [
+    "flower",
+    "flour",
+    "floor",
+    "flavour"
+   ],
+   "a": 1,
+   "why": "flour = múka; flower = kvet; floor = podlaha."
+  },
+  {
+   "id": "en-vocab-011",
+   "cat": "en",
+   "sub": "paronymá a homofóny",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  She put the beautiful ...... in a vase on the table.",
+   "opts": [
+    "flour",
+    "floor",
+    "flower",
+    "flavour"
+   ],
+   "a": 2,
+   "why": "flower = kvet."
+  },
+  {
+   "id": "en-vocab-012",
+   "cat": "en",
+   "sub": "paronymá a homofóny",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  We swam in the ...... every day on our holiday.",
+   "opts": [
+    "see",
+    "seen",
+    "said",
+    "sea"
+   ],
+   "a": 3,
+   "why": "sea = more; see = vidieť."
+  },
+  {
+   "id": "en-vocab-013",
+   "cat": "en",
+   "sub": "paronymá a homofóny",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  ...... is my pen? I cannot find it anywhere.",
+   "opts": [
+    "Where",
+    "Wear",
+    "Were",
+    "Ware"
+   ],
+   "a": 0,
+   "why": "Where = kde; wear = nosiť (oblečenie)."
+  },
+  {
+   "id": "en-vocab-014",
+   "cat": "en",
+   "sub": "paronymá a homofóny",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  After the long war, there was ...... in the country.",
+   "opts": [
+    "piece",
+    "peace",
+    "pace",
+    "place"
+   ],
+   "a": 1,
+   "why": "peace = mier; piece = kus."
+  },
+  {
+   "id": "en-vocab-015",
+   "cat": "en",
+   "sub": "paronymá a homofóny",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  Walk ...... the bank and then turn left at the traffic lights.",
+   "opts": [
+    "passed",
+    "pass",
+    "past",
+    "passes"
+   ],
+   "a": 2,
+   "why": "past (predložka) = okolo, popri; passed je sloveso v minulom čase."
+  },
+  {
+   "id": "en-vocab-016",
+   "cat": "en",
+   "sub": "paronymá a homofóny",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  The strong wind ...... the tree down during the storm last night.",
+   "opts": [
+    "blue",
+    "blow",
+    "blown",
+    "blew"
+   ],
+   "a": 3,
+   "why": "blew = minulý čas od blow; blue = modrá."
+  },
+  {
+   "id": "en-vocab-017",
+   "cat": "en",
+   "sub": "collocations",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  I have to ...... my homework before dinner.",
+   "opts": [
+    "do",
+    "make",
+    "take",
+    "put"
+   ],
+   "a": 0,
+   "why": "do homework = robiť domácu úlohu."
+  },
+  {
+   "id": "en-vocab-018",
+   "cat": "en",
+   "sub": "collocations",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  Please do not ...... so much noise in the library.",
+   "opts": [
+    "do",
+    "make",
+    "take",
+    "put"
+   ],
+   "a": 1,
+   "why": "make noise = robiť hluk."
+  },
+  {
+   "id": "en-vocab-019",
+   "cat": "en",
+   "sub": "collocations",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  Let us ...... a break and eat a snack.",
+   "opts": [
+    "make",
+    "do",
+    "take",
+    "get"
+   ],
+   "a": 2,
+   "why": "take a break = dať si prestávku."
+  },
+  {
+   "id": "en-vocab-020",
+   "cat": "en",
+   "sub": "collocations",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  She wants to ...... a photo of the old castle.",
+   "opts": [
+    "make",
+    "do",
+    "keep",
+    "take"
+   ],
+   "a": 3,
+   "why": "take a photo = urobiť fotku."
+  },
+  {
+   "id": "en-vocab-021",
+   "cat": "en",
+   "sub": "collocations",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  My brother ...... a big mistake in the test.",
+   "opts": [
+    "made",
+    "did",
+    "took",
+    "got"
+   ],
+   "a": 0,
+   "why": "make a mistake = urobiť chybu."
+  },
+  {
+   "id": "en-vocab-022",
+   "cat": "en",
+   "sub": "collocations",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  Can you ...... me a favour and open the window?",
+   "opts": [
+    "make",
+    "do",
+    "take",
+    "give"
+   ],
+   "a": 1,
+   "why": "do somebody a favour = urobiť niekomu láskavosť."
+  },
+  {
+   "id": "en-vocab-023",
+   "cat": "en",
+   "sub": "collocations",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  They ...... a lot of fun at the school party.",
+   "opts": [
+    "did",
+    "made",
+    "had",
+    "took"
+   ],
+   "a": 2,
+   "why": "have fun = zabávať sa."
+  },
+  {
+   "id": "en-vocab-024",
+   "cat": "en",
+   "sub": "collocations",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  Please ...... attention to what the teacher is saying.",
+   "opts": [
+    "make",
+    "do",
+    "take",
+    "pay"
+   ],
+   "a": 3,
+   "why": "pay attention = venovať pozornosť."
+  },
+  {
+   "id": "en-vocab-025",
+   "cat": "en",
+   "sub": "collocations",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  After a long talk with her parents, she ...... a decision.",
+   "opts": [
+    "made",
+    "did",
+    "had",
+    "got"
+   ],
+   "a": 0,
+   "why": "make a decision = rozhodnúť sa."
+  },
+  {
+   "id": "en-vocab-026",
+   "cat": "en",
+   "sub": "word formation",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  She jumped for joy and her ...... was clear to everybody. (happy)",
+   "opts": [
+    "happyness",
+    "happiness",
+    "happily",
+    "unhappy"
+   ],
+   "a": 1,
+   "why": "happy -> happiness (y mení na i + -ness)."
+  },
+  {
+   "id": "en-vocab-027",
+   "cat": "en",
+   "sub": "word formation",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  He is a very ...... boy and always has new ideas. (create)",
+   "opts": [
+    "creation",
+    "creatively",
+    "creative",
+    "creator"
+   ],
+   "a": 2,
+   "why": "Prídavné meno: creative."
+  },
+  {
+   "id": "en-vocab-028",
+   "cat": "en",
+   "sub": "word formation",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  She drives very ......, so she never has accidents. (care)",
+   "opts": [
+    "careful",
+    "careless",
+    "carelessly",
+    "carefully"
+   ],
+   "a": 3,
+   "why": "Príslovka: carefully (bez nehôd = opatrne)."
+  },
+  {
+   "id": "en-vocab-029",
+   "cat": "en",
+   "sub": "word formation",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  It was ...... to leave the door open at night. (wise)",
+   "opts": [
+    "unwise",
+    "inwise",
+    "miswise",
+    "nonwise"
+   ],
+   "a": 0,
+   "why": "Opak: unwise."
+  },
+  {
+   "id": "en-vocab-030",
+   "cat": "en",
+   "sub": "word formation",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  The opposite of 'possible' is ......",
+   "opts": [
+    "unpossible",
+    "impossible",
+    "inpossible",
+    "dispossible"
+   ],
+   "a": 1,
+   "why": "Pred p sa používa predpona im-: impossible."
+  },
+  {
+   "id": "en-vocab-031",
+   "cat": "en",
+   "sub": "word formation",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  The opposite of 'honest' is ......",
+   "opts": [
+    "unhonest",
+    "inhonest",
+    "dishonest",
+    "mishonest"
+   ],
+   "a": 2,
+   "why": "honest -> dishonest."
+  },
+  {
+   "id": "en-vocab-032",
+   "cat": "en",
+   "sub": "word formation",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  A person who plays the piano is a ......",
+   "opts": [
+    "pianoer",
+    "pianian",
+    "pianor",
+    "pianist"
+   ],
+   "a": 3,
+   "why": "Prípona -ist označuje osobu: pianist."
+  },
+  {
+   "id": "en-vocab-033",
+   "cat": "en",
+   "sub": "word formation",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  The film was so ......, I nearly fell asleep. (bore)",
+   "opts": [
+    "boring",
+    "bored",
+    "bore",
+    "boringly"
+   ],
+   "a": 0,
+   "why": "-ing opisuje vlastnosť veci (nudný film); -ed pocit osoby."
+  },
+  {
+   "id": "en-vocab-034",
+   "cat": "en",
+   "sub": "predložkové väzby",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  She is very good ...... maths.",
+   "opts": [
+    "in",
+    "at",
+    "on",
+    "for"
+   ],
+   "a": 1,
+   "why": "good at = dobrý v."
+  },
+  {
+   "id": "en-vocab-035",
+   "cat": "en",
+   "sub": "predložkové väzby",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  I am interested ...... history and old castles.",
+   "opts": [
+    "at",
+    "on",
+    "in",
+    "about"
+   ],
+   "a": 2,
+   "why": "interested in = zaujímať sa o."
+  },
+  {
+   "id": "en-vocab-036",
+   "cat": "en",
+   "sub": "predložkové väzby",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  My little sister is afraid ...... spiders.",
+   "opts": [
+    "from",
+    "for",
+    "with",
+    "of"
+   ],
+   "a": 3,
+   "why": "afraid of = báť sa niečoho."
+  },
+  {
+   "id": "en-vocab-037",
+   "cat": "en",
+   "sub": "predložkové väzby",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  Her aunt is married ...... a famous doctor.",
+   "opts": [
+    "to",
+    "with",
+    "for",
+    "by"
+   ],
+   "a": 0,
+   "why": "married to = vydatá za / ženatý s."
+  },
+  {
+   "id": "en-vocab-038",
+   "cat": "en",
+   "sub": "predložkové väzby",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  We arrived ...... the airport at noon.",
+   "opts": [
+    "to",
+    "at",
+    "on",
+    "into"
+   ],
+   "a": 1,
+   "why": "arrive at (miesto), arrive in (mesto, krajina)."
+  },
+  {
+   "id": "en-vocab-039",
+   "cat": "en",
+   "sub": "predložkové väzby",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  She is very fond ...... ice cream.",
+   "opts": [
+    "for",
+    "about",
+    "of",
+    "at"
+   ],
+   "a": 2,
+   "why": "fond of = mať rád."
+  },
+  {
+   "id": "en-vocab-040",
+   "cat": "en",
+   "sub": "predložkové väzby",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  Tom is quite different ...... his brother.",
+   "opts": [
+    "of",
+    "with",
+    "for",
+    "from"
+   ],
+   "a": 3,
+   "why": "different from = odlišný od."
+  },
+  {
+   "id": "en-vocab-041",
+   "cat": "en",
+   "sub": "predložkové väzby",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  I am looking forward ...... seeing you again.",
+   "opts": [
+    "to",
+    "for",
+    "at",
+    "on"
+   ],
+   "a": 0,
+   "why": "look forward to + -ing = tešiť sa na."
+  },
+  {
+   "id": "en-vocab-042",
+   "cat": "en",
+   "sub": "predložkové väzby",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  He apologised ...... being late for the lesson.",
+   "opts": [
+    "of",
+    "for",
+    "about",
+    "to"
+   ],
+   "a": 1,
+   "why": "apologise for = ospravedlniť sa za."
+  },
+  {
+   "id": "en-vocab-043",
+   "cat": "en",
+   "sub": "rozdiel medzi podobnými slovami",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  Can you ...... me your pen, please? I forgot mine.",
+   "opts": [
+    "borrow",
+    "take",
+    "lend",
+    "bring"
+   ],
+   "a": 2,
+   "why": "lend = požičať niekomu; borrow = požičať si od niekoho."
+  },
+  {
+   "id": "en-vocab-044",
+   "cat": "en",
+   "sub": "rozdiel medzi podobnými slovami",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  May I ...... your dictionary? Mine is at home.",
+   "opts": [
+    "lend",
+    "bring",
+    "rent",
+    "borrow"
+   ],
+   "a": 3,
+   "why": "borrow = požičať si."
+  },
+  {
+   "id": "en-vocab-045",
+   "cat": "en",
+   "sub": "rozdiel medzi podobnými slovami",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  My grandmother ...... us a funny story yesterday.",
+   "opts": [
+    "told",
+    "said",
+    "spoke",
+    "talked"
+   ],
+   "a": 0,
+   "why": "tell somebody something; say sa používa bez osoby."
+  },
+  {
+   "id": "en-vocab-046",
+   "cat": "en",
+   "sub": "rozdiel medzi podobnými slovami",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  Can you ...... English?",
+   "opts": [
+    "say",
+    "speak",
+    "tell",
+    "talk"
+   ],
+   "a": 1,
+   "why": "speak a language = hovoriť jazykom."
+  },
+  {
+   "id": "en-vocab-047",
+   "cat": "en",
+   "sub": "rozdiel medzi podobnými slovami",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  Please ...... at the picture on the wall.",
+   "opts": [
+    "watch",
+    "see",
+    "look",
+    "hear"
+   ],
+   "a": 2,
+   "why": "look at = pozrieť sa na."
+  },
+  {
+   "id": "en-vocab-048",
+   "cat": "en",
+   "sub": "rozdiel medzi podobnými slovami",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  We ...... TV all evening.",
+   "opts": [
+    "looked",
+    "saw",
+    "listened",
+    "watched"
+   ],
+   "a": 3,
+   "why": "watch TV = pozerať televíziu."
+  },
+  {
+   "id": "en-vocab-049",
+   "cat": "en",
+   "sub": "rozdiel medzi podobnými slovami",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  Come to my party and ...... a friend with you.",
+   "opts": [
+    "bring",
+    "take",
+    "carry",
+    "fetch"
+   ],
+   "a": 0,
+   "why": "bring = priniesť (smerom ku mne)."
+  },
+  {
+   "id": "en-vocab-050",
+   "cat": "en",
+   "sub": "rozdiel medzi podobnými slovami",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  Please ...... this parcel to the post office on your way.",
+   "opts": [
+    "bring",
+    "take",
+    "come",
+    "go"
+   ],
+   "a": 1,
+   "why": "take = odniesť (smerom odo mňa)."
+  },
+  {
+   "id": "en-vocab-051",
+   "cat": "en",
+   "sub": "rozdiel medzi podobnými slovami",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  He ...... his keys and could not open the door.",
+   "opts": [
+    "missed",
+    "wasted",
+    "lost",
+    "failed"
+   ],
+   "a": 2,
+   "why": "lose = stratiť; miss = zmeškať."
+  },
+  {
+   "id": "en-vocab-052",
+   "cat": "en",
+   "sub": "rozdiel medzi podobnými slovami",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  I like your jacket. It ...... great on you.",
+   "opts": [
+    "sees",
+    "watches",
+    "shows",
+    "looks"
+   ],
+   "a": 3,
+   "why": "look + adjektívum = vyzerať."
+  },
+  {
+   "id": "en-vocab-053",
+   "cat": "en",
+   "sub": "zámená a privlastňovacie tvary",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  This is Mary's bag. It is ......",
+   "opts": [
+    "hers",
+    "her",
+    "she's",
+    "herself"
+   ],
+   "a": 0,
+   "why": "hers = jej (samostatné privlastňovacie zámeno)."
+  },
+  {
+   "id": "en-vocab-054",
+   "cat": "en",
+   "sub": "zámená a privlastňovacie tvary",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  My sister and I love ...... new flat.",
+   "opts": [
+    "ours",
+    "our",
+    "us",
+    "we"
+   ],
+   "a": 1,
+   "why": "our + podstatné meno; ours stojí samostatne."
+  },
+  {
+   "id": "en-vocab-055",
+   "cat": "en",
+   "sub": "zámená a privlastňovacie tvary",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  That house is not ours. It is ......",
+   "opts": [
+    "their",
+    "there's",
+    "theirs",
+    "them"
+   ],
+   "a": 2,
+   "why": "theirs = ich (samostatne)."
+  },
+  {
+   "id": "en-vocab-056",
+   "cat": "en",
+   "sub": "zámená a privlastňovacie tvary",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  He hurt ...... when he fell off his bike.",
+   "opts": [
+    "him",
+    "his",
+    "herself",
+    "himself"
+   ],
+   "a": 3,
+   "why": "Zvratné zámeno himself."
+  },
+  {
+   "id": "en-vocab-057",
+   "cat": "en",
+   "sub": "zámená a privlastňovacie tvary",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  This is not my pencil. Is it ......?",
+   "opts": [
+    "yours",
+    "your",
+    "you",
+    "yours'"
+   ],
+   "a": 0,
+   "why": "yours = tvoj (samostatne)."
+  },
+  {
+   "id": "en-vocab-058",
+   "cat": "en",
+   "sub": "zámená a privlastňovacie tvary",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  A dog wagged ...... tail happily.",
+   "opts": [
+    "it's",
+    "its",
+    "their",
+    "itself"
+   ],
+   "a": 1,
+   "why": "its = jeho (o zvierati/veci); it's = it is."
+  },
+  {
+   "id": "en-vocab-059",
+   "cat": "en",
+   "sub": "kvantifikátory",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  How ...... milk do we need for the cake?",
+   "opts": [
+    "many",
+    "few",
+    "much",
+    "a few"
+   ],
+   "a": 2,
+   "why": "milk je nepočítateľné -> much."
+  },
+  {
+   "id": "en-vocab-060",
+   "cat": "en",
+   "sub": "kvantifikátory",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  There are not ...... eggs in the fridge.",
+   "opts": [
+    "much",
+    "little",
+    "a little",
+    "many"
+   ],
+   "a": 3,
+   "why": "eggs sú počítateľné -> many."
+  },
+  {
+   "id": "en-vocab-061",
+   "cat": "en",
+   "sub": "kvantifikátory",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  I have ...... free time on Mondays, so I cannot meet you.",
+   "opts": [
+    "little",
+    "few",
+    "a few",
+    "many"
+   ],
+   "a": 0,
+   "why": "little + nepočítateľné = málo (takmer žiadny)."
+  },
+  {
+   "id": "en-vocab-062",
+   "cat": "en",
+   "sub": "kvantifikátory",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  There are only ...... students in the classroom; most of them are on a trip.",
+   "opts": [
+    "a little",
+    "a few",
+    "much",
+    "any"
+   ],
+   "a": 1,
+   "why": "a few + počítateľné množné číslo."
+  },
+  {
+   "id": "en-vocab-063",
+   "cat": "en",
+   "sub": "kvantifikátory",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  She ate ...... sweets and felt sick.",
+   "opts": [
+    "too much",
+    "very much",
+    "too many",
+    "enough"
+   ],
+   "a": 2,
+   "why": "sweets sú počítateľné -> too many."
+  },
+  {
+   "id": "en-vocab-064",
+   "cat": "en",
+   "sub": "kvantifikátory",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  I do not like ...... of these two films. They are both boring.",
+   "opts": [
+    "neither",
+    "both",
+    "none",
+    "either"
+   ],
+   "a": 3,
+   "why": "V zápore: not ... either of."
+  },
+  {
+   "id": "en-vocab-065",
+   "cat": "en",
+   "sub": "spojky",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  ...... it was raining, we went for a walk.",
+   "opts": [
+    "Although",
+    "Because",
+    "However",
+    "So"
+   ],
+   "a": 0,
+   "why": "Although = hoci (protiklad)."
+  },
+  {
+   "id": "en-vocab-066",
+   "cat": "en",
+   "sub": "spojky",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  We stayed at home ...... it was raining.",
+   "opts": [
+    "although",
+    "because",
+    "however",
+    "but"
+   ],
+   "a": 1,
+   "why": "because = pretože."
+  },
+  {
+   "id": "en-vocab-067",
+   "cat": "en",
+   "sub": "spojky",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  He studied hard. ......, he failed the exam.",
+   "opts": [
+    "Because",
+    "Although",
+    "However",
+    "Unless"
+   ],
+   "a": 2,
+   "why": "However = avšak; stojí na začiatku novej vety."
+  },
+  {
+   "id": "en-vocab-068",
+   "cat": "en",
+   "sub": "spojky",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  You cannot enter the cinema ...... you have a ticket.",
+   "opts": [
+    "if",
+    "because",
+    "although",
+    "unless"
+   ],
+   "a": 3,
+   "why": "unless = ak nie, pokiaľ nie."
+  },
+  {
+   "id": "en-vocab-069",
+   "cat": "en",
+   "sub": "spojky",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  It was cold, ...... we put on our coats.",
+   "opts": [
+    "so",
+    "but",
+    "because",
+    "although"
+   ],
+   "a": 0,
+   "why": "so = preto (dôsledok)."
+  },
+  {
+   "id": "en-vocab-070",
+   "cat": "en",
+   "sub": "spojky",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  I do not know ...... he is at home or not.",
+   "opts": [
+    "that",
+    "whether",
+    "what",
+    "which"
+   ],
+   "a": 1,
+   "why": "whether ... or not = či ... alebo nie."
+  },
+  {
+   "id": "en-vocab-071",
+   "cat": "en",
+   "sub": "idiómy",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  It was raining ...... and dogs, so we stayed inside.",
+   "opts": [
+    "birds",
+    "cows",
+    "cats",
+    "mice"
+   ],
+   "a": 2,
+   "why": "raining cats and dogs = leje ako z krhly."
+  },
+  {
+   "id": "en-vocab-072",
+   "cat": "en",
+   "sub": "idiómy",
+   "lang": "en",
+   "diff": 3,
+   "q": "What does the idiom 'a piece of cake' mean?",
+   "opts": [
+    "something very sweet",
+    "a small present",
+    "a reward for work",
+    "something very easy"
+   ],
+   "a": 3,
+   "why": "A piece of cake = maličkosť, ľahká vec."
+  },
+  {
+   "id": "en-vocab-073",
+   "cat": "en",
+   "sub": "idiómy",
+   "lang": "en",
+   "diff": 2,
+   "q": "What do we say to wish an actor good luck before a show?",
+   "opts": [
+    "Break a leg!",
+    "Break the ice!",
+    "Hit the books!",
+    "Cut it out!"
+   ],
+   "a": 0,
+   "why": "Break a leg! = veľa šťastia."
+  },
+  {
+   "id": "en-vocab-074",
+   "cat": "en",
+   "sub": "idiómy",
+   "lang": "en",
+   "diff": 2,
+   "q": "What does 'once in a blue moon' mean?",
+   "opts": [
+    "every month",
+    "very rarely",
+    "only at night",
+    "never ever"
+   ],
+   "a": 1,
+   "why": "Once in a blue moon = veľmi zriedka."
+  },
+  {
+   "id": "en-vocab-075",
+   "cat": "en",
+   "sub": "idiómy",
+   "lang": "en",
+   "diff": 3,
+   "q": "What does the idiom 'let the cat out of the bag' mean?",
+   "opts": [
+    "to lose a pet",
+    "to clean a room",
+    "to reveal a secret",
+    "to make a mistake"
+   ],
+   "a": 2,
+   "why": "Prezradiť tajomstvo."
+  },
+  {
+   "id": "en-vocab-076",
+   "cat": "en",
+   "sub": "idiómy",
+   "lang": "en",
+   "diff": 2,
+   "q": "What does 'It costs an arm and a leg' mean?",
+   "opts": [
+    "It is very cheap.",
+    "It is dangerous.",
+    "It is heavy.",
+    "It is very expensive."
+   ],
+   "a": 3,
+   "why": "Stojí to majland."
+  },
+  {
+   "id": "en-vocab-077",
+   "cat": "en",
+   "sub": "hovorové výrazy",
+   "lang": "en",
+   "diff": 1,
+   "q": "'How is it going?' — ......",
+   "opts": [
+    "Not bad, thanks.",
+    "Yes, I am.",
+    "By bus.",
+    "It is going to school."
+   ],
+   "a": 0,
+   "why": "Hovorová otázka 'Ako sa darí?'"
+  },
+  {
+   "id": "en-vocab-078",
+   "cat": "en",
+   "sub": "hovorové výrazy",
+   "lang": "en",
+   "diff": 1,
+   "q": "'Thanks a lot!' — ......",
+   "opts": [
+    "I am sorry.",
+    "You are welcome.",
+    "Excuse me.",
+    "Good luck."
+   ],
+   "a": 1,
+   "why": "You are welcome = nie je začo."
+  },
+  {
+   "id": "en-vocab-079",
+   "cat": "en",
+   "sub": "hovorové výrazy",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  Excuse me, ...... the way to the station?",
+   "opts": [
+    "can you say me",
+    "do you tell me",
+    "could you tell me",
+    "you can tell me"
+   ],
+   "a": 2,
+   "why": "Zdvorilá otázka: could you tell me..."
+  },
+  {
+   "id": "en-vocab-080",
+   "cat": "en",
+   "sub": "hovorové výrazy",
+   "lang": "en",
+   "diff": 2,
+   "q": "'I am sorry I am late.' — ......",
+   "opts": [
+    "You are welcome.",
+    "The same to you.",
+    "Here you are.",
+    "Do not worry about it."
+   ],
+   "a": 3,
+   "why": "Prirodzená odpoveď na ospravedlnenie."
+  },
+  {
+   "id": "en-vocab-081",
+   "cat": "en",
+   "sub": "synonymá a antonymá",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which word means the same as 'huge'?",
+   "opts": [
+    "enormous",
+    "tiny",
+    "narrow",
+    "quiet"
+   ],
+   "a": 0,
+   "why": "huge = obrovský = enormous."
+  },
+  {
+   "id": "en-vocab-082",
+   "cat": "en",
+   "sub": "synonymá a antonymá",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which word means the opposite of 'ancient'?",
+   "opts": [
+    "old",
+    "modern",
+    "historic",
+    "famous"
+   ],
+   "a": 1,
+   "why": "ancient = prastarý; opak modern."
+  },
+  {
+   "id": "en-vocab-083",
+   "cat": "en",
+   "sub": "synonymá a antonymá",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which word means the opposite of 'generous'?",
+   "opts": [
+    "kind",
+    "rich",
+    "mean",
+    "shy"
+   ],
+   "a": 2,
+   "why": "generous = štedrý; mean = lakomý."
+  },
+  {
+   "id": "en-vocab-084",
+   "cat": "en",
+   "sub": "synonymá a antonymá",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which word means the same as 'rubbish'?",
+   "opts": [
+    "treasure",
+    "trade",
+    "trouble",
+    "trash"
+   ],
+   "a": 3,
+   "why": "rubbish = trash = odpad."
+  },
+  {
+   "id": "en-vocab-085",
+   "cat": "en",
+   "sub": "synonymá a antonymá",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which word means the opposite of 'brave'?",
+   "opts": [
+    "cowardly",
+    "clever",
+    "silent",
+    "strong"
+   ],
+   "a": 0,
+   "why": "brave = statočný; cowardly = zbabelý."
+  },
+  {
+   "id": "en-vocab-086",
+   "cat": "en",
+   "sub": "synonymá a antonymá",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which word means 'to say sorry'?",
+   "opts": [
+    "complain",
+    "apologise",
+    "refuse",
+    "thank"
+   ],
+   "a": 1,
+   "why": "apologise = ospravedlniť sa."
+  },
+  {
+   "id": "en-vocab-087",
+   "cat": "en",
+   "sub": "význam slova z kontextu",
+   "lang": "en",
+   "diff": 1,
+   "q": "The room was so tiny that we could hardly turn around. 'Tiny' means ......",
+   "opts": [
+    "very dark",
+    "very cold",
+    "very small",
+    "very old"
+   ],
+   "a": 2,
+   "why": "Z vety vyplýva, že izba bola veľmi malá."
+  },
+  {
+   "id": "en-vocab-088",
+   "cat": "en",
+   "sub": "význam slova z kontextu",
+   "lang": "en",
+   "diff": 2,
+   "q": "She is a reliable friend: she never breaks a promise. 'Reliable' means ......",
+   "opts": [
+    "someone very funny",
+    "someone very rich",
+    "someone very quiet",
+    "someone you can trust"
+   ],
+   "a": 3,
+   "why": "Reliable = spoľahlivý."
+  },
+  {
+   "id": "en-vocab-089",
+   "cat": "en",
+   "sub": "význam slova z kontextu",
+   "lang": "en",
+   "diff": 3,
+   "q": "He was famished after the long hike, so he ate three sandwiches. 'Famished' means ......",
+   "opts": [
+    "very hungry",
+    "very tired",
+    "very thirsty",
+    "very happy"
+   ],
+   "a": 0,
+   "why": "Zjedol tri sendviče -> veľmi hladný."
+  },
+  {
+   "id": "en-vocab-090",
+   "cat": "en",
+   "sub": "význam slova z kontextu",
+   "lang": "en",
+   "diff": 3,
+   "q": "The old man was too frail to climb the stairs. 'Frail' means ......",
+   "opts": [
+    "angry",
+    "weak",
+    "lazy",
+    "rich"
+   ],
+   "a": 1,
+   "why": "Frail = slabý, krehký."
+  },
+  {
+   "id": "en-vocab-091",
+   "cat": "en",
+   "sub": "odd one out",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which word is different? (sister, uncle, cousin, teacher)",
+   "opts": [
+    "sister",
+    "uncle",
+    "teacher",
+    "cousin"
+   ],
+   "a": 2,
+   "why": "Ostatné sú členovia rodiny."
+  },
+  {
+   "id": "en-vocab-092",
+   "cat": "en",
+   "sub": "odd one out",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which word is different? (run, swim, jump, table)",
+   "opts": [
+    "run",
+    "swim",
+    "jump",
+    "table"
+   ],
+   "a": 3,
+   "why": "Ostatné sú slovesá pohybu."
+  },
+  {
+   "id": "en-vocab-093",
+   "cat": "en",
+   "sub": "odd one out",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which word is different? (Monday, July, Friday, Sunday)",
+   "opts": [
+    "July",
+    "Monday",
+    "Friday",
+    "Sunday"
+   ],
+   "a": 0,
+   "why": "July je mesiac, ostatné sú dni."
+  },
+  {
+   "id": "en-vocab-094",
+   "cat": "en",
+   "sub": "odd one out",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which word is different? (fridge, cooker, sofa, microwave)",
+   "opts": [
+    "fridge",
+    "sofa",
+    "cooker",
+    "microwave"
+   ],
+   "a": 1,
+   "why": "Ostatné sú kuchynské spotrebiče."
+  },
+  {
+   "id": "en-vocab-095",
+   "cat": "en",
+   "sub": "odd one out",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which word is different? (write, read, happy, listen)",
+   "opts": [
+    "write",
+    "read",
+    "happy",
+    "listen"
+   ],
+   "a": 2,
+   "why": "happy je prídavné meno, ostatné slovesá."
+  },
+  {
+   "id": "en-vocab-096",
+   "cat": "en",
+   "sub": "preklad",
+   "lang": "en",
+   "diff": 2,
+   "q": "Choose the correct translation: 'Požičaj mi, prosím, ceruzku.'",
+   "opts": [
+    "Borrow me a pencil, please.",
+    "Bring me a pencil, thank.",
+    "Take me a pencil, please.",
+    "Lend me a pencil, please."
+   ],
+   "a": 3,
+   "why": "lend = požičať niekomu."
+  },
+  {
+   "id": "en-vocab-097",
+   "cat": "en",
+   "sub": "preklad",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Vyber správny preklad vety 'Teším sa na prázdniny.'",
+   "opts": [
+    "I am looking forward to the holidays.",
+    "I am looking for the holidays.",
+    "I look forward the holidays.",
+    "I am looking after the holidays."
+   ],
+   "a": 0,
+   "why": "look forward to = tešiť sa na."
+  },
+  {
+   "id": "en-vocab-098",
+   "cat": "en",
+   "sub": "preklad",
+   "lang": "en",
+   "diff": 2,
+   "q": "Choose the correct translation: 'Nemám žiadne peniaze.'",
+   "opts": [
+    "I have not got some money.",
+    "I have not got any money.",
+    "I have no any money.",
+    "I do not have no money."
+   ],
+   "a": 1,
+   "why": "V zápore sa používa any alebo no (nie obe)."
+  },
+  {
+   "id": "en-vocab-099",
+   "cat": "en",
+   "sub": "preklad",
+   "lang": "en",
+   "diff": 3,
+   "q": "Choose the correct Slovak translation of 'I am fed up with this weather.'",
+   "opts": [
+    "Som spokojný s týmto počasím.",
+    "Páči sa mi toto počasie.",
+    "Mám už dosť tohto počasia.",
+    "Na toto počasie som zvedavý."
+   ],
+   "a": 2,
+   "why": "be fed up with = mať niečoho dosť."
+  },
+  {
+   "id": "en-vocab-100",
+   "cat": "en",
+   "sub": "preklad",
+   "lang": "en",
+   "diff": 2,
+   "q": "Choose the correct translation: 'Stratil som kľúče.'",
+   "opts": [
+    "I have missed my keys.",
+    "I have wasted my keys.",
+    "I have failed my keys.",
+    "I have lost my keys."
+   ],
+   "a": 3,
+   "why": "lose = stratiť."
+  }
+ ]
+}

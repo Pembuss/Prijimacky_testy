@@ -1,0 +1,1159 @@
+{
+ "batch": "sj-literatura",
+ "passages": {
+  "p1": "Večer sa skláňa nad tichým poľom,\nstojím tu sám so svojím bôľom.\nVietor mi nesie tvoj dávny hlas,\nspomínam na ten šťastný čas.",
+  "p2": "Marek stál pri okne a pozeral, ako sused už po tretí raz zametá dvor, hoci na ňom nebolo ani lístka. „Zasa sa nudí,“ pomyslel si. Potom si všimol, že pod lavičkou leží zabudnutý dáždnik jeho babky, a bez slova vybehol von, aby jej ho doniesol skôr, ako sa spustí dážď.",
+  "p3": "Vrabec sa pochválil, že on by hravo zdvihol aj najťažšiu vetvu. Keď mu havran podal tenkú halúzku, vrabec ju nadvihol len o chvíľu a spadol aj s ňou. „Veľa vravieť je ľahšie ako zdvihnúť,“ zakrákal havran.",
+  "p4": "Jeseň je maliar s mokrým štetcom,\nmaľuje listy do zlata a rudy.\nRáno sa vlečie ako unavený starec,\nvečer sa skrýva v tmavom plášti.",
+  "p5": "RICHARD: (nahnevane) Kto mi zasa zjedol koláč?\nANNA: (nevinne) Ja určite nie.\nRICHARD: A čo to máš na brade?\nANNA: (zahanbene si utrie bradu) Nič... len trocha lekváru.",
+  "p6": "Hovorí sa, že na kopci nad dedinou kedysi stál hrad zlého pána. Keď ľuďom odopieral chlieb, zem sa zachvela a hrad sa prepadol do hlbiny. Dodnes tam podľa starých ľudí v noci znie zvonček.",
+  "p7": "Babka Zuzana nikdy nič nevyhodila. V komore mala škatuľky od zápaliek, gombíky, kúsky vlny aj pokrivené klince. Vnúčatá sa jej smiali, kým jedného dňa nepotrebovali zachrániť rozbitú hračku – a všetko, čo treba, našli práve u nej.",
+  "p8": "Ešte som tu, ešte dýcham,\nešte vidím, ešte viem,\nže za každou horou, riekou\nčaká na mňa nový deň."
+ },
+ "questions": [
+  {
+   "id": "sj-literatura-001",
+   "cat": "sj",
+   "sub": "rým",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p1",
+   "q": "Aký rým má báseň?",
+   "opts": [
+    "striedavý (abab)",
+    "obkročný (abba)",
+    "združený (aabb)",
+    "báseň je nerýmovaná"
+   ],
+   "a": 2,
+   "why": "Rýmujú sa 1. s 2. veršom (poľom – bôľom) a 3. so 4. veršom (hlas – čas), teda aabb."
+  },
+  {
+   "id": "sj-literatura-002",
+   "cat": "sj",
+   "sub": "literárny druh",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p1",
+   "q": "Do ktorého literárneho druhu patrí ukážka?",
+   "opts": [
+    "epika",
+    "dráma",
+    "náučná literatúra",
+    "lyrika"
+   ],
+   "a": 3,
+   "why": "Báseň vyjadruje city a nálady lyrického subjektu, ide o lyriku."
+  },
+  {
+   "id": "sj-literatura-003",
+   "cat": "sj",
+   "sub": "lyrický subjekt",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p1",
+   "q": "Aký je lyrický subjekt v básni?",
+   "opts": [
+    "radostný, oslavuje prírodu",
+    "smutný, spomína na niekoho blízkeho",
+    "nahnevaný, protestuje proti svetu",
+    "ľahostajný, nezúčastnene pozoruje"
+   ],
+   "a": 1,
+   "why": "Subjekt stojí sám, cíti bolesť a spomína na dávny hlas a šťastný čas."
+  },
+  {
+   "id": "sj-literatura-004",
+   "cat": "sj",
+   "sub": "trópy",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "p1",
+   "q": "Ako sa nazýva básnický prostriedok vo verši „Večer sa skláňa nad tichým poľom“?",
+   "opts": [
+    "personifikácia",
+    "prirovnanie",
+    "hyperbola",
+    "onomatopoja"
+   ],
+   "a": 0,
+   "why": "Večer (neživé) koná ako človek – skláňa sa. Ide o zosobnenie, personifikáciu."
+  },
+  {
+   "id": "sj-literatura-005",
+   "cat": "sj",
+   "sub": "charakteristika postavy",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "p2",
+   "q": "Ktoré vlastnosti Marka vyplývajú z ukážky?",
+   "opts": [
+    "ľahostajný a lenivý",
+    "pozorný a ochotný",
+    "zlomyseľný a závistlivý",
+    "bojazlivý a nerozhodný"
+   ],
+   "a": 1,
+   "why": "Všimol si dáždnik a bez váhania ho išiel babke doniesť, je teda pozorný a ochotný."
+  },
+  {
+   "id": "sj-literatura-006",
+   "cat": "sj",
+   "sub": "druhy reči",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "p2",
+   "q": "Čím je v ukážke veta „Zasa sa nudí,“ pomyslel si?",
+   "opts": [
+    "nahlas vyslovenou odpoveďou susedovi",
+    "opisom prostredia",
+    "vnútorným monológom (myšlienkou) postavy",
+    "komentárom autora k deju"
+   ],
+   "a": 2,
+   "why": "Sloveso „pomyslel si“ ukazuje, že Marek hovorí sám pre seba v mysli – vnútorný monológ."
+  },
+  {
+   "id": "sj-literatura-007",
+   "cat": "sj",
+   "sub": "čítanie s porozumením",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p2",
+   "q": "Prečo Marek vybehol von z domu?",
+   "opts": [
+    "aby susedovi pomohol so zametaním",
+    "aby sa stihol schovať pred dažďom",
+    "aby babke doniesol zabudnutý dáždnik",
+    "aby susedovi vrátil požičanú metlu"
+   ],
+   "a": 2,
+   "why": "Text hovorí, že chcel babke doniesť dáždnik skôr, ako sa spustí dážď."
+  },
+  {
+   "id": "sj-literatura-008",
+   "cat": "sj",
+   "sub": "literárny žáner",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "p3",
+   "q": "Ktorý žáner predstavuje príbeh o vrabcovi a havranovi?",
+   "opts": [
+    "povesť",
+    "bájka",
+    "balada",
+    "báj"
+   ],
+   "a": 1,
+   "why": "Konajú zvieratá s ľudskými vlastnosťami a na konci je poučenie – bájka."
+  },
+  {
+   "id": "sj-literatura-009",
+   "cat": "sj",
+   "sub": "hlavná myšlienka",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p3",
+   "q": "Ktoré poučenie z ukážky vyplýva?",
+   "opts": [
+    "Kto veľa hovorí, nemusí vedieť aj konať.",
+    "Silní majú vždy pomáhať slabším.",
+    "Tenké vetvy sa lámu ľahšie ako hrubé.",
+    "Havrany sú múdrejšie než vrabce."
+   ],
+   "a": 0,
+   "why": "Vrabec sa chválil, no skutok nezvládol; havran to vystihol vetou o vravení a zdvíhaní."
+  },
+  {
+   "id": "sj-literatura-010",
+   "cat": "sj",
+   "sub": "alegória, charakteristika",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p3",
+   "q": "Akú ľudskú vlastnosť zosobňuje vrabec?",
+   "opts": [
+    "štedrosť",
+    "chvastavosť",
+    "lenivosť",
+    "zlomyseľnosť"
+   ],
+   "a": 1,
+   "why": "Vrabec sa pochválil schopnosťou, ktorú nemá, čo je chvastavosť."
+  },
+  {
+   "id": "sj-literatura-011",
+   "cat": "sj",
+   "sub": "trópy",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p4",
+   "q": "Ktorý básnický prostriedok je vo verši „Jeseň je maliar s mokrým štetcom“?",
+   "opts": [
+    "prirovnanie",
+    "onomatopoja",
+    "hyperbola",
+    "metafora"
+   ],
+   "a": 3,
+   "why": "Jeseň sa priamo nazýva maliarom bez spojky „ako“ – ide o metaforu."
+  },
+  {
+   "id": "sj-literatura-012",
+   "cat": "sj",
+   "sub": "trópy",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p4",
+   "q": "Verš „Ráno sa vlečie ako unavený starec“ obsahuje",
+   "opts": [
+    "metaforu",
+    "epiteton constans",
+    "prirovnanie",
+    "kontrast"
+   ],
+   "a": 2,
+   "why": "Spojka „ako“ spája ráno a unaveného starca – ide o prirovnanie."
+  },
+  {
+   "id": "sj-literatura-013",
+   "cat": "sj",
+   "sub": "verš, rým",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "p4",
+   "q": "Ktoré tvrdenie o stavbe básne je správne?",
+   "opts": [
+    "Verše sú spojené združeným rýmom.",
+    "Verše sú spojené striedavým rýmom.",
+    "Verše sú spojené obkročným rýmom.",
+    "Verše sa nerýmujú, báseň je písaná voľným veršom."
+   ],
+   "a": 3,
+   "why": "Konce veršov (štetcom, rudy, starec, plášti) sa nerýmujú."
+  },
+  {
+   "id": "sj-literatura-014",
+   "cat": "sj",
+   "sub": "divadlo, dráma",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p5",
+   "q": "Ako sa nazývajú pokyny v zátvorkách, napríklad „(nahnevane)“?",
+   "opts": [
+    "remarky (scénické poznámky)",
+    "monológy",
+    "dejstvá",
+    "prológy"
+   ],
+   "a": 0,
+   "why": "Remarky autor drámy píše pre hercov a réžiu – udávajú spôsob prednesu alebo konania."
+  },
+  {
+   "id": "sj-literatura-015",
+   "cat": "sj",
+   "sub": "literárny druh",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "p5",
+   "q": "Podľa čoho možno poznať, že ukážka je z drámy?",
+   "opts": [
+    "Dej tvoria rozhovory postáv doplnené poznámkami pre hercov.",
+    "Rozprávač opisuje dej v minulom čase.",
+    "Text vyjadruje city lyrického subjektu.",
+    "Veršovaná podoba je rozdelená na strofy."
+   ],
+   "a": 0,
+   "why": "Dramatický text sa skladá z replík postáv a remarkov, nie z rozprávania ani strof."
+  },
+  {
+   "id": "sj-literatura-016",
+   "cat": "sj",
+   "sub": "čítanie s porozumením",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p5",
+   "q": "Čo možno z ukážky usúdiť?",
+   "opts": [
+    "Richard koláč zjedol sám a obviňuje Annu.",
+    "Koláč zjedol sused a Anna to vie.",
+    "Koláč nikto nezjedol, bol stratený.",
+    "Anna koláč zjedla a nepriamo sa prezradila."
+   ],
+   "a": 3,
+   "why": "Lekvár na brade a zahanbené utretie ukazujú, že Anna koláč zjedla."
+  },
+  {
+   "id": "sj-literatura-017",
+   "cat": "sj",
+   "sub": "literárny žáner",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "p6",
+   "q": "Čo je ukážka o hrade zlého pána?",
+   "opts": [
+    "bájka",
+    "novela",
+    "povesť",
+    "óda"
+   ],
+   "a": 2,
+   "why": "Príbeh sa viaže na konkrétne miesto (kopec nad dedinou) a má fantastické prvky – povesť."
+  },
+  {
+   "id": "sj-literatura-018",
+   "cat": "sj",
+   "sub": "hlavná myšlienka",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p6",
+   "q": "Aká myšlienka vystihuje osud pána z hradu?",
+   "opts": [
+    "Hrady sa nemajú stavať na kopcoch.",
+    "Chlieb treba vždy šetriť.",
+    "V noci sa treba vyhýbať kopcom.",
+    "Neprávosť a tvrdosť voči ľuďom nezostanú bez trestu."
+   ],
+   "a": 3,
+   "why": "Zlý pán odopieral chlieb a hrad sa prepadol – trest za zlé skutky."
+  },
+  {
+   "id": "sj-literatura-019",
+   "cat": "sj",
+   "sub": "čítanie s porozumením",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "p6",
+   "q": "Čo naznačuje výraz „podľa starých ľudí“?",
+   "opts": [
+    "Príbeh je presným záznamom z kroniky.",
+    "Príbeh sa šíri ústnym podaním a nedá sa overiť.",
+    "Príbeh vymyslel autor ako báseň.",
+    "Príbeh potvrdil vedecký výskum."
+   ],
+   "a": 1,
+   "why": "Povesti sa podávajú ústne z generácie na generáciu; ich pravdivosť nie je doložená."
+  },
+  {
+   "id": "sj-literatura-020",
+   "cat": "sj",
+   "sub": "charakteristika postavy",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "p7",
+   "q": "Aká je babka Zuzana?",
+   "opts": [
+    "šetrná a praktická",
+    "rozhadzovačná a nedbanlivá",
+    "lenivá a ľahostajná",
+    "nahnevaná a nepriateľská"
+   ],
+   "a": 0,
+   "why": "Nič nevyhadzuje a jej zásoby napokon prídu vhod."
+  },
+  {
+   "id": "sj-literatura-021",
+   "cat": "sj",
+   "sub": "hlavná myšlienka",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p7",
+   "q": "Ktorá myšlienka vystihuje ukážku?",
+   "opts": [
+    "Staré veci treba hneď vyhodiť.",
+    "Šetrnosť a schovávanie užitočných vecí sa môže vyplatiť.",
+    "Z vnúčat sa nikdy nemá robiť žarty.",
+    "Hračky sa nemajú opravovať."
+   ],
+   "a": 1,
+   "why": "Vnúčatá nakoniec našli u babky všetko potrebné na opravu hračky."
+  },
+  {
+   "id": "sj-literatura-022",
+   "cat": "sj",
+   "sub": "rozprávač",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "p7",
+   "q": "Z ktorého pohľadu je ukážka rozprávaná?",
+   "opts": [
+    "z pohľadu babky v 1. osobe",
+    "z pohľadu vnúčaťa v 1. osobe",
+    "z pohľadu rozprávača v 3. osobe, ktorý nie je postavou",
+    "z pohľadu čitateľa v 2. osobe"
+   ],
+   "a": 2,
+   "why": "Rozprávač hovorí o babke a vnúčatách v 3. osobe a sám nevystupuje v deji."
+  },
+  {
+   "id": "sj-literatura-023",
+   "cat": "sj",
+   "sub": "štylistické figúry",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "p8",
+   "q": "Ako sa nazýva opakovanie slova „ešte“ na začiatku viacerých veršov?",
+   "opts": [
+    "metafora",
+    "onomatopoja",
+    "anafora",
+    "kontrast"
+   ],
+   "a": 2,
+   "why": "Opakovanie rovnakého slova na začiatku veršov sa nazýva anafora."
+  },
+  {
+   "id": "sj-literatura-024",
+   "cat": "sj",
+   "sub": "lyrický subjekt",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p8",
+   "q": "Aká nálada prevláda v básni?",
+   "opts": [
+    "zúfalstvo a beznádej",
+    "nádej a viera v budúcnosť",
+    "nenávisť a hnev",
+    "ľahostajnosť a nuda"
+   ],
+   "a": 1,
+   "why": "Subjekt dýcha, vidí a očakáva nový deň – vyjadruje nádej."
+  },
+  {
+   "id": "sj-literatura-025",
+   "cat": "sj",
+   "sub": "literárne druhy",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorý literárny druh je určený predovšetkým na predvedenie na javisku?",
+   "opts": [
+    "dráma",
+    "epika",
+    "lyrika",
+    "publicistika"
+   ],
+   "a": 0,
+   "why": "Dráma sa hrá na javisku a dej sa rozvíja v dialógoch."
+  },
+  {
+   "id": "sj-literatura-026",
+   "cat": "sj",
+   "sub": "literárne druhy",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Pre ktorý literárny druh je typické rozprávanie deja o postavách?",
+   "opts": [
+    "lyrika",
+    "epika",
+    "dráma",
+    "poézia"
+   ],
+   "a": 1,
+   "why": "Epika rozpráva príbeh s rozprávačom, postavami a dejom."
+  },
+  {
+   "id": "sj-literatura-027",
+   "cat": "sj",
+   "sub": "literárne druhy",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý literárny druh vyjadruje najmä city a nálady autora?",
+   "opts": [
+    "epika",
+    "dráma",
+    "reportáž",
+    "lyrika"
+   ],
+   "a": 3,
+   "why": "Lyrika je citová, subjektívna – nerozpráva príbeh, ale vyjadruje pocity."
+  },
+  {
+   "id": "sj-literatura-028",
+   "cat": "sj",
+   "sub": "žánre",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý žáner vysvetľuje príbehmi o bohoch a hrdinoch pôvod sveta a prírodných javov?",
+   "opts": [
+    "bájka",
+    "novela",
+    "báj",
+    "aforizmus"
+   ],
+   "a": 2,
+   "why": "Báj (mýtus) je príbeh o bohoch a hrdinoch, ktorý vysvetľuje svet. Bájka má zvieratá a poučenie."
+  },
+  {
+   "id": "sj-literatura-029",
+   "cat": "sj",
+   "sub": "žánre",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ako sa nazýva oslavná báseň venovaná človeku, udalosti alebo myšlienke?",
+   "opts": [
+    "elégia",
+    "sonet",
+    "balada",
+    "óda"
+   ],
+   "a": 3,
+   "why": "Óda je vznešená oslavná báseň."
+  },
+  {
+   "id": "sj-literatura-030",
+   "cat": "sj",
+   "sub": "žánre",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ako sa nazýva smutná, trúchlivá báseň o strate alebo smrti?",
+   "opts": [
+    "elégia",
+    "óda",
+    "satira",
+    "komédia"
+   ],
+   "a": 0,
+   "why": "Elégia (žalospev) vyjadruje smútok a žiaľ."
+  },
+  {
+   "id": "sj-literatura-031",
+   "cat": "sj",
+   "sub": "žánre",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Z koľkých veršov sa skladá sonet?",
+   "opts": [
+    "zo 14 veršov",
+    "z 8 veršov",
+    "zo 12 veršov",
+    "zo 16 veršov"
+   ],
+   "a": 0,
+   "why": "Sonet má 14 veršov, tradične dve štvorveršia a dve trojveršia."
+  },
+  {
+   "id": "sj-literatura-032",
+   "cat": "sj",
+   "sub": "žánre",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorý útvar je krátky, výstižný a často vtipný výrok vyjadrujúci všeobecnú pravdu?",
+   "opts": [
+    "povesť",
+    "novela",
+    "balada",
+    "aforizmus"
+   ],
+   "a": 3,
+   "why": "Aforizmus je krátky myšlienkový výrok, napríklad „Čas sú peniaze“."
+  },
+  {
+   "id": "sj-literatura-033",
+   "cat": "sj",
+   "sub": "žánre",
+   "lang": "sk",
+   "diff": 2,
+   "q": "V ktorom dramatickom žánri hlavný hrdina v zásadnom konflikte zahynie alebo zlyhá a dej je vážny?",
+   "opts": [
+    "v komédii",
+    "v bájke",
+    "v tragédii",
+    "v aforizme"
+   ],
+   "a": 2,
+   "why": "Tragédia má vážny dej a nešťastný koniec hrdinu; komédia je vtipná a končí dobre."
+  },
+  {
+   "id": "sj-literatura-034",
+   "cat": "sj",
+   "sub": "žánre",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý útvar je kratší prozaický epický útvar s jednou dejovou líniou a často prekvapivým záverom?",
+   "opts": [
+    "román",
+    "óda",
+    "elégia",
+    "novela"
+   ],
+   "a": 3,
+   "why": "Novela je kratšia próza s jedným dejovým príbehom; román je rozsiahlejší."
+  },
+  {
+   "id": "sj-literatura-035",
+   "cat": "sj",
+   "sub": "žánre",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý útvar je rozsiahle epické dielo s viacerými dejovými líniami a množstvom postáv?",
+   "opts": [
+    "novela",
+    "román",
+    "aforizmus",
+    "sonet"
+   ],
+   "a": 1,
+   "why": "Román má viac dejových línií a postáv a je dlhší než novela."
+  },
+  {
+   "id": "sj-literatura-036",
+   "cat": "sj",
+   "sub": "žánre",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Označ nesprávnu dvojicu (literárny druh – žáner).",
+   "opts": [
+    "lyrika – povesť",
+    "lyrika – óda",
+    "epika – bájka",
+    "dráma – komédia"
+   ],
+   "a": 0,
+   "why": "Povesť je epický žáner, nie lyrický."
+  },
+  {
+   "id": "sj-literatura-037",
+   "cat": "sj",
+   "sub": "znaky umeleckej literatúry",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Čo je typické pre umeleckú literatúru?",
+   "opts": [
+    "Podáva len overené fakty bez obrazných pomenovaní.",
+    "Autor využíva fantáziu a vytvára fiktívny svet pomocou umeleckých prostriedkov.",
+    "Obsahuje iba odborné termíny a vzorce.",
+    "Jej cieľom je výlučne podať návod na činnosť."
+   ],
+   "a": 1,
+   "why": "Umelecká literatúra pôsobí na city a fantáziu čitateľa, často pomocou trópov a fikcie."
+  },
+  {
+   "id": "sj-literatura-038",
+   "cat": "sj",
+   "sub": "žánre",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ako sa nazýva epicko-lyrická báseň s dramatickým dejom, často s tajomným alebo tragickým koncom?",
+   "opts": [
+    "óda",
+    "aforizmus",
+    "balada",
+    "bájka"
+   ],
+   "a": 2,
+   "why": "Balada spája dej (epika), náladu (lyrika) a dramatickosť."
+  },
+  {
+   "id": "sj-literatura-039",
+   "cat": "sj",
+   "sub": "ľudová slovesnosť",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Čím sa ľudová slovesnosť líši od umeleckej literatúry?",
+   "opts": [
+    "Vždy je písaná veršom a rýmovaná.",
+    "Vznikla až v 20. storočí.",
+    "Nepozná sa autor, šírila sa ústnym podaním.",
+    "Má vždy jedného známeho autora."
+   ],
+   "a": 2,
+   "why": "Ľudové rozprávky, piesne či hádanky sa šírili ústne a autor je neznámy."
+  },
+  {
+   "id": "sj-literatura-040",
+   "cat": "sj",
+   "sub": "verš, rým",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Čo je rým?",
+   "opts": [
+    "opakovanie slova na začiatku verša",
+    "zhoda hlások na konci veršov",
+    "spojenie dvoch veršov do jednej vety",
+    "počet slabík v jednom verši"
+   ],
+   "a": 1,
+   "why": "Rým je zvuková zhoda od posledného prízvučného vokálu na konci veršov."
+  },
+  {
+   "id": "sj-literatura-041",
+   "cat": "sj",
+   "sub": "verš, rým",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorá dvojica slov tvorí rým?",
+   "opts": [
+    "lúka – múka",
+    "voda – hora",
+    "noc – deň",
+    "more – moje"
+   ],
+   "a": 0,
+   "why": "Slová lúka a múka sa zhodujú v koncovke -úka."
+  },
+  {
+   "id": "sj-literatura-042",
+   "cat": "sj",
+   "sub": "verš, rým",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Aký rým majú verše, ktorých koncové slová sú: sneh – hory – breh – dvory?",
+   "opts": [
+    "združený (aabb)",
+    "striedavý (abab)",
+    "obkročný (abba)",
+    "bez rýmu"
+   ],
+   "a": 1,
+   "why": "Rýmuje sa 1. s 3. (sneh – breh) a 2. so 4. veršom (hory – dvory): abab."
+  },
+  {
+   "id": "sj-literatura-043",
+   "cat": "sj",
+   "sub": "verš, rým",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Aký rým majú verše, ktorých koncové slová sú: kvet – sneh – breh – svet?",
+   "opts": [
+    "striedavý (abab)",
+    "združený (aabb)",
+    "bez rýmu",
+    "obkročný (abba)"
+   ],
+   "a": 3,
+   "why": "Rýmuje sa 1. so 4. (kvet – svet) a 2. s 3. veršom (sneh – breh): abba."
+  },
+  {
+   "id": "sj-literatura-044",
+   "cat": "sj",
+   "sub": "verš, strofa",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ako sa nazýva skupina veršov, ktorá tvorí ucelenú časť básne?",
+   "opts": [
+    "dejstvo",
+    "kapitola",
+    "strofa",
+    "odsek"
+   ],
+   "a": 2,
+   "why": "Strofa (slohový celok básne) je skupina veršov."
+  },
+  {
+   "id": "sj-literatura-045",
+   "cat": "sj",
+   "sub": "verš, rytmus",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Čo je rytmus vo verši?",
+   "opts": [
+    "zhoda hlások na konci veršov",
+    "skupina viacerých veršov",
+    "opakovanie slova v básni",
+    "pravidelné striedanie dôrazných a nedôrazných slabík"
+   ],
+   "a": 3,
+   "why": "Rytmus je pravidelné striedanie, ktoré dáva básni zvukovú plynulosť."
+  },
+  {
+   "id": "sj-literatura-046",
+   "cat": "sj",
+   "sub": "divadlo",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Kto vedie nácvik divadelného predstavenia a rozhoduje o jeho umeleckej podobe?",
+   "opts": [
+    "režisér",
+    "dramaturg",
+    "herec",
+    "scenárista"
+   ],
+   "a": 0,
+   "why": "Réžia je umelecké vedenie inscenácie, robí ju režisér."
+  },
+  {
+   "id": "sj-literatura-047",
+   "cat": "sj",
+   "sub": "divadlo",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Čo je úlohou dramaturga v divadle?",
+   "opts": [
+    "vyberať hru, upravovať text a pripravovať repertoár",
+    "navrhovať kostýmy a kulisy",
+    "hrať hlavné úlohy",
+    "predávať vstupenky"
+   ],
+   "a": 0,
+   "why": "Dramaturg pracuje s textom hry a skladá repertoár divadla."
+  },
+  {
+   "id": "sj-literatura-048",
+   "cat": "sj",
+   "sub": "divadlo, film",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Čo je scenár?",
+   "opts": [
+    "báseň o filmovom hrdinovi",
+    "hodnotenie filmu kritikom",
+    "záznam z nakrúcania",
+    "písomná predloha filmu s dialógmi a popisom scén"
+   ],
+   "a": 3,
+   "why": "Scenár je literárna a technická predloha pre film alebo televízny program."
+  },
+  {
+   "id": "sj-literatura-049",
+   "cat": "sj",
+   "sub": "divadlo",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Čo sú kulisy?",
+   "opts": [
+    "texty hercov",
+    "hudobný sprievod",
+    "javiskové dekorácie vytvárajúce prostredie hry",
+    "opona a svetlá"
+   ],
+   "a": 2,
+   "why": "Kulisy sú maľované alebo stavané časti scény, ktoré znázorňujú miesto deja."
+  },
+  {
+   "id": "sj-literatura-050",
+   "cat": "sj",
+   "sub": "divadlo",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ako sa nazýva divadelné vyjadrenie bez slov, len gestami, mimikou a pohybom?",
+   "opts": [
+    "monológ",
+    "prológ",
+    "recitácia",
+    "pantomíma"
+   ],
+   "a": 3,
+   "why": "V pantomíme herec rozpráva príbeh bez slov."
+  },
+  {
+   "id": "sj-literatura-051",
+   "cat": "sj",
+   "sub": "divadlo",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Čo je premiéra?",
+   "opts": [
+    "posledné uvedenie hry",
+    "prvé verejné uvedenie divadelného predstavenia",
+    "generálna skúška bez divákov",
+    "prestávka medzi dejstvami"
+   ],
+   "a": 1,
+   "why": "Premiéra je prvé uvedenie inscenácie pred divákmi."
+  },
+  {
+   "id": "sj-literatura-052",
+   "cat": "sj",
+   "sub": "divadlo, dráma",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ako sa nazývajú základné časti drámy oddelené spravidla zmenou scény alebo oponou?",
+   "opts": [
+    "dejstvá",
+    "strofy",
+    "kapitoly",
+    "verše"
+   ],
+   "a": 0,
+   "why": "Dráma sa delí na dejstvá a tie na výstupy."
+  },
+  {
+   "id": "sj-literatura-053",
+   "cat": "sj",
+   "sub": "slovenská literatúra",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Kto je autorom básnického diela Hájnikova žena?",
+   "opts": [
+    "Andrej Sládkovič",
+    "Pavol Országh Hviezdoslav",
+    "Ján Botto",
+    "Janko Kráľ"
+   ],
+   "a": 1,
+   "why": "Hájnikovu ženu napísal Hviezdoslav."
+  },
+  {
+   "id": "sj-literatura-054",
+   "cat": "sj",
+   "sub": "slovenská literatúra",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Kto je autorom prózy Dom v stráni?",
+   "opts": [
+    "Božena Slančíková-Timrava",
+    "Jozef Gregor-Tajovský",
+    "Martin Kukučín",
+    "Janko Jesenský"
+   ],
+   "a": 2,
+   "why": "Dom v stráni je dielo Martina Kukučína."
+  },
+  {
+   "id": "sj-literatura-055",
+   "cat": "sj",
+   "sub": "slovenská literatúra",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá spisovateľka napísala poviedku Ťapákovci?",
+   "opts": [
+    "Hana Gregorová",
+    "Ľudmila Podjavorinská",
+    "Božena Slančíková-Timrava",
+    "Terézia Vansová"
+   ],
+   "a": 2,
+   "why": "Ťapákovci sú od Timravy."
+  },
+  {
+   "id": "sj-literatura-056",
+   "cat": "sj",
+   "sub": "slovenská literatúra",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Kto napísal lyricko-epickú báseň Marína?",
+   "opts": [
+    "Ján Botto",
+    "Andrej Sládkovič",
+    "Samo Chalupka",
+    "Ján Hollý"
+   ],
+   "a": 1,
+   "why": "Marína je Sládkovičovo dielo."
+  },
+  {
+   "id": "sj-literatura-057",
+   "cat": "sj",
+   "sub": "slovenská literatúra",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Kto je autorom básne Smrť Jánošíkova?",
+   "opts": [
+    "Ján Botto",
+    "Janko Kráľ",
+    "Andrej Sládkovič",
+    "Ján Kollár"
+   ],
+   "a": 0,
+   "why": "Smrť Jánošíkova je epická báseň Jána Bottu."
+  },
+  {
+   "id": "sj-literatura-058",
+   "cat": "sj",
+   "sub": "slovenská literatúra",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý autor napísal baladickú báseň Zakliata panna vo Váhu a divný Janko?",
+   "opts": [
+    "Ján Botto",
+    "Janko Kráľ",
+    "Ján Hollý",
+    "Pavol Országh Hviezdoslav"
+   ],
+   "a": 1,
+   "why": "Zakliata panna vo Váhu a divný Janko je dielo Janka Kráľa."
+  },
+  {
+   "id": "sj-literatura-059",
+   "cat": "sj",
+   "sub": "slovenská literatúra",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý básnik je autorom zbierky Zvony?",
+   "opts": [
+    "Miroslav Válek",
+    "Ivan Krasko",
+    "Ľubomír Feldek",
+    "Milan Rúfus"
+   ],
+   "a": 3,
+   "why": "Zbierku Zvony napísal Milan Rúfus."
+  },
+  {
+   "id": "sj-literatura-060",
+   "cat": "sj",
+   "sub": "slovenská literatúra",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý autor napísal novelu Malka?",
+   "opts": [
+    "Alfonz Bednár",
+    "Dobroslav Chrobák",
+    "František Švantner",
+    "Ladislav Mňačko"
+   ],
+   "a": 2,
+   "why": "Malka je dielo Františka Švantnera."
+  },
+  {
+   "id": "sj-literatura-061",
+   "cat": "sj",
+   "sub": "slovenská literatúra",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Kto zozbieral a vydal Prostonárodné slovenské povesti?",
+   "opts": [
+    "Ľudovít Štúr",
+    "Samo Chalupka",
+    "Ján Kollár",
+    "Pavol Dobšinský"
+   ],
+   "a": 3,
+   "why": "Povesti zbieral a vydával Pavol Dobšinský."
+  },
+  {
+   "id": "sj-literatura-062",
+   "cat": "sj",
+   "sub": "slovenská literatúra",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Kto je autorom románu Evanjelium čatára Matúša?",
+   "opts": [
+    "Ladislav Ťažký",
+    "Vladimír Mináč",
+    "Alfonz Bednár",
+    "Peter Jilemnický"
+   ],
+   "a": 0,
+   "why": "Evanjelium čatára Matúša napísal Ladislav Ťažký."
+  },
+  {
+   "id": "sj-literatura-063",
+   "cat": "sj",
+   "sub": "slovenská literatúra",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Označ nesprávnu dvojicu (autor – dielo).",
+   "opts": [
+    "Pavol Országh Hviezdoslav – Ťapákovci",
+    "Martin Kukučín – Dom v stráni",
+    "Andrej Sládkovič – Marína",
+    "Ján Botto – Smrť Jánošíkova"
+   ],
+   "a": 0,
+   "why": "Ťapákovci sú od Timravy, nie od Hviezdoslava."
+  },
+  {
+   "id": "sj-literatura-064",
+   "cat": "sj",
+   "sub": "slovenská literatúra",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Kto roku 1843 stál pri kodifikácii spisovnej slovenčiny na základe stredoslovenského nárečia?",
+   "opts": [
+    "Anton Bernolák",
+    "Ján Hollý",
+    "Pavol Dobšinský",
+    "Ľudovít Štúr"
+   ],
+   "a": 3,
+   "why": "Štúr s Hurbanom a Hodžom kodifikoval spisovnú slovenčinu roku 1843."
+  },
+  {
+   "id": "sj-literatura-065",
+   "cat": "sj",
+   "sub": "svetová literatúra",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Kto je autorom románu Robinson Crusoe?",
+   "opts": [
+    "Jonathan Swift",
+    "Mark Twain",
+    "Daniel Defoe",
+    "Jules Verne"
+   ],
+   "a": 2,
+   "why": "Robinsona Crusoea napísal Daniel Defoe."
+  },
+  {
+   "id": "sj-literatura-066",
+   "cat": "sj",
+   "sub": "svetová literatúra",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Kto je autorom Gulliverových ciest?",
+   "opts": [
+    "Daniel Defoe",
+    "Hans Christian Andersen",
+    "Karel Čapek",
+    "Jonathan Swift"
+   ],
+   "a": 3,
+   "why": "Gulliverove cesty napísal Jonathan Swift."
+  },
+  {
+   "id": "sj-literatura-067",
+   "cat": "sj",
+   "sub": "svetová literatúra",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Kto je autorom rozprávky Malý princ?",
+   "opts": [
+    "Jules Verne",
+    "Antoine de Saint-Exupéry",
+    "Hans Christian Andersen",
+    "Karel Čapek"
+   ],
+   "a": 1,
+   "why": "Malého princa napísal Antoine de Saint-Exupéry."
+  },
+  {
+   "id": "sj-literatura-068",
+   "cat": "sj",
+   "sub": "svetová literatúra",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý spisovateľ napísal dobrodružný román Dvadsaťtisíc míľ pod morom?",
+   "opts": [
+    "Jules Verne",
+    "Daniel Defoe",
+    "Mark Twain",
+    "Jonathan Swift"
+   ],
+   "a": 0,
+   "why": "Dvadsaťtisíc míľ pod morom napísal Jules Verne (kapitán Nemo)."
+  },
+  {
+   "id": "sj-literatura-069",
+   "cat": "sj",
+   "sub": "svetová literatúra",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorý spisovateľ napísal rozprávku Malá morská víla?",
+   "opts": [
+    "Jules Verne",
+    "Hans Christian Andersen",
+    "Karel Čapek",
+    "Antoine de Saint-Exupéry"
+   ],
+   "a": 1,
+   "why": "Malá morská víla je rozprávka Hansa Christiana Andersena."
+  },
+  {
+   "id": "sj-literatura-070",
+   "cat": "sj",
+   "sub": "svetová literatúra",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý spisovateľ napísal divadelnú hru R.U.R., v ktorej sa objavilo slovo robot?",
+   "opts": [
+    "Jonathan Swift",
+    "Jules Verne",
+    "Karel Čapek",
+    "Daniel Defoe"
+   ],
+   "a": 2,
+   "why": "Hru R.U.R. napísal Karel Čapek."
+  }
+ ]
+}

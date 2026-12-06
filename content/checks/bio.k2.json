@@ -1,0 +1,302 @@
+{
+ "bio-001": {
+  "ans": "d",
+  "note": ""
+ },
+ "bio-002": {
+  "ans": "d",
+  "note": ""
+ },
+ "bio-003": {
+  "ans": "d",
+  "note": ""
+ },
+ "bio-004": {
+  "ans": "d",
+  "note": ""
+ },
+ "bio-005": {
+  "ans": "d",
+  "note": ""
+ },
+ "bio-006": {
+  "ans": "c",
+  "note": ""
+ },
+ "bio-007": {
+  "ans": "c",
+  "note": ""
+ },
+ "bio-008": {
+  "ans": "c",
+  "note": ""
+ },
+ "bio-009": {
+  "ans": "c",
+  "note": ""
+ },
+ "bio-010": {
+  "ans": "c",
+  "note": ""
+ },
+ "bio-011": {
+  "ans": "c",
+  "note": ""
+ },
+ "bio-012": {
+  "ans": "b",
+  "note": ""
+ },
+ "bio-013": {
+  "ans": "a",
+  "note": ""
+ },
+ "bio-014": {
+  "ans": "c",
+  "note": ""
+ },
+ "bio-015": {
+  "ans": "a",
+  "note": ""
+ },
+ "bio-016": {
+  "ans": "a",
+  "note": ""
+ },
+ "bio-017": {
+  "ans": "d",
+  "note": ""
+ },
+ "bio-018": {
+  "ans": "c",
+  "note": ""
+ },
+ "bio-019": {
+  "ans": "d",
+  "note": ""
+ },
+ "bio-020": {
+  "ans": "d",
+  "note": ""
+ },
+ "bio-021": {
+  "ans": "d",
+  "note": ""
+ },
+ "bio-022": {
+  "ans": "b",
+  "note": ""
+ },
+ "bio-023": {
+  "ans": "a",
+  "note": ""
+ },
+ "bio-024": {
+  "ans": "c",
+  "note": ""
+ },
+ "bio-025": {
+  "ans": "a",
+  "note": ""
+ },
+ "bio-026": {
+  "ans": "d",
+  "note": ""
+ },
+ "bio-027": {
+  "ans": "b",
+  "note": ""
+ },
+ "bio-028": {
+  "ans": "c",
+  "note": ""
+ },
+ "bio-029": {
+  "ans": "c",
+  "note": ""
+ },
+ "bio-030": {
+  "ans": "b",
+  "note": ""
+ },
+ "bio-031": {
+  "ans": "c",
+  "note": "pochybnosť: niektoré antibiotiká (antimykotiká) pôsobia aj proti hubám, na úrovni ZŠ je však jednoznačne c."
+ },
+ "bio-032": {
+  "ans": "b",
+  "note": ""
+ },
+ "bio-033": {
+  "ans": "a",
+  "note": ""
+ },
+ "bio-034": {
+  "ans": "d",
+  "note": "pochybnosť: odporúča sa skôr chladná/studená (nie ľadová) voda; „vlažná“ je hraničné slovo."
+ },
+ "bio-035": {
+  "ans": "d",
+  "note": ""
+ },
+ "bio-036": {
+  "ans": "c",
+  "note": "Odpoveď jednoznačná, ale distraktor „predátory“ je gramaticky chybný (správne „predátori“)."
+ },
+ "bio-037": {
+  "ans": "d",
+  "note": ""
+ },
+ "bio-038": {
+  "ans": "c",
+  "note": ""
+ },
+ "bio-039": {
+  "ans": "d",
+  "note": ""
+ },
+ "bio-040": {
+  "ans": "d",
+  "note": ""
+ },
+ "bio-041": {
+  "ans": "a",
+  "note": ""
+ },
+ "bio-042": {
+  "ans": "b",
+  "note": ""
+ },
+ "bio-043": {
+  "ans": "c",
+  "note": ""
+ },
+ "bio-044": {
+  "ans": "d",
+  "note": ""
+ },
+ "bio-045": {
+  "ans": "c",
+  "note": ""
+ },
+ "bio-046": {
+  "ans": "d",
+  "note": ""
+ },
+ "bio-047": {
+  "ans": "d",
+  "note": ""
+ },
+ "bio-048": {
+  "ans": "a",
+  "note": "pochybnosť: text výslovne neuvádza príčinu skorbutu, len prevenciu citrusmi s vitamínom C – odpoveď je odvodená."
+ },
+ "bio-049": {
+  "ans": "a",
+  "note": ""
+ },
+ "bio-050": {
+  "ans": "b",
+  "note": ""
+ },
+ "bio-051": {
+  "ans": "a",
+  "note": ""
+ },
+ "bio-052": {
+  "ans": "b",
+  "note": ""
+ },
+ "bio-053": {
+  "ans": "c",
+  "note": ""
+ },
+ "bio-054": {
+  "ans": "b",
+  "note": ""
+ },
+ "bio-055": {
+  "ans": "c",
+  "note": ""
+ },
+ "bio-056": {
+  "ans": "d",
+  "note": ""
+ },
+ "bio-057": {
+  "ans": "d",
+  "note": ""
+ },
+ "bio-058": {
+  "ans": "a",
+  "note": ""
+ },
+ "bio-059": {
+  "ans": "c",
+  "note": ""
+ },
+ "bio-060": {
+  "ans": "a",
+  "note": ""
+ },
+ "bio-061": {
+  "ans": "c",
+  "note": ""
+ },
+ "bio-062": {
+  "ans": "d",
+  "note": ""
+ },
+ "bio-063": {
+  "ans": "d",
+  "note": ""
+ },
+ "bio-064": {
+  "ans": "d",
+  "note": ""
+ },
+ "bio-065": {
+  "ans": "a",
+  "note": ""
+ },
+ "bio-066": {
+  "ans": "d",
+  "note": ""
+ },
+ "bio-067": {
+  "ans": "a",
+  "note": ""
+ },
+ "bio-068": {
+  "ans": "a",
+  "note": ""
+ },
+ "bio-069": {
+  "ans": "b",
+  "note": ""
+ },
+ "bio-070": {
+  "ans": "b",
+  "note": ""
+ },
+ "bio-071": {
+  "ans": "a",
+  "note": ""
+ },
+ "bio-072": {
+  "ans": "d",
+  "note": ""
+ },
+ "bio-073": {
+  "ans": "b",
+  "note": ""
+ },
+ "bio-074": {
+  "ans": "b",
+  "note": ""
+ },
+ "bio-075": {
+  "ans": "b",
+  "note": ""
+ }
+}

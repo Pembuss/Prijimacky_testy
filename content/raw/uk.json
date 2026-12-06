@@ -1,0 +1,1279 @@
+{
+ "batch": "uk",
+ "passages": {
+  "p1": "The United Kingdom is made up of four countries: England, Scotland, Wales and Northern Ireland. London is the capital of England and of the whole UK. Edinburgh is the capital of Scotland, and Cardiff is the capital of Wales. The UK is a constitutional monarchy, so the king or queen has little real power and the government decides most things.",
+  "p2": "In the USA, Thanksgiving is celebrated on the fourth Thursday of November. Families meet for a big dinner, and many of them eat turkey with potatoes and pumpkin pie. People also say thank you for the good things in their lives. The next day, many shops have big sales, and lots of people go shopping.",
+  "p3": "Last summer Emma visited Oxford with her class. Oxford is famous for its old university, which is one of the oldest in the English-speaking world. The students walked through the old colleges and had a picnic by the river. Emma wanted to see the library, but it was closed to visitors that day, so she bought a book in a small shop instead.",
+  "p4": "The British Parliament meets in the Palace of Westminster in London. It has two parts: the House of Commons and the House of Lords. The members of the House of Commons are chosen by the people in elections. The leader of the party that wins the most seats usually becomes Prime Minister.",
+  "p5": "Every year on 5 November, people in Britain celebrate Bonfire Night. They light bonfires and watch fireworks in parks and gardens. The tradition remembers a plot from 1605, when a group of men tried to blow up Parliament, but they failed. Many children eat toffee apples and hot dogs on this evening.",
+  "p6": "The Statue of Liberty stands on an island in New York Harbor. It was a gift from the people of France to the people of the USA. The statue shows a woman who holds a torch in her right hand. For many immigrants who arrived by ship, it was the first thing they saw of America, so it became a symbol of freedom."
+ },
+ "questions": [
+  {
+   "id": "uk-001",
+   "cat": "uk",
+   "sub": "text",
+   "lang": "en",
+   "diff": 1,
+   "pid": "p1",
+   "q": "According to the text, how many countries make up the United Kingdom?",
+   "opts": [
+    "Four",
+    "Three",
+    "Five",
+    "Two"
+   ],
+   "a": 0,
+   "why": "Text: England, Scotland, Wales a Severné Írsko."
+  },
+  {
+   "id": "uk-002",
+   "cat": "uk",
+   "sub": "text",
+   "lang": "en",
+   "diff": 2,
+   "pid": "p1",
+   "q": "According to the text, who decides most things in a constitutional monarchy?",
+   "opts": [
+    "The king or queen",
+    "The government",
+    "The people in a vote",
+    "The Church"
+   ],
+   "a": 1,
+   "why": "Text: the monarch has little real power and the government decides most things."
+  },
+  {
+   "id": "uk-003",
+   "cat": "uk",
+   "sub": "text",
+   "lang": "en",
+   "diff": 1,
+   "pid": "p1",
+   "q": "According to the text, which city is the capital of Wales?",
+   "opts": [
+    "Edinburgh",
+    "London",
+    "Cardiff",
+    "Belfast"
+   ],
+   "a": 2,
+   "why": "Text: Cardiff is the capital of Wales."
+  },
+  {
+   "id": "uk-004",
+   "cat": "uk",
+   "sub": "text",
+   "lang": "en",
+   "diff": 1,
+   "pid": "p2",
+   "q": "When is Thanksgiving celebrated in the USA?",
+   "opts": [
+    "On 4 July",
+    "On the last day of November",
+    "On 25 December",
+    "On the fourth Thursday of November"
+   ],
+   "a": 3,
+   "why": "Text: on the fourth Thursday of November."
+  },
+  {
+   "id": "uk-005",
+   "cat": "uk",
+   "sub": "text",
+   "lang": "en",
+   "diff": 2,
+   "pid": "p2",
+   "q": "Which food is NOT mentioned in the text as part of a Thanksgiving dinner?",
+   "opts": [
+    "Fish",
+    "Turkey",
+    "Potatoes",
+    "Pumpkin pie"
+   ],
+   "a": 0,
+   "why": "Text spomína moriaka, zemiaky a tekvicový koláč, nie ryby."
+  },
+  {
+   "id": "uk-006",
+   "cat": "uk",
+   "sub": "text",
+   "lang": "en",
+   "diff": 2,
+   "pid": "p2",
+   "q": "What often happens on the day after Thanksgiving?",
+   "opts": [
+    "Families fly home on holiday.",
+    "Shops have big sales and many people go shopping.",
+    "People watch fireworks in parks.",
+    "Schools hold a big dinner."
+   ],
+   "a": 1,
+   "why": "Text: the next day shops have big sales."
+  },
+  {
+   "id": "uk-007",
+   "cat": "uk",
+   "sub": "text",
+   "lang": "en",
+   "diff": 1,
+   "pid": "p3",
+   "q": "Why did Emma not see the library?",
+   "opts": [
+    "She was ill that day.",
+    "It cost too much money.",
+    "It was closed to visitors that day.",
+    "She did not want to go there."
+   ],
+   "a": 2,
+   "why": "Text: it was closed to visitors that day."
+  },
+  {
+   "id": "uk-008",
+   "cat": "uk",
+   "sub": "text",
+   "lang": "en",
+   "diff": 2,
+   "pid": "p3",
+   "q": "What did Emma do when she could not visit the library?",
+   "opts": [
+    "She went home by bus.",
+    "She asked a student for help.",
+    "She visited another university.",
+    "She bought a book in a small shop."
+   ],
+   "a": 3,
+   "why": "Text: she bought a book in a small shop instead."
+  },
+  {
+   "id": "uk-009",
+   "cat": "uk",
+   "sub": "text",
+   "lang": "en",
+   "diff": 3,
+   "pid": "p3",
+   "q": "In the last sentence, the word 'instead' means...",
+   "opts": [
+    "in place of seeing the library",
+    "at the same time as the picnic",
+    "after a very long time",
+    "together with the students"
+   ],
+   "a": 0,
+   "why": "Instead = namiesto toho (namiesto návštevy knižnice)."
+  },
+  {
+   "id": "uk-010",
+   "cat": "uk",
+   "sub": "text",
+   "lang": "en",
+   "diff": 1,
+   "pid": "p4",
+   "q": "Where does the British Parliament meet?",
+   "opts": [
+    "In Buckingham Palace",
+    "In the Palace of Westminster",
+    "At 10 Downing Street",
+    "In the Tower of London"
+   ],
+   "a": 1,
+   "why": "Text: Parliament meets in the Palace of Westminster."
+  },
+  {
+   "id": "uk-011",
+   "cat": "uk",
+   "sub": "text",
+   "lang": "en",
+   "diff": 2,
+   "pid": "p4",
+   "q": "According to the text, how do people become members of the House of Commons?",
+   "opts": [
+    "They are chosen by the monarch.",
+    "They are chosen by the House of Lords.",
+    "They are chosen by the people in elections.",
+    "They get the job from their parents."
+   ],
+   "a": 2,
+   "why": "Text: members are chosen by the people in elections."
+  },
+  {
+   "id": "uk-012",
+   "cat": "uk",
+   "sub": "text",
+   "lang": "en",
+   "diff": 2,
+   "pid": "p4",
+   "q": "Who usually becomes Prime Minister?",
+   "opts": [
+    "The oldest member of the House of Lords",
+    "The person chosen by the king or queen",
+    "The leader of the smallest party",
+    "The leader of the party with the most seats"
+   ],
+   "a": 3,
+   "why": "Text: the leader of the party that wins most seats."
+  },
+  {
+   "id": "uk-013",
+   "cat": "uk",
+   "sub": "text",
+   "lang": "en",
+   "diff": 2,
+   "pid": "p5",
+   "q": "What does Bonfire Night remember?",
+   "opts": [
+    "A failed plan to blow up Parliament",
+    "The end of a long war",
+    "The birth of a king",
+    "A big fire in London"
+   ],
+   "a": 0,
+   "why": "Text: a plot from 1605 to blow up Parliament, which failed."
+  },
+  {
+   "id": "uk-014",
+   "cat": "uk",
+   "sub": "text",
+   "lang": "en",
+   "diff": 1,
+   "pid": "p5",
+   "q": "On which date is Bonfire Night celebrated?",
+   "opts": [
+    "31 October",
+    "5 November",
+    "25 December",
+    "1 January"
+   ],
+   "a": 1,
+   "why": "Text: every year on 5 November."
+  },
+  {
+   "id": "uk-015",
+   "cat": "uk",
+   "sub": "text",
+   "lang": "en",
+   "diff": 1,
+   "pid": "p5",
+   "q": "What do people do on Bonfire Night, according to the text?",
+   "opts": [
+    "They sing songs in the streets.",
+    "They visit old castles.",
+    "They light bonfires and watch fireworks.",
+    "They wear masks and costumes."
+   ],
+   "a": 2,
+   "why": "Text: light bonfires and watch fireworks."
+  },
+  {
+   "id": "uk-016",
+   "cat": "uk",
+   "sub": "text",
+   "lang": "en",
+   "diff": 1,
+   "pid": "p6",
+   "q": "Who gave the Statue of Liberty to the USA?",
+   "opts": [
+    "The people of Britain",
+    "The people of Canada",
+    "The people of Spain",
+    "The people of France"
+   ],
+   "a": 3,
+   "why": "Text: a gift from the people of France."
+  },
+  {
+   "id": "uk-017",
+   "cat": "uk",
+   "sub": "text",
+   "lang": "en",
+   "diff": 2,
+   "pid": "p6",
+   "q": "Why did the statue become a symbol of freedom?",
+   "opts": [
+    "Many immigrants saw it first when they arrived by ship.",
+    "It stands in the capital city.",
+    "It is the tallest statue in the world.",
+    "It is very old."
+   ],
+   "a": 0,
+   "why": "Text: the first thing immigrants saw of America."
+  },
+  {
+   "id": "uk-018",
+   "cat": "uk",
+   "sub": "text",
+   "lang": "en",
+   "diff": 1,
+   "pid": "p6",
+   "q": "What does the statue hold in her right hand?",
+   "opts": [
+    "A book",
+    "A torch",
+    "A flag",
+    "A sword"
+   ],
+   "a": 1,
+   "why": "Text: a woman who holds a torch in her right hand."
+  },
+  {
+   "id": "uk-019",
+   "cat": "uk",
+   "sub": "geografia",
+   "lang": "en",
+   "diff": 1,
+   "q": "What is the capital city of Scotland?",
+   "opts": [
+    "Glasgow",
+    "Aberdeen",
+    "Edinburgh",
+    "Dundee"
+   ],
+   "a": 2,
+   "why": "Hlavné mesto Škótska je Edinburgh; Glasgow je najväčšie mesto."
+  },
+  {
+   "id": "uk-020",
+   "cat": "uk",
+   "sub": "geografia",
+   "lang": "en",
+   "diff": 2,
+   "q": "What is the capital city of Northern Ireland?",
+   "opts": [
+    "Dublin",
+    "Derry",
+    "Cork",
+    "Belfast"
+   ],
+   "a": 3,
+   "why": "Belfast je hlavné mesto Severného Írska; Dublin je v Írskej republike."
+  },
+  {
+   "id": "uk-021",
+   "cat": "uk",
+   "sub": "geografia",
+   "lang": "en",
+   "diff": 2,
+   "q": "The Union Flag combines the crosses of three patron saints. Which saint is NOT on it?",
+   "opts": [
+    "St David",
+    "St George",
+    "St Andrew",
+    "St Patrick"
+   ],
+   "a": 0,
+   "why": "Na vlajke sú kríže sv. Juraja, sv. Ondreja a sv. Patrika; sv. Dávid (Wales) tam nie je."
+  },
+  {
+   "id": "uk-022",
+   "cat": "uk",
+   "sub": "geografia",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which animal is on the flag of Wales?",
+   "opts": [
+    "A golden eagle",
+    "A red dragon",
+    "A white horse",
+    "A black bull"
+   ],
+   "a": 1,
+   "why": "Na vlajke Walesu je červený drak."
+  },
+  {
+   "id": "uk-023",
+   "cat": "uk",
+   "sub": "geografia",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which plant is a national emblem of Scotland?",
+   "opts": [
+    "The daffodil",
+    "The shamrock",
+    "The thistle",
+    "The tulip"
+   ],
+   "a": 2,
+   "why": "Národný symbol Škótska je bodliak; narcis je Wales, ďatelina Írsko."
+  },
+  {
+   "id": "uk-024",
+   "cat": "uk",
+   "sub": "geografia",
+   "lang": "en",
+   "diff": 1,
+   "q": "Tower Bridge in London crosses which river?",
+   "opts": [
+    "The Severn",
+    "The Trent",
+    "The Tyne",
+    "The Thames"
+   ],
+   "a": 3,
+   "why": "Tower Bridge je cez Temžu."
+  },
+  {
+   "id": "uk-025",
+   "cat": "uk",
+   "sub": "geografia",
+   "lang": "en",
+   "diff": 2,
+   "q": "What is the highest mountain in the United Kingdom?",
+   "opts": [
+    "Ben Nevis",
+    "Snowdon",
+    "Scafell Pike",
+    "Slieve Donard"
+   ],
+   "a": 0,
+   "why": "Ben Nevis v Škótsku (1345 m) je najvyšší vrch UK."
+  },
+  {
+   "id": "uk-026",
+   "cat": "uk",
+   "sub": "geografia",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which list shows the three countries on the island of Great Britain?",
+   "opts": [
+    "England, Wales and Northern Ireland",
+    "England, Scotland and Wales",
+    "Scotland, Wales and Northern Ireland",
+    "England, Scotland and Northern Ireland"
+   ],
+   "a": 1,
+   "why": "Severné Írsko leží na ostrove Írsko, nie na Veľkej Británii."
+  },
+  {
+   "id": "uk-027",
+   "cat": "uk",
+   "sub": "geografia",
+   "lang": "en",
+   "diff": 1,
+   "q": "Where does the British Prime Minister live and work?",
+   "opts": [
+    "In Buckingham Palace",
+    "In Windsor Castle",
+    "At 10 Downing Street",
+    "In Westminster Abbey"
+   ],
+   "a": 2,
+   "why": "Oficiálne sídlo premiéra je Downing Street 10 v Londýne."
+  },
+  {
+   "id": "uk-028",
+   "cat": "uk",
+   "sub": "geografia",
+   "lang": "en",
+   "diff": 1,
+   "q": "In which of these countries do cars drive on the left?",
+   "opts": [
+    "The USA",
+    "Germany",
+    "Canada",
+    "The United Kingdom"
+   ],
+   "a": 3,
+   "why": "Vo Veľkej Británii sa jazdí vľavo."
+  },
+  {
+   "id": "uk-029",
+   "cat": "uk",
+   "sub": "história",
+   "lang": "en",
+   "diff": 2,
+   "q": "Magna Carta was signed in which year?",
+   "opts": [
+    "1215",
+    "1066",
+    "1415",
+    "1588"
+   ],
+   "a": 0,
+   "why": "Magna Charta Libertatum z roku 1215."
+  },
+  {
+   "id": "uk-030",
+   "cat": "uk",
+   "sub": "história",
+   "lang": "en",
+   "diff": 2,
+   "q": "What was the main idea of Magna Carta?",
+   "opts": [
+    "The king can make any law he wants.",
+    "The king must obey the law too.",
+    "Only nobles can be kings.",
+    "All people can vote in elections."
+   ],
+   "a": 1,
+   "why": "Magna Charta obmedzila moc kráľa; aj kráľ podlieha zákonom."
+  },
+  {
+   "id": "uk-031",
+   "cat": "uk",
+   "sub": "história",
+   "lang": "en",
+   "diff": 2,
+   "q": "Who won the Battle of Hastings in 1066?",
+   "opts": [
+    "King Harold",
+    "King Alfred",
+    "William of Normandy",
+    "King John"
+   ],
+   "a": 2,
+   "why": "Viliam Dobyvateľ porazil Harolda pri Hastingse."
+  },
+  {
+   "id": "uk-032",
+   "cat": "uk",
+   "sub": "história",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which Tudor king had six wives?",
+   "opts": [
+    "Henry V",
+    "Charles II",
+    "George III",
+    "Henry VIII"
+   ],
+   "a": 3,
+   "why": "Henrich VIII. z rodu Tudorovcov mal šesť manželiek."
+  },
+  {
+   "id": "uk-033",
+   "cat": "uk",
+   "sub": "história",
+   "lang": "en",
+   "diff": 2,
+   "q": "In 1588, England defeated the Armada of which country?",
+   "opts": [
+    "Spain",
+    "France",
+    "Portugal",
+    "The Netherlands"
+   ],
+   "a": 0,
+   "why": "Anglicko za Alžbety I. porazilo španielsku Armadu."
+  },
+  {
+   "id": "uk-034",
+   "cat": "uk",
+   "sub": "história",
+   "lang": "en",
+   "diff": 1,
+   "q": "In which country did the Industrial Revolution begin?",
+   "opts": [
+    "France",
+    "Great Britain",
+    "Germany",
+    "The USA"
+   ],
+   "a": 1,
+   "why": "Priemyselná revolúcia začala v 18. storočí vo Veľkej Británii."
+  },
+  {
+   "id": "uk-035",
+   "cat": "uk",
+   "sub": "história",
+   "lang": "en",
+   "diff": 3,
+   "q": "Who became joint rulers of England after the Glorious Revolution of 1688?",
+   "opts": [
+    "Charles and Anne",
+    "James and Elizabeth",
+    "William and Mary",
+    "George and Caroline"
+   ],
+   "a": 2,
+   "why": "Viliam Oranžský a Mária II. nastúpili po zosadení Jakuba II."
+  },
+  {
+   "id": "uk-036",
+   "cat": "uk",
+   "sub": "história",
+   "lang": "en",
+   "diff": 3,
+   "q": "What did the Bill of Rights (1689) do?",
+   "opts": [
+    "It made Britain a republic.",
+    "It ended slavery in the empire.",
+    "It gave every adult the right to vote.",
+    "It gave Parliament more power than the monarch."
+   ],
+   "a": 3,
+   "why": "Bill of Rights obmedzil moc panovníka a posilnil parlament."
+  },
+  {
+   "id": "uk-037",
+   "cat": "uk",
+   "sub": "história",
+   "lang": "en",
+   "diff": 2,
+   "q": "In which year did the UK enter the Second World War?",
+   "opts": [
+    "1939",
+    "1914",
+    "1941",
+    "1945"
+   ],
+   "a": 0,
+   "why": "Británia vypovedala vojnu Nemecku v roku 1939."
+  },
+  {
+   "id": "uk-038",
+   "cat": "uk",
+   "sub": "história",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which British leader is famous for leading the country for most of the Second World War, from 1940?",
+   "opts": [
+    "Neville Chamberlain",
+    "Winston Churchill",
+    "Margaret Thatcher",
+    "Tony Blair"
+   ],
+   "a": 1,
+   "why": "Churchill bol premiérom od mája 1940."
+  },
+  {
+   "id": "uk-039",
+   "cat": "uk",
+   "sub": "história",
+   "lang": "en",
+   "diff": 2,
+   "q": "In the Battle of Britain in 1940, the Royal Air Force fought against the air force of which country?",
+   "opts": [
+    "Italy",
+    "Japan",
+    "Germany",
+    "The Soviet Union"
+   ],
+   "a": 2,
+   "why": "Bitka o Britániu: RAF proti nemeckému Luftwaffe."
+  },
+  {
+   "id": "uk-040",
+   "cat": "uk",
+   "sub": "história",
+   "lang": "en",
+   "diff": 1,
+   "q": "The Victorian age is named after which monarch?",
+   "opts": [
+    "Queen Anne",
+    "Queen Elizabeth I",
+    "Queen Mary I",
+    "Queen Victoria"
+   ],
+   "a": 3,
+   "why": "Viktoriánska doba je podľa kráľovnej Viktórie (19. storočie)."
+  },
+  {
+   "id": "uk-041",
+   "cat": "uk",
+   "sub": "USA",
+   "lang": "en",
+   "diff": 1,
+   "q": "How many states are there in the USA?",
+   "opts": [
+    "50",
+    "48",
+    "51",
+    "52"
+   ],
+   "a": 0,
+   "why": "USA majú 50 štátov."
+  },
+  {
+   "id": "uk-042",
+   "cat": "uk",
+   "sub": "USA",
+   "lang": "en",
+   "diff": 1,
+   "q": "What is the capital city of the USA?",
+   "opts": [
+    "New York",
+    "Washington, D.C.",
+    "Los Angeles",
+    "Philadelphia"
+   ],
+   "a": 1,
+   "why": "Hlavné mesto USA je Washington, D.C."
+  },
+  {
+   "id": "uk-043",
+   "cat": "uk",
+   "sub": "USA",
+   "lang": "en",
+   "diff": 2,
+   "q": "The Declaration of Independence was adopted in which year?",
+   "opts": [
+    "1620",
+    "1789",
+    "1776",
+    "1865"
+   ],
+   "a": 2,
+   "why": "Deklarácia nezávislosti 4. júla 1776."
+  },
+  {
+   "id": "uk-044",
+   "cat": "uk",
+   "sub": "USA",
+   "lang": "en",
+   "diff": 2,
+   "q": "Who was the main author of the Declaration of Independence?",
+   "opts": [
+    "George Washington",
+    "Abraham Lincoln",
+    "Theodore Roosevelt",
+    "Thomas Jefferson"
+   ],
+   "a": 3,
+   "why": "Hlavným autorom bol Thomas Jefferson."
+  },
+  {
+   "id": "uk-045",
+   "cat": "uk",
+   "sub": "USA",
+   "lang": "en",
+   "diff": 1,
+   "q": "What do Americans celebrate on 4 July?",
+   "opts": [
+    "Independence Day",
+    "Thanksgiving",
+    "The end of the Civil War",
+    "Columbus Day"
+   ],
+   "a": 0,
+   "why": "4. júl je Deň nezávislosti."
+  },
+  {
+   "id": "uk-046",
+   "cat": "uk",
+   "sub": "USA",
+   "lang": "en",
+   "diff": 1,
+   "q": "Who was the first President of the United States?",
+   "opts": [
+    "Thomas Jefferson",
+    "George Washington",
+    "Abraham Lincoln",
+    "John F. Kennedy"
+   ],
+   "a": 1,
+   "why": "Prvý prezident (1789 – 1797)."
+  },
+  {
+   "id": "uk-047",
+   "cat": "uk",
+   "sub": "USA",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which President led the Union during the American Civil War (1861–1865)?",
+   "opts": [
+    "George Washington",
+    "Theodore Roosevelt",
+    "Abraham Lincoln",
+    "John F. Kennedy"
+   ],
+   "a": 2,
+   "why": "Lincoln viedol Úniu (sever) v občianskej vojne."
+  },
+  {
+   "id": "uk-048",
+   "cat": "uk",
+   "sub": "USA",
+   "lang": "en",
+   "diff": 2,
+   "q": "Between whom was the American Civil War fought?",
+   "opts": [
+    "The USA and Britain",
+    "The USA and Mexico",
+    "The East coast and the West coast",
+    "The Northern states and the Southern states"
+   ],
+   "a": 3,
+   "why": "Sever (Únia) proti juhu (Konfederácia)."
+  },
+  {
+   "id": "uk-049",
+   "cat": "uk",
+   "sub": "USA",
+   "lang": "en",
+   "diff": 1,
+   "q": "The US Congress consists of which two parts?",
+   "opts": [
+    "The Senate and the House of Representatives",
+    "The House of Commons and the House of Lords",
+    "The Senate and the Supreme Court",
+    "The President and the Senate"
+   ],
+   "a": 0,
+   "why": "Kongres = Senát + Snemovňa reprezentantov."
+  },
+  {
+   "id": "uk-050",
+   "cat": "uk",
+   "sub": "USA",
+   "lang": "en",
+   "diff": 3,
+   "q": "How many senators does each US state have?",
+   "opts": [
+    "One",
+    "Two",
+    "Three",
+    "Five"
+   ],
+   "a": 1,
+   "why": "Každý štát má 2 senátorov (spolu 100)."
+  },
+  {
+   "id": "uk-051",
+   "cat": "uk",
+   "sub": "USA",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which words open the Constitution of the United States?",
+   "opts": [
+    "All men are created equal",
+    "Life, Liberty and Happiness",
+    "We the People",
+    "In God We Trust"
+   ],
+   "a": 2,
+   "why": "Preambula začína slovami 'We the People'."
+  },
+  {
+   "id": "uk-052",
+   "cat": "uk",
+   "sub": "USA",
+   "lang": "en",
+   "diff": 1,
+   "q": "The White House in Washington, D.C. is the official home of...",
+   "opts": [
+    "the Speaker of Congress",
+    "the Chief Justice",
+    "the Mayor of Washington",
+    "the President"
+   ],
+   "a": 3,
+   "why": "Biely dom je sídlom prezidenta USA."
+  },
+  {
+   "id": "uk-053",
+   "cat": "uk",
+   "sub": "USA",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which ship brought the Pilgrims to America in 1620?",
+   "opts": [
+    "The Mayflower",
+    "The Titanic",
+    "The Santa Maria",
+    "The Endeavour"
+   ],
+   "a": 0,
+   "why": "Pútnici prišli na lodi Mayflower."
+  },
+  {
+   "id": "uk-054",
+   "cat": "uk",
+   "sub": "USA",
+   "lang": "en",
+   "diff": 1,
+   "q": "Hollywood, the centre of the American film industry, is part of which city?",
+   "opts": [
+    "New York",
+    "Los Angeles",
+    "Chicago",
+    "Las Vegas"
+   ],
+   "a": 1,
+   "why": "Hollywood je štvrť Los Angeles v Kalifornii."
+  },
+  {
+   "id": "uk-055",
+   "cat": "uk",
+   "sub": "USA",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which US state is a group of islands in the Pacific Ocean?",
+   "opts": [
+    "Florida",
+    "Maine",
+    "Hawaii",
+    "Oregon"
+   ],
+   "a": 2,
+   "why": "Havaj je súostrovie v Tichom oceáne."
+  },
+  {
+   "id": "uk-056",
+   "cat": "uk",
+   "sub": "USA",
+   "lang": "en",
+   "diff": 2,
+   "q": "Martin Luther King Jr. is famous as a leader of the movement for...",
+   "opts": [
+    "independence from Britain",
+    "the end of the Civil War",
+    "workers' pay in factories",
+    "equal rights for African Americans"
+   ],
+   "a": 3,
+   "why": "Vodca hnutia za občianske práva (60. roky 20. storočia)."
+  },
+  {
+   "id": "uk-057",
+   "cat": "uk",
+   "sub": "kultúra",
+   "lang": "en",
+   "diff": 1,
+   "q": "Who wrote the play Romeo and Juliet?",
+   "opts": [
+    "William Shakespeare",
+    "Charles Dickens",
+    "Jane Austen",
+    "George Orwell"
+   ],
+   "a": 0,
+   "why": "Romeo a Júlia je dielo Williama Shakespeara."
+  },
+  {
+   "id": "uk-058",
+   "cat": "uk",
+   "sub": "kultúra",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which author wrote Oliver Twist and A Christmas Carol?",
+   "opts": [
+    "William Shakespeare",
+    "Charles Dickens",
+    "Lewis Carroll",
+    "Roald Dahl"
+   ],
+   "a": 1,
+   "why": "Obe knihy napísal Charles Dickens."
+  },
+  {
+   "id": "uk-059",
+   "cat": "uk",
+   "sub": "kultúra",
+   "lang": "en",
+   "diff": 1,
+   "q": "The Beatles come from which English city?",
+   "opts": [
+    "Manchester",
+    "London",
+    "Liverpool",
+    "Birmingham"
+   ],
+   "a": 2,
+   "why": "Beatles vznikli v Liverpoole."
+  },
+  {
+   "id": "uk-060",
+   "cat": "uk",
+   "sub": "kultúra",
+   "lang": "en",
+   "diff": 1,
+   "q": "Who wrote the Harry Potter books?",
+   "opts": [
+    "Roald Dahl",
+    "C. S. Lewis",
+    "J. R. R. Tolkien",
+    "J. K. Rowling"
+   ],
+   "a": 3,
+   "why": "Autorkou je J. K. Rowlingová."
+  },
+  {
+   "id": "uk-061",
+   "cat": "uk",
+   "sub": "kultúra",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which author created the detective Sherlock Holmes?",
+   "opts": [
+    "Arthur Conan Doyle",
+    "Agatha Christie",
+    "Charles Dickens",
+    "Robert Louis Stevenson"
+   ],
+   "a": 0,
+   "why": "Sherlocka Holmesa vytvoril Arthur Conan Doyle."
+  },
+  {
+   "id": "uk-062",
+   "cat": "uk",
+   "sub": "kultúra",
+   "lang": "en",
+   "diff": 2,
+   "q": "Boxing Day is celebrated in Britain on...",
+   "opts": [
+    "25 December",
+    "26 December",
+    "24 December",
+    "1 January"
+   ],
+   "a": 1,
+   "why": "Boxing Day je deň po Vianociach."
+  },
+  {
+   "id": "uk-063",
+   "cat": "uk",
+   "sub": "kultúra",
+   "lang": "en",
+   "diff": 2,
+   "q": "What do British people call the long fried potato pieces that Americans call 'french fries'?",
+   "opts": [
+    "Crisps",
+    "Biscuits",
+    "Chips",
+    "Scones"
+   ],
+   "a": 2,
+   "why": "V britskej angličtine 'chips' = hranolky, 'crisps' = zemiakové chipsy."
+  },
+  {
+   "id": "uk-064",
+   "cat": "uk",
+   "sub": "kultúra",
+   "lang": "en",
+   "diff": 2,
+   "q": "Haggis is a traditional dish from which country?",
+   "opts": [
+    "Wales",
+    "England",
+    "Northern Ireland",
+    "Scotland"
+   ],
+   "a": 3,
+   "why": "Haggis je tradičné škótske jedlo."
+  },
+  {
+   "id": "uk-065",
+   "cat": "uk",
+   "sub": "kultúra",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which sport is played at Wimbledon every summer?",
+   "opts": [
+    "Tennis",
+    "Golf",
+    "Cricket",
+    "Rugby"
+   ],
+   "a": 0,
+   "why": "Wimbledon je slávny tenisový turnaj."
+  },
+  {
+   "id": "uk-066",
+   "cat": "uk",
+   "sub": "kultúra",
+   "lang": "en",
+   "diff": 2,
+   "q": "In which sport do players hit the ball with a flat bat and defend 'wickets'?",
+   "opts": [
+    "Baseball",
+    "Cricket",
+    "Golf",
+    "Hockey"
+   ],
+   "a": 1,
+   "why": "Kriket je typický britský šport s wicketmi."
+  },
+  {
+   "id": "uk-067",
+   "cat": "uk",
+   "sub": "kultúra",
+   "lang": "en",
+   "diff": 1,
+   "q": "Halloween is celebrated on...",
+   "opts": [
+    "1 November",
+    "5 November",
+    "31 October",
+    "25 October"
+   ],
+   "a": 2,
+   "why": "Halloween je 31. októbra."
+  },
+  {
+   "id": "uk-068",
+   "cat": "uk",
+   "sub": "kultúra",
+   "lang": "en",
+   "diff": 2,
+   "q": "Stonehenge in southern England is...",
+   "opts": [
+    "a medieval castle",
+    "a Roman theatre",
+    "a Victorian bridge",
+    "a circle of huge ancient stones"
+   ],
+   "a": 3,
+   "why": "Stonehenge je prehistorický kamenný kruh."
+  },
+  {
+   "id": "uk-069",
+   "cat": "uk",
+   "sub": "kultúra",
+   "lang": "en",
+   "diff": 2,
+   "q": "The famous American film prizes are called...",
+   "opts": [
+    "the Oscars",
+    "the Grammys",
+    "the Emmys",
+    "the Baftas"
+   ],
+   "a": 0,
+   "why": "Oscary (Academy Awards) sú filmové ceny; Grammy sú hudobné, Emmy televízne."
+  },
+  {
+   "id": "uk-070",
+   "cat": "uk",
+   "sub": "univerzity",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which of these universities is in the USA?",
+   "opts": [
+    "Oxford",
+    "Harvard",
+    "Cambridge",
+    "Edinburgh"
+   ],
+   "a": 1,
+   "why": "Harvard je v USA (Massachusetts)."
+  },
+  {
+   "id": "uk-071",
+   "cat": "uk",
+   "sub": "univerzity",
+   "lang": "en",
+   "diff": 2,
+   "q": "In which US state is Harvard University?",
+   "opts": [
+    "California",
+    "Virginia",
+    "Massachusetts",
+    "Texas"
+   ],
+   "a": 2,
+   "why": "Harvard je v Cambridge, Massachusetts."
+  },
+  {
+   "id": "uk-072",
+   "cat": "uk",
+   "sub": "univerzity",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which name is often used for Oxford and Cambridge together?",
+   "opts": [
+    "Ivy League",
+    "Redbrick",
+    "Big Ten",
+    "Oxbridge"
+   ],
+   "a": 3,
+   "why": "Oxbridge = Oxford + Cambridge."
+  },
+  {
+   "id": "uk-073",
+   "cat": "uk",
+   "sub": "univerzity",
+   "lang": "en",
+   "diff": 2,
+   "q": "Harvard, Yale and Princeton belong to the group called...",
+   "opts": [
+    "the Ivy League",
+    "Oxbridge",
+    "the Commonwealth",
+    "the Big Apple"
+   ],
+   "a": 0,
+   "why": "Ivy League je skupina elitných univerzít na severovýchode USA."
+  },
+  {
+   "id": "uk-074",
+   "cat": "uk",
+   "sub": "Commonwealth",
+   "lang": "en",
+   "diff": 2,
+   "q": "What is the Commonwealth?",
+   "opts": [
+    "A group of countries that all use the same money",
+    "A group of countries, most of them once part of the British Empire",
+    "An army of European countries",
+    "The name of the British Parliament"
+   ],
+   "a": 1,
+   "why": "Spoločenstvo národov združuje štáty, väčšinou bývalé súčasti Britského impéria."
+  },
+  {
+   "id": "uk-075",
+   "cat": "uk",
+   "sub": "Commonwealth",
+   "lang": "en",
+   "diff": 2,
+   "q": "What is the capital city of Australia?",
+   "opts": [
+    "Sydney",
+    "Melbourne",
+    "Canberra",
+    "Perth"
+   ],
+   "a": 2,
+   "why": "Hlavné mesto je Canberra, nie najväčšie Sydney."
+  },
+  {
+   "id": "uk-076",
+   "cat": "uk",
+   "sub": "Commonwealth",
+   "lang": "en",
+   "diff": 2,
+   "q": "What is the capital city of Canada?",
+   "opts": [
+    "Toronto",
+    "Montreal",
+    "Vancouver",
+    "Ottawa"
+   ],
+   "a": 3,
+   "why": "Hlavné mesto Kanady je Ottawa."
+  },
+  {
+   "id": "uk-077",
+   "cat": "uk",
+   "sub": "Commonwealth",
+   "lang": "en",
+   "diff": 2,
+   "q": "What is the capital city of New Zealand?",
+   "opts": [
+    "Wellington",
+    "Auckland",
+    "Christchurch",
+    "Dunedin"
+   ],
+   "a": 0,
+   "why": "Hlavné mesto Nového Zélandu je Wellington."
+  },
+  {
+   "id": "uk-078",
+   "cat": "uk",
+   "sub": "Commonwealth",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which symbol is in the middle of the flag of Canada?",
+   "opts": [
+    "A beaver",
+    "A red maple leaf",
+    "A moose",
+    "A white star"
+   ],
+   "a": 1,
+   "why": "Na kanadskej vlajke je červený javorový list."
+  }
+ ]
+}

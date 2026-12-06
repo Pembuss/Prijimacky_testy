@@ -1,0 +1,107 @@
+import { CAT_ORDER, CAT_WEIGHTS, FULL_MIN, FULL_Q } from './types';
+import type { Bank, Cat, CatScores, Q, TestItem } from './types';
+
+export function questionCount(mode: number): number {
+  return Math.max(1, Math.round((FULL_Q * mode) / FULL_MIN));
+}
+
+export function shuffle<T>(arr: T[]): T[] {
+  const a = [...arr];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+/** Rozdelenie počtu otázok podľa váh predlohy (metóda najväčšieho zvyšku) */
+export function quotas(n: number): Record<Cat, number> {
+  const total = Object.values(CAT_WEIGHTS).reduce((s, v) => s + v, 0);
+  const raw = CAT_ORDER.map((c) => ({ c, v: (n * CAT_WEIGHTS[c]) / total }));
+  const out = {} as Record<Cat, number>;
+  let used = 0;
+  for (const r of raw) {
+    out[r.c] = Math.floor(r.v);
+    used += out[r.c];
+  }
+  raw.sort((a, b) => b.v - Math.floor(b.v) - (a.v - Math.floor(a.v)));
+  for (let i = 0; used < n; i++, used++) out[raw[i % raw.length].c]++;
+  return out;
+}
+
+/**
+ * Zostaví test. Preferuje otázky, ktoré používateľ ešte nevidel (`seen`).
+ * Otázky viazané na jeden text držíme pri sebe.
+ */
+export function buildTest(bank: Bank, mode: number, seen: Set<string>): TestItem[] {
+  const n = questionCount(mode);
+  const q = quotas(n);
+  const items: TestItem[] = [];
+  for (const cat of CAT_ORDER) {
+    const need = q[cat];
+    if (!need) continue;
+    const pool = bank.questions.filter((x) => x.cat === cat);
+    const unseen = shuffle(pool.filter((x) => !seen.has(x.id)));
+    const old = shuffle(pool.filter((x) => seen.has(x.id)));
+    const chosen: Q[] = [];
+    const used = new Set<string>();
+    for (const cand of [...unseen, ...old]) {
+      if (chosen.length >= need) break;
+      if (used.has(cand.id)) continue;
+      chosen.push(cand);
+      used.add(cand.id);
+      if (cand.pid) {
+        // priťahujeme spolutextové otázky, aby text nebol len pre jednu otázku
+        const mates = shuffle(pool.filter((x) => x.pid === cand.pid && !used.has(x.id)));
+        for (const m of mates) {
+          if (chosen.length >= need) break;
+          if (Math.random() < 0.8) {
+            chosen.push(m);
+            used.add(m.id);
+          }
+        }
+      }
+    }
+    // zoradenie: najprv samostatné, potom texty pokope (zachová sa poradie skupín)
+    const byPid = new Map<string, Q[]>();
+    const single: Q[] = [];
+    for (const c of chosen) {
+      if (c.pid) {
+        if (!byPid.has(c.pid)) byPid.set(c.pid, []);
+        byPid.get(c.pid)!.push(c);
+      } else single.push(c);
+    }
+    const blocks: Q[][] = [...single.map((s) => [s]), ...byPid.values()];
+    for (const b of shuffle(blocks)) for (const x of b) items.push({ id: x.id, order: shuffle([0, 1, 2, 3]) });
+  }
+  return items;
+}
+
+export function isCorrect(q: Q, item: TestItem, answer: number | null): boolean {
+  return answer !== null && item.order[answer] === q.a;
+}
+
+export function score(bank: Map<string, Q>, items: TestItem[], answers: (number | null)[]) {
+  let s = 0;
+  const cats: CatScores = {};
+  items.forEach((it, i) => {
+    const q = bank.get(it.id);
+    if (!q) return;
+    const ok = isCorrect(q, it, answers[i]);
+    if (ok) s++;
+    const c = (cats[q.cat] ??= [0, 0]);
+    c[1]++;
+    if (ok) c[0]++;
+  });
+  return { score: s, max: items.length, cats };
+}
+
+export function fmtTime(sec: number): string {
+  const s = Math.max(0, Math.round(sec));
+  const m = Math.floor(s / 60);
+  return `${String(m).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
+}
+
+export function fmtDate(iso: string): string {
+  return new Date(iso).toLocaleString('sk-SK', { day: 'numeric', month: 'numeric', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+}

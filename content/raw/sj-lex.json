@@ -1,0 +1,1319 @@
+{
+  "batch": "sj-lex",
+  "passages": {
+    "p8": "Moja babka z Oravy vždy hovorila, že ráno je múdrejšie večera. Keď sme sa s bratom pred skúškou trápili s učivom, povedala: „Choďte spať, ráno bude jasnejšie.“ Poslúchli sme a po spánku sme si pamätali viac než večer. Odvtedy veríme, že odpočinok je súčasťou učenia.",
+    "p3": "Keď Mišo dostal z diktátu päťku, vzal si to k srdcu. Do konca týždňa sedel nad knihami a nedal si pokoj. Triedna učiteľka hovorila, že sa do učenia pustil zubami-nechtami, a bola rada, že chlapec nehodil flintu do žita. V ďalšom diktáte získal jednotku.",
+    "p5": "Naša škola oslávila sto rokov od založenia a vedenie pripravilo slávnostný program. Prejavy trvali tak dlho, že niektorí hostia začali pozerať na hodinky skôr než na rečníka. Až keď žiaci predviedli krátku scénku, v sále sa konečne ozval úprimný smiech. Dobrý program sa podľa mňa nepozná podľa počtu rečníkov, ale podľa toho, ako dokáže zaujať.",
+    "p4": "Netopiere sa často mylne považujú za hlodavce. V skutočnosti patria do samostatného radu cicavcov, ktorý je s hlodavcami len vzdialene príbuzný. Cez deň odpočívajú v jaskyniach alebo na povalách a až v súmraku vyletia na lov. Ich ultrazvukové volania im pomáhajú nájsť korisť aj v úplnej tme.",
+    "p6": "Rieka po týždni dažďov vystúpila z brehov. Voda zaplavila záhrady aj pivnice, no obyvatelia dediny neklesli na duchu. Spoločne vypratávali dvory, prenášali veci na vyššie miesta a pomáhali starším susedom. Starosta neskôr povedal, že takú súdržnosť nezažil mnoho rokov.",
+    "p2": "Mnohí rodičia tvrdia, že deti dnes trávia príliš veľa času pred obrazovkami. Učiteľka Jana však pri pozorovaní svojej triedy zistila, že žiaci, ktorí používajú tablet na vyhľadávanie informácií, sa na hodinách zapájajú viac než tí, ktorí si len prepisujú poznámky z tabule. Neznamená to, že obrazovky sú vždy dobré, hovorí. Dôležité je, na čo ich človek používa.",
+    "p1": "Starý Jozef býval celý život stolárom. Keď mu pred rokom ochoreli ruky, predal dielňu a väčšinu času trávi na lavičke pred domom. Susedia ho často vidia, ako sleduje dvor, kde sa hrajú jeho vnuci. Vtedy sa mu v očiach mihne spokojný, no zároveň trochu smutný úsmev.",
+    "p7": "V stredoveku si remeselníci v mestách zakladali cechy. Cech určoval, kto môže vykonávať dané remeslo, aké pravidlá musí dodržiavať a koľko učňov smie majster prijať. Hoci cechy chránili kvalitu výrobkov, zároveň sťažovali vstup novým konkurentom. Niektorí historici preto tvrdia, že spomaľovali rozvoj remesiel."
+  },
+  "questions": [
+    {
+      "id": "sj-lex-001",
+      "cat": "sj",
+      "sub": "frazeológia",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Čo znamená frazeologizmus „mať niečo za ušami“?",
+      "opts": [
+        "zle počuť",
+        "byť prefíkaný, mať niečo vyvedené",
+        "byť pyšný na úspech",
+        "nechcieť poslúchať radu"
+      ],
+      "a": 1,
+      "why": "Mať za ušami znamená byť lišiacky, často s niečím na svedomí."
+    },
+    {
+      "id": "sj-lex-002",
+      "cat": "sj",
+      "sub": "frazeológia",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Ktoré príslovie vyjadruje myšlienku, že pred rozhodnutím treba dôkladne uvažovať?",
+      "opts": [
+        "Kto skôr príde, ten skôr melie.",
+        "Zíde z očí, zíde z mysle.",
+        "Opakovanie je matka múdrosti.",
+        "Dvakrát meraj, raz rež."
+      ],
+      "a": 3,
+      "why": "Dvakrát meraj, raz rež – najprv si všetko premysli, aby si sa vyhol chybe."
+    },
+    {
+      "id": "sj-lex-003",
+      "cat": "sj",
+      "sub": "štylistické vrstvy",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Ktoré slovo je historizmus, teda pomenúva skutočnosť, ktorá zanikla?",
+      "opts": [
+        "poddaný",
+        "zamestnanec",
+        "občan",
+        "farmár"
+      ],
+      "a": 0,
+      "why": "Poddaný je pomenovanie človeka závislého od zemepána, čo je zaniknutá spoločenská skutočnosť."
+    },
+    {
+      "id": "sj-lex-004",
+      "cat": "sj",
+      "sub": "synonymá",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Označ synonymum slova „zdĺhavý“.",
+      "opts": [
+        "náhly",
+        "prudký",
+        "dlhotrvajúci",
+        "krátky"
+      ],
+      "a": 2,
+      "why": "Zdĺhavý znamená dlho trvajúci; ostatné slová vyjadrujú rýchlosť alebo krátkosť."
+    },
+    {
+      "id": "sj-lex-005",
+      "cat": "sj",
+      "sub": "cudzie slová",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Ktorý slovenský výraz je ekvivalentom cudzieho slova „reálny“?",
+      "opts": [
+        "možný",
+        "predstavovaný",
+        "skutočný",
+        "výnimočný"
+      ],
+      "a": 2,
+      "why": "Reálny znamená skutočný, existujúci, nie vymyslený."
+    },
+    {
+      "id": "sj-lex-006",
+      "cat": "sj",
+      "sub": "homonymá a polysémia",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Slovo „tvrdý“ sa používa v spojeniach tvrdý chlieb, tvrdý človek, tvrdá zima. Ktoré tvrdenie je správne?",
+      "opts": [
+        "Slovo je viacvýznamové, jeho významy spolu súvisia.",
+        "Ide o homonymá, významy spolu nesúvisia.",
+        "Ide o synonymá s rovnakým významom.",
+        "Ide o zastarané slovo bez súčasného významu."
+      ],
+      "a": 0,
+      "why": "Významy sa odvodzujú od základného významu (nie mäkký), preto ide o polysémiu."
+    },
+    {
+      "id": "sj-lex-007",
+      "cat": "sj",
+      "sub": "cudzie slová",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Ktoré slovo je slovenským ekvivalentom cudzieho slova „konzumovať“?",
+      "opts": [
+        "ponúkať",
+        "odkladať",
+        "vyrábať",
+        "spotrebúvať"
+      ],
+      "a": 3,
+      "why": "Konzumovať znamená jesť, piť alebo inak spotrebúvať."
+    },
+    {
+      "id": "sj-lex-008",
+      "cat": "sj",
+      "sub": "čítanie s porozumením",
+      "lang": "sk",
+      "diff": 1,
+      "pid": "p8",
+      "q": "Čo vyjadruje príslovie „ráno je múdrejšie večera“?",
+      "opts": [
+        "Večer sa treba učiť dlhšie.",
+        "Problémy sa lepšie riešia po oddychu.",
+        "Ráno treba skoro vstávať.",
+        "Múdri ľudia spia dlho."
+      ],
+      "a": 1,
+      "why": "Príslovie ako rada hovorí, že po spánku sa veci posudzujú ľahšie."
+    },
+    {
+      "id": "sj-lex-009",
+      "cat": "sj",
+      "sub": "čítanie s porozumením",
+      "lang": "sk",
+      "diff": 2,
+      "pid": "p8",
+      "q": "Ako sa podľa textu zmenilo učenie po spánku?",
+      "opts": [
+        "učili sa dlhšie než večer",
+        "pamätali si viac než večer",
+        "skúška bola jednoduchšia",
+        "viac sa trápili"
+      ],
+      "a": 1,
+      "why": "Text výslovne hovorí, že po spánku si pamätali viac než večer."
+    },
+    {
+      "id": "sj-lex-010",
+      "cat": "sj",
+      "sub": "čítanie s porozumením",
+      "lang": "sk",
+      "diff": 2,
+      "pid": "p8",
+      "q": "Čo znamená výraz „trápili sme sa s učivom“?",
+      "opts": [
+        "učivo sme dobre ovládali",
+        "učivo sme obchádzali",
+        "učili sme sa pomaly, ale rada",
+        "namáhavo sme sa s ním potýkali"
+      ],
+      "a": 3,
+      "why": "Trápiť sa tu znamená namáhavo zvládať niečo ťažké."
+    },
+    {
+      "id": "sj-lex-011",
+      "cat": "sj",
+      "sub": "cudzie slová",
+      "lang": "sk",
+      "diff": 3,
+      "q": "Ktorý slovenský výraz je ekvivalentom cudzieho slova „kritérium“?",
+      "opts": [
+        "hľadisko posudzovania",
+        "časový úsek",
+        "názor väčšiny",
+        "slovná hra"
+      ],
+      "a": 0,
+      "why": "Kritérium je hľadisko alebo znak, podľa ktorého sa niečo posudzuje či vyberá."
+    },
+    {
+      "id": "sj-lex-012",
+      "cat": "sj",
+      "sub": "štylistické vrstvy",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Ktoré slovo je nárečové (regionálne) pomenovanie plodiny?",
+      "opts": [
+        "zemiak",
+        "hľuza",
+        "krumple",
+        "mrkva"
+      ],
+      "a": 2,
+      "why": "Krumple je regionálny výraz pre zemiaky; spisovné je slovo zemiak."
+    },
+    {
+      "id": "sj-lex-013",
+      "cat": "sj",
+      "sub": "čítanie s porozumením",
+      "lang": "sk",
+      "diff": 1,
+      "pid": "p3",
+      "q": "Čo znamená v texte frazeologizmus „vzal si to k srdcu“?",
+      "opts": [
+        "zaradoval sa z toho",
+        "zabudol na to",
+        "vážne sa ho to dotklo",
+        "nahnevalo ho to na učiteľku"
+      ],
+      "a": 2,
+      "why": "Vziať si niečo k srdcu znamená hlboko to prežívať a zamyslieť sa nad tým."
+    },
+    {
+      "id": "sj-lex-014",
+      "cat": "sj",
+      "sub": "čítanie s porozumením",
+      "lang": "sk",
+      "diff": 2,
+      "pid": "p3",
+      "q": "Čo vyjadruje spojenie „pustil sa do učenia zubami-nechtami“?",
+      "opts": [
+        "učil sa veľmi húževnato",
+        "učil sa neochotne",
+        "učil sa len z nátlaku",
+        "učil sa hlučne"
+      ],
+      "a": 0,
+      "why": "Zubami-nechtami znamená vynaložiť maximálne úsilie."
+    },
+    {
+      "id": "sj-lex-015",
+      "cat": "sj",
+      "sub": "čítanie s porozumením",
+      "lang": "sk",
+      "diff": 1,
+      "pid": "p3",
+      "q": "Ktoré tvrdenie vystihuje hlavnú myšlienku textu o Mišovi?",
+      "opts": [
+        "Diktáty nemajú význam.",
+        "Päťka je dôkazom nevedomosti.",
+        "Učiteľka je prísna.",
+        "Vytrvalá snaha vedie k zlepšeniu."
+      ],
+      "a": 3,
+      "why": "Mišo sa po neúspechu nevzdal, učil sa a v ďalšom diktáte dostal jednotku."
+    },
+    {
+      "id": "sj-lex-016",
+      "cat": "sj",
+      "sub": "cudzie slová",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Ktorý slovenský výraz je ekvivalentom cudzieho slova „tolerancia“?",
+      "opts": [
+        "nevšímavosť",
+        "znášanlivosť",
+        "tvrdohlavosť",
+        "podriadenosť"
+      ],
+      "a": 1,
+      "why": "Tolerancia je ochota znášať odlišné názory a správanie iných ľudí."
+    },
+    {
+      "id": "sj-lex-017",
+      "cat": "sj",
+      "sub": "štylistické vrstvy",
+      "lang": "sk",
+      "diff": 1,
+      "q": "Ktorá veta je vhodná do úradného listu riaditeľovi školy?",
+      "opts": [
+        "Čau, prosím ťa, uvoľni ma zo školy.",
+        "Dobrý deň, obraciam sa na vás s prosbou o uvoľnenie zo školy.",
+        "Ahoj, nemôžem prísť, tak ma ospravedlň.",
+        "Čaute, zajtra tu nebudem, tak to tak nechajme."
+      ],
+      "a": 1,
+      "why": "Úradný list vyžaduje spisovný, zdvorilý a vecný štýl bez hovorových oslovení."
+    },
+    {
+      "id": "sj-lex-018",
+      "cat": "sj",
+      "sub": "čítanie s porozumením",
+      "lang": "sk",
+      "diff": 2,
+      "pid": "p5",
+      "q": "Aký postoj zaujíma autor k slávnostnému programu?",
+      "opts": [
+        "nadšene chváli všetky prejavy",
+        "je ľahostajný k celému programu",
+        "kritizuje práve herecké výkony žiakov",
+        "kriticky hodnotí dĺžku prejavov a oceňuje scénku"
+      ],
+      "a": 3,
+      "why": "Autor spomína nudu pri dlhých prejavoch a úprimný smiech pri scénke."
+    },
+    {
+      "id": "sj-lex-019",
+      "cat": "sj",
+      "sub": "čítanie s porozumením",
+      "lang": "sk",
+      "diff": 2,
+      "pid": "p5",
+      "q": "Čo sa z textu dá vyvodiť o hosťoch počas prejavov?",
+      "opts": [
+        "nudili sa a pozerali na hodinky",
+        "pozorne si zapisovali poznámky",
+        "spievali spolu so žiakmi",
+        "hlasno sa smiali"
+      ],
+      "a": 0,
+      "why": "Pozeranie na hodinky naznačuje nudu, hoci to text výslovne nepomenúva."
+    },
+    {
+      "id": "sj-lex-020",
+      "cat": "sj",
+      "sub": "čítanie s porozumením",
+      "lang": "sk",
+      "diff": 2,
+      "pid": "p5",
+      "q": "Čo vyjadruje spojenie „úprimný smiech“ v texte?",
+      "opts": [
+        "posmešný smiech vyvolaný hanbou",
+        "smiech vynútený rečníkom",
+        "spontánny smiech, nie z povinnosti",
+        "tichý smiech spôsobený trémou"
+      ],
+      "a": 2,
+      "why": "Úprimný znamená skutočný, nepredstieraný."
+    },
+    {
+      "id": "sj-lex-021",
+      "cat": "sj",
+      "sub": "slovotvorba",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Ktoré spojenie je viacslovné pomenovanie (jedno pomenovanie vyjadrené viacerými slovami)?",
+      "opts": [
+        "pekný deň",
+        "dlhá cesta",
+        "materská škola",
+        "zelená tráva"
+      ],
+      "a": 2,
+      "why": "Materská škola pomenúva jednu inštitúciu; ostatné spojenia sú voľné slovné spojenia."
+    },
+    {
+      "id": "sj-lex-022",
+      "cat": "sj",
+      "sub": "synonymá",
+      "lang": "sk",
+      "diff": 3,
+      "q": "Ktoré slovo je synonymom prídavného mena „evidentný“?",
+      "opts": [
+        "zjavný",
+        "skrytý",
+        "sporný",
+        "zriedkavý"
+      ],
+      "a": 0,
+      "why": "Evidentný znamená očividný, zjavný, teda taký, o ktorom niet pochýb."
+    },
+    {
+      "id": "sj-lex-023",
+      "cat": "sj",
+      "sub": "čítanie s porozumením",
+      "lang": "sk",
+      "diff": 2,
+      "pid": "p4",
+      "q": "Aký zámer má autor textu?",
+      "opts": [
+        "pobaviť čitateľa vtipom",
+        "varovať pred netopiermi",
+        "presvedčiť o ochrane jaskýň",
+        "opraviť nesprávnu predstavu o netopieroch"
+      ],
+      "a": 3,
+      "why": "Text začína tvrdením, že netopiere sa mylne považujú za hlodavce, a vysvetľuje skutočnosť."
+    },
+    {
+      "id": "sj-lex-024",
+      "cat": "sj",
+      "sub": "čítanie s porozumením",
+      "lang": "sk",
+      "diff": 1,
+      "pid": "p4",
+      "q": "Kedy podľa textu netopiere vyletujú na lov?",
+      "opts": [
+        "na poludnie",
+        "v súmraku",
+        "skoro ráno",
+        "v plnom svetle"
+      ],
+      "a": 1,
+      "why": "Text uvádza, že cez deň odpočívajú a na lov vyletia až v súmraku."
+    },
+    {
+      "id": "sj-lex-025",
+      "cat": "sj",
+      "sub": "čítanie s porozumením",
+      "lang": "sk",
+      "diff": 1,
+      "pid": "p4",
+      "q": "Čo znamená slovo „mylne“ v prvej vete?",
+      "opts": [
+        "zámerne",
+        "nesprávne",
+        "zriedka",
+        "naivne"
+      ],
+      "a": 1,
+      "why": "Mylne znamená na základe omylu, nesprávne."
+    },
+    {
+      "id": "sj-lex-026",
+      "cat": "sj",
+      "sub": "štylistické vrstvy",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Ktoré slovo patrí do hovorovej vrstvy slovnej zásoby (je citovo zafarbené)?",
+      "opts": [
+        "priateľ",
+        "známy",
+        "kolega",
+        "kamoš"
+      ],
+      "a": 3,
+      "why": "Kamoš je hovorové pomenovanie, ostatné slová sú neutrálne."
+    },
+    {
+      "id": "sj-lex-027",
+      "cat": "sj",
+      "sub": "synonymá",
+      "lang": "sk",
+      "diff": 3,
+      "q": "Ktoré slovo je synonymom prídavného mena „excelentný“?",
+      "opts": [
+        "vynikajúci",
+        "priemerný",
+        "dostatočný",
+        "nevyhovujúci"
+      ],
+      "a": 0,
+      "why": "Excelentný je cudzie slovo pre vynikajúci, výborný."
+    },
+    {
+      "id": "sj-lex-028",
+      "cat": "sj",
+      "sub": "synonymá",
+      "lang": "sk",
+      "diff": 1,
+      "q": "Ktoré slovo je synonymom slova „odvážny“?",
+      "opts": [
+        "ustráchaný",
+        "lenivý",
+        "statočný",
+        "skromný"
+      ],
+      "a": 2,
+      "why": "Odvážny a statočný vyjadrujú podobnú vlastnosť, ostatné slová znamenajú niečo iné."
+    },
+    {
+      "id": "sj-lex-029",
+      "cat": "sj",
+      "sub": "frazeológia",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Žiaci pripravovali nástenku. Každý chcel rozhodovať a výsledok bol chaotický. Ktoré príslovie sa k situácii hodí?",
+      "opts": [
+        "Dvakrát meraj, raz rež.",
+        "Aká práca, taká odmena.",
+        "Mnoho kuchárov pokazí kašu.",
+        "Raz sa žije."
+      ],
+      "a": 2,
+      "why": "Ak do práce zasahuje priveľa ľudí bez spoločného plánu, výsledok býva zlý."
+    },
+    {
+      "id": "sj-lex-030",
+      "cat": "sj",
+      "sub": "čítanie s porozumením",
+      "lang": "sk",
+      "diff": 2,
+      "pid": "p6",
+      "q": "Ktoré tvrdenie vystihuje hlavnú myšlienku textu o povodni?",
+      "opts": [
+        "V nešťastí sa obyvatelia zomkli a vzájomne si pomáhali.",
+        "Povodeň sa dá ľahko predpovedať.",
+        "Starosta zlyhal pri riešení povodne.",
+        "Staršie osoby nepotrebujú pomoc."
+      ],
+      "a": 0,
+      "why": "Obyvatelia sa nevzdali, spolupracovali a starosta ocenil ich súdržnosť."
+    },
+    {
+      "id": "sj-lex-031",
+      "cat": "sj",
+      "sub": "čítanie s porozumením",
+      "lang": "sk",
+      "diff": 2,
+      "pid": "p6",
+      "q": "Čo znamená frazeologizmus „neklesli na duchu“?",
+      "opts": [
+        "nezačali sa báť vody",
+        "nestihli sa pripraviť",
+        "neprejavili vďačnosť",
+        "nestratili odvahu ani nádej"
+      ],
+      "a": 3,
+      "why": "Klesnúť na duchu znamená stratiť odvahu, neklesnúť znamená zostať odhodlaný."
+    },
+    {
+      "id": "sj-lex-032",
+      "cat": "sj",
+      "sub": "čítanie s porozumením",
+      "lang": "sk",
+      "diff": 2,
+      "pid": "p6",
+      "q": "Ktoré slovo je najbližšie významu slova „súdržnosť“ v texte?",
+      "opts": [
+        "rýchlosť",
+        "pospolitosť",
+        "bohatstvo",
+        "poslušnosť"
+      ],
+      "a": 1,
+      "why": "Súdržnosť je vzájomná zomknutosť, schopnosť držať spolu."
+    },
+    {
+      "id": "sj-lex-033",
+      "cat": "sj",
+      "sub": "antonymá",
+      "lang": "sk",
+      "diff": 3,
+      "q": "Ktoré slovo je antonymom slova „pokora“?",
+      "opts": [
+        "úcta",
+        "povýšenosť",
+        "poslušnosť",
+        "zbabelosť"
+      ],
+      "a": 1,
+      "why": "Pokora je skromnosť, povýšenosť je pýcha a nadradenosť, teda jej opak."
+    },
+    {
+      "id": "sj-lex-034",
+      "cat": "sj",
+      "sub": "čítanie s porozumením",
+      "lang": "sk",
+      "diff": 2,
+      "pid": "p2",
+      "q": "Ktoré tvrdenie vystihuje hlavnú myšlienku textu o obrazovkách?",
+      "opts": [
+        "Deti by mali tablety úplne odložiť.",
+        "Poznámky z tabule sú zbytočné.",
+        "Rodičia sa v obrazovkách mýlia.",
+        "O prínose obrazoviek rozhoduje spôsob, akým sa používajú."
+      ],
+      "a": 3,
+      "why": "Učiteľka na záver hovorí, že dôležité je, na čo človek obrazovky používa."
+    },
+    {
+      "id": "sj-lex-035",
+      "cat": "sj",
+      "sub": "čítanie s porozumením",
+      "lang": "sk",
+      "diff": 1,
+      "pid": "p2",
+      "q": "Ktorí žiaci sa podľa učiteľky Jany viac zapájali do hodín?",
+      "opts": [
+        "tí, čo vyhľadávali informácie na tablete",
+        "tí, čo len prepisovali tabuľu",
+        "tí, čo mali doma menej času",
+        "tí, čo pracovali bez pomôcok"
+      ],
+      "a": 0,
+      "why": "Text výslovne porovnáva žiakov s tabletom a žiakov, ktorí prepisujú poznámky."
+    },
+    {
+      "id": "sj-lex-036",
+      "cat": "sj",
+      "sub": "čítanie s porozumením",
+      "lang": "sk",
+      "diff": 2,
+      "pid": "p2",
+      "q": "Ktoré slovo najlepšie vystihuje význam slovesa „zapájať sa“ v texte?",
+      "opts": [
+        "nahlas sa sťažovať",
+        "skôr odchádzať",
+        "aktívne sa zúčastňovať",
+        "pasívne pozorovať"
+      ],
+      "a": 2,
+      "why": "Zapájať sa do hodiny znamená aktívne sa na nej podieľať."
+    },
+    {
+      "id": "sj-lex-037",
+      "cat": "sj",
+      "sub": "štylistické vrstvy",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Ktoré slovo je expresívne a vyjadruje negatívny postoj hovoriaceho?",
+      "opts": [
+        "učiteľ",
+        "žiak",
+        "hlupák",
+        "kolega"
+      ],
+      "a": 2,
+      "why": "Hlupák je citovo zafarbené pejoratívne slovo; ostatné pomenovania sú neutrálne."
+    },
+    {
+      "id": "sj-lex-038",
+      "cat": "sj",
+      "sub": "štylistické vrstvy",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Ktoré slovo patrí do knižnej vrstvy slovnej zásoby?",
+      "opts": [
+        "príbytok",
+        "byt",
+        "chalupa",
+        "bývanie"
+      ],
+      "a": 0,
+      "why": "Príbytok pôsobí knižne až básnicky; ostatné slová sú bežné neutrálne pomenovania."
+    },
+    {
+      "id": "sj-lex-039",
+      "cat": "sj",
+      "sub": "cudzie slová",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Ktoré slovenské sloveso zodpovedá cudziemu slovu „prezentovať“?",
+      "opts": [
+        "schváliť",
+        "zhodnotiť",
+        "pozorovať",
+        "predstaviť"
+      ],
+      "a": 3,
+      "why": "Prezentovať znamená predstaviť niečo ostatným, napríklad projekt."
+    },
+    {
+      "id": "sj-lex-040",
+      "cat": "sj",
+      "sub": "synonymá",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Ktorý slovenský výraz je ekvivalentom cudzieho slova „diskrétny“ vo význame „taktný, zachovávajúci mlčanlivosť“?",
+      "opts": [
+        "zvedavý",
+        "mlčanlivý",
+        "otvorený",
+        "hlučný"
+      ],
+      "a": 1,
+      "why": "Diskrétny človek nevyzvedáva a nešíri cudzie tajomstvá, teda je mlčanlivý."
+    },
+    {
+      "id": "sj-lex-041",
+      "cat": "sj",
+      "sub": "frazeológia",
+      "lang": "sk",
+      "diff": 1,
+      "q": "Ktorý frazeologizmus vyjadruje myšlienku, že niekto prehnane zveličuje maličkosť?",
+      "opts": [
+        "hádzať hrach na stenu",
+        "robiť z komára somára",
+        "biť na poplach",
+        "ísť s kožou na trh"
+      ],
+      "a": 1,
+      "why": "Robiť z komára somára znamená zväčšovať nepodstatnú vec do veľkých rozmerov."
+    },
+    {
+      "id": "sj-lex-042",
+      "cat": "sj",
+      "sub": "synonymá",
+      "lang": "sk",
+      "diff": 1,
+      "q": "Označ nesprávnu dvojicu, ktorá NIE JE synonymná.",
+      "opts": [
+        "pestrý – farebný",
+        "skúpy – lakomý",
+        "nadaný – talentovaný",
+        "smelý – bojazlivý"
+      ],
+      "a": 3,
+      "why": "Smelý a bojazlivý majú opačný význam (sú to antonymá), ostatné dvojice sú synonymá."
+    },
+    {
+      "id": "sj-lex-043",
+      "cat": "sj",
+      "sub": "frazeológia",
+      "lang": "sk",
+      "diff": 1,
+      "q": "Ktorý frazeologizmus vyjadruje stav veľkého šťastia?",
+      "opts": [
+        "byť v siedmom nebi",
+        "mať hlavu v oblakoch",
+        "byť na dne",
+        "stáť na hrane"
+      ],
+      "a": 0,
+      "why": "Byť v siedmom nebi je veľké šťastie; mať hlavu v oblakoch je neprítomne snívať."
+    },
+    {
+      "id": "sj-lex-044",
+      "cat": "sj",
+      "sub": "frazeológia",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Ktorý frazeologizmus vyjadruje myšlienku, že niekto zbytočne hovorí k niekomu, kto ho nepočúva?",
+      "opts": [
+        "biť do očí",
+        "lámať si hlavu",
+        "hádzať hrach na stenu",
+        "mať niečo za ušami"
+      ],
+      "a": 2,
+      "why": "Hádzať hrach na stenu znamená márne napomínať či presviedčať."
+    },
+    {
+      "id": "sj-lex-045",
+      "cat": "sj",
+      "sub": "antonymá",
+      "lang": "sk",
+      "diff": 3,
+      "q": "Ktoré slovo je antonymom slovesa „schvaľovať“?",
+      "opts": [
+        "podporovať",
+        "uznávať",
+        "zavrhovať",
+        "povoľovať"
+      ],
+      "a": 2,
+      "why": "Schvaľovať znamená súhlasiť, zavrhovať znamená odmietať. Ostatné slová sú skôr synonymá."
+    },
+    {
+      "id": "sj-lex-046",
+      "cat": "sj",
+      "sub": "cudzie slová",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Čo znamená sloveso „ignorovať“?",
+      "opts": [
+        "nevšímať si",
+        "obdivovať",
+        "napodobňovať",
+        "zneužívať"
+      ],
+      "a": 0,
+      "why": "Ignorovať niekoho alebo niečo znamená zámerne si to nevšímať."
+    },
+    {
+      "id": "sj-lex-047",
+      "cat": "sj",
+      "sub": "štylistické vrstvy",
+      "lang": "sk",
+      "diff": 3,
+      "q": "Ktoré slovo je odborný lekársky názov pre slovo „zlomenina“?",
+      "opts": [
+        "frakcia",
+        "fraza",
+        "faktúra",
+        "fraktúra"
+      ],
+      "a": 3,
+      "why": "Fraktúra je odborné pomenovanie zlomeniny; ostatné slová znejú podobne, ale majú iný význam."
+    },
+    {
+      "id": "sj-lex-048",
+      "cat": "sj",
+      "sub": "cudzie slová",
+      "lang": "sk",
+      "diff": 3,
+      "q": "Ktorý slovenský výraz je ekvivalentom cudzieho slova „hendikep“?",
+      "opts": [
+        "náskok",
+        "znevýhodnenie",
+        "úspech",
+        "rozhodnutie"
+      ],
+      "a": 1,
+      "why": "Hendikep je nevýhoda alebo prekážka, ktorou je niekto oproti ostatným znevýhodnený."
+    },
+    {
+      "id": "sj-lex-049",
+      "cat": "sj",
+      "sub": "antonymá",
+      "lang": "sk",
+      "diff": 1,
+      "q": "Ktoré slovo je antonymom slova „vzácny“?",
+      "opts": [
+        "drahý",
+        "bežný",
+        "zriedkavý",
+        "starobylý"
+      ],
+      "a": 1,
+      "why": "Vzácny znamená zriedkavý, bežný je jeho opak. Zriedkavý je synonymum."
+    },
+    {
+      "id": "sj-lex-050",
+      "cat": "sj",
+      "sub": "štylistické vrstvy",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Ktoré slovo patrí do školského slangu?",
+      "opts": [
+        "tabuľa",
+        "zápisník",
+        "žiak",
+        "ťahák"
+      ],
+      "a": 3,
+      "why": "Ťahák (tajný pomocný papierik) je slangový výraz; ostatné slová sú neutrálne."
+    },
+    {
+      "id": "sj-lex-051",
+      "cat": "sj",
+      "sub": "čítanie s porozumením",
+      "lang": "sk",
+      "diff": 2,
+      "pid": "p1",
+      "q": "Aký je z textu vyvodený postoj Jozefa k jeho terajšiemu životu?",
+      "opts": [
+        "je pokojný, hoci s ľútosťou",
+        "je nahnevaný na susedov",
+        "cíti sa osamelý a zatrpknutý",
+        "je rád, že už nemusí pracovať"
+      ],
+      "a": 0,
+      "why": "Úsmev je spokojný, no zároveň smutný, teda Jozef sa zmieril so zmenou, ale prácu postráda."
+    },
+    {
+      "id": "sj-lex-052",
+      "cat": "sj",
+      "sub": "čítanie s porozumením",
+      "lang": "sk",
+      "diff": 1,
+      "pid": "p1",
+      "q": "Prečo Jozef predal dielňu?",
+      "opts": [
+        "chcel sa hrať s vnukmi",
+        "odsťahoval sa k susedom",
+        "pre chorobu rúk",
+        "stratil o remeslo záujem"
+      ],
+      "a": 2,
+      "why": "Text uvádza, že mu ochoreli ruky, a až potom predal dielňu."
+    },
+    {
+      "id": "sj-lex-053",
+      "cat": "sj",
+      "sub": "čítanie s porozumením",
+      "lang": "sk",
+      "diff": 2,
+      "pid": "p1",
+      "q": "Čo znamená v texte sloveso „mihne“ vo vete: v očiach sa mu mihne úsmev?",
+      "opts": [
+        "dlho zotrvá",
+        "nahlas sa ozve",
+        "krátko sa objaví",
+        "pomaly zmizne"
+      ],
+      "a": 2,
+      "why": "Mihnúť sa znamená rýchlo a nakrátko sa zjaviť."
+    },
+    {
+      "id": "sj-lex-054",
+      "cat": "sj",
+      "sub": "frazeológia",
+      "lang": "sk",
+      "diff": 1,
+      "q": "Ktoré príslovie vyjadruje myšlienku, že úspech si treba zaslúžiť prácou?",
+      "opts": [
+        "Bez práce nie sú koláče.",
+        "Raz na vozíku, raz pod vozíkom.",
+        "Zíde z očí, zíde z mysle.",
+        "Kto sa bojí, nesmie do lesa."
+      ],
+      "a": 0,
+      "why": "Príslovie Bez práce nie sú koláče učí, že výsledky prichádzajú len vďaka námahe."
+    },
+    {
+      "id": "sj-lex-055",
+      "cat": "sj",
+      "sub": "frazeológia",
+      "lang": "sk",
+      "diff": 1,
+      "q": "Ktorý frazeologizmus vyjadruje, že niekto rád kradne?",
+      "opts": [
+        "mať zlaté ruky",
+        "mať srdce na dlani",
+        "mať ruky-nohy",
+        "mať dlhé prsty"
+      ],
+      "a": 3,
+      "why": "Mať dlhé prsty znamená byť zlodejský; mať zlaté ruky znamená byť zručný."
+    },
+    {
+      "id": "sj-lex-056",
+      "cat": "sj",
+      "sub": "homonymá a polysémia",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Slovo „noha“ vo význame časti tela a „noha stola“ ako časť nábytku sú príkladom, že slovo má viac súvisiacich významov. Ako sa tento jav nazýva?",
+      "opts": [
+        "homonymia",
+        "polysémia",
+        "synonymia",
+        "antonymia"
+      ],
+      "a": 1,
+      "why": "Pri polysémii (viacvýznamovosti) sú významy slova vzájomne súvisiace, napríklad podľa podobnosti tvaru či funkcie."
+    },
+    {
+      "id": "sj-lex-057",
+      "cat": "sj",
+      "sub": "synonymá",
+      "lang": "sk",
+      "diff": 1,
+      "q": "Ktoré slovo nepatrí do synonymického radu: hovoriť, rozprávať, vravieť, ......",
+      "opts": [
+        "hlásať",
+        "mlčať",
+        "vyjadrovať sa",
+        "debatovať"
+      ],
+      "a": 1,
+      "why": "Mlčať znamená nehovoriť, preto je opakom, nie synonymom radu hovoriť, rozprávať, vravieť. Ostatné slová označujú rôzne spôsoby hovorenia."
+    },
+    {
+      "id": "sj-lex-058",
+      "cat": "sj",
+      "sub": "antonymá",
+      "lang": "sk",
+      "diff": 1,
+      "q": "Ktoré slovo je antonymom (opakom) slova „štedrý“?",
+      "opts": [
+        "dobrosrdečný",
+        "ľahostajný",
+        "hlučný",
+        "skúpy"
+      ],
+      "a": 3,
+      "why": "Štedrý rád dáva, skúpy neochotne; ide o protikladné významy."
+    },
+    {
+      "id": "sj-lex-059",
+      "cat": "sj",
+      "sub": "cudzie slová",
+      "lang": "sk",
+      "diff": 3,
+      "q": "Ktorý slovenský výraz je ekvivalentom cudzieho slova „kompetencia“?",
+      "opts": [
+        "oprávnenie",
+        "súťaživosť",
+        "pozornosť",
+        "trest"
+      ],
+      "a": 0,
+      "why": "Kompetencia je právomoc či spôsobilosť rozhodovať. S konkurenciou nemá nič spoločné."
+    },
+    {
+      "id": "sj-lex-060",
+      "cat": "sj",
+      "sub": "frazeológia",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Ktorý frazeologizmus vyjadruje myšlienku, že sa niekto kvôli druhému vystavuje riziku?",
+      "opts": [
+        "stáť na vedľajšej koľaji",
+        "pliesť sa pod nohy",
+        "ísť s kožou na trh",
+        "ísť z cesty"
+      ],
+      "a": 2,
+      "why": "Ísť s kožou na trh znamená riskovať vlastnú bezpečnosť či dobré meno."
+    },
+    {
+      "id": "sj-lex-061",
+      "cat": "sj",
+      "sub": "cudzie slová",
+      "lang": "sk",
+      "diff": 3,
+      "q": "Ktoré slovo je slovenským ekvivalentom cudzieho slova „analógia“?",
+      "opts": [
+        "opak",
+        "rozdielnosť",
+        "podobnosť",
+        "pravidlo"
+      ],
+      "a": 2,
+      "why": "Analógia je podobnosť, zhoda dvoch javov v niektorých znakoch."
+    },
+    {
+      "id": "sj-lex-062",
+      "cat": "sj",
+      "sub": "frazeológia",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Ktorý frazeologizmus vyjadruje, že je mi niečo úplne ľahostajné?",
+      "opts": [
+        "mať niečo na háku",
+        "mať niečo na srdci",
+        "mať niečo za ušami",
+        "mať niečo v krvi"
+      ],
+      "a": 0,
+      "why": "Mať niečo na háku znamená nezaujímať sa oň; mať niečo na srdci znamená trápiť sa."
+    },
+    {
+      "id": "sj-lex-063",
+      "cat": "sj",
+      "sub": "cudzie slová",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Imigrant je človek, ktorý",
+      "opts": [
+        "z krajiny odišiel",
+        "krajinou len prechádza",
+        "krajinu spravuje",
+        "sa do krajiny prisťahoval"
+      ],
+      "a": 3,
+      "why": "Imigrant prichádza žiť do cudzej krajiny, kým emigrant z domovskej krajiny odchádza."
+    },
+    {
+      "id": "sj-lex-064",
+      "cat": "sj",
+      "sub": "frazeológia",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Čo znamená frazeologizmus „hádzať flintu do žita“?",
+      "opts": [
+        "nahnevať sa a odísť",
+        "vzdať sa pri prvých ťažkostiach",
+        "odložiť úlohu na neskôr",
+        "vyhrať bez námahy"
+      ],
+      "a": 1,
+      "why": "Hádzať flintu do žita znamená stratiť odvahu a vzdať sa."
+    },
+    {
+      "id": "sj-lex-065",
+      "cat": "sj",
+      "sub": "synonymá",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Vo vete: Nad dedinou sa tiahlo pochmúrne ráno. Ktoré slovo možno použiť namiesto slova „pochmúrne“?",
+      "opts": [
+        "slávnostné",
+        "ponuré",
+        "slnečné",
+        "rozospaté"
+      ],
+      "a": 1,
+      "why": "Pochmúrny znamená ponurý, zachmúrený; slnečné a slávnostné by význam obrátili."
+    },
+    {
+      "id": "sj-lex-066",
+      "cat": "sj",
+      "sub": "slovotvorba",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Ktoré slovo nepatrí do slovotvornej rodiny slova „les“?",
+      "opts": [
+        "lesník",
+        "lesný",
+        "zalesniť",
+        "lesk"
+      ],
+      "a": 3,
+      "why": "Lesk súvisí s leskom, nie s lesom. Ostatné slová sú odvodené od slova les."
+    },
+    {
+      "id": "sj-lex-067",
+      "cat": "sj",
+      "sub": "homonymá a polysémia",
+      "lang": "sk",
+      "diff": 1,
+      "q": "Ktoré z uvedených slov je homonymum (má viac nesúvisiacich významov)?",
+      "opts": [
+        "zámok",
+        "chlieb",
+        "dážď",
+        "večer"
+      ],
+      "a": 0,
+      "why": "Zámok môže byť budova alebo zariadenie na zamykanie; tieto významy spolu nesúvisia."
+    },
+    {
+      "id": "sj-lex-068",
+      "cat": "sj",
+      "sub": "homonymá a polysémia",
+      "lang": "sk",
+      "diff": 2,
+      "q": "V ktorej vete je slovo použité v prenesenom význame?",
+      "opts": [
+        "Dedko si včera poranil nohu.",
+        "Mama upiekla veľký koláč.",
+        "Obloha plakala celý deň.",
+        "Brat sedel pri okne."
+      ],
+      "a": 2,
+      "why": "Obloha neplače doslova, ide o metaforu (prenesený význam). Ostatné vety sú doslovné."
+    },
+    {
+      "id": "sj-lex-069",
+      "cat": "sj",
+      "sub": "cudzie slová",
+      "lang": "sk",
+      "diff": 3,
+      "q": "Ktorý slovenský výraz je ekvivalentom cudzieho slova „prestíž“?",
+      "opts": [
+        "bohatstvo",
+        "poriadok",
+        "vážnosť",
+        "skromnosť"
+      ],
+      "a": 2,
+      "why": "Prestíž znamená vážnosť, dobré meno, spoločenské uznanie."
+    },
+    {
+      "id": "sj-lex-070",
+      "cat": "sj",
+      "sub": "slovotvorba",
+      "lang": "sk",
+      "diff": 1,
+      "q": "Ktoré slovo vzniklo pridaním predpony?",
+      "opts": [
+        "prečítať",
+        "čitateľ",
+        "čítanka",
+        "čitáreň"
+      ],
+      "a": 0,
+      "why": "Slovo prečítať vzniklo z čítať pridaním predpony pre-."
+    },
+    {
+      "id": "sj-lex-071",
+      "cat": "sj",
+      "sub": "frazeológia",
+      "lang": "sk",
+      "diff": 1,
+      "q": "Peter pripravil spolužiakovi nástrahu, ale sám do nej vkročil. Ktoré príslovie sa hodí na jeho situáciu?",
+      "opts": [
+        "Aký otec, taký syn.",
+        "Opakovanie je matka múdrosti.",
+        "Lepší vrabec v hrsti ako holub na streche.",
+        "Kto druhému jamu kopá, sám do nej padá."
+      ],
+      "a": 3,
+      "why": "Kto druhému jamu kopá, sám do nej padá – zlý úmysel sa obráti proti pôvodcovi."
+    },
+    {
+      "id": "sj-lex-072",
+      "cat": "sj",
+      "sub": "čítanie s porozumením",
+      "lang": "sk",
+      "diff": 3,
+      "pid": "p7",
+      "q": "Ktoré tvrdenie vystihuje hlavnú myšlienku textu o cechoch?",
+      "opts": [
+        "Cechy boli úplne bezvýznamné.",
+        "Cechy mali pre remeslá výhody aj nevýhody.",
+        "Učni mali v stredoveku výsady.",
+        "Mestá cechy zakázali."
+      ],
+      "a": 1,
+      "why": "Text uvádza ochranu kvality aj sťažený vstup nových remeselníkov."
+    },
+    {
+      "id": "sj-lex-073",
+      "cat": "sj",
+      "sub": "čítanie s porozumením",
+      "lang": "sk",
+      "diff": 2,
+      "pid": "p7",
+      "q": "Čo znamená slovo „konkurent“ v texte?",
+      "opts": [
+        "spolupracovník v dielni",
+        "súper v tej istej oblasti",
+        "zákazník majstra",
+        "učeň pri majstrovi"
+      ],
+      "a": 1,
+      "why": "Konkurent je súper, ktorý ponúka podobné výrobky alebo služby."
+    },
+    {
+      "id": "sj-lex-074",
+      "cat": "sj",
+      "sub": "čítanie s porozumením",
+      "lang": "sk",
+      "diff": 3,
+      "pid": "p7",
+      "q": "Kto by mohol cechy najpravdepodobnejšie kritizovať?",
+      "opts": [
+        "zákazník spokojný s kvalitou",
+        "majster, ktorý bol členom cechu",
+        "mestský radný",
+        "nový remeselník, ktorý do cechu nesmel vstúpiť"
+      ],
+      "a": 3,
+      "why": "Text spomína, že cechy sťažovali vstup novým konkurentom, preto im bol nový remeselník proti."
+    },
+    {
+      "id": "sj-lex-075",
+      "cat": "sj",
+      "sub": "homonymá a polysémia",
+      "lang": "sk",
+      "diff": 1,
+      "q": "V ktorej vete má slovo „list“ iný význam ako v ostatných vetách?",
+      "opts": [
+        "Na stole ležal ďalší list z Ameriky.",
+        "Z brezy opadol posledný list.",
+        "Nad pohárom sa zlatil dubový list.",
+        "Pod oknom šuchotal suchý list."
+      ],
+      "a": 0,
+      "why": "Vo vete s listom z Ameriky ide o písomnú zásielku, v ostatných o list ako časť rastliny."
+    },
+    {
+      "id": "sj-lex-076",
+      "cat": "sj",
+      "sub": "slovotvorba",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Ktoré slovo je utvorené rovnakým slovotvorným postupom (príponou -ár) ako slovo „rybár“?",
+      "opts": [
+        "chovateľ",
+        "pekáreň",
+        "stolár",
+        "pracovný"
+      ],
+      "a": 2,
+      "why": "Rybár aj stolár označujú osobu podľa činnosti a majú príponu -ár."
+    },
+    {
+      "id": "sj-lex-077",
+      "cat": "sj",
+      "sub": "slovotvorba",
+      "lang": "sk",
+      "diff": 1,
+      "q": "Ktoré slovo je zložené z dvoch slov (kompozitum)?",
+      "opts": [
+        "vodič",
+        "vodný",
+        "vodopád",
+        "vodiť"
+      ],
+      "a": 2,
+      "why": "Vodopád vzniklo spojením slov voda a pád."
+    },
+    {
+      "id": "sj-lex-078",
+      "cat": "sj",
+      "sub": "cudzie slová",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Ktorý slovenský výraz je ekvivalentom slova „iniciatíva“?",
+      "opts": [
+        "podnet na začatie činnosti",
+        "povinná úloha",
+        "oficiálny zákaz",
+        "nepodstatný detail"
+      ],
+      "a": 0,
+      "why": "Iniciatíva je schopnosť alebo ochota začať niečo robiť ako prvý."
+    },
+    {
+      "id": "sj-lex-079",
+      "cat": "sj",
+      "sub": "frazeológia",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Ktoré príslovie vyjadruje myšlienku, že je lepšie mať menej, ale isté, než veľa neistého?",
+      "opts": [
+        "Mnoho kuchárov pokazí kašu.",
+        "Pomaly ďalej zájdeš.",
+        "Koho chleba ješ, toho pieseň spievaj.",
+        "Lepší vrabec v hrsti ako holub na streche."
+      ],
+      "a": 3,
+      "why": "Vrabec v hrsti je isté, holub na streche len možný zisk."
+    },
+    {
+      "id": "sj-lex-080",
+      "cat": "sj",
+      "sub": "slovotvorba",
+      "lang": "sk",
+      "diff": 1,
+      "q": "Ktoré slovo pomenúva miesto, kde sa niečo vykonáva alebo vyrába?",
+      "opts": [
+        "pekár",
+        "pekáreň",
+        "pečivo",
+        "pekný"
+      ],
+      "a": 1,
+      "why": "Pekáreň je miesto, kde sa pečie; pekár je osoba."
+    }
+  ]
+}

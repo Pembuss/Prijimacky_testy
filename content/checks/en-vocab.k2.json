@@ -1,0 +1,402 @@
+{
+ "en-vocab-001": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-vocab-002": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-vocab-003": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-vocab-004": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-vocab-005": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-vocab-006": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-vocab-007": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-vocab-008": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-vocab-009": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-vocab-010": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-vocab-011": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-vocab-012": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-vocab-013": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-vocab-014": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-vocab-015": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-vocab-016": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-vocab-017": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-vocab-018": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-vocab-019": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-vocab-020": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-vocab-021": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-vocab-022": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-vocab-023": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-vocab-024": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-vocab-025": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-vocab-026": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-vocab-027": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-vocab-028": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-vocab-029": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-vocab-030": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-vocab-031": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-vocab-032": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-vocab-033": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-vocab-034": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-vocab-035": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-vocab-036": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-vocab-037": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-vocab-038": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-vocab-039": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-vocab-040": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-vocab-041": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-vocab-042": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-vocab-043": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-vocab-044": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-vocab-045": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-vocab-046": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-vocab-047": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-vocab-048": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-vocab-049": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-vocab-050": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-vocab-051": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-vocab-052": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-vocab-053": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-vocab-054": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-vocab-055": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-vocab-056": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-vocab-057": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-vocab-058": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-vocab-059": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-vocab-060": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-vocab-061": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-vocab-062": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-vocab-063": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-vocab-064": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-vocab-065": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-vocab-066": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-vocab-067": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-vocab-068": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-vocab-069": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-vocab-070": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-vocab-071": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-vocab-072": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-vocab-073": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-vocab-074": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-vocab-075": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-vocab-076": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-vocab-077": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-vocab-078": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-vocab-079": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-vocab-080": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-vocab-081": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-vocab-082": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-vocab-083": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-vocab-084": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-vocab-085": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-vocab-086": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-vocab-087": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-vocab-088": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-vocab-089": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-vocab-090": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-vocab-091": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-vocab-092": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-vocab-093": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-vocab-094": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-vocab-095": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-vocab-096": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-vocab-097": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-vocab-098": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-vocab-099": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-vocab-100": {
+  "ans": "c",
+  "note": ""
+ }
+}

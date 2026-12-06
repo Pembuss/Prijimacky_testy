@@ -1,0 +1,1316 @@
+{
+ "batch": "sci-geo",
+ "passages": {
+  "p1": "Slovensko leží v strednej Európe a hraničí s piatimi štátmi. Na severe susedí s Poľskom, na juhu s Maďarskom, na západe s Českom a Rakúskom a na východe s Ukrajinou. Hlavným mestom je Bratislava, ktorá leží na Dunaji v blízkosti hraníc s Rakúskom a Maďarskom.",
+  "p2": "Meteorológ zapísal údaje o štyroch mestách. Mesto A: priemerná teplota v januári −2 °C, v júli 22 °C, ročný úhrn zrážok 450 mm. Mesto B: v januári 26 °C, v júli 27 °C, 2 400 mm zrážok, dážď takmer každý deň. Mesto C: v januári −30 °C, v júli 12 °C, 250 mm zrážok. Mesto D: v januári 28 °C, v júli 32 °C, 60 mm zrážok, dážď sa vyskytuje len výnimočne.",
+  "p3": "Turistická mapa má mierku 1 : 50 000. Chata A a chata B sú od seba na mape vzdialené 8 cm. Chata C je od chaty B vzdialená v skutočnosti 2 km.",
+  "p4": "The Earth rotates once around its axis in about 24 hours, which causes day and night. It also travels around the Sun, a journey that takes about 365 days. The Earth's axis is tilted, so in June the Northern Hemisphere leans towards the Sun and has long days and summer. In December the situation is reversed.",
+  "p5": "Tropical rainforests grow close to the equator, where it is warm and wet all year round. They cover only a small part of the Earth's land, yet they are home to more than half of all plant and animal species. The largest rainforest in the world is in the Amazon basin in South America. Trees are cut down for timber and to make room for farms, which threatens many species.",
+  "p6": "Ropa, zemný plyn a uhlie sa nazývajú fosílne palivá. Vznikali počas miliónov rokov z odumretých organizmov, preto sa po vyčerpaní zásob v ľudskom živote neobnovia. Energia vetra, vody a Slnka sa naopak stále obnovuje. Slovensko má vlastné zásoby uhlia, no ropu a zemný plyn musí väčšinou dovážať.",
+  "p7": "Dunaj je po Volge druhou najdlhšou riekou Európy. Pramení v Čiernom lese v Nemecku a ústi do Čierneho mora. Preteká desiatimi štátmi, medzi nimi aj Slovenskom, kde tvorí časť hranice s Rakúskom a Maďarskom. Na jeho brehoch ležia hlavné mestá Slovenska a Rakúska."
+ },
+ "questions": [
+  {
+   "id": "sci-geo-001",
+   "cat": "sci",
+   "sub": "štáty a susedia",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "p1",
+   "q": "Ktorý štát leží podľa textu na východ od Slovenska?",
+   "opts": [
+    "Poľsko",
+    "Ukrajina",
+    "Maďarsko",
+    "Česko"
+   ],
+   "a": 1,
+   "why": "Text uvádza, že na východe Slovensko susedí s Ukrajinou."
+  },
+  {
+   "id": "sci-geo-002",
+   "cat": "sci",
+   "sub": "štáty a susedia",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p1",
+   "q": "S koľkými štátmi hraničí Slovensko na západe?",
+   "opts": [
+    "s jedným",
+    "s tromi",
+    "s dvoma",
+    "so štyrmi"
+   ],
+   "a": 2,
+   "why": "Na západe susedí s Českom a Rakúskom, teda s dvoma štátmi."
+  },
+  {
+   "id": "sci-geo-003",
+   "cat": "sci",
+   "sub": "štáty a susedia",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p1",
+   "q": "Ktorá dvojica štátov leží podľa textu v blízkosti Bratislavy?",
+   "opts": [
+    "Česko a Poľsko",
+    "Rakúsko a Maďarsko",
+    "Poľsko a Ukrajina",
+    "Česko a Maďarsko"
+   ],
+   "a": 1,
+   "why": "Bratislava leží blízko hraníc s Rakúskom a Maďarskom."
+  },
+  {
+   "id": "sci-geo-004",
+   "cat": "sci",
+   "sub": "podnebné pásma",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p2",
+   "q": "Aký je rozdiel medzi januárovou a júlovou priemernou teplotou v meste A?",
+   "opts": [
+    "24 °C",
+    "20 °C",
+    "22 °C",
+    "26 °C"
+   ],
+   "a": 0,
+   "why": "22 °C − (−2 °C) = 24 °C."
+  },
+  {
+   "id": "sci-geo-005",
+   "cat": "sci",
+   "sub": "podnebné pásma",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p2",
+   "q": "Ktoré mesto leží s najväčšou pravdepodobnosťou v rovníkovom podnebnom pásme?",
+   "opts": [
+    "Mesto A",
+    "Mesto C",
+    "Mesto B",
+    "Mesto D"
+   ],
+   "a": 2,
+   "why": "Stále vysoké teploty a denné dažde sú typické pre rovníkové pásmo."
+  },
+  {
+   "id": "sci-geo-006",
+   "cat": "sci",
+   "sub": "podnebné pásma",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "p2",
+   "q": "Ktoré mesto má najväčší rozdiel medzi januárovou a júlovou teplotou?",
+   "opts": [
+    "Mesto A",
+    "Mesto B",
+    "Mesto C",
+    "Mesto D"
+   ],
+   "a": 2,
+   "why": "Mesto C: 12 − (−30) = 42 °C; A má 24 °C, B 1 °C, D 4 °C."
+  },
+  {
+   "id": "sci-geo-007",
+   "cat": "sci",
+   "sub": "biómy",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p2",
+   "q": "Pre ktorý typ krajiny je najpravdepodobnejšie typické prostredie mesta D?",
+   "opts": [
+    "tropický dažďový prales",
+    "tundra",
+    "horúca púšť",
+    "ihličnatý les"
+   ],
+   "a": 2,
+   "why": "Veľmi vysoké teploty a minimum zrážok (60 mm) sú znakom horúcej púšte."
+  },
+  {
+   "id": "sci-geo-008",
+   "cat": "sci",
+   "sub": "mapa a mierka",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "p3",
+   "q": "Aká je skutočná vzdialenosť medzi chatami A a B?",
+   "opts": [
+    "400 m",
+    "4 km",
+    "8 km",
+    "40 km"
+   ],
+   "a": 1,
+   "why": "8 cm × 50 000 = 400 000 cm = 4 km."
+  },
+  {
+   "id": "sci-geo-009",
+   "cat": "sci",
+   "sub": "mapa a mierka",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p3",
+   "q": "Aká vzdialená je chata C od chaty B na mape?",
+   "opts": [
+    "2 cm",
+    "4 cm",
+    "10 cm",
+    "40 cm"
+   ],
+   "a": 1,
+   "why": "2 km = 200 000 cm; 200 000 : 50 000 = 4 cm."
+  },
+  {
+   "id": "sci-geo-010",
+   "cat": "sci",
+   "sub": "mapa a mierka",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p3",
+   "q": "Ktorá z mierok by zobrazila rovnakú oblasť podrobnejšie ako mapa v texte?",
+   "opts": [
+    "1 : 25 000",
+    "1 : 100 000",
+    "1 : 500 000",
+    "1 : 1 000 000"
+   ],
+   "a": 0,
+   "why": "Čím menšie je číslo za dvojbodkou, tým je mapa podrobnejšia."
+  },
+  {
+   "id": "sci-geo-011",
+   "cat": "sci",
+   "sub": "pohyby Zeme",
+   "lang": "en",
+   "diff": 1,
+   "pid": "p4",
+   "q": "What causes day and night according to the text?",
+   "opts": [
+    "The Earth travelling around the Sun",
+    "The tilt of the Earth's axis",
+    "The Moon moving around the Earth",
+    "The rotation of the Earth around its axis"
+   ],
+   "a": 3,
+   "why": "The text says the Earth rotates once around its axis in about 24 hours, which causes day and night."
+  },
+  {
+   "id": "sci-geo-012",
+   "cat": "sci",
+   "sub": "pohyby Zeme",
+   "lang": "en",
+   "diff": 2,
+   "pid": "p4",
+   "q": "Why does the Northern Hemisphere have summer in June?",
+   "opts": [
+    "It is closer to the Moon",
+    "It rotates faster than the south",
+    "It leans towards the Sun",
+    "It stops turning for a month"
+   ],
+   "a": 2,
+   "why": "Because of the tilted axis, the north leans towards the Sun in June."
+  },
+  {
+   "id": "sci-geo-013",
+   "cat": "sci",
+   "sub": "pohyby Zeme",
+   "lang": "en",
+   "diff": 2,
+   "pid": "p4",
+   "q": "What season is it in the Southern Hemisphere in June?",
+   "opts": [
+    "Summer",
+    "Winter",
+    "Spring",
+    "There are no seasons"
+   ],
+   "a": 1,
+   "why": "In December the situation is reversed, so in June the south has the opposite season to the north: winter."
+  },
+  {
+   "id": "sci-geo-014",
+   "cat": "sci",
+   "sub": "biómy",
+   "lang": "en",
+   "diff": 2,
+   "pid": "p5",
+   "q": "What is the main idea of the text?",
+   "opts": [
+    "Rainforests cover most of the Earth's land",
+    "Farms are better than forests",
+    "Rainforests exist only in South America",
+    "Rainforests are rich in wildlife but under threat"
+   ],
+   "a": 3,
+   "why": "The text describes rainforest wildlife and then the danger from logging and farming."
+  },
+  {
+   "id": "sci-geo-015",
+   "cat": "sci",
+   "sub": "biómy",
+   "lang": "en",
+   "diff": 1,
+   "pid": "p5",
+   "q": "Where is the largest rainforest in the world?",
+   "opts": [
+    "In Africa",
+    "In Asia",
+    "In South America",
+    "In Australia"
+   ],
+   "a": 2,
+   "why": "The text mentions the Amazon basin in South America."
+  },
+  {
+   "id": "sci-geo-016",
+   "cat": "sci",
+   "sub": "biómy",
+   "lang": "en",
+   "diff": 2,
+   "pid": "p5",
+   "q": "Why do tropical rainforests grow close to the equator?",
+   "opts": [
+    "Because the soil there is frozen",
+    "Because there are many farms there",
+    "Because it is warm and wet there all year",
+    "Because it is dry and sunny there"
+   ],
+   "a": 2,
+   "why": "The text says they grow where it is warm and wet all year round."
+  },
+  {
+   "id": "sci-geo-017",
+   "cat": "sci",
+   "sub": "zdroje energie a suroviny",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "p6",
+   "q": "Ktorý zdroj energie uvedený v texte je obnoviteľný?",
+   "opts": [
+    "uhlie",
+    "energia vetra",
+    "ropa",
+    "zemný plyn"
+   ],
+   "a": 1,
+   "why": "Text uvádza, že energia vetra, vody a Slnka sa stále obnovuje."
+  },
+  {
+   "id": "sci-geo-018",
+   "cat": "sci",
+   "sub": "zdroje energie a suroviny",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p6",
+   "q": "Čo musí Slovensko podľa textu väčšinou dovážať?",
+   "opts": [
+    "uhlie a ropu",
+    "ropu a zemný plyn",
+    "uhlie a zemný plyn",
+    "uhlie a energiu vetra"
+   ],
+   "a": 1,
+   "why": "Vlastné zásoby má len uhlia; ropu a zemný plyn dováža."
+  },
+  {
+   "id": "sci-geo-019",
+   "cat": "sci",
+   "sub": "zdroje energie a suroviny",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p6",
+   "q": "Prečo sa fosílne palivá nazývajú neobnoviteľné?",
+   "opts": [
+    "Vznikajú tak pomaly, že sa po vyčerpaní v ľudskom živote neobnovia.",
+    "Nachádzajú sa len v jednej časti sveta.",
+    "Po spálení sa znova vytvoria za niekoľko týždňov.",
+    "Vznikajú len z rastlín, ktoré už nerastú."
+   ],
+   "a": 0,
+   "why": "Vznikali miliónmi rokov, takže ich zásoby sa v ľudskom živote neobnovia."
+  },
+  {
+   "id": "sci-geo-020",
+   "cat": "sci",
+   "sub": "rieky",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "p7",
+   "q": "Do ktorého mora ústi Dunaj?",
+   "opts": [
+    "do Čierneho mora",
+    "do Baltského mora",
+    "do Severného mora",
+    "do Stredozemného mora"
+   ],
+   "a": 0,
+   "why": "Text uvádza, že Dunaj ústi do Čierneho mora."
+  },
+  {
+   "id": "sci-geo-021",
+   "cat": "sci",
+   "sub": "rieky",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p7",
+   "q": "Ktorá rieka je podľa textu najdlhšia v Európe?",
+   "opts": [
+    "Dunaj",
+    "Rýn",
+    "Visla",
+    "Volga"
+   ],
+   "a": 3,
+   "why": "Dunaj je po Volge druhou najdlhšou riekou, teda najdlhšia je Volga."
+  },
+  {
+   "id": "sci-geo-022",
+   "cat": "sci",
+   "sub": "hlavné mestá",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p7",
+   "q": "Ktoré dve hlavné mestá ležia podľa textu na brehoch Dunaja?",
+   "opts": [
+    "Bratislava a Viedeň",
+    "Praha a Viedeň",
+    "Bratislava a Varšava",
+    "Praha a Varšava"
+   ],
+   "a": 0,
+   "why": "Text spomína hlavné mestá Slovenska a Rakúska: Bratislavu a Viedeň."
+  },
+  {
+   "id": "sci-geo-023",
+   "cat": "sci",
+   "sub": "oceány",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorý oceán je najväčší na Zemi?",
+   "opts": [
+    "Tichý oceán",
+    "Atlantický oceán",
+    "Indický oceán",
+    "Severný ľadový oceán"
+   ],
+   "a": 0,
+   "why": "Tichý oceán zaberá najväčšiu rozlohu zo všetkých oceánov."
+  },
+  {
+   "id": "sci-geo-024",
+   "cat": "sci",
+   "sub": "hlavné mestá",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré mesto je hlavným mestom Poľska?",
+   "opts": [
+    "Varšava",
+    "Krakov",
+    "Gdansk",
+    "Poznaň"
+   ],
+   "a": 0,
+   "why": "Hlavným mestom Poľska je Varšava."
+  },
+  {
+   "id": "sci-geo-025",
+   "cat": "sci",
+   "sub": "hlavné mestá",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktoré mesto je hlavným mestom Rumunska?",
+   "opts": [
+    "Sofia",
+    "Belehrad",
+    "Budapešť",
+    "Bukurešť"
+   ],
+   "a": 3,
+   "why": "Hlavným mestom Rumunska je Bukurešť."
+  },
+  {
+   "id": "sci-geo-026",
+   "cat": "sci",
+   "sub": "pohoria",
+   "lang": "sk",
+   "diff": 1,
+   "q": "V ktorom pohorí leží Mount Everest, najvyššia hora sveta?",
+   "opts": [
+    "v Alpách",
+    "v Andách",
+    "v Himalájach",
+    "v Kaukaze"
+   ],
+   "a": 2,
+   "why": "Mount Everest sa týči v Himalájach na hranici Nepálu a Číny."
+  },
+  {
+   "id": "sci-geo-027",
+   "cat": "sci",
+   "sub": "rieky",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorá rieka je najdlhšou riekou Afriky?",
+   "opts": [
+    "Níl",
+    "Kongo",
+    "Niger",
+    "Zambezi"
+   ],
+   "a": 0,
+   "why": "Najdlhšou riekou Afriky je Níl."
+  },
+  {
+   "id": "sci-geo-028",
+   "cat": "sci",
+   "sub": "pohoria",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktoré pohorie sa považuje za hranicu medzi Európou a Áziou?",
+   "opts": [
+    "Karpaty",
+    "Alpy",
+    "Pyreneje",
+    "Ural"
+   ],
+   "a": 3,
+   "why": "Pohorie Ural tvorí tradičnú hranicu medzi Európou a Áziou."
+  },
+  {
+   "id": "sci-geo-029",
+   "cat": "sci",
+   "sub": "púšte",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorá je najväčšou horúcou púšťou sveta?",
+   "opts": [
+    "Gobi",
+    "Kalahari",
+    "Atacama",
+    "Sahara"
+   ],
+   "a": 3,
+   "why": "Sahara v severnej Afrike je najväčšia horúca púšť."
+  },
+  {
+   "id": "sci-geo-030",
+   "cat": "sci",
+   "sub": "poludníky a rovnobežky",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ako sa nazýva rovnobežka s nulovou zemepisnou šírkou?",
+   "opts": [
+    "obratník Raka",
+    "polárny kruh",
+    "rovník",
+    "nultý poludník"
+   ],
+   "a": 2,
+   "why": "Rovnobežka 0° je rovník."
+  },
+  {
+   "id": "sci-geo-031",
+   "cat": "sci",
+   "sub": "poludníky a rovnobežky",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Cez ktoré miesto prechádza nultý (základný) poludník?",
+   "opts": [
+    "cez Paríž",
+    "cez Rím",
+    "cez Greenwich pri Londýne",
+    "cez Berlín"
+   ],
+   "a": 2,
+   "why": "Nultý poludník prechádza londýnskou štvrťou Greenwich."
+  },
+  {
+   "id": "sci-geo-032",
+   "cat": "sci",
+   "sub": "pohyby Zeme",
+   "lang": "sk",
+   "diff": 2,
+   "q": "V ktorý z uvedených dní trvá deň na severnej pologuli najdlhšie?",
+   "opts": [
+    "21. marca",
+    "23. septembra",
+    "21. decembra",
+    "21. júna"
+   ],
+   "a": 3,
+   "why": "Okolo 21. júna je letný slnovrat, najdlhší deň na severnej pologuli."
+  },
+  {
+   "id": "sci-geo-033",
+   "cat": "sci",
+   "sub": "pohyby Zeme",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Okolo ktorých dátumov je na celej Zemi deň rovnako dlhý ako noc?",
+   "opts": [
+    "okolo 21. júna a 21. decembra",
+    "okolo 21. marca a 23. septembra",
+    "okolo 1. mája a 1. novembra",
+    "okolo 1. januára a 1. júla"
+   ],
+   "a": 1,
+   "why": "Ide o jarnú a jesennú rovnodennosť."
+  },
+  {
+   "id": "sci-geo-034",
+   "cat": "sci",
+   "sub": "zemské sféry",
+   "lang": "sk",
+   "diff": 3,
+   "q": "V ktorej vrstve atmosféry vzniká počasie?",
+   "opts": [
+    "v troposfére",
+    "v stratosfére",
+    "v mezosfére",
+    "v exosfére"
+   ],
+   "a": 0,
+   "why": "Najnižšia vrstva atmosféry, troposféra, obsahuje väčšinu vodnej pary a oblakov."
+  },
+  {
+   "id": "sci-geo-035",
+   "cat": "sci",
+   "sub": "zemetrasenia",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ako sa nazýva miesto na zemskom povrchu ležiace priamo nad ohniskom zemetrasenia?",
+   "opts": [
+    "hypocentrum",
+    "kráter",
+    "epicentrum",
+    "zlom"
+   ],
+   "a": 2,
+   "why": "Miesto na povrchu nad ohniskom je epicentrum."
+  },
+  {
+   "id": "sci-geo-036",
+   "cat": "sci",
+   "sub": "vulkány",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ako sa nazýva roztavená hornina, ktorá vyteká z vulkánu na zemský povrch?",
+   "opts": [
+    "magma",
+    "popol",
+    "pemza",
+    "láva"
+   ],
+   "a": 3,
+   "why": "Pod povrchom je to magma, po vyliatí na povrch sa nazýva láva."
+  },
+  {
+   "id": "sci-geo-037",
+   "cat": "sci",
+   "sub": "vulkány",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Okolo ktorého oceánu leží Pacifický ohnivý kruh s častými sopkami a zemetraseniami?",
+   "opts": [
+    "okolo Tichého oceánu",
+    "okolo Atlantického oceánu",
+    "okolo Indického oceánu",
+    "okolo Severného ľadového oceánu"
+   ],
+   "a": 0,
+   "why": "Ohnivý kruh obklopuje Tichý (Pacifický) oceán."
+  },
+  {
+   "id": "sci-geo-038",
+   "cat": "sci",
+   "sub": "geografia Slovenska",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorý vrch je najvyšším vrcholom Slovenska?",
+   "opts": [
+    "Kriváň",
+    "Gerlachovský štít",
+    "Lomnický štít",
+    "Kráľova hoľa"
+   ],
+   "a": 1,
+   "why": "Najvyšším vrchom Slovenska je Gerlachovský štít vo Vysokých Tatrách."
+  },
+  {
+   "id": "sci-geo-039",
+   "cat": "sci",
+   "sub": "geografia Slovenska",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Označ nesprávnu dvojicu (krajské mesto – kraj):",
+   "opts": [
+    "Trnava – Trnavský kraj",
+    "Martin – Žilinský kraj",
+    "Nitra – Nitriansky kraj",
+    "Banská Bystrica – Banskobystrický kraj"
+   ],
+   "a": 1,
+   "why": "Krajským mestom Žilinského kraja je Žilina, nie Martin."
+  },
+  {
+   "id": "sci-geo-040",
+   "cat": "sci",
+   "sub": "rieky Slovenska",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá rieka preteká mestom Košice?",
+   "opts": [
+    "Hron",
+    "Hornád",
+    "Orava",
+    "Poprad"
+   ],
+   "a": 1,
+   "why": "Košicami preteká rieka Hornád."
+  },
+  {
+   "id": "sci-geo-041",
+   "cat": "sci",
+   "sub": "chránené územia",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý národný park je najstarším národným parkom na Slovensku?",
+   "opts": [
+    "Slovenský raj",
+    "Malá Fatra",
+    "Tatranský národný park",
+    "Poloniny"
+   ],
+   "a": 2,
+   "why": "TANAP vznikol ako prvý národný park na Slovensku v roku 1949."
+  },
+  {
+   "id": "sci-geo-042",
+   "cat": "sci",
+   "sub": "jazerá",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Aký je pôvod Štrbského plesa vo Vysokých Tatrách?",
+   "opts": [
+    "ľadovcový",
+    "sopečný",
+    "umelý priehradný",
+    "riečny (mŕtve rameno)"
+   ],
+   "a": 0,
+   "why": "Plesá vo Vysokých Tatrách vznikli činnosťou ľadovcov."
+  },
+  {
+   "id": "sci-geo-043",
+   "cat": "sci",
+   "sub": "Európska únia",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá inštitúcia EÚ sa skladá z poslancov volených priamo občanmi členských štátov?",
+   "opts": [
+    "Európsky parlament",
+    "Európska komisia",
+    "Rada Európskej únie",
+    "Súdny dvor EÚ"
+   ],
+   "a": 0,
+   "why": "Poslancov Európskeho parlamentu volia občania priamo vo voľbách."
+  },
+  {
+   "id": "sci-geo-044",
+   "cat": "sci",
+   "sub": "Európska únia",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý z uvedených štátov nie je členom Európskej únie?",
+   "opts": [
+    "Švédsko",
+    "Fínsko",
+    "Dánsko",
+    "Nórsko"
+   ],
+   "a": 3,
+   "why": "Nórsko je členom EHP, ale nie EÚ."
+  },
+  {
+   "id": "sci-geo-045",
+   "cat": "sci",
+   "sub": "Európska únia",
+   "lang": "sk",
+   "diff": 1,
+   "q": "V ktorom roku vstúpilo Slovensko do Európskej únie?",
+   "opts": [
+    "2004",
+    "1993",
+    "2007",
+    "2009"
+   ],
+   "a": 0,
+   "why": "Slovensko vstúpilo do EÚ 1. mája 2004."
+  },
+  {
+   "id": "sci-geo-046",
+   "cat": "sci",
+   "sub": "biómy",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ako sa nazýva biom s rozsiahlymi ihličnatými lesmi v severnej Eurázii a Kanade?",
+   "opts": [
+    "savana",
+    "tundra",
+    "step",
+    "tajga"
+   ],
+   "a": 3,
+   "why": "Pásmo ihličnatých lesov severných oblastí sa nazýva tajga."
+  },
+  {
+   "id": "sci-geo-047",
+   "cat": "sci",
+   "sub": "biómy",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Pre ktorý biom je typická krajina so striedaním obdobia sucha a dažďov, trávou a roztrúsenými stromami?",
+   "opts": [
+    "tajga",
+    "tropický dažďový prales",
+    "tundra",
+    "savana"
+   ],
+   "a": 3,
+   "why": "Takto sa vyznačuje savana, napríklad vo východnej Afrike."
+  },
+  {
+   "id": "sci-geo-048",
+   "cat": "sci",
+   "sub": "poľnohospodárske plodiny",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorá plodina je hlavnou potravinou obyvateľov východnej a juhovýchodnej Ázie a pestuje sa na zaplavených poliach?",
+   "opts": [
+    "ryža",
+    "pšenica",
+    "kukurica",
+    "zemiaky"
+   ],
+   "a": 0,
+   "why": "Ryža sa pestuje v monzúnovej Ázii na zaplavených poliach."
+  },
+  {
+   "id": "sci-geo-049",
+   "cat": "sci",
+   "sub": "suroviny",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Z ktorej rudy sa získava hliník?",
+   "opts": [
+    "z bauxitu",
+    "z hematitu",
+    "z magnetitu",
+    "z galenitu"
+   ],
+   "a": 0,
+   "why": "Hliník sa vyrába z bauxitu; hematit a magnetit sú železné rudy, galenit olovnatá."
+  },
+  {
+   "id": "sci-geo-050",
+   "cat": "sci",
+   "sub": "mapa a mierka",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ako sa nazýva čiara na mape, ktorá spája miesta s rovnakou nadmorskou výškou?",
+   "opts": [
+    "poludník",
+    "rovnobežka",
+    "izobara",
+    "vrstevnica"
+   ],
+   "a": 3,
+   "why": "Vrstevnica spája body s rovnakou nadmorskou výškou."
+  },
+  {
+   "id": "sci-geo-051",
+   "cat": "sci",
+   "sub": "svetadiely",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which continent has no permanent population?",
+   "opts": [
+    "Australia",
+    "Antarctica",
+    "Europe",
+    "South America"
+   ],
+   "a": 1,
+   "why": "Antarctica has only temporary research staff."
+  },
+  {
+   "id": "sci-geo-052",
+   "cat": "sci",
+   "sub": "hlavné mestá",
+   "lang": "en",
+   "diff": 2,
+   "q": "What is the capital city of Australia?",
+   "opts": [
+    "Sydney",
+    "Canberra",
+    "Melbourne",
+    "Perth"
+   ],
+   "a": 1,
+   "why": "Canberra is the capital; Sydney is the largest city."
+  },
+  {
+   "id": "sci-geo-053",
+   "cat": "sci",
+   "sub": "hlavné mestá",
+   "lang": "en",
+   "diff": 2,
+   "q": "What is the capital city of Canada?",
+   "opts": [
+    "Toronto",
+    "Ottawa",
+    "Vancouver",
+    "Montreal"
+   ],
+   "a": 1,
+   "why": "Ottawa is the capital of Canada."
+  },
+  {
+   "id": "sci-geo-054",
+   "cat": "sci",
+   "sub": "hlavné mestá",
+   "lang": "en",
+   "diff": 3,
+   "q": "What is the capital city of Brazil?",
+   "opts": [
+    "Rio de Janeiro",
+    "São Paulo",
+    "Salvador",
+    "Brasília"
+   ],
+   "a": 3,
+   "why": "Brasília has been the capital since 1960."
+  },
+  {
+   "id": "sci-geo-055",
+   "cat": "sci",
+   "sub": "hlavné mestá",
+   "lang": "en",
+   "diff": 3,
+   "q": "Nairobi is the capital city of which country?",
+   "opts": [
+    "Ethiopia",
+    "Nigeria",
+    "Tanzania",
+    "Kenya"
+   ],
+   "a": 3,
+   "why": "Nairobi is the capital of Kenya."
+  },
+  {
+   "id": "sci-geo-056",
+   "cat": "sci",
+   "sub": "rieky",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which river flows through the French capital, Paris?",
+   "opts": [
+    "The Seine",
+    "The Rhine",
+    "The Danube",
+    "The Loire"
+   ],
+   "a": 0,
+   "why": "The Seine flows through Paris."
+  },
+  {
+   "id": "sci-geo-057",
+   "cat": "sci",
+   "sub": "pohoria",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which mountain range runs along the west coast of South America?",
+   "opts": [
+    "The Alps",
+    "The Andes",
+    "The Himalayas",
+    "The Rocky Mountains"
+   ],
+   "a": 1,
+   "why": "The Andes are the longest continental mountain range."
+  },
+  {
+   "id": "sci-geo-058",
+   "cat": "sci",
+   "sub": "pohoria",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which of these countries is NOT crossed by the Alps?",
+   "opts": [
+    "Italy",
+    "Austria",
+    "Switzerland",
+    "Spain"
+   ],
+   "a": 3,
+   "why": "The Alps run through France, Italy, Switzerland, Austria and others, but not Spain."
+  },
+  {
+   "id": "sci-geo-059",
+   "cat": "sci",
+   "sub": "poludníky a rovnobežky",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which of these countries is crossed by the Equator?",
+   "opts": [
+    "Egypt",
+    "India",
+    "Kenya",
+    "Mexico"
+   ],
+   "a": 2,
+   "why": "The Equator passes through Kenya."
+  },
+  {
+   "id": "sci-geo-060",
+   "cat": "sci",
+   "sub": "poludníky a rovnobežky",
+   "lang": "en",
+   "diff": 3,
+   "q": "At about which latitude does the Arctic Circle lie?",
+   "opts": [
+    "23.5° N",
+    "45° N",
+    "66.5° N",
+    "90° N"
+   ],
+   "a": 2,
+   "why": "The Arctic Circle lies at about 66.5° north."
+  },
+  {
+   "id": "sci-geo-061",
+   "cat": "sci",
+   "sub": "oceány",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which is the smallest of the world's oceans?",
+   "opts": [
+    "The Indian Ocean",
+    "The Atlantic Ocean",
+    "The Arctic Ocean",
+    "The Pacific Ocean"
+   ],
+   "a": 2,
+   "why": "The Arctic Ocean is the smallest and shallowest ocean."
+  },
+  {
+   "id": "sci-geo-062",
+   "cat": "sci",
+   "sub": "púšte",
+   "lang": "en",
+   "diff": 3,
+   "q": "In which continent is the Gobi Desert?",
+   "opts": [
+    "Asia",
+    "Africa",
+    "South America",
+    "Australia"
+   ],
+   "a": 0,
+   "why": "The Gobi lies in Mongolia and northern China, in Asia."
+  },
+  {
+   "id": "sci-geo-063",
+   "cat": "sci",
+   "sub": "rieky",
+   "lang": "en",
+   "diff": 2,
+   "q": "In which country does most of the Amazon River flow?",
+   "opts": [
+    "Argentina",
+    "Brazil",
+    "Colombia",
+    "Chile"
+   ],
+   "a": 1,
+   "why": "Most of the Amazon basin lies in Brazil."
+  },
+  {
+   "id": "sci-geo-064",
+   "cat": "sci",
+   "sub": "poľnohospodárske plodiny",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which crop is used to make chocolate?",
+   "opts": [
+    "Coffee",
+    "Sugar beet",
+    "Cocoa",
+    "Tea"
+   ],
+   "a": 2,
+   "why": "Chocolate is made from cocoa beans."
+  },
+  {
+   "id": "sci-geo-065",
+   "cat": "sci",
+   "sub": "zdroje energie a suroviny",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which of these is a renewable source of energy?",
+   "opts": [
+    "Coal",
+    "Wind",
+    "Natural gas",
+    "Crude oil"
+   ],
+   "a": 1,
+   "why": "Wind is renewable; fossil fuels are not."
+  },
+  {
+   "id": "sci-geo-066",
+   "cat": "sci",
+   "sub": "zemetrasenia",
+   "lang": "en",
+   "diff": 2,
+   "q": "What instrument records the movements of the ground during an earthquake?",
+   "opts": [
+    "A seismograph",
+    "A barometer",
+    "A thermometer",
+    "An anemometer"
+   ],
+   "a": 0,
+   "why": "A seismograph records earthquake waves."
+  },
+  {
+   "id": "sci-geo-067",
+   "cat": "sci",
+   "sub": "vulkány",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which volcano erupted in 79 AD and buried the Roman town of Pompeii?",
+   "opts": [
+    "Etna",
+    "Vesuvius",
+    "Stromboli",
+    "Krakatoa"
+   ],
+   "a": 1,
+   "why": "Mount Vesuvius buried Pompeii."
+  },
+  {
+   "id": "sci-geo-068",
+   "cat": "sci",
+   "sub": "zemská kôra",
+   "lang": "en",
+   "diff": 3,
+   "q": "What is the name of the supercontinent that existed about 250 million years ago?",
+   "opts": [
+    "Gondwana",
+    "Laurasia",
+    "Pangaea",
+    "Atlantis"
+   ],
+   "a": 2,
+   "why": "Pangaea later split into the present continents."
+  },
+  {
+   "id": "sci-geo-069",
+   "cat": "sci",
+   "sub": "zemské sféry",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which layer of the Earth lies between the crust and the core?",
+   "opts": [
+    "The atmosphere",
+    "The hydrosphere",
+    "The mantle",
+    "The magma chamber"
+   ],
+   "a": 2,
+   "why": "The mantle is between crust and core."
+  },
+  {
+   "id": "sci-geo-070",
+   "cat": "sci",
+   "sub": "pohoria",
+   "lang": "en",
+   "diff": 3,
+   "q": "What is the highest mountain in Africa?",
+   "opts": [
+    "Mount Kenya",
+    "Kilimanjaro",
+    "Mount Etna",
+    "Mont Blanc"
+   ],
+   "a": 1,
+   "why": "Kilimanjaro in Tanzania is the highest mountain in Africa."
+  },
+  {
+   "id": "sci-geo-071",
+   "cat": "sci",
+   "sub": "hlavné mestá",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which pair of country and capital city is NOT correct?",
+   "opts": [
+    "Greece – Athens",
+    "Austria – Vienna",
+    "Sweden – Oslo",
+    "Portugal – Lisbon"
+   ],
+   "a": 2,
+   "why": "The capital of Sweden is Stockholm; Oslo is the capital of Norway."
+  },
+  {
+   "id": "sci-geo-072",
+   "cat": "sci",
+   "sub": "Európska únia",
+   "lang": "en",
+   "diff": 2,
+   "q": "In which city is the headquarters of the European Commission?",
+   "opts": [
+    "Paris",
+    "Strasbourg",
+    "Luxembourg",
+    "Brussels"
+   ],
+   "a": 3,
+   "why": "The European Commission is based in Brussels."
+  },
+  {
+   "id": "sci-geo-073",
+   "cat": "sci",
+   "sub": "mapa a mierka",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which map scale shows the MOST detail?",
+   "opts": [
+    "1 : 10 000",
+    "1 : 100 000",
+    "1 : 1 000 000",
+    "1 : 10 000 000"
+   ],
+   "a": 0,
+   "why": "The smaller the number after the colon, the more detailed the map."
+  },
+  {
+   "id": "sci-geo-074",
+   "cat": "sci",
+   "sub": "poludníky a rovnobežky",
+   "lang": "en",
+   "diff": 2,
+   "q": "Into how many standard time zones, each about 15° of longitude wide, is the Earth divided?",
+   "opts": [
+    "12",
+    "24",
+    "15",
+    "36"
+   ],
+   "a": 1,
+   "why": "360° divided by 15° gives 24 zones."
+  },
+  {
+   "id": "sci-geo-075",
+   "cat": "sci",
+   "sub": "poludníky a rovnobežky",
+   "lang": "en",
+   "diff": 3,
+   "q": "It is noon at the prime meridian. Ignoring summer time, what is the local time at a place 15° east of it?",
+   "opts": [
+    "11 a.m.",
+    "12 noon",
+    "1 p.m.",
+    "3 p.m."
+   ],
+   "a": 2,
+   "why": "Each 15° east adds one hour."
+  },
+  {
+   "id": "sci-geo-076",
+   "cat": "sci",
+   "sub": "pohyby Zeme",
+   "lang": "en",
+   "diff": 1,
+   "q": "When it is summer in the United Kingdom, what season is it in most of Australia?",
+   "opts": [
+    "Summer",
+    "Spring",
+    "Autumn",
+    "Winter"
+   ],
+   "a": 3,
+   "why": "The seasons in the Southern Hemisphere are opposite."
+  },
+  {
+   "id": "sci-geo-077",
+   "cat": "sci",
+   "sub": "obyvateľstvo a sídla",
+   "lang": "en",
+   "diff": 3,
+   "q": "What is a city with more than 10 million inhabitants usually called?",
+   "opts": [
+    "A megacity",
+    "A metropolis village",
+    "A conurbation",
+    "A suburb"
+   ],
+   "a": 0,
+   "why": "Cities over 10 million people are called megacities."
+  },
+  {
+   "id": "sci-geo-078",
+   "cat": "sci",
+   "sub": "biómy",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which treeless biome with permanently frozen ground is found in the Arctic?",
+   "opts": [
+    "Savanna",
+    "Taiga",
+    "Steppe",
+    "Tundra"
+   ],
+   "a": 3,
+   "why": "Tundra has permafrost and no trees."
+  },
+  {
+   "id": "sci-geo-079",
+   "cat": "sci",
+   "sub": "svetadiely",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which continent has the largest number of countries?",
+   "opts": [
+    "Asia",
+    "Europe",
+    "South America",
+    "Africa"
+   ],
+   "a": 3,
+   "why": "Africa has 54 countries."
+  },
+  {
+   "id": "sci-geo-080",
+   "cat": "sci",
+   "sub": "obyvateľstvo a sídla",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ako sa nazýva zoskupenie viacerých miest a obcí, ktoré spolu srastajú okolo veľkého mesta?",
+   "opts": [
+    "periféria",
+    "regionalizmus",
+    "urbanizácia",
+    "aglomerácia"
+   ],
+   "a": 3,
+   "why": "Aglomerácia je územie so súvislým osídlením okolo veľkého mesta."
+  }
+ ]
+}

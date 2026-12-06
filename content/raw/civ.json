@@ -1,0 +1,1151 @@
+{
+  "batch": "civ",
+  "passages": {
+    "p1": "Obec je základnou jednotkou územnej samosprávy. Obyvatelia obce si vo voľbách volia starostu a poslancov obecného zastupiteľstva. Zastupiteľstvo schvaľuje rozpočet obce a všeobecne záväzné nariadenia, napríklad o čistote ulíc. Starosta zastupuje obec navonok a dohliada na to, aby sa prijaté rozhodnutia vykonávali.",
+    "p2": "Inflácia znamená dlhodobý rast všeobecnej cenovej hladiny. Ak ceny rastú, no mzdy ostávajú rovnaké, za rovnakú sumu si človek kúpi menej tovaru ako predtým. Preto sa hovorí, že inflácia znižuje kúpnu silu peňazí. Opačný jav, pri ktorom ceny dlhodobo klesajú, sa nazýva deflácia.",
+    "p3": "Phishing je podvod, pri ktorom sa útočník tvári ako dôveryhodná firma alebo banka. Pošle správu s odkazom na falošnú stránku, kde obeť zadá svoje prihlasovacie údaje. Takáto správa často vyvoláva strach alebo naliehavosť, napríklad hrozí zablokovaním účtu do hodiny. Skutočná banka heslo e-mailom nikdy nežiada.",
+    "p4": "In a democracy, power is shared among three branches of government. The legislature makes laws, the executive carries them out, and the courts decide whether the laws have been broken. This separation of powers prevents any one person or group from becoming too strong. Citizens also take part by voting in free elections.",
+    "p5": "The Olympic Games began in ancient Greece more than two thousand years ago, in a place called Olympia. They were held every four years in honour of the god Zeus. The modern Games were revived in 1896 in Athens, thanks to a Frenchman, Pierre de Coubertin. Today, the Summer and Winter Games take place in different cities around the world.",
+    "p6": "Not everything you read online is true. Some websites publish shocking headlines just to get more clicks, even when the story inside is weak. Before sharing a news story, a careful reader checks who wrote it, looks for the same news on other trustworthy sites, and reads beyond the headline. Sharing without checking can spread false information quickly."
+  },
+  "questions": [
+    {
+      "id": "civ-001",
+      "cat": "civ",
+      "sub": "ústava",
+      "lang": "sk",
+      "diff": 1,
+      "q": "Koľko poslancov má Národná rada Slovenskej republiky?",
+      "opts": [
+        "150",
+        "100",
+        "120",
+        "200"
+      ],
+      "a": 0,
+      "why": "Národná rada SR má 150 poslancov."
+    },
+    {
+      "id": "civ-002",
+      "cat": "civ",
+      "sub": "ústava",
+      "lang": "sk",
+      "diff": 1,
+      "q": "Na aké dlhé volebné obdobie sa volí Národná rada SR?",
+      "opts": [
+        "3 roky",
+        "4 roky",
+        "5 rokov",
+        "6 rokov"
+      ],
+      "a": 1,
+      "why": "Poslanci NR SR sa volia na štyri roky."
+    },
+    {
+      "id": "civ-003",
+      "cat": "civ",
+      "sub": "ústava",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Kto volí prezidenta Slovenskej republiky?",
+      "opts": [
+        "poslanci Národnej rady SR",
+        "vláda Slovenskej republiky",
+        "občania v priamych voľbách",
+        "sudcovia Ústavného súdu SR"
+      ],
+      "a": 2,
+      "why": "Prezidenta SR volia občania priamo, v priamych voľbách."
+    },
+    {
+      "id": "civ-004",
+      "cat": "civ",
+      "sub": "ústava",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Aký je minimálny vek občana, ktorý môže kandidovať na prezidenta SR?",
+      "opts": [
+        "21 rokov",
+        "30 rokov",
+        "35 rokov",
+        "40 rokov"
+      ],
+      "a": 3,
+      "why": "Prezidentom SR môže byť zvolený občan, ktorý dovŕšil 40 rokov."
+    },
+    {
+      "id": "civ-005",
+      "cat": "civ",
+      "sub": "štátne zriadenie",
+      "lang": "sk",
+      "diff": 1,
+      "q": "Koľko samosprávnych krajov má Slovenská republika?",
+      "opts": [
+        "8",
+        "6",
+        "9",
+        "10"
+      ],
+      "a": 0,
+      "why": "Slovensko je rozdelené na 8 samosprávnych krajov."
+    },
+    {
+      "id": "civ-006",
+      "cat": "civ",
+      "sub": "ústava",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Ktoré mesto je sídlom Ústavného súdu SR?",
+      "opts": [
+        "Bratislava",
+        "Košice",
+        "Banská Bystrica",
+        "Žilina"
+      ],
+      "a": 1,
+      "why": "Ústavný súd SR sídli v Košiciach."
+    },
+    {
+      "id": "civ-007",
+      "cat": "civ",
+      "sub": "štátne zriadenie",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Ktorý z uvedených orgánov patrí do výkonnej moci?",
+      "opts": [
+        "Národná rada SR",
+        "Najvyšší súd SR",
+        "vláda",
+        "Ústavný súd SR"
+      ],
+      "a": 2,
+      "why": "Výkonnú moc tvorí najmä vláda; NR SR je zákonodarná a súdy sú súdna moc."
+    },
+    {
+      "id": "civ-008",
+      "cat": "civ",
+      "sub": "ústava",
+      "lang": "sk",
+      "diff": 1,
+      "q": "Deň Ústavy Slovenskej republiky pripadá na:",
+      "opts": [
+        "1. január",
+        "29. august",
+        "5. júl",
+        "1. september"
+      ],
+      "a": 3,
+      "why": "Ústava SR bola prijatá 1. septembra 1992, preto je tento deň štátnym sviatkom."
+    },
+    {
+      "id": "civ-009",
+      "cat": "civ",
+      "sub": "sviatky",
+      "lang": "sk",
+      "diff": 1,
+      "q": "Aký štátny sviatok pripadá na 29. augusta?",
+      "opts": [
+        "výročie Slovenského národného povstania",
+        "Deň vzniku Slovenskej republiky",
+        "Sviatok svätého Cyrila a Metoda",
+        "Deň boja za slobodu a demokraciu"
+      ],
+      "a": 0,
+      "why": "Dňa 29. augusta 1944 vypuklo Slovenské národné povstanie."
+    },
+    {
+      "id": "civ-010",
+      "cat": "civ",
+      "sub": "dejiny",
+      "lang": "sk",
+      "diff": 1,
+      "q": "V ktorom roku vzniklo Československo?",
+      "opts": [
+        "1914",
+        "1918",
+        "1920",
+        "1939"
+      ],
+      "a": 1,
+      "why": "Samostatný československý štát vznikol 28. októbra 1918."
+    },
+    {
+      "id": "civ-011",
+      "cat": "civ",
+      "sub": "dejiny",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Ktorý štát vznikol na území dnešného Slovenska v marci 1939?",
+      "opts": [
+        "Československá federácia",
+        "Veľká Morava",
+        "Slovenský štát",
+        "Uhorské kráľovstvo"
+      ],
+      "a": 2,
+      "why": "Slovenský štát vznikol 14. marca 1939."
+    },
+    {
+      "id": "civ-012",
+      "cat": "civ",
+      "sub": "dejiny",
+      "lang": "sk",
+      "diff": 1,
+      "q": "V ktorom roku vypuklo Slovenské národné povstanie?",
+      "opts": [
+        "1939",
+        "1942",
+        "1945",
+        "1944"
+      ],
+      "a": 3,
+      "why": "SNP vypuklo 29. augusta 1944 v Banskej Bystrici."
+    },
+    {
+      "id": "civ-013",
+      "cat": "civ",
+      "sub": "dejiny",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Čo sa stalo v auguste 1968 v Československu?",
+      "opts": [
+        "vstup vojsk Varšavskej zmluvy",
+        "vznik Československej federácie",
+        "pád komunistického režimu",
+        "rozdelenie spoločného štátu"
+      ],
+      "a": 0,
+      "why": "V noci z 20. na 21. augusta 1968 do ČSSR vstúpili vojská piatich štátov Varšavskej zmluvy."
+    },
+    {
+      "id": "civ-014",
+      "cat": "civ",
+      "sub": "dejiny",
+      "lang": "sk",
+      "diff": 1,
+      "q": "V ktorom roku sa začala Nežná revolúcia?",
+      "opts": [
+        "1968",
+        "1989",
+        "1977",
+        "1993"
+      ],
+      "a": 1,
+      "why": "Nežná revolúcia sa začala 17. novembra 1989."
+    },
+    {
+      "id": "civ-015",
+      "cat": "civ",
+      "sub": "dejiny",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Kto bol prvým prezidentom samostatnej Slovenskej republiky?",
+      "opts": [
+        "Rudolf Schuster",
+        "Ivan Gašparovič",
+        "Michal Kováč",
+        "Gustáv Husák"
+      ],
+      "a": 2,
+      "why": "Prvým prezidentom SR (od roku 1993) bol Michal Kováč."
+    },
+    {
+      "id": "civ-016",
+      "cat": "civ",
+      "sub": "dejiny",
+      "lang": "sk",
+      "diff": 1,
+      "q": "Ktorí vierozvestcovia prišli v roku 863 na územie Veľkej Moravy?",
+      "opts": [
+        "Pribina a Koceľ",
+        "Rastislav a Svätopluk",
+        "Bernolák a Štúr",
+        "Cyril a Metod"
+      ],
+      "a": 3,
+      "why": "Byzantskí bratia Konštantín (Cyril) a Metod prišli na Veľkú Moravu v roku 863."
+    },
+    {
+      "id": "civ-017",
+      "cat": "civ",
+      "sub": "symboly",
+      "lang": "sk",
+      "diff": 3,
+      "q": "Ktorý opis zodpovedá štátnemu znaku Slovenskej republiky?",
+      "opts": [
+        "strieborný dvojitý kríž na troch modrých vrchoch v červenom štíte",
+        "zlatý dvojitý kríž na troch zelených vrchoch v modrom štíte",
+        "strieborný jednoduchý kríž na dvoch modrých vrchoch v červenom štíte",
+        "biely dvojitý kríž na štyroch červených vrchoch v modrom štíte"
+      ],
+      "a": 0,
+      "why": "Znak SR tvorí strieborný dvojitý kríž na troch modrých vrchoch v červenom štíte."
+    },
+    {
+      "id": "civ-018",
+      "cat": "civ",
+      "sub": "symboly",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Aké je poradie farebných pruhov na vlajke Slovenskej republiky zhora nadol?",
+      "opts": [
+        "modrá, biela, červená",
+        "biela, modrá, červená",
+        "červená, modrá, biela",
+        "biela, červená, modrá"
+      ],
+      "a": 1,
+      "why": "Vlajka SR má pruhy zhora biely, modrý a červený, v ľavej časti je štátny znak."
+    },
+    {
+      "id": "civ-019",
+      "cat": "civ",
+      "sub": "právo",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Kedy človek nadobúda právnu spôsobilosť, teda spôsobilosť mať práva a povinnosti?",
+      "opts": [
+        "dovŕšením 15 rokov",
+        "dovŕšením 18 rokov",
+        "narodením",
+        "začiatkom povinnej školskej dochádzky"
+      ],
+      "a": 2,
+      "why": "Spôsobilosť mať práva a povinnosti vzniká narodením."
+    },
+    {
+      "id": "civ-020",
+      "cat": "civ",
+      "sub": "právo",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Od akého veku nesie človek v Slovenskej republike trestnú zodpovednosť za trestný čin?",
+      "opts": [
+        "od 12 rokov",
+        "od 15 rokov",
+        "od 18 rokov",
+        "od 14 rokov"
+      ],
+      "a": 3,
+      "why": "Trestná zodpovednosť vzniká dovŕšením 14. roku veku."
+    },
+    {
+      "id": "civ-021",
+      "cat": "civ",
+      "sub": "ekonomika",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Daň z pridanej hodnoty (DPH) je:",
+      "opts": [
+        "nepriama daň zahrnutá v cene tovarov a služieb",
+        "priama daň z platu zamestnanca",
+        "poplatok za vybavenie na úrade",
+        "daň z nehnuteľnosti vlastníka"
+      ],
+      "a": 0,
+      "why": "DPH je nepriama daň, platí ju spotrebiteľ v cene tovaru či služby."
+    },
+    {
+      "id": "civ-022",
+      "cat": "civ",
+      "sub": "ekonomika",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Od ktorého roku je na Slovensku platidlom euro?",
+      "opts": [
+        "2002",
+        "2009",
+        "2004",
+        "2007"
+      ],
+      "a": 1,
+      "why": "Slovensko prijalo euro 1. januára 2009."
+    },
+    {
+      "id": "civ-023",
+      "cat": "civ",
+      "sub": "médiá",
+      "lang": "sk",
+      "diff": 1,
+      "q": "Čo je hoax?",
+      "opts": [
+        "oficiálne oznámenie úradu",
+        "reklama na nový výrobok",
+        "vymyslená správa šírená ako pravdivá",
+        "názor čitateľa v diskusii"
+      ],
+      "a": 2,
+      "why": "Hoax je poplašná alebo vymyslená správa, ktorá sa tvári ako pravdivá."
+    },
+    {
+      "id": "civ-024",
+      "cat": "civ",
+      "sub": "kyberbezpečnosť",
+      "lang": "sk",
+      "diff": 1,
+      "q": "Ktoré z uvedených hesiel je najbezpečnejšie?",
+      "opts": [
+        "Jana2010",
+        "12345678",
+        "qwertyuiop",
+        "t9#Lw!4mQz&8"
+      ],
+      "a": 3,
+      "why": "Silné heslo je dlhé, náhodné a kombinuje malé a veľké písmená, číslice a znaky."
+    },
+    {
+      "id": "civ-025",
+      "cat": "civ",
+      "sub": "kyberbezpečnosť",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Čo je najlepšie urobiť, ak ti niekto na sociálnej sieti opakovane zasiela urážlivé správy?",
+      "opts": [
+        "uložiť dôkazy a povedať to dôveryhodnej dospelej osobe",
+        "odpovedať rovnako urážlivými správami",
+        "správy vymazať a nikomu nič nepovedať",
+        "zverejniť jeho správy na svojom profile"
+      ],
+      "a": 0,
+      "why": "Pri kyberšikane treba uchovať dôkazy a vyhľadať pomoc u dôveryhodného dospelého."
+    },
+    {
+      "id": "civ-026",
+      "cat": "civ",
+      "sub": "NATO",
+      "lang": "sk",
+      "diff": 2,
+      "q": "V ktorom roku sa Slovensko stalo členom NATO?",
+      "opts": [
+        "1993",
+        "2004",
+        "1999",
+        "2009"
+      ],
+      "a": 1,
+      "why": "Slovensko vstúpilo do NATO 29. marca 2004."
+    },
+    {
+      "id": "civ-027",
+      "cat": "civ",
+      "sub": "vynálezcovia",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Ktorý Slovák si dal patentovať padák?",
+      "opts": [
+        "Ján Bahýľ",
+        "Jozef Murgaš",
+        "Štefan Banič",
+        "Aurel Stodola"
+      ],
+      "a": 2,
+      "why": "Štefan Banič vynašiel padák a v roku 1914 získal patent."
+    },
+    {
+      "id": "civ-028",
+      "cat": "civ",
+      "sub": "umenie",
+      "lang": "sk",
+      "diff": 1,
+      "q": "Kto namaľoval obraz Mona Lisa?",
+      "opts": [
+        "Michelangelo Buonarroti",
+        "Rafael Santi",
+        "Sandro Botticelli",
+        "Leonardo da Vinci"
+      ],
+      "a": 3,
+      "why": "Mona Lisu namaľoval Leonardo da Vinci."
+    },
+    {
+      "id": "civ-029",
+      "cat": "civ",
+      "sub": "ľudské práva",
+      "lang": "sk",
+      "diff": 3,
+      "q": "V ktorom roku prijalo Valné zhromaždenie OSN Všeobecnú deklaráciu ľudských práv?",
+      "opts": [
+        "1948",
+        "1918",
+        "1945",
+        "1989"
+      ],
+      "a": 0,
+      "why": "Deklaráciu prijala OSN 10. decembra 1948."
+    },
+    {
+      "id": "civ-030",
+      "cat": "civ",
+      "sub": "OSN",
+      "lang": "sk",
+      "diff": 2,
+      "q": "V ktorom roku bola založená Organizácia Spojených národov?",
+      "opts": [
+        "1919",
+        "1945",
+        "1939",
+        "1957"
+      ],
+      "a": 1,
+      "why": "OSN vznikla 24. októbra 1945, po skončení druhej svetovej vojny."
+    },
+    {
+      "id": "civ-031",
+      "cat": "civ",
+      "sub": "hudba",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Kto je autorom skladby Štyri ročné obdobia?",
+      "opts": [
+        "Wolfgang Amadeus Mozart",
+        "Johann Sebastian Bach",
+        "Antonio Vivaldi",
+        "Joseph Haydn"
+      ],
+      "a": 2,
+      "why": "Štyri ročné obdobia skomponoval taliansky barokový skladateľ Antonio Vivaldi."
+    },
+    {
+      "id": "civ-032",
+      "cat": "civ",
+      "sub": "samospráva",
+      "lang": "sk",
+      "diff": 2,
+      "pid": "p1",
+      "q": "Čo podľa textu schvaľuje obecné zastupiteľstvo?",
+      "opts": [
+        "zákony platné pre celé Slovensko",
+        "rozpočet samosprávneho kraja",
+        "rozhodnutia súdov o sporoch obyvateľov",
+        "rozpočet obce a všeobecne záväzné nariadenia"
+      ],
+      "a": 3,
+      "why": "Text hovorí, že zastupiteľstvo schvaľuje rozpočet obce a všeobecne záväzné nariadenia."
+    },
+    {
+      "id": "civ-033",
+      "cat": "civ",
+      "sub": "samospráva",
+      "lang": "sk",
+      "diff": 1,
+      "pid": "p1",
+      "q": "Kto podľa textu zastupuje obec navonok?",
+      "opts": [
+        "starosta",
+        "poslanec NR SR",
+        "predseda vlády",
+        "prezident SR"
+      ],
+      "a": 0,
+      "why": "Podľa textu obec zastupuje navonok starosta."
+    },
+    {
+      "id": "civ-034",
+      "cat": "civ",
+      "sub": "samospráva",
+      "lang": "sk",
+      "diff": 3,
+      "pid": "p1",
+      "q": "Ktoré tvrdenie vyplýva z textu?",
+      "opts": [
+        "Starosta rozhoduje o všetkom bez zastupiteľstva.",
+        "Obyvatelia môžu voľbou ovplyvniť, kto bude obec spravovať.",
+        "Obec nemôže prijímať vlastné nariadenia.",
+        "Poslancov obecného zastupiteľstva vymenúva vláda."
+      ],
+      "a": 1,
+      "why": "Obyvatelia si vo voľbách volia starostu aj poslancov, takže ovplyvňujú vedenie obce."
+    },
+    {
+      "id": "civ-035",
+      "cat": "civ",
+      "sub": "ekonomika",
+      "lang": "sk",
+      "diff": 2,
+      "pid": "p2",
+      "q": "Čo podľa textu znamená, že inflácia znižuje kúpnu silu peňazí?",
+      "opts": [
+        "za rovnakú sumu si kúpime viac tovaru",
+        "ceny tovarov sa dlhodobo znižujú",
+        "za rovnakú sumu si kúpime menej tovaru",
+        "mzdy sa automaticky zvyšujú"
+      ],
+      "a": 2,
+      "why": "Text vysvetľuje, že pri rastúcich cenách a rovnakých mzdách si človek za rovnakú sumu kúpi menej."
+    },
+    {
+      "id": "civ-036",
+      "cat": "civ",
+      "sub": "ekonomika",
+      "lang": "sk",
+      "diff": 1,
+      "pid": "p2",
+      "q": "Ako sa podľa textu nazýva dlhodobý pokles cien?",
+      "opts": [
+        "inflácia",
+        "stagnácia",
+        "kríza",
+        "deflácia"
+      ],
+      "a": 3,
+      "why": "Text uvádza, že opačný jav k inflácii sa nazýva deflácia."
+    },
+    {
+      "id": "civ-037",
+      "cat": "civ",
+      "sub": "ekonomika",
+      "lang": "sk",
+      "diff": 2,
+      "pid": "p2",
+      "q": "Rodina má stále rovnaký príjem, no ceny potravín dlhodobo rastú. Čo z toho podľa textu vyplýva?",
+      "opts": [
+        "rodina si za svoj príjem kúpi menej potravín",
+        "rodina si kúpi viac potravín",
+        "ceny potravín sa čoskoro vrátia na pôvodnú úroveň",
+        "v štáte nastala deflácia"
+      ],
+      "a": 0,
+      "why": "Rast cien pri nezmenených príjmoch znamená nižšiu kúpnu silu, teda menej potravín."
+    },
+    {
+      "id": "civ-038",
+      "cat": "civ",
+      "sub": "kyberbezpečnosť",
+      "lang": "sk",
+      "diff": 1,
+      "pid": "p3",
+      "q": "Aký je podľa textu cieľ phishingu?",
+      "opts": [
+        "opraviť poškodený počítač obete",
+        "získať prihlasovacie údaje obete",
+        "zrýchliť pripojenie na internet",
+        "ponúknuť obeti zľavu v obchode"
+      ],
+      "a": 1,
+      "why": "Obeť má na falošnej stránke zadať svoje prihlasovacie údaje."
+    },
+    {
+      "id": "civ-039",
+      "cat": "civ",
+      "sub": "kyberbezpečnosť",
+      "lang": "sk",
+      "diff": 2,
+      "pid": "p3",
+      "q": "Ktorý znak správy podľa textu naznačuje podvod?",
+      "opts": [
+        "správa je napísaná správnou slovenčinou",
+        "správa obsahuje meno adresáta",
+        "hrozba zablokovania účtu v krátkom čase",
+        "správa prišla v pracovnom čase"
+      ],
+      "a": 2,
+      "why": "Text uvádza, že podvodné správy vyvolávajú strach alebo naliehavosť, napríklad hrozbou zablokovania účtu."
+    },
+    {
+      "id": "civ-040",
+      "cat": "civ",
+      "sub": "kyberbezpečnosť",
+      "lang": "sk",
+      "diff": 3,
+      "pid": "p3",
+      "q": "Čo v texte znamená slovo obeť?",
+      "opts": [
+        "človek, ktorý pomáha banke",
+        "zamestnanec bezpečnostnej firmy",
+        "človek, ktorý hľadá chybu v programe",
+        "človek, ktorý je cieľom podvodného útoku"
+      ],
+      "a": 3,
+      "why": "V kontexte phishingu je obeť ten, koho sa útočník snaží oklamať."
+    },
+    {
+      "id": "civ-041",
+      "cat": "civ",
+      "sub": "UN",
+      "lang": "en",
+      "diff": 1,
+      "q": "In which city is the headquarters of the United Nations?",
+      "opts": [
+        "New York",
+        "Geneva",
+        "Brussels",
+        "Paris"
+      ],
+      "a": 0,
+      "why": "The UN headquarters is in New York City."
+    },
+    {
+      "id": "civ-042",
+      "cat": "civ",
+      "sub": "EU",
+      "lang": "en",
+      "diff": 2,
+      "q": "In which city is the main seat of the European Commission?",
+      "opts": [
+        "Strasbourg",
+        "Brussels",
+        "Vienna",
+        "Berlin"
+      ],
+      "a": 1,
+      "why": "The European Commission is based in Brussels."
+    },
+    {
+      "id": "civ-043",
+      "cat": "civ",
+      "sub": "EU",
+      "lang": "en",
+      "diff": 2,
+      "q": "How many yellow stars are there on the flag of the European Union?",
+      "opts": [
+        "fifteen",
+        "twenty-seven",
+        "twelve",
+        "twenty-eight"
+      ],
+      "a": 2,
+      "why": "The EU flag has a circle of twelve gold stars on a blue background; the number does not depend on the number of members."
+    },
+    {
+      "id": "civ-044",
+      "cat": "civ",
+      "sub": "economy",
+      "lang": "en",
+      "diff": 2,
+      "q": "What is inflation?",
+      "opts": [
+        "a rise in the number of jobs",
+        "money borrowed from a bank",
+        "a fall in the number of people in a country",
+        "a general rise in prices over time"
+      ],
+      "a": 3,
+      "why": "Inflation means a general increase in the price level, so money buys less."
+    },
+    {
+      "id": "civ-045",
+      "cat": "civ",
+      "sub": "economy",
+      "lang": "en",
+      "diff": 1,
+      "q": "What is a government budget?",
+      "opts": [
+        "a plan of expected income and spending",
+        "a list of all citizens of a country",
+        "a law that sets the speed limits",
+        "a bank account of one family"
+      ],
+      "a": 0,
+      "why": "A budget plans how much money the state expects to collect and how much it will spend."
+    },
+    {
+      "id": "civ-046",
+      "cat": "civ",
+      "sub": "economy",
+      "lang": "en",
+      "diff": 1,
+      "q": "What are taxes?",
+      "opts": [
+        "gifts given to charities",
+        "money paid to the state to fund public services",
+        "prices of goods in shops",
+        "money lent by banks"
+      ],
+      "a": 1,
+      "why": "Taxes pay for public services such as schools, roads and hospitals."
+    },
+    {
+      "id": "civ-047",
+      "cat": "civ",
+      "sub": "economy",
+      "lang": "en",
+      "diff": 2,
+      "q": "What does GDP stand for?",
+      "opts": [
+        "Great Domestic Profit",
+        "General Dollar Payment",
+        "Gross Domestic Product",
+        "Gross Digital Production"
+      ],
+      "a": 2,
+      "why": "GDP is the total value of goods and services produced in a country in a period."
+    },
+    {
+      "id": "civ-048",
+      "cat": "civ",
+      "sub": "art",
+      "lang": "en",
+      "diff": 2,
+      "q": "Who painted The Starry Night?",
+      "opts": [
+        "Claude Monet",
+        "Pablo Picasso",
+        "Salvador Dali",
+        "Vincent van Gogh"
+      ],
+      "a": 3,
+      "why": "The Starry Night (1889) was painted by Vincent van Gogh."
+    },
+    {
+      "id": "civ-049",
+      "cat": "civ",
+      "sub": "music",
+      "lang": "en",
+      "diff": 2,
+      "q": "Who composed the Ninth Symphony, which includes the Ode to Joy?",
+      "opts": [
+        "Ludwig van Beethoven",
+        "Wolfgang Amadeus Mozart",
+        "Frédéric Chopin",
+        "Pyotr Tchaikovsky"
+      ],
+      "a": 0,
+      "why": "Beethoven composed his Ninth Symphony, finished in 1824."
+    },
+    {
+      "id": "civ-050",
+      "cat": "civ",
+      "sub": "inventors",
+      "lang": "en",
+      "diff": 2,
+      "q": "Who introduced the printing press with movable metal type in Europe in the 15th century?",
+      "opts": [
+        "Isaac Newton",
+        "Johannes Gutenberg",
+        "Galileo Galilei",
+        "Guglielmo Marconi"
+      ],
+      "a": 1,
+      "why": "Johannes Gutenberg introduced movable-type printing in Europe around 1450."
+    },
+    {
+      "id": "civ-051",
+      "cat": "civ",
+      "sub": "explorers",
+      "lang": "en",
+      "diff": 2,
+      "q": "In which year did Christopher Columbus first reach the Americas?",
+      "opts": [
+        "1453",
+        "1519",
+        "1492",
+        "1607"
+      ],
+      "a": 2,
+      "why": "Columbus first reached the Americas in 1492."
+    },
+    {
+      "id": "civ-052",
+      "cat": "civ",
+      "sub": "sport",
+      "lang": "en",
+      "diff": 1,
+      "q": "How many rings are there on the Olympic flag?",
+      "opts": [
+        "three",
+        "four",
+        "six",
+        "five"
+      ],
+      "a": 3,
+      "why": "The five interlocking rings represent the five inhabited continents."
+    },
+    {
+      "id": "civ-053",
+      "cat": "civ",
+      "sub": "inventors",
+      "lang": "en",
+      "diff": 3,
+      "q": "Who invented the World Wide Web?",
+      "opts": [
+        "Tim Berners-Lee",
+        "Bill Gates",
+        "Steve Jobs",
+        "Mark Zuckerberg"
+      ],
+      "a": 0,
+      "why": "Tim Berners-Lee invented the World Wide Web in 1989 while working at CERN."
+    },
+    {
+      "id": "civ-054",
+      "cat": "civ",
+      "sub": "exploration",
+      "lang": "en",
+      "diff": 1,
+      "q": "Who was the first person to walk on the Moon?",
+      "opts": [
+        "Yuri Gagarin",
+        "Neil Armstrong",
+        "John Glenn",
+        "Alan Shepard"
+      ],
+      "a": 1,
+      "why": "Neil Armstrong stepped onto the Moon on 20 July 1969."
+    },
+    {
+      "id": "civ-055",
+      "cat": "civ",
+      "sub": "history",
+      "lang": "en",
+      "diff": 2,
+      "q": "In which year did the Berlin Wall fall?",
+      "opts": [
+        "1961",
+        "1975",
+        "1989",
+        "1991"
+      ],
+      "a": 2,
+      "why": "The Berlin Wall fell on 9 November 1989."
+    },
+    {
+      "id": "civ-056",
+      "cat": "civ",
+      "sub": "culture",
+      "lang": "en",
+      "diff": 2,
+      "q": "The Nobel Prizes are named after Alfred Nobel. What did he invent?",
+      "opts": [
+        "the telephone",
+        "the radio",
+        "penicillin",
+        "dynamite"
+      ],
+      "a": 3,
+      "why": "Alfred Nobel invented dynamite and left his fortune to fund the prizes."
+    },
+    {
+      "id": "civ-057",
+      "cat": "civ",
+      "sub": "cybersecurity",
+      "lang": "en",
+      "diff": 2,
+      "q": "What is two-factor authentication?",
+      "opts": [
+        "logging in with a password and a second proof of identity",
+        "using the same password on two websites",
+        "having two email accounts",
+        "logging in from two devices at once"
+      ],
+      "a": 0,
+      "why": "It combines two different proofs, for example a password and a code sent to your phone."
+    },
+    {
+      "id": "civ-058",
+      "cat": "civ",
+      "sub": "cybersecurity",
+      "lang": "en",
+      "diff": 2,
+      "q": "What is malware?",
+      "opts": [
+        "a program that makes a computer faster",
+        "software designed to damage a device or steal data",
+        "a website for sharing photos",
+        "a cable connecting a computer to a printer"
+      ],
+      "a": 1,
+      "why": "Malware is malicious software such as viruses, spyware or ransomware."
+    },
+    {
+      "id": "civ-059",
+      "cat": "civ",
+      "sub": "cybersecurity",
+      "lang": "en",
+      "diff": 1,
+      "q": "What is cyberbullying?",
+      "opts": [
+        "playing online games with strangers",
+        "sending a birthday message to a friend",
+        "using digital devices to repeatedly hurt or harass someone",
+        "learning from videos on the internet"
+      ],
+      "a": 2,
+      "why": "Cyberbullying is repeated harassment of a person online or via phone."
+    },
+    {
+      "id": "civ-060",
+      "cat": "civ",
+      "sub": "UN",
+      "lang": "en",
+      "diff": 2,
+      "q": "Which UN agency is mainly responsible for international public health?",
+      "opts": [
+        "the Food and Agriculture Organization (FAO)",
+        "the United Nations Children’s Fund (UNICEF)",
+        "the World Trade Organization (WTO)",
+        "the World Health Organization (WHO)"
+      ],
+      "a": 3,
+      "why": "The WHO coordinates international health work; the WTO is not a UN agency."
+    },
+    {
+      "id": "civ-061",
+      "cat": "civ",
+      "sub": "science",
+      "lang": "en",
+      "diff": 3,
+      "q": "Which scientist won Nobel Prizes in two different sciences, physics and chemistry?",
+      "opts": [
+        "Marie Curie",
+        "Albert Einstein",
+        "Louis Pasteur",
+        "Isaac Newton"
+      ],
+      "a": 0,
+      "why": "Marie Curie won the Physics Prize in 1903 and the Chemistry Prize in 1911."
+    },
+    {
+      "id": "civ-062",
+      "cat": "civ",
+      "sub": "democracy",
+      "lang": "en",
+      "diff": 2,
+      "pid": "p4",
+      "q": "What is the main idea of the text?",
+      "opts": [
+        "Citizens should not be allowed to vote in elections.",
+        "Sharing power among branches stops any one group from becoming too strong.",
+        "Courts are more important than the other branches.",
+        "Laws should be made only by the executive branch."
+      ],
+      "a": 1,
+      "why": "The text explains the three branches and says separation prevents any one group from becoming too strong."
+    },
+    {
+      "id": "civ-063",
+      "cat": "civ",
+      "sub": "democracy",
+      "lang": "en",
+      "diff": 1,
+      "pid": "p4",
+      "q": "According to the text, which branch carries out the laws?",
+      "opts": [
+        "the legislature",
+        "the courts",
+        "the executive",
+        "the citizens"
+      ],
+      "a": 2,
+      "why": "The text says the executive carries laws out."
+    },
+    {
+      "id": "civ-064",
+      "cat": "civ",
+      "sub": "democracy",
+      "lang": "en",
+      "diff": 2,
+      "pid": "p4",
+      "q": "The word prevents in the text is closest in meaning to:",
+      "opts": [
+        "allows",
+        "helps",
+        "plans",
+        "stops"
+      ],
+      "a": 3,
+      "why": "To prevent something means to stop it from happening."
+    },
+    {
+      "id": "civ-065",
+      "cat": "civ",
+      "sub": "Olympics",
+      "lang": "en",
+      "diff": 1,
+      "pid": "p5",
+      "q": "Where did the Olympic Games begin, according to the text?",
+      "opts": [
+        "in Olympia, in ancient Greece",
+        "in Athens, in 1896",
+        "in Paris, in France",
+        "in Rome, in Italy"
+      ],
+      "a": 0,
+      "why": "The text says they began in a place called Olympia in ancient Greece."
+    },
+    {
+      "id": "civ-066",
+      "cat": "civ",
+      "sub": "Olympics",
+      "lang": "en",
+      "diff": 2,
+      "pid": "p5",
+      "q": "Who is described in the text as the person who revived the Games?",
+      "opts": [
+        "a Greek priest from Olympia",
+        "a Frenchman named Pierre de Coubertin",
+        "the god Zeus",
+        "an Athenian athlete"
+      ],
+      "a": 1,
+      "why": "The text credits the Frenchman Pierre de Coubertin."
+    },
+    {
+      "id": "civ-067",
+      "cat": "civ",
+      "sub": "Olympics",
+      "lang": "en",
+      "diff": 3,
+      "pid": "p5",
+      "q": "Why are the Games from 1896 called the modern Games?",
+      "opts": [
+        "They were the first to use modern technology.",
+        "They were held in a big modern city.",
+        "They started again after the ancient Games had ended.",
+        "They included winter sports for the first time."
+      ],
+      "a": 2,
+      "why": "The text says the modern Games were revived in 1896, which implies the ancient ones had stopped."
+    },
+    {
+      "id": "civ-068",
+      "cat": "civ",
+      "sub": "media",
+      "lang": "en",
+      "diff": 2,
+      "pid": "p6",
+      "q": "What is the main message of this text?",
+      "opts": [
+        "Online news is always false.",
+        "Headlines are never important.",
+        "Weak stories should be shared more often.",
+        "Readers should check news before they share it."
+      ],
+      "a": 3,
+      "why": "The text advises careful reading and checking before sharing."
+    },
+    {
+      "id": "civ-069",
+      "cat": "civ",
+      "sub": "media",
+      "lang": "en",
+      "diff": 1,
+      "pid": "p6",
+      "q": "Why do some websites publish shocking headlines, according to the text?",
+      "opts": [
+        "to get more clicks",
+        "to teach readers new words",
+        "to make stories shorter",
+        "to warn people about danger"
+      ],
+      "a": 0,
+      "why": "The text says they do it just to get more clicks."
+    },
+    {
+      "id": "civ-070",
+      "cat": "civ",
+      "sub": "media",
+      "lang": "en",
+      "diff": 2,
+      "pid": "p6",
+      "q": "Which of the following does the text NOT suggest doing before sharing a news story?",
+      "opts": [
+        "checking who wrote the story",
+        "asking friends whether they like the story",
+        "looking for the same news on other trustworthy sites",
+        "reading beyond the headline"
+      ],
+      "a": 1,
+      "why": "The text lists three checks; asking friends for their opinion is not one of them."
+    }
+  ]
+}

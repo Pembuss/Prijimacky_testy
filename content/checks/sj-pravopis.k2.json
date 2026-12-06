@@ -1,0 +1,322 @@
+{
+ "sj-pravopis-001": {
+  "ans": "b",
+  "note": ""
+ },
+ "sj-pravopis-002": {
+  "ans": "d",
+  "note": ""
+ },
+ "sj-pravopis-003": {
+  "ans": "d",
+  "note": ""
+ },
+ "sj-pravopis-004": {
+  "ans": "c",
+  "note": ""
+ },
+ "sj-pravopis-005": {
+  "ans": "a",
+  "note": "V texte je navyše nespisovné „ku rieke“ (správne „k rieke“); predložky: pred, ku, do."
+ },
+ "sj-pravopis-006": {
+  "ans": "d",
+  "note": ""
+ },
+ "sj-pravopis-007": {
+  "ans": "c",
+  "note": ""
+ },
+ "sj-pravopis-008": {
+  "ans": "d",
+  "note": ""
+ },
+ "sj-pravopis-009": {
+  "ans": "a",
+  "note": ""
+ },
+ "sj-pravopis-010": {
+  "ans": "b",
+  "note": ""
+ },
+ "sj-pravopis-011": {
+  "ans": "b",
+  "note": ""
+ },
+ "sj-pravopis-012": {
+  "ans": "d",
+  "note": ""
+ },
+ "sj-pravopis-013": {
+  "ans": "c",
+  "note": ""
+ },
+ "sj-pravopis-014": {
+  "ans": "?",
+  "note": "Nedokonavé sú dve: lialo aj pôjdeme (budúci čas nedokonavého slovesa ísť)."
+ },
+ "sj-pravopis-015": {
+  "ans": "c",
+  "note": ""
+ },
+ "sj-pravopis-016": {
+  "ans": "d",
+  "note": ""
+ },
+ "sj-pravopis-017": {
+  "ans": "c",
+  "note": ""
+ },
+ "sj-pravopis-018": {
+  "ans": "d",
+  "note": "Odpoveď d je terminologicky nepresná („spájacím vzťahom“ namiesto zlučovacím)."
+ },
+ "sj-pravopis-019": {
+  "ans": "d",
+  "note": ""
+ },
+ "sj-pravopis-020": {
+  "ans": "c",
+  "note": ""
+ },
+ "sj-pravopis-021": {
+  "ans": "b",
+  "note": ""
+ },
+ "sj-pravopis-022": {
+  "ans": "c",
+  "note": ""
+ },
+ "sj-pravopis-023": {
+  "ans": "c",
+  "note": ""
+ },
+ "sj-pravopis-024": {
+  "ans": "c",
+  "note": ""
+ },
+ "sj-pravopis-025": {
+  "ans": "d",
+  "note": ""
+ },
+ "sj-pravopis-026": {
+  "ans": "c",
+  "note": ""
+ },
+ "sj-pravopis-027": {
+  "ans": "d",
+  "note": ""
+ },
+ "sj-pravopis-028": {
+  "ans": "a",
+  "note": ""
+ },
+ "sj-pravopis-029": {
+  "ans": "d",
+  "note": ""
+ },
+ "sj-pravopis-030": {
+  "ans": "a",
+  "note": ""
+ },
+ "sj-pravopis-031": {
+  "ans": "a",
+  "note": ""
+ },
+ "sj-pravopis-032": {
+  "ans": "a",
+  "note": ""
+ },
+ "sj-pravopis-033": {
+  "ans": "b",
+  "note": ""
+ },
+ "sj-pravopis-034": {
+  "ans": "a",
+  "note": ""
+ },
+ "sj-pravopis-035": {
+  "ans": "a",
+  "note": ""
+ },
+ "sj-pravopis-036": {
+  "ans": "b",
+  "note": ""
+ },
+ "sj-pravopis-037": {
+  "ans": "d",
+  "note": ""
+ },
+ "sj-pravopis-038": {
+  "ans": "d",
+  "note": ""
+ },
+ "sj-pravopis-039": {
+  "ans": "c",
+  "note": ""
+ },
+ "sj-pravopis-040": {
+  "ans": "d",
+  "note": ""
+ },
+ "sj-pravopis-041": {
+  "ans": "b",
+  "note": "pochybnosť: väzba „čakať autobus“ (čakať koho/čo) je v KSSJ tiež doložená, nie je jednoznačne nesprávna."
+ },
+ "sj-pravopis-042": {
+  "ans": "d",
+  "note": ""
+ },
+ "sj-pravopis-043": {
+  "ans": "d",
+  "note": ""
+ },
+ "sj-pravopis-044": {
+  "ans": "b",
+  "note": ""
+ },
+ "sj-pravopis-045": {
+  "ans": "d",
+  "note": ""
+ },
+ "sj-pravopis-046": {
+  "ans": "d",
+  "note": ""
+ },
+ "sj-pravopis-047": {
+  "ans": "d",
+  "note": "pochybnosť: vysokoškolák je zložené-odvodené slovo (skladanie s odvodením/univerbizácia), terminológia sa líši podľa učebníc."
+ },
+ "sj-pravopis-048": {
+  "ans": "a",
+  "note": ""
+ },
+ "sj-pravopis-049": {
+  "ans": "b",
+  "note": ""
+ },
+ "sj-pravopis-050": {
+  "ans": "a",
+  "note": ""
+ },
+ "sj-pravopis-051": {
+  "ans": "c",
+  "note": ""
+ },
+ "sj-pravopis-052": {
+  "ans": "d",
+  "note": ""
+ },
+ "sj-pravopis-053": {
+  "ans": "d",
+  "note": ""
+ },
+ "sj-pravopis-054": {
+  "ans": "d",
+  "note": ""
+ },
+ "sj-pravopis-055": {
+  "ans": "a",
+  "note": ""
+ },
+ "sj-pravopis-056": {
+  "ans": "c",
+  "note": ""
+ },
+ "sj-pravopis-057": {
+  "ans": "c",
+  "note": ""
+ },
+ "sj-pravopis-058": {
+  "ans": "d",
+  "note": ""
+ },
+ "sj-pravopis-059": {
+  "ans": "b",
+  "note": ""
+ },
+ "sj-pravopis-060": {
+  "ans": "b",
+  "note": ""
+ },
+ "sj-pravopis-061": {
+  "ans": "b",
+  "note": ""
+ },
+ "sj-pravopis-062": {
+  "ans": "b",
+  "note": ""
+ },
+ "sj-pravopis-063": {
+  "ans": "a",
+  "note": ""
+ },
+ "sj-pravopis-064": {
+  "ans": "a",
+  "note": ""
+ },
+ "sj-pravopis-065": {
+  "ans": "c",
+  "note": ""
+ },
+ "sj-pravopis-066": {
+  "ans": "a",
+  "note": ""
+ },
+ "sj-pravopis-067": {
+  "ans": "d",
+  "note": ""
+ },
+ "sj-pravopis-068": {
+  "ans": "a",
+  "note": ""
+ },
+ "sj-pravopis-069": {
+  "ans": "b",
+  "note": ""
+ },
+ "sj-pravopis-070": {
+  "ans": "a",
+  "note": ""
+ },
+ "sj-pravopis-071": {
+  "ans": "c",
+  "note": ""
+ },
+ "sj-pravopis-072": {
+  "ans": "d",
+  "note": ""
+ },
+ "sj-pravopis-073": {
+  "ans": "c",
+  "note": ""
+ },
+ "sj-pravopis-074": {
+  "ans": "b",
+  "note": ""
+ },
+ "sj-pravopis-075": {
+  "ans": "c",
+  "note": ""
+ },
+ "sj-pravopis-076": {
+  "ans": "c",
+  "note": ""
+ },
+ "sj-pravopis-077": {
+  "ans": "d",
+  "note": ""
+ },
+ "sj-pravopis-078": {
+  "ans": "d",
+  "note": ""
+ },
+ "sj-pravopis-079": {
+  "ans": "a",
+  "note": ""
+ },
+ "sj-pravopis-080": {
+  "ans": "d",
+  "note": ""
+ }
+}

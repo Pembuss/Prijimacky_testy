@@ -1,0 +1,91 @@
+<script lang="ts">
+  import { onMount } from 'svelte';
+  import { app } from '../lib/state.svelte';
+  import { getAttempt } from '../lib/api';
+  import { fmtDate, fmtTime, isCorrect } from '../lib/test';
+  import { CAT_NAMES, CAT_ORDER } from '../lib/types';
+  import type { Attempt } from '../lib/types';
+
+  let { attempt: given = null, id = '', fresh = false }: { attempt?: Attempt | null; id?: string; fresh?: boolean } = $props();
+  let loaded = $state<Attempt | null>(null);
+  let err = $state('');
+  let only = $state<'all' | 'wrong'>('all');
+  const a = $derived(given ?? loaded);
+  onMount(async () => {
+    if (!given && id) {
+      try { loaded = await getAttempt(id); } catch (e) { err = (e as Error).message; }
+    }
+  });
+  const pct = $derived(a ? Math.round((a.score / a.max_score) * 100) : 0);
+  const rows = $derived(
+    a?.items?.map((it, i) => {
+      const q = app.qmap.get(it.id);
+      const ans = a.answers?.[i] ?? null;
+      return { i, it, q, ans, ok: q ? isCorrect(q, it, ans) : false };
+    }) ?? []
+  );
+  const L = ['a', 'b', 'c', 'd'];
+</script>
+
+<div class="wrap">
+  {#if err}<div class="card err">{err}</div>
+  {:else if !a}<p class="muted">Načítavam…</p>
+  {:else}
+    {#if a.username}<p class="muted" style="margin:0">Používateľ: <b>{a.display_name || a.username}</b></p>{/if}
+    <div class="card">
+      <div class="row sp">
+        <div>
+          <div class="scorebig">{a.score}<span class="muted" style="font-size:1.2rem">/{a.max_score}</span></div>
+          <div class="muted">{pct}% · test {a.mode} min</div>
+        </div>
+        <div style="text-align:right" class="small muted">
+          {fmtDate(a.started_at)}<br />čas {fmtTime(a.duration_sec)} / {fmtTime(a.time_limit_sec)}
+          {#if a.auto_submitted}<br /><span class="pill warn">odovzdané automaticky</span>{/if}
+        </div>
+      </div>
+      <div class="bar" style="margin-top:10px"><i style="width:{pct}%"></i></div>
+    </div>
+
+    <div class="card">
+      <h3 style="margin-top:0">Podľa oblastí</h3>
+      {#each CAT_ORDER as c}
+        {#if a.cat_scores[c]}
+          {@const [ok, n] = a.cat_scores[c]!}
+          <div style="margin:8px 0">
+            <div class="row sp small"><span>{CAT_NAMES[c]}</span><b>{ok}/{n}</b></div>
+            <div class="bar"><i style="width:{(ok / n) * 100}%;background:{ok / n >= 0.7 ? 'var(--ok)' : ok / n >= 0.4 ? 'var(--warn)' : 'var(--bad)'}"></i></div>
+          </div>
+        {/if}
+      {/each}
+    </div>
+
+    {#if rows.length}
+      <div class="row sp"><h2 style="margin:6px 0">Otázky a správne odpovede</h2>
+        <div class="tabs" style="margin:0"><button class:on={only === 'all'} onclick={() => (only = 'all')}>Všetky</button><button class:on={only === 'wrong'} onclick={() => (only = 'wrong')}>Len chybné</button></div>
+      </div>
+      <div class="card"><div class="nav">
+        {#each rows as r}<button class:right={r.ok} class:wrong={!r.ok && r.ans !== null} class:skip={r.ans === null} onclick={() => document.getElementById('q' + r.i)?.scrollIntoView({ behavior: 'smooth', block: 'center' })}>{r.i + 1}</button>{/each}
+      </div></div>
+      {#each rows as r}
+        {#if r.q && (only === 'all' || !r.ok)}
+          <div class="card" id={'q' + r.i} lang={r.q.lang}>
+            <div class="row sp"><b>Otázka {r.i + 1}</b>
+              {#if r.ok}<span class="pill ok">správne</span>{:else if r.ans === null}<span class="pill">nezodpovedané</span>{:else}<span class="pill bad">nesprávne</span>{/if}
+            </div>
+            {#if r.q.pid && app.bank?.passages[r.q.pid]}<div class="passage" style="margin-top:8px">{app.bank.passages[r.q.pid]}</div>{/if}
+            <div class="qtext" style="margin-top:8px">{r.q.q}</div>
+            {#each r.it.order as orig, k}
+              <div class="opt" style="cursor:default" class:right={orig === r.q.a} class:wrong={r.ans === k && orig !== r.q.a}>
+                <span class="l">{L[k]})</span><span>{r.q.opts[orig]}{#if r.ans === k} <b>← tvoja odpoveď</b>{/if}{#if orig === r.q.a} ✓{/if}</span>
+              </div>
+            {/each}
+            <div class="explain">💡 {r.q.why}</div>
+          </div>
+        {/if}
+      {/each}
+    {:else}
+      <div class="card muted">Detail otázok nie je k dispozícii.</div>
+    {/if}
+    <div class="row"><a class="btn" href="#/">Ďalší test</a>{#if !fresh}<button class="btn alt" onclick={() => history.back()}>← Späť</button>{/if}</div>
+  {/if}
+</div>

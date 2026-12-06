@@ -1,0 +1,402 @@
+{
+ "en-gram-001": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-gram-002": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-gram-003": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-gram-004": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-gram-005": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-gram-006": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-gram-007": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-gram-008": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-gram-009": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-gram-010": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-gram-011": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-gram-012": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-gram-013": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-gram-014": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-gram-015": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-gram-016": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-gram-017": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-gram-018": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-gram-019": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-gram-020": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-gram-021": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-gram-022": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-gram-023": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-gram-024": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-gram-025": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-gram-026": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-gram-027": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-gram-028": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-gram-029": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-gram-030": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-gram-031": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-gram-032": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-gram-033": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-gram-034": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-gram-035": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-gram-036": {
+  "ans": "c",
+  "note": "pochybnosť: aj \"will\" je gramaticky prijateľné; plán s kúpenými lístkami preferuje \"am going to\"."
+ },
+ "en-gram-037": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-gram-038": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-gram-039": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-gram-040": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-gram-041": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-gram-042": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-gram-043": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-gram-044": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-gram-045": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-gram-046": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-gram-047": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-gram-048": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-gram-049": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-gram-050": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-gram-051": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-gram-052": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-gram-053": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-gram-054": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-gram-055": {
+  "ans": "b",
+  "note": "pochybnosť: všeobecná pravda -> zero conditional \"melts\", ale \"will melt\" býva tiež akceptované."
+ },
+ "en-gram-056": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-gram-057": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-gram-058": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-gram-059": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-gram-060": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-gram-061": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-gram-062": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-gram-063": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-gram-064": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-gram-065": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-gram-066": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-gram-067": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-gram-068": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-gram-069": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-gram-070": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-gram-071": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-gram-072": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-gram-073": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-gram-074": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-gram-075": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-gram-076": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-gram-077": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-gram-078": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-gram-079": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-gram-080": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-gram-081": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-gram-082": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-gram-083": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-gram-084": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-gram-085": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-gram-086": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-gram-087": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-gram-088": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-gram-089": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-gram-090": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-gram-091": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-gram-092": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-gram-093": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-gram-094": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-gram-095": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-gram-096": {
+  "ans": "a",
+  "note": ""
+ },
+ "en-gram-097": {
+  "ans": "d",
+  "note": ""
+ },
+ "en-gram-098": {
+  "ans": "c",
+  "note": ""
+ },
+ "en-gram-099": {
+  "ans": "b",
+  "note": ""
+ },
+ "en-gram-100": {
+  "ans": "a",
+  "note": ""
+ }
+}
