@@ -4,6 +4,7 @@
   import { flushPending, listMyAttempts, pendingCount } from '../lib/api';
   import { catAccuracy, fmtDate, questionCount } from '../lib/test';
   import { computeBadges, streaks } from '../lib/badges';
+  import InstallCard from '../lib/InstallCard.svelte';
   import { CAT_NAMES, CAT_ORDER, KIND_NAMES, MODES } from '../lib/types';
   import type { Attempt, Cat } from '../lib/types';
 
@@ -37,6 +38,7 @@
 
 <div class="wrap">
   <h1>{app.profile ? `Ahoj, ${app.profile.display_name || app.profile.username}!` : 'Ahoj!'}</h1>
+  <InstallCard />
   {#if pending}<div class="card" style="border-color:var(--warn)">⚠ {pending} výsledok(ov) čaká na odoslanie (si offline). Odošle sa po pripojení.</div>{/if}
   {#if app.syncWarn}<div class="card" style="border-color:var(--warn)">⚠ Posledný výsledok sa nepodarilo odoslať. Odošle sa neskôr.</div>{/if}
   {#if attempts.length}

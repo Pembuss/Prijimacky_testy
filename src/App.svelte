@@ -10,6 +10,7 @@
   import Admin from './views/Admin.svelte';
   import Version from './lib/Version.svelte';
   import UpdateBanner from './lib/UpdateBanner.svelte';
+  import { install, isStandalone, showInstall } from './lib/install.svelte';
   import Plan from './views/Plan.svelte';
   import { applyTheme, getTheme, nextTheme, setTheme, themeLabel } from './lib/theme';
 
@@ -63,5 +64,5 @@
   {:else}
     <Home />
   {/if}
-  <div class="footer">{#if !configured}Lokálny režim (bez prihlásenia)<br />{/if}<Version /></div>
+  <div class="footer">{#if !install.open && !isStandalone()}<button class="linkbtn" onclick={showInstall}>📲 Návod na inštaláciu na plochu</button><br />{/if}{#if !configured}Lokálny režim (bez prihlásenia)<br />{/if}<Version /></div>
 {/if}

@@ -1,5 +1,8 @@
 # Zmeny
 
+## 1.3.0
+- Pri otvorení stránky **návod na inštaláciu/uloženie na plochu** pre iPhone/iPad (Safari) aj Android (Chrome, Samsung Internet), s tlačidlom Nainštalovať tam, kde ho prehliadač ponúka. Dá sa skryť a znova otvoriť v pätičke.
+
 ## 1.2.0
 - Oblasť „Reálie UK a USA“ nahradená **Slovenskými reáliami** (109 nových otázok, slovensky aj anglicky).
 - Viditeľná **verzia** v hornej lište a v pätičke (verzia, čas zostavenia, commit, verzia banky otázok).

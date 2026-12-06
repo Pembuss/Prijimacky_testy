@@ -1,5 +1,7 @@
 <script lang="ts">
   import Version from '../lib/Version.svelte';
+  import InstallCard from '../lib/InstallCard.svelte';
+  import { install, isStandalone, showInstall } from '../lib/install.svelte';
   import { login } from '../lib/state.svelte';
   let user = $state('');
   let pw = $state('');
@@ -17,6 +19,7 @@
   <div style="text-align:center;font-size:3rem">🎓</div>
   <h1 style="text-align:center">Prijímačky</h1>
   <p class="muted" style="text-align:center">Príprava na prijímacie skúšky</p>
+  <InstallCard />
   <form class="card" onsubmit={go}>
     <label for="u">Meno</label>
     <input id="u" type="text" autocomplete="username" autocapitalize="none" bind:value={user} required />
@@ -26,5 +29,5 @@
     <div style="margin-top:14px"><button class="btn" style="width:100%" disabled={busy}>{busy ? 'Prihlasujem…' : 'Prihlásiť sa'}</button></div>
   </form>
   <p class="muted small" style="text-align:center">Účet ti vytvára administrátor.</p>
-  <div class="footer"><Version /></div>
+  <div class="footer">{#if !install.open && !isStandalone()}<button class="linkbtn" onclick={showInstall}>📲 Návod na inštaláciu na plochu</button><br />{/if}<Version /></div>
 </div>

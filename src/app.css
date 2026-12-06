@@ -56,7 +56,7 @@ tr.click { cursor: pointer; } tr.click:hover { background: var(--hover); }
 .explain { background: var(--info); border-radius: 10px; padding: 9px 12px; margin-top: 6px; font-size: .93rem; }
 .overlay { position: fixed; inset: 0; background: rgba(15,23,42,.55); display: grid; place-items: center; z-index: 50; padding: 14px; }
 .modal { background: var(--card); border-radius: 16px; padding: 18px; max-width: 420px; width: 100%; }
-.tabs { display: flex; gap: 6px; margin-bottom: 12px; flex-wrap: wrap; } .tabs button { padding: 8px 14px; border-radius: 99px; border: 1px solid var(--line); background: var(--card); cursor: pointer; } .tabs button.on { background: var(--navy); color: #fff; border-color: var(--navy); }
+.tabs { display: flex; gap: 6px; margin-bottom: 12px; flex-wrap: wrap; } .tabs button { padding: 8px 14px; border-radius: 99px; border: 1px solid var(--line); background: var(--card); cursor: pointer; } .tabs button.on { background: var(--navy2); color: #fff; border-color: var(--navy2); }
 .scroll { overflow-x: auto; }
 .footer { text-align: center; color: var(--muted); font-size: .8rem; padding: 18px; }
 
@@ -77,3 +77,6 @@ tr.click { cursor: pointer; } tr.click:hover { background: var(--hover); }
   body { background: #fff; color: #000; } .card { box-shadow: none; break-inside: avoid; border-color: #bbb; }
   :root { --card: #fff; --text: #000; --bg: #fff; --soft: #f4f4f4; --info: #eef; --okbg: #dff5e3; --badbg: #fde1e1; --line: #bbb; --muted: #444; }
 }
+
+.steps { margin: 0; padding-left: 1.3em; line-height: 1.55; } .steps li { margin-bottom: 4px; }
+.linkbtn { background: none; border: 0; color: var(--accent); cursor: pointer; text-decoration: underline; font-size: inherit; padding: 0; }
