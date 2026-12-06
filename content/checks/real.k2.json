@@ -1,0 +1,442 @@
+{
+ "real-001": {
+  "ans": "a",
+  "note": ""
+ },
+ "real-002": {
+  "ans": "c",
+  "note": ""
+ },
+ "real-003": {
+  "ans": "a",
+  "note": ""
+ },
+ "real-004": {
+  "ans": "d",
+  "note": ""
+ },
+ "real-005": {
+  "ans": "d",
+  "note": ""
+ },
+ "real-006": {
+  "ans": "a",
+  "note": ""
+ },
+ "real-007": {
+  "ans": "c",
+  "note": ""
+ },
+ "real-008": {
+  "ans": "c",
+  "note": ""
+ },
+ "real-009": {
+  "ans": "c",
+  "note": ""
+ },
+ "real-010": {
+  "ans": "c",
+  "note": ""
+ },
+ "real-011": {
+  "ans": "b",
+  "note": ""
+ },
+ "real-012": {
+  "ans": "a",
+  "note": "Podľa textu bernolákovčina; historicky sa používala aj biblická čeština – jednoznačné len vďaka „podľa textu“."
+ },
+ "real-013": {
+  "ans": "c",
+  "note": ""
+ },
+ "real-014": {
+  "ans": "d",
+  "note": ""
+ },
+ "real-015": {
+  "ans": "a",
+  "note": ""
+ },
+ "real-016": {
+  "ans": "a",
+  "note": ""
+ },
+ "real-017": {
+  "ans": "a",
+  "note": ""
+ },
+ "real-018": {
+  "ans": "b",
+  "note": ""
+ },
+ "real-019": {
+  "ans": "a",
+  "note": ""
+ },
+ "real-020": {
+  "ans": "c",
+  "note": ""
+ },
+ "real-021": {
+  "ans": "d",
+  "note": ""
+ },
+ "real-022": {
+  "ans": "c",
+  "note": ""
+ },
+ "real-023": {
+  "ans": "a",
+  "note": ""
+ },
+ "real-024": {
+  "ans": "d",
+  "note": ""
+ },
+ "real-025": {
+  "ans": "c",
+  "note": ""
+ },
+ "real-026": {
+  "ans": "b",
+  "note": ""
+ },
+ "real-027": {
+  "ans": "c",
+  "note": ""
+ },
+ "real-028": {
+  "ans": "d",
+  "note": ""
+ },
+ "real-029": {
+  "ans": "d",
+  "note": ""
+ },
+ "real-030": {
+  "ans": "d",
+  "note": ""
+ },
+ "real-031": {
+  "ans": "d",
+  "note": ""
+ },
+ "real-032": {
+  "ans": "c",
+  "note": ""
+ },
+ "real-033": {
+  "ans": "c",
+  "note": ""
+ },
+ "real-034": {
+  "ans": "d",
+  "note": ""
+ },
+ "real-035": {
+  "ans": "c",
+  "note": ""
+ },
+ "real-036": {
+  "ans": "b",
+  "note": ""
+ },
+ "real-037": {
+  "ans": "b",
+  "note": ""
+ },
+ "real-038": {
+  "ans": "d",
+  "note": ""
+ },
+ "real-039": {
+  "ans": "b",
+  "note": ""
+ },
+ "real-040": {
+  "ans": "d",
+  "note": ""
+ },
+ "real-041": {
+  "ans": "b",
+  "note": "pochybnosť: jaskyňa leží geograficky v Slovenskom raji, ale je súčasťou lokality UNESCO Jaskyne Slovenského krasu."
+ },
+ "real-042": {
+  "ans": "a",
+  "note": ""
+ },
+ "real-043": {
+  "ans": "c",
+  "note": ""
+ },
+ "real-044": {
+  "ans": "c",
+  "note": ""
+ },
+ "real-045": {
+  "ans": "d",
+  "note": ""
+ },
+ "real-046": {
+  "ans": "a",
+  "note": ""
+ },
+ "real-047": {
+  "ans": "d",
+  "note": ""
+ },
+ "real-048": {
+  "ans": "a",
+  "note": ""
+ },
+ "real-049": {
+  "ans": "d",
+  "note": ""
+ },
+ "real-050": {
+  "ans": "d",
+  "note": ""
+ },
+ "real-051": {
+  "ans": "a",
+  "note": ""
+ },
+ "real-052": {
+  "ans": "a",
+  "note": ""
+ },
+ "real-053": {
+  "ans": "a",
+  "note": ""
+ },
+ "real-054": {
+  "ans": "b",
+  "note": ""
+ },
+ "real-055": {
+  "ans": "a",
+  "note": ""
+ },
+ "real-056": {
+  "ans": "c",
+  "note": ""
+ },
+ "real-057": {
+  "ans": "d",
+  "note": ""
+ },
+ "real-058": {
+  "ans": "b",
+  "note": ""
+ },
+ "real-059": {
+  "ans": "a",
+  "note": ""
+ },
+ "real-060": {
+  "ans": "a",
+  "note": ""
+ },
+ "real-061": {
+  "ans": "c",
+  "note": ""
+ },
+ "real-062": {
+  "ans": "a",
+  "note": ""
+ },
+ "real-063": {
+  "ans": "c",
+  "note": ""
+ },
+ "real-064": {
+  "ans": "d",
+  "note": ""
+ },
+ "real-065": {
+  "ans": "c",
+  "note": ""
+ },
+ "real-066": {
+  "ans": "a",
+  "note": ""
+ },
+ "real-067": {
+  "ans": "b",
+  "note": ""
+ },
+ "real-068": {
+  "ans": "c",
+  "note": ""
+ },
+ "real-069": {
+  "ans": "c",
+  "note": ""
+ },
+ "real-070": {
+  "ans": "a",
+  "note": ""
+ },
+ "real-071": {
+  "ans": "a",
+  "note": ""
+ },
+ "real-072": {
+  "ans": "c",
+  "note": ""
+ },
+ "real-073": {
+  "ans": "d",
+  "note": ""
+ },
+ "real-074": {
+  "ans": "b",
+  "note": ""
+ },
+ "real-075": {
+  "ans": "a",
+  "note": ""
+ },
+ "real-076": {
+  "ans": "b",
+  "note": ""
+ },
+ "real-077": {
+  "ans": "b",
+  "note": ""
+ },
+ "real-078": {
+  "ans": "d",
+  "note": ""
+ },
+ "real-079": {
+  "ans": "c",
+  "note": ""
+ },
+ "real-080": {
+  "ans": "d",
+  "note": ""
+ },
+ "real-081": {
+  "ans": "a",
+  "note": ""
+ },
+ "real-082": {
+  "ans": "b",
+  "note": ""
+ },
+ "real-083": {
+  "ans": "c",
+  "note": ""
+ },
+ "real-084": {
+  "ans": "c",
+  "note": ""
+ },
+ "real-085": {
+  "ans": "c",
+  "note": ""
+ },
+ "real-086": {
+  "ans": "d",
+  "note": ""
+ },
+ "real-087": {
+  "ans": "a",
+  "note": ""
+ },
+ "real-088": {
+  "ans": "d",
+  "note": ""
+ },
+ "real-089": {
+  "ans": "b",
+  "note": ""
+ },
+ "real-090": {
+  "ans": "b",
+  "note": ""
+ },
+ "real-091": {
+  "ans": "b",
+  "note": ""
+ },
+ "real-092": {
+  "ans": "d",
+  "note": ""
+ },
+ "real-093": {
+  "ans": "c",
+  "note": ""
+ },
+ "real-094": {
+  "ans": "d",
+  "note": ""
+ },
+ "real-095": {
+  "ans": "b",
+  "note": ""
+ },
+ "real-096": {
+  "ans": "b",
+  "note": ""
+ },
+ "real-097": {
+  "ans": "c",
+  "note": ""
+ },
+ "real-098": {
+  "ans": "b",
+  "note": ""
+ },
+ "real-099": {
+  "ans": "d",
+  "note": ""
+ },
+ "real-100": {
+  "ans": "b",
+  "note": ""
+ },
+ "real-101": {
+  "ans": "d",
+  "note": ""
+ },
+ "real-102": {
+  "ans": "a",
+  "note": ""
+ },
+ "real-103": {
+  "ans": "a",
+  "note": ""
+ },
+ "real-104": {
+  "ans": "c",
+  "note": ""
+ },
+ "real-105": {
+  "ans": "b",
+  "note": ""
+ },
+ "real-106": {
+  "ans": "c",
+  "note": ""
+ },
+ "real-107": {
+  "ans": "d",
+  "note": ""
+ },
+ "real-108": {
+  "ans": "b",
+  "note": ""
+ },
+ "real-109": {
+  "ans": "b",
+  "note": ""
+ },
+ "real-110": {
+  "ans": "d",
+  "note": ""
+ }
+}

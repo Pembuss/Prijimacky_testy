@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Version from '../lib/Version.svelte';
   import { login } from '../lib/state.svelte';
   let user = $state('');
   let pw = $state('');
@@ -25,4 +26,5 @@
     <div style="margin-top:14px"><button class="btn" style="width:100%" disabled={busy}>{busy ? 'Prihlasujem…' : 'Prihlásiť sa'}</button></div>
   </form>
   <p class="muted small" style="text-align:center">Účet ti vytvára administrátor.</p>
+  <div class="footer"><Version /></div>
 </div>

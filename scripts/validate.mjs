@@ -17,7 +17,7 @@ for (const file of process.argv.slice(2)) {
     if (!q.id) w('chýba id');
     if (ids.has(q.id)) w('duplicitné id');
     ids.add(q.id);
-    if (!['sj', 'bio', 'uk', 'en', 'sci', 'mat', 'civ'].includes(q.cat)) w('zlé cat');
+    if (!['sj', 'bio', 'real', 'en', 'sci', 'mat', 'civ'].includes(q.cat)) w('zlé cat');
     if (!['sk', 'en'].includes(q.lang)) w('zlé lang');
     if (![1, 2, 3].includes(q.diff)) w('zlé diff');
     if (typeof q.q !== 'string' || q.q.length < 5) w('chýba q');

@@ -2,7 +2,8 @@
   import { onMount } from 'svelte';
   import * as api from '../lib/api';
   import { fmtDate } from '../lib/test';
-  import { CAT_NAMES, CAT_ORDER } from '../lib/types';
+  import { CAT_NAMES, CAT_ORDER, KIND_NAMES } from '../lib/types';
+  import { exportProgress } from '../lib/export';
   import type { Attempt, Cat, Profile } from '../lib/types';
 
   let tab = $state<'progress' | 'users'>('progress');
@@ -57,6 +58,8 @@
     if (!confirm(`Zmazať účet ${u.username} aj všetky jeho testy? Nedá sa vrátiť.`)) return;
     try { await api.adminDeleteUser(u.id); sel = ''; await load(); } catch (e) { err = (e as Error).message; }
   }
+  async function xlsx() { try { await exportProgress(users, attempts); } catch (e) { err = 'Export zlyhal: ' + (e as Error).message; } }
+  const kindLabel = (a: Attempt) => (a.kind && a.kind !== 'test' ? KIND_NAMES[a.kind] + (a.area ? ` · ${CAT_NAMES[a.area]}` : '') : `Test ${a.mode} min`);
   const pct = (a: Attempt) => Math.round((a.score / a.max_score) * 100);
 </script>
 
@@ -68,6 +71,7 @@
   </div>
   {#if err}<div class="err">{err}</div>{/if}
   {#if msg}<div class="card okmsg">{msg}</div>{/if}
+  <div class="row no-print" style="margin-bottom:10px"><button class="btn alt sm" onclick={xlsx} disabled={loading}>⬇ Export do Excelu</button><button class="btn alt sm" onclick={() => window.print()}>🖨️ Tlač / PDF</button></div>
   {#if loading}<p class="muted">Načítavam…</p>
 
   {:else if tab === 'progress'}
@@ -107,11 +111,11 @@
       </div>
       <div class="card scroll">
         <table>
-          <thead><tr><th>Kedy</th><th>Test</th><th>Výsledok</th><th></th></tr></thead>
+          <thead><tr><th>Kedy</th><th>Druh</th><th>Výsledok</th><th></th></tr></thead>
           <tbody>
             {#each current.at as a}
               <tr class="click" onclick={() => (location.hash = `#/attempt/${a.id}`)}>
-                <td>{fmtDate(a.started_at)}</td><td>{a.mode} min</td><td><b>{a.score}/{a.max_score}</b> ({pct(a)}%)</td>
+                <td>{fmtDate(a.started_at)}</td><td>{kindLabel(a)}</td><td><b>{a.score}/{a.max_score}</b> ({pct(a)}%)</td>
                 <td>{#if a.auto_submitted}<span class="pill warn">čas vypršal</span>{/if}</td>
               </tr>
             {/each}

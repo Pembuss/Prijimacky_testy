@@ -1,6 +1,6 @@
 import * as api from './api';
-import { buildTest, score } from './test';
-import type { ActiveTest, Attempt, Bank, Profile, Q } from './types';
+import { buildArea, buildFromIds, buildTest, catAccuracy, score, weakWeights, wrongIds } from './test';
+import type { ActiveTest, Attempt, Bank, Cat, Kind, Profile, Q } from './types';
 
 export const app = $state({
   ready: false,
@@ -65,15 +65,41 @@ export async function logout() {
   app.active = null;
 }
 
-export async function startTest(mode: number) {
-  const seen = await api.seenQuestionIds().catch(() => new Set<string>());
-  const items = buildTest(app.bank!, mode, seen);
+function begin(kind: Kind, items: ActiveTest['items'], mode: number, area: Cat | null = null) {
   const t: ActiveTest = {
-    mode, items, answers: items.map(() => null), flags: items.map(() => false), idx: 0,
+    kind, area, mode, items, answers: items.map(() => null), flags: items.map(() => false), idx: 0,
     started: Date.now(), limitSec: mode * 60, userKey: userKey()
   };
   app.active = t;
   api.activeStore.set(t);
+}
+
+/** Klasický časovaný test; weak = viac otázok zo slabých oblastí. */
+export async function startTest(mode: number, weak = false) {
+  const seen = await api.seenQuestionIds().catch(() => new Set<string>());
+  let weights;
+  if (weak) weights = weakWeights(catAccuracy(await api.listMyAttempts().catch(() => [])));
+  begin(weak ? 'weak' : 'test', buildTest(app.bank!, mode, seen, weights), mode);
+}
+
+/** Cvičenie z jednej oblasti, bez časového limitu. */
+export async function startArea(area: Cat, count: number) {
+  const seen = await api.seenQuestionIds().catch(() => new Set<string>());
+  begin('area', buildArea(app.bank!, area, count, seen), 0, area);
+}
+
+/** Počet otázok, ktoré používateľ naposledy zodpovedal zle. */
+export async function mistakeCount(): Promise<number> {
+  const at = await api.recentAttemptsFull().catch(() => []);
+  return wrongIds(app.qmap, at).length;
+}
+
+export async function startMistakes(count: number): Promise<boolean> {
+  const at = await api.recentAttemptsFull().catch(() => []);
+  const ids = wrongIds(app.qmap, at);
+  if (!ids.length) return false;
+  begin('mistakes', buildFromIds(app.bank!, ids, count), 0);
+  return true;
 }
 
 export function persistActive() {
@@ -84,10 +110,12 @@ export async function finishTest(auto: boolean): Promise<Attempt | null> {
   const t = app.active;
   if (!t) return null;
   const now = Date.now();
-  const elapsed = Math.min(t.limitSec, Math.round((now - t.started) / 1000));
+  const elapsed = t.limitSec ? Math.min(t.limitSec, Math.round((now - t.started) / 1000)) : Math.round((now - t.started) / 1000);
   const s = score(app.qmap, t.items, t.answers);
   const attempt: Attempt = {
     id: crypto.randomUUID(),
+    kind: t.kind ?? 'test',
+    area: t.area ?? null,
     mode: t.mode,
     started_at: new Date(t.started).toISOString(),
     finished_at: new Date(now).toISOString(),

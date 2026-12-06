@@ -25,8 +25,13 @@ create table if not exists public.attempts (
   cat_scores jsonb not null default '{}'::jsonb,
   items jsonb not null,
   answers jsonb not null,
+  kind text not null default 'test',   -- test | area | mistakes | weak
+  area text,                           -- kód oblasti pri cvičení z jednej oblasti
   created_at timestamptz not null default now()
 );
+-- migrácia pre už existujúcu databázu (v1.2.0)
+alter table public.attempts add column if not exists kind text not null default 'test';
+alter table public.attempts add column if not exists area text;
 create index if not exists attempts_user_idx on public.attempts(user_id, started_at desc);
 
 -- Pomocná funkcia: je prihlásený používateľ admin? (security definer, aby sa RLS nezacyklilo)

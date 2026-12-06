@@ -15,9 +15,9 @@ export function shuffle<T>(arr: T[]): T[] {
 }
 
 /** Rozdelenie počtu otázok podľa váh predlohy (metóda najväčšieho zvyšku) */
-export function quotas(n: number): Record<Cat, number> {
-  const total = Object.values(CAT_WEIGHTS).reduce((s, v) => s + v, 0);
-  const raw = CAT_ORDER.map((c) => ({ c, v: (n * CAT_WEIGHTS[c]) / total }));
+export function quotas(n: number, weights: Record<Cat, number> = CAT_WEIGHTS): Record<Cat, number> {
+  const total = Object.values(weights).reduce((s, v) => s + v, 0);
+  const raw = CAT_ORDER.map((c) => ({ c, v: (n * weights[c]) / total }));
   const out = {} as Record<Cat, number>;
   let used = 0;
   for (const r of raw) {
@@ -33,9 +33,9 @@ export function quotas(n: number): Record<Cat, number> {
  * Zostaví test. Preferuje otázky, ktoré používateľ ešte nevidel (`seen`).
  * Otázky viazané na jeden text držíme pri sebe.
  */
-export function buildTest(bank: Bank, mode: number, seen: Set<string>): TestItem[] {
-  const n = questionCount(mode);
-  const q = quotas(n);
+export function buildTest(bank: Bank, mode: number, seen: Set<string>, weights?: Record<Cat, number>, forceCount?: number): TestItem[] {
+  const n = forceCount ?? questionCount(mode);
+  const q = quotas(n, weights ?? CAT_WEIGHTS);
   const items: TestItem[] = [];
   for (const cat of CAT_ORDER) {
     const need = q[cat];
@@ -104,4 +104,59 @@ export function fmtTime(sec: number): string {
 
 export function fmtDate(iso: string): string {
   return new Date(iso).toLocaleString('sk-SK', { day: 'numeric', month: 'numeric', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+}
+
+/** Cvičenie z jednej oblasti (nezáleží na pomere predlohy). */
+export function buildArea(bank: Bank, area: Cat, count: number, seen: Set<string>): TestItem[] {
+  const w = Object.fromEntries(CAT_ORDER.map((c) => [c, c === area ? 1 : 0])) as Record<Cat, number>;
+  return buildTest(bank, 0, seen, w, count);
+}
+
+/** Test zložený z otázok, ktoré používateľ naposledy zodpovedal zle. */
+export function buildFromIds(bank: Bank, ids: string[], count: number): TestItem[] {
+  const known = new Set(bank.questions.map((q) => q.id));
+  return shuffle(ids.filter((i) => known.has(i)))
+    .slice(0, count)
+    .map((id) => ({ id, order: shuffle([0, 1, 2, 3]) }));
+}
+
+/** ID otázok, na ktoré používateľ odpovedal zle a neskôr už nie správne. */
+export function wrongIds(bank: Map<string, Q>, attempts: { items?: TestItem[]; answers?: (number | null)[] }[]): string[] {
+  // attempts sú zoradené od najnovších; rozhoduje posledná odpoveď na otázku
+  const last = new Map<string, boolean>();
+  for (const a of attempts) {
+    a.items?.forEach((it, i) => {
+      const q = bank.get(it.id);
+      if (!q || last.has(it.id)) return;
+      last.set(it.id, isCorrect(q, it, a.answers?.[i] ?? null));
+    });
+  }
+  return [...last].filter(([, ok]) => !ok).map(([id]) => id);
+}
+
+/** Úspešnosť podľa oblastí zo všetkých pokusov (0–1), alebo null ak je málo dát. */
+export function catAccuracy(attempts: { cat_scores?: CatScores }[]): Partial<Record<Cat, { ok: number; n: number }>> {
+  const out: Partial<Record<Cat, { ok: number; n: number }>> = {};
+  for (const a of attempts)
+    for (const [c, v] of Object.entries(a.cat_scores ?? {})) {
+      const x = (out[c as Cat] ??= { ok: 0, n: 0 });
+      x.ok += v![0];
+      x.n += v![1];
+    }
+  return out;
+}
+
+/** Váhy oblastí posunuté k slabým oblastiam (základ z predlohy zostáva aspoň z polovice). */
+export function weakWeights(acc: Partial<Record<Cat, { ok: number; n: number }>>): Record<Cat, number> {
+  const out = {} as Record<Cat, number>;
+  for (const c of CAT_ORDER) {
+    const a = acc[c];
+    const miss = a && a.n >= 5 ? 1 - a.ok / a.n : 0.5; // neznáme berieme ako stredne slabé
+    out[c] = CAT_WEIGHTS[c] * (0.6 + 1.4 * miss);
+  }
+  return out;
+}
+
+export function fmtElapsed(sec: number): string {
+  return fmtTime(sec);
 }

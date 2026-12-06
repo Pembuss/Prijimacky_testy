@@ -3,7 +3,7 @@
   import { app } from '../lib/state.svelte';
   import { getAttempt } from '../lib/api';
   import { fmtDate, fmtTime, isCorrect } from '../lib/test';
-  import { CAT_NAMES, CAT_ORDER } from '../lib/types';
+  import { CAT_NAMES, CAT_ORDER, KIND_NAMES } from '../lib/types';
   import type { Attempt } from '../lib/types';
 
   let { attempt: given = null, id = '', fresh = false }: { attempt?: Attempt | null; id?: string; fresh?: boolean } = $props();
@@ -36,10 +36,10 @@
       <div class="row sp">
         <div>
           <div class="scorebig">{a.score}<span class="muted" style="font-size:1.2rem">/{a.max_score}</span></div>
-          <div class="muted">{pct}% · test {a.mode} min</div>
+          <div class="muted">{pct}% · {a.kind && a.kind !== 'test' ? KIND_NAMES[a.kind] + (a.area ? ' · ' + CAT_NAMES[a.area] : '') : 'test ' + a.mode + ' min'}</div>
         </div>
         <div style="text-align:right" class="small muted">
-          {fmtDate(a.started_at)}<br />čas {fmtTime(a.duration_sec)} / {fmtTime(a.time_limit_sec)}
+          {fmtDate(a.started_at)}<br />čas {fmtTime(a.duration_sec)}{#if a.time_limit_sec} / {fmtTime(a.time_limit_sec)}{:else} (bez limitu){/if}
           {#if a.auto_submitted}<br /><span class="pill warn">odovzdané automaticky</span>{/if}
         </div>
       </div>
@@ -86,6 +86,6 @@
     {:else}
       <div class="card muted">Detail otázok nie je k dispozícii.</div>
     {/if}
-    <div class="row"><a class="btn" href="#/">Ďalší test</a>{#if !fresh}<button class="btn alt" onclick={() => history.back()}>← Späť</button>{/if}</div>
+    <div class="row no-print"><a class="btn" href="#/">Ďalší test</a><button class="btn alt" onclick={() => window.print()}>🖨️ Tlačiť / uložiť ako PDF</button>{#if !fresh}<button class="btn alt" onclick={() => history.back()}>← Späť</button>{/if}</div>
   {/if}
 </div>

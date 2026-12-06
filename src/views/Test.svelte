@@ -2,13 +2,17 @@
   import { onMount } from 'svelte';
   import { abandonTest, app, finishTest, persistActive } from '../lib/state.svelte';
   import { fmtTime } from '../lib/test';
+  import { keepAwake } from '../lib/wakelock';
+  import { KIND_NAMES } from '../lib/types';
 
   const t = $derived(app.active!);
   let now = $state(Date.now());
   let confirm = $state(false);
   let navOpen = $state(false);
   let done = false;
-  const remaining = $derived(Math.max(0, t.limitSec - (now - t.started) / 1000));
+  const limited = $derived(t.limitSec > 0);
+  const elapsed = $derived(Math.max(0, (now - t.started) / 1000));
+  const remaining = $derived(limited ? Math.max(0, t.limitSec - elapsed) : elapsed);
   const answered = $derived(t.answers.filter((a) => a !== null).length);
   const q = $derived(app.qmap.get(t.items[t.idx].id)!);
   const item = $derived(t.items[t.idx]);
@@ -23,9 +27,10 @@
   onMount(() => {
     const id = setInterval(() => {
       now = Date.now();
-      if (!done && (now - t.started) / 1000 >= t.limitSec) void submit(true);
+      if (!done && t.limitSec > 0 && (now - t.started) / 1000 >= t.limitSec) void submit(true);
     }, 500);
-    return () => clearInterval(id);
+    keepAwake(true);
+    return () => { clearInterval(id); keepAwake(false); };
   });
 
   function pick(i: number) { t.answers[t.idx] = t.answers[t.idx] === i ? null : i; persistActive(); }
@@ -37,7 +42,7 @@
 
 <div class="testbar">
   <div class="in">
-    <span class="timer" class:low={remaining < 300} class:crit={remaining < 60}>⏱ {fmtTime(remaining)}</span>
+    <span class="timer" class:low={limited && remaining < 300} class:crit={limited && remaining < 60} title={KIND_NAMES[t.kind ?? 'test']}>⏱ {fmtTime(remaining)}</span>
     <span class="muted small" style="margin-right:auto">{t.idx + 1}/{t.items.length} · zodpovedané {answered}</span>
     <button class="btn alt sm" onclick={() => (navOpen = !navOpen)}>☰ Prehľad</button>
     <button class="btn gold sm" onclick={() => (confirm = true)}>Odovzdať</button>
@@ -86,7 +91,7 @@
     <div class="modal">
       <h2 style="margin-top:0">Odovzdať test?</h2>
       <p>Zodpovedané: <b>{answered}/{t.items.length}</b>{#if answered < t.items.length}<br /><span class="err">Nezodpovedané otázky sa ráta ako nesprávne.</span>{/if}</p>
-      <p class="muted small">Zostáva {fmtTime(remaining)}.</p>
+      {#if limited}<p class="muted small">Zostáva {fmtTime(remaining)}.</p>{:else}<p class="muted small">Tréning bez časového limitu · uplynulo {fmtTime(elapsed)}.</p>{/if}
       <div class="row">
         <button class="btn" onclick={() => submit(false)}>Odovzdať</button>
         <button class="btn alt" onclick={() => (confirm = false)}>Pokračovať v teste</button>

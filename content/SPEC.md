@@ -9,7 +9,7 @@ na súkromné bilingválne gymnázium. Predloha: `content/predloha.pdf` (Súkrom
 |---|---|---|---|
 | sj | Slovenský jazyk a literatúra | 20/70 | slovensky |
 | bio | Biológia človeka a prírodopis | 5/70 | slovensky (občas anglicky) |
-| uk | Reálie UK a USA (história, štát, kultúra) | 5/70 | anglicky |
+| real | Slovenské reálie (geografia, história, tradície, osobnosti) | 5/70 | mix sk/en |
 | en | Anglická gramatika, slovná zásoba, reading | 20/70 | anglicky |
 | sci | Geografia, chémia, fyzika | 10/70 | mix: slovensky aj anglicky |
 | mat | Matematika (slovné úlohy, geometria, trojčlenka…) | 5/70 | prevažne anglicky, niekedy slovensky |

@@ -24,7 +24,9 @@ for (const f of fs.readdirSync(rawDir).filter((x) => x.endsWith('.json')).sort()
 const used = new Set(questions.map((q) => q.pid).filter(Boolean));
 for (const k of Object.keys(passages)) if (!used.has(k)) delete passages[k];
 fs.mkdirSync('public', { recursive: true });
-fs.writeFileSync('public/questions.json', JSON.stringify({ passages, questions }));
+const d = new Date();
+const version = `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, '0')}.${String(d.getDate()).padStart(2, '0')}`;
+fs.writeFileSync('public/questions.json', JSON.stringify({ meta: { version, count: questions.length }, passages, questions }));
 const by = {};
 questions.forEach((q) => (by[q.cat] = (by[q.cat] ?? 0) + 1));
 console.log(`Banka: ${questions.length} otázok (vyradených/neoverených: ${dropped}), textov ${Object.keys(passages).length}`, by);
