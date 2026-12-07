@@ -47,6 +47,7 @@ export interface Attempt {
   score: number;
   max_score: number;
   auto_submitted: boolean;
+  excluded?: boolean; // vyradený adminom zo štatistiky
   cat_scores: CatScores;
   items?: TestItem[];
   answers?: (number | null)[]; // zobrazený index, null = nezodpovedané

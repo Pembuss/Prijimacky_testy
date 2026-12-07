@@ -10,7 +10,7 @@ export const sb: SupabaseClient | null = configured
   : null;
 
 const toEmail = (username: string) => `${username.trim().toLowerCase()}@${EMAIL_DOMAIN}`;
-const LIST_COLS = 'id,user_id,kind,area,mode,started_at,finished_at,duration_sec,time_limit_sec,score,max_score,auto_submitted,cat_scores';
+const LIST_COLS = 'id,user_id,kind,area,mode,started_at,finished_at,duration_sec,time_limit_sec,score,max_score,auto_submitted,excluded,cat_scores';
 
 // ---------- lokálne úložisko ----------
 const LS_ATTEMPTS = 'pm_attempts_local';
@@ -88,7 +88,7 @@ export const pendingCount = () => readJson<Attempt[]>(LS_PENDING, []).length;
 
 export async function listMyAttempts(): Promise<Attempt[]> {
   if (!sb) return readJson<Attempt[]>(LS_ATTEMPTS, []).map(strip).sort((a, b) => b.started_at.localeCompare(a.started_at));
-  const { data, error } = await sb.from('attempts').select(LIST_COLS).order('started_at', { ascending: false });
+  const { data, error } = await sb.from('attempts').select(LIST_COLS).eq('excluded', false).order('started_at', { ascending: false });
   if (error) throw error;
   return data as Attempt[];
 }
@@ -101,7 +101,7 @@ export async function seenQuestionIds(): Promise<Set<string>> {
     for (const a of readJson<Attempt[]>(LS_ATTEMPTS, [])) a.items?.forEach((i) => seen.add(i.id));
     return seen;
   }
-  const { data } = await sb.from('attempts').select('items').order('started_at', { ascending: false }).limit(30);
+  const { data } = await sb.from('attempts').select('items').eq('excluded', false).order('started_at', { ascending: false }).limit(30);
   for (const r of data ?? []) (r.items as { id: string }[] | null)?.forEach((i) => seen.add(i.id));
   return seen;
 }
@@ -109,7 +109,7 @@ export async function seenQuestionIds(): Promise<Set<string>> {
 /** Posledné pokusy aj s otázkami a odpoveďami (na opakovanie chýb). */
 export async function recentAttemptsFull(limit = 40): Promise<Attempt[]> {
   if (!sb) return readJson<Attempt[]>(LS_ATTEMPTS, []).sort((a, b) => b.started_at.localeCompare(a.started_at)).slice(0, limit);
-  const { data, error } = await sb.from('attempts').select('id,started_at,items,answers').order('started_at', { ascending: false }).limit(limit);
+  const { data, error } = await sb.from('attempts').select('id,started_at,items,answers').eq('excluded', false).order('started_at', { ascending: false }).limit(limit);
   if (error) throw error;
   return data as Attempt[];
 }
@@ -136,6 +136,19 @@ export async function adminListAttempts(): Promise<Attempt[]> {
   const { data, error } = await sb!.from('attempts').select(LIST_COLS).order('started_at', { ascending: false }).limit(5000);
   if (error) throw error;
   return data as Attempt[];
+}
+
+/** Vyradí test zo štatistiky (alebo ho vráti späť). */
+export async function adminSetExcluded(id: string, excluded: boolean) {
+  const { data, error } = await sb!.from('attempts').update({ excluded }).eq('id', id).select('id');
+  if (error) throw error;
+  if (!data?.length) throw new Error('Test sa nepodarilo upraviť (chýba oprávnenie – je spustená migrácia databázy 1.5.0?).');
+}
+/** Natrvalo vymaže test. */
+export async function adminDeleteAttempt(id: string) {
+  const { data, error } = await sb!.from('attempts').delete().eq('id', id).select('id');
+  if (error) throw error;
+  if (!data?.length) throw new Error('Test sa nepodarilo vymazať (chýba oprávnenie – je spustená migrácia databázy 1.5.0?).');
 }
 
 async function adminCall(body: Record<string, unknown>) {

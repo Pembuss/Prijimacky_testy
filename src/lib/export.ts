@@ -19,13 +19,15 @@ export async function exportProgress(users: Profile[], attempts: Attempt[]) {
   s1.columns = [
     { header: 'Meno', key: 'u', width: 18 }, { header: 'Zobrazené meno', key: 'd', width: 22 }, { header: 'Pokusov', key: 'n', width: 10 },
     { header: 'Priemer %', key: 'avg', width: 11 }, { header: 'Najlepší %', key: 'best', width: 11 }, { header: 'Posledný pokus', key: 'last', width: 18 },
+    { header: 'Čas spolu (h)', key: 'h', width: 13 },
     ...CAT_ORDER.map((c) => ({ header: CAT_NAMES[c] + ' %', key: c, width: 16 }))
   ];
   for (const u of users.filter((x) => x.role === 'user')) {
-    const at = attempts.filter((a) => a.user_id === u.id);
+    const at = attempts.filter((a) => a.user_id === u.id && !a.excluded);
     const pct = at.map((a) => (a.max_score ? (a.score / a.max_score) * 100 : 0));
     const row: Record<string, unknown> = {
       u: u.username, d: u.display_name ?? '', n: at.length,
+      h: Math.round(at.reduce((s, a) => s + (a.duration_sec || 0), 0) / 36) / 100,
       avg: pct.length ? Math.round(pct.reduce((s, v) => s + v, 0) / pct.length) : '', best: pct.length ? Math.round(Math.max(...pct)) : '',
       last: at[0] ? new Date(at[0].started_at) : ''
     };
@@ -42,14 +44,14 @@ export async function exportProgress(users: Profile[], attempts: Attempt[]) {
   s2.columns = [
     { header: 'Žiak', key: 'u', width: 18 }, { header: 'Začiatok', key: 's', width: 18 }, { header: 'Druh', key: 'k', width: 22 },
     { header: 'Test (min)', key: 'm', width: 10 }, { header: 'Body', key: 'p', width: 8 }, { header: 'Max', key: 'x', width: 8 },
-    { header: '%', key: 'pc', width: 8 }, { header: 'Čas (min:s)', key: 't', width: 12 }, { header: 'Automaticky', key: 'au', width: 12 },
+    { header: '%', key: 'pc', width: 8 }, { header: 'Čas (min:s)', key: 't', width: 12 }, { header: 'Automaticky', key: 'au', width: 12 }, { header: 'Vyradený', key: 'ex', width: 10 },
     ...CAT_ORDER.map((c) => ({ header: CAT_NAMES[c], key: c, width: 14 }))
   ];
   for (const a of attempts) {
     const row: Record<string, unknown> = {
       u: byId.get(a.user_id ?? '')?.username ?? '', s: new Date(a.started_at), k: KIND_NAMES[a.kind ?? 'test'],
       m: a.mode || '', p: a.score, x: a.max_score, pc: a.max_score ? Math.round((a.score / a.max_score) * 100) : 0,
-      t: `${Math.floor(a.duration_sec / 60)}:${String(a.duration_sec % 60).padStart(2, '0')}`, au: a.auto_submitted ? 'áno' : ''
+      t: `${Math.floor(a.duration_sec / 60)}:${String(a.duration_sec % 60).padStart(2, '0')}`, au: a.auto_submitted ? 'áno' : '', ex: a.excluded ? 'áno' : ''
     };
     for (const c of CAT_ORDER) { const v = a.cat_scores?.[c]; row[c] = v ? `${v[0]}/${v[1]}` : ''; }
     s2.addRow(row);

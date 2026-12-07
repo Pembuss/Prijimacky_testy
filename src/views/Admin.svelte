@@ -1,7 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte';
   import * as api from '../lib/api';
-  import { fmtDate } from '../lib/test';
+  import { fmtDate, fmtTime } from '../lib/test';
   import { CAT_NAMES, CAT_ORDER, KIND_NAMES } from '../lib/types';
   import { exportProgress } from '../lib/export';
   import type { Attempt, Cat, Profile } from '../lib/types';
@@ -28,15 +28,54 @@
   onMount(load);
 
   const byUser = $derived(users.filter((u) => u.role === 'user').map((u) => {
-    const at = attempts.filter((a) => a.user_id === u.id);
+    const all = attempts.filter((a) => a.user_id === u.id);
+    const at = all.filter((a) => !a.excluded); // štatistika bez vyradených testov
+    const totalSec = at.reduce((s, a) => s + (a.duration_sec || 0), 0);
     const avg = at.length ? Math.round(at.reduce((s, a) => s + (a.score / a.max_score) * 100, 0) / at.length) : null;
     const counts: Record<number, number> = {};
     at.forEach((a) => (counts[a.mode] = (counts[a.mode] ?? 0) + 1));
     const cats: Partial<Record<Cat, [number, number]>> = {};
     at.forEach((a) => Object.entries(a.cat_scores ?? {}).forEach(([c, v]) => { const x = (cats[c as Cat] ??= [0, 0]); x[0] += v![0]; x[1] += v![1]; }));
-    return { u, at, avg, counts, cats, last: at[0]?.started_at };
+    return { u, all, at, avg, counts, cats, totalSec, last: at[0]?.started_at };
   }));
   const current = $derived(byUser.find((x) => x.u.id === sel));
+  const fmtTotal = (sec: number) => {
+    const m = Math.round(sec / 60);
+    return m < 60 ? `${m} min` : `${Math.floor(m / 60)} h ${String(m % 60).padStart(2, '0')} min`;
+  };
+
+  // ---- vyradenie / vymazanie testu s dvojitým potvrdením ----
+  let pending = $state<{ a: Attempt; action: 'exclude' | 'delete'; step: 1 | 2 } | null>(null);
+  function ask(e: Event, a: Attempt, action: 'exclude' | 'delete') {
+    e.stopPropagation();
+    pending = { a, action, step: 1 };
+  }
+  async function confirmAction() {
+    if (!pending) return;
+    if (pending.step === 1) { pending.step = 2; return; }
+    const { a, action } = pending;
+    pending = null; err = ''; msg = '';
+    try {
+      if (action === 'delete') {
+        await api.adminDeleteAttempt(a.id);
+        attempts = attempts.filter((x) => x.id !== a.id);
+        msg = `Test z ${fmtDate(a.started_at)} bol natrvalo vymazaný.`;
+      } else {
+        await api.adminSetExcluded(a.id, true);
+        attempts = attempts.map((x) => (x.id === a.id ? { ...x, excluded: true } : x));
+        msg = `Test z ${fmtDate(a.started_at)} bol vyradený zo štatistiky.`;
+      }
+    } catch (e2) { err = (e2 as Error).message; }
+  }
+  async function restore(e: Event, a: Attempt) {
+    e.stopPropagation();
+    if (!confirm(`Vrátiť test z ${fmtDate(a.started_at)} späť do štatistiky?`)) return;
+    try {
+      await api.adminSetExcluded(a.id, false);
+      attempts = attempts.map((x) => (x.id === a.id ? { ...x, excluded: false } : x));
+      msg = 'Test je opäť započítaný v štatistike.'; err = '';
+    } catch (e2) { err = (e2 as Error).message; }
+  }
 
   function genPw() {
     const w = 'abcdefghjkmnpqrstuvwxyz23456789';
@@ -104,14 +143,14 @@
     {#if !current}
       <div class="card scroll">
         <table>
-          <thead><tr><th>Používateľ</th><th>Testy</th><th>Priemer</th><th>Posledný test</th></tr></thead>
+          <thead><tr><th>Používateľ</th><th>Testy</th><th>Priemer</th><th>Čas spolu</th><th>Posledný test</th></tr></thead>
           <tbody>
             {#each byUser as x}
               <tr class="click" onclick={() => (sel = x.u.id)}>
                 <td><b>{x.u.display_name || x.u.username}</b><br /><span class="muted small">{x.u.username}</span></td>
-                <td>{x.at.length}</td><td>{x.avg === null ? '—' : x.avg + '%'}</td><td>{x.last ? fmtDate(x.last) : '—'}</td>
+                <td>{x.at.length}</td><td>{x.avg === null ? '—' : x.avg + '%'}</td><td>{x.at.length ? fmtTotal(x.totalSec) : '—'}</td><td>{x.last ? fmtDate(x.last) : '—'}</td>
               </tr>
-            {:else}<tr><td colspan="4" class="muted">Zatiaľ žiadni používatelia. Vytvor ich v záložke „Používatelia“.</td></tr>{/each}
+            {:else}<tr><td colspan="5" class="muted">Zatiaľ žiadni používatelia. Vytvor ich v záložke „Používatelia“.</td></tr>{/each}
           </tbody>
         </table>
       </div>
@@ -121,6 +160,7 @@
       <div class="card row">
         <div><div class="scorebig">{current.at.length}</div><span class="muted small">testov</span></div>
         <div><div class="scorebig">{current.avg ?? '—'}{current.avg !== null ? '%' : ''}</div><span class="muted small">priemer</span></div>
+        <div><div class="scorebig">{fmtTotal(current.totalSec)}</div><span class="muted small">čas testovania spolu</span></div>
         <div class="small">
           {#each Object.entries(current.counts).sort((a, b) => +a[0] - +b[0]) as [m, n]}<span class="pill" style="margin-right:4px">{m} min × {n}</span>{/each}
         </div>
@@ -137,17 +177,24 @@
       </div>
       <div class="card scroll">
         <table>
-          <thead><tr><th>Kedy</th><th>Druh</th><th>Výsledok</th><th></th></tr></thead>
+          <thead><tr><th>Kedy</th><th>Druh</th><th>Výsledok</th><th>Čas</th><th></th><th class="no-print"></th></tr></thead>
           <tbody>
-            {#each current.at as a}
-              <tr class="click" onclick={() => (location.hash = `#/attempt/${a.id}`)}>
+            {#each current.all as a (a.id)}
+              <tr class="click" class:excl={a.excluded} onclick={() => (location.hash = `#/attempt/${a.id}`)}>
                 <td>{fmtDate(a.started_at)}</td><td>{kindLabel(a)}</td><td><b>{a.score}/{a.max_score}</b> ({pct(a)}%)</td>
-                <td>{#if a.auto_submitted}<span class="pill warn">čas vypršal</span>{/if}</td>
+                <td>{fmtTime(a.duration_sec)}</td>
+                <td>{#if a.excluded}<span class="pill">vyradený</span> {/if}{#if a.auto_submitted}<span class="pill warn">čas vypršal</span>{/if}</td>
+                <td class="no-print"><div class="row" style="flex-wrap:nowrap;gap:4px">
+                  {#if a.excluded}<button class="btn alt sm" onclick={(e) => restore(e, a)}>Vrátiť</button>
+                  {:else}<button class="btn alt sm" title="Nezapočítavať do štatistiky" onclick={(e) => ask(e, a, 'exclude')}>Vyradiť</button>{/if}
+                  <button class="btn danger sm" title="Natrvalo vymazať" onclick={(e) => ask(e, a, 'delete')}>Vymazať</button>
+                </div></td>
               </tr>
             {/each}
           </tbody>
         </table>
       </div>
+      <p class="muted small">Vyradený test sa nezapočítava do priemeru, času, oblastí ani do štatistík žiaka (žiak ho už nevidí v histórii), ale dá sa vrátiť. Vymazanie je nevratné.</p>
     {/if}
 
   {:else if tab === 'questions'}
@@ -201,3 +248,32 @@
     </div>
   {/if}
 </div>
+
+{#if pending}
+  {@const a = pending.a}
+  {@const isDel = pending.action === 'delete'}
+  <div class="overlay" role="presentation" onclick={(e) => { if (e.target === e.currentTarget) pending = null; }}>
+    <div class="modal" role="dialog" aria-modal="true">
+      <div class="muted small">Potvrdenie {pending.step} z 2</div>
+      <h3 style="margin:4px 0 10px">{isDel ? 'Vymazať test natrvalo?' : 'Vyradiť test zo štatistiky?'}</h3>
+      <div class="card" style="margin:0 0 12px">
+        <b>{current?.u.display_name || current?.u.username}</b><br />
+        {fmtDate(a.started_at)} · {kindLabel(a)}<br />
+        Výsledok {a.score}/{a.max_score} ({pct(a)} %) · čas {fmtTime(a.duration_sec)}{#if a.auto_submitted} · čas vypršal{/if}
+      </div>
+      {#if pending.step === 1}
+        <p class="small">{isDel ? 'Test aj všetky jeho odpovede sa odstránia z databázy.' : 'Test sa prestane započítavať do priemeru, času testovania a štatistík. Neskôr ho môžeš vrátiť.'}</p>
+        <div class="row sp"><button class="btn alt" onclick={() => (pending = null)}>Zrušiť</button><button class="btn" class:danger={isDel} onclick={confirmAction}>Pokračovať</button></div>
+      {:else}
+        <p class="small"><b>{isDel ? 'Naozaj? Toto sa NEDÁ vrátiť späť.' : 'Naozaj chceš tento test vyradiť?'}</b></p>
+        <!-- tlačidlá sú prehodené, aby dvojklik omylom nepotvrdil oba kroky -->
+        <div class="row sp"><button class="btn" class:danger={isDel} onclick={confirmAction}>{isDel ? 'Áno, natrvalo vymazať' : 'Áno, vyradiť'}</button><button class="btn alt" onclick={() => (pending = null)}>Zrušiť</button></div>
+      {/if}
+    </div>
+  </div>
+{/if}
+
+<style>
+  tr.excl td { opacity: .5; text-decoration: line-through; }
+  tr.excl td:nth-last-child(-n + 2) { opacity: 1; text-decoration: none; }
+</style>
