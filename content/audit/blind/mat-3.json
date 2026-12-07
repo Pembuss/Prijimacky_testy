@@ -1,0 +1,327 @@
+{
+ "pack": "mat-3",
+ "cat": "mat",
+ "passages": {},
+ "questions": [
+  {
+   "id": "mat-069",
+   "q": "Súčet veku mamy a dcéry je 50 rokov. Mama je o 26 rokov staršia ako dcéra. Koľko rokov má dcéra?",
+   "opts": [
+    "12",
+    "38",
+    "24",
+    "13"
+   ]
+  },
+  {
+   "id": "mat-070",
+   "q": "What is the greatest common divisor of 48 and 36?",
+   "opts": [
+    "12",
+    "24",
+    "144",
+    "6"
+   ]
+  },
+  {
+   "id": "mat-071",
+   "q": "What is the lowest common multiple of 12 and 18?",
+   "opts": [
+    "72",
+    "6",
+    "36",
+    "216"
+   ]
+  },
+  {
+   "id": "mat-072",
+   "q": "Which of these numbers is a prime number?",
+   "opts": [
+    "53",
+    "57",
+    "51",
+    "91"
+   ]
+  },
+  {
+   "id": "mat-073",
+   "q": "Z autobusovej stanice odídu súčasne dva autobusy. Jeden odchádza každých 12 minút, druhý každých 20 minút. Po koľkých minútach odídu znova súčasne?",
+   "opts": [
+    "40 minút",
+    "120 minút",
+    "32 minút",
+    "60 minút"
+   ]
+  },
+  {
+   "id": "mat-074",
+   "q": "Which digit can replace * so that the number 52* is divisible by 9?",
+   "opts": [
+    "0",
+    "2",
+    "7",
+    "4"
+   ]
+  },
+  {
+   "id": "mat-075",
+   "q": "The angles of a triangle are in the ratio 2 : 3 : 4. How large is the largest angle?",
+   "opts": [
+    "80°",
+    "90°",
+    "60°",
+    "72°"
+   ]
+  },
+  {
+   "id": "mat-076",
+   "q": "Two interior angles of a triangle are 35° and 80°. How large is the exterior angle at the third vertex?",
+   "opts": [
+    "145°",
+    "65°",
+    "100°",
+    "115°"
+   ]
+  },
+  {
+   "id": "mat-077",
+   "q": "Rovnoramenný trojuholník má uhol pri hlavnom vrchole 40°. Aký veľký je uhol pri základni?",
+   "opts": [
+    "40°",
+    "140°",
+    "100°",
+    "70°"
+   ]
+  },
+  {
+   "id": "mat-078",
+   "q": "A circle has a radius of 7 cm. Using π = 22/7, what is its area?",
+   "opts": [
+    "44 cm²",
+    "49 cm²",
+    "308 cm²",
+    "154 cm²"
+   ]
+  },
+  {
+   "id": "mat-079",
+   "q": "The area of a circle is 25π cm². What is its diameter?",
+   "opts": [
+    "25 cm",
+    "5 cm",
+    "10 cm",
+    "50 cm"
+   ]
+  },
+  {
+   "id": "mat-080",
+   "q": "A cube has a volume of 64 cm³. What is its surface area?",
+   "opts": [
+    "384 cm²",
+    "48 cm²",
+    "96 cm²",
+    "64 cm²"
+   ]
+  },
+  {
+   "id": "mat-081",
+   "q": "Aký je povrch kvádra s rozmermi 5 cm, 4 cm a 3 cm?",
+   "opts": [
+    "60 cm²",
+    "47 cm²",
+    "94 cm²",
+    "188 cm²"
+   ]
+  },
+  {
+   "id": "mat-082",
+   "q": "An aquarium is 60 cm long, 30 cm wide and 40 cm high. How many litres of water does it hold when full?",
+   "opts": [
+    "120 L",
+    "7.2 L",
+    "72 L",
+    "720 L"
+   ]
+  },
+  {
+   "id": "mat-083",
+   "q": "A car drives at 90 km/h. What is its speed in m/s?",
+   "opts": [
+    "25 m/s",
+    "9 m/s",
+    "32.4 m/s",
+    "15 m/s"
+   ]
+  },
+  {
+   "id": "mat-084",
+   "q": "Premeň: 0,35 m² =",
+   "opts": [
+    "35 cm²",
+    "3 500 cm²",
+    "350 cm²",
+    "35 000 cm²"
+   ]
+  },
+  {
+   "id": "mat-085",
+   "q": "How many millilitres are 3 litres and 50 millilitres?",
+   "opts": [
+    "3 500 ml",
+    "350 ml",
+    "3 050 ml",
+    "3 005 ml"
+   ]
+  },
+  {
+   "id": "mat-086",
+   "q": "How many axes of symmetry does a regular hexagon have?",
+   "opts": [
+    "12",
+    "3",
+    "4",
+    "6"
+   ]
+  },
+  {
+   "id": "mat-087",
+   "q": "Ktorý z týchto štvoruholníkov nemá žiadnu os súmernosti?",
+   "opts": [
+    "rovnobežník, ktorý nie je obdĺžnik ani kosoštvorec",
+    "rovnoramenný lichobežník",
+    "štvorec",
+    "kosoštvorec"
+   ]
+  },
+  {
+   "id": "mat-088",
+   "q": "What is the area of a trapezium with parallel sides 10 cm and 6 cm and height 5 cm?",
+   "opts": [
+    "40 cm²",
+    "60 cm²",
+    "30 cm²",
+    "80 cm²"
+   ]
+  },
+  {
+   "id": "mat-089",
+   "q": "The diagonals of a rhombus are 10 cm and 24 cm long. What is the perimeter of the rhombus?",
+   "opts": [
+    "34 cm",
+    "26 cm",
+    "52 cm",
+    "120 cm"
+   ]
+  },
+  {
+   "id": "mat-090",
+   "q": "What is the sum of the interior angles of a hexagon?",
+   "opts": [
+    "1 080°",
+    "360°",
+    "720°",
+    "540°"
+   ]
+  },
+  {
+   "id": "mat-091",
+   "q": "A menu offers 3 soups, 4 main courses and 2 desserts. How many different three-course meals (one of each) can you choose?",
+   "opts": [
+    "12",
+    "18",
+    "9",
+    "24"
+   ]
+  },
+  {
+   "id": "mat-092",
+   "q": "Koľko rôznych trojciferných čísel možno vytvoriť z číslic 1, 2, 3, ak sa každá použije práve raz?",
+   "opts": [
+    "3",
+    "9",
+    "27",
+    "6"
+   ]
+  },
+  {
+   "id": "mat-093",
+   "q": "Five friends meet and each two of them shake hands exactly once. How many handshakes are there in total?",
+   "opts": [
+    "20",
+    "10",
+    "15",
+    "25"
+   ]
+  },
+  {
+   "id": "mat-094",
+   "q": "A bag contains 3 red, 5 blue and 2 green balls. One ball is drawn at random. What is the probability that it is not red?",
+   "opts": [
+    "7/10",
+    "3/7",
+    "3/10",
+    "1/2"
+   ]
+  },
+  {
+   "id": "mat-095",
+   "q": "A fair six-sided die is rolled once. What is the probability of getting a number greater than 4 or the number 1?",
+   "opts": [
+    "1/3",
+    "1/6",
+    "2/3",
+    "1/2"
+   ]
+  },
+  {
+   "id": "mat-096",
+   "q": "Aký je 10. člen postupnosti 3, 7, 11, 15, ...?",
+   "opts": [
+    "37",
+    "39",
+    "40",
+    "43"
+   ]
+  },
+  {
+   "id": "mat-097",
+   "q": "What is the next number in the sequence 2, 6, 18, 54, ...?",
+   "opts": [
+    "216",
+    "148",
+    "108",
+    "162"
+   ]
+  },
+  {
+   "id": "mat-098",
+   "q": "What is the arithmetic mean of the numbers 4, 7, 9 and 12?",
+   "opts": [
+    "7.5",
+    "32",
+    "8",
+    "9"
+   ]
+  },
+  {
+   "id": "mat-099",
+   "q": "The mean of five numbers is 14. Four of them are 10, 12, 13 and 15. What is the fifth number?",
+   "opts": [
+    "18",
+    "14",
+    "25",
+    "20"
+   ]
+  },
+  {
+   "id": "mat-100",
+   "q": "Four runners finished a race. A finished before B, C finished after B, and D finished before A. Who finished second?",
+   "opts": [
+    "C",
+    "A",
+    "B",
+    "D"
+   ]
+  }
+ ]
+}

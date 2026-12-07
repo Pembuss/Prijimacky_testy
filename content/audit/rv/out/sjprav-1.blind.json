@@ -1,0 +1,107 @@
+{
+ "sj-pravopis-005": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://pravidla.juls.savba.sk/",
+  "evidence": "Predložky v texte: pred (domom), k (rieke), do (lesa) = 3; „von“ je príslovka.",
+  "note": ""
+ },
+ "sj-pravopis-006": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://pravidla.juls.savba.sk/",
+  "evidence": "pôjdeme = tvar budúceho času slovesa ísť, 1. os. mn. č. (my pôjdeme).",
+  "note": ""
+ },
+ "sj-pravopis-007": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://pravidla.juls.savba.sk/",
+  "evidence": "s dedkom – predložka s + inštrumentál = 7. pád.",
+  "note": ""
+ },
+ "sj-pravopis-018": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://pravidla.juls.savba.sk/",
+  "evidence": "„Sedeli sme v prvom rade a pozerali sme…“ – zlučovací vzťah, pred a sa čiarka nepíše.",
+  "note": ""
+ },
+ "sj-pravopis-024": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://slovnik.juls.savba.sk/",
+  "evidence": "Správne „krásny“ (vzor pekný, koncovka -y); tvar „krásný“ je chybný.",
+  "note": ""
+ },
+ "sj-pravopis-025": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://pravidla.juls.savba.sk/",
+  "evidence": "N mn. č. stromy (vzor dub); susedia, kamaráti (vzor chlap) – a, b, c chybné.",
+  "note": ""
+ },
+ "sj-pravopis-029": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://www.teraz.sk/slovencina/slovencina-kedy-vokalizujeme-predlozk/399385-clanok.html",
+  "evidence": "vokalizujeme, keď nasledujúce slovo „začína na rovnakú či výslovnostne podobnú spoluhlásku“ (vo svete)",
+  "note": "Zvolen začína skupinou zv- → vo Zvolene (úzus aj: Technická univerzita vo Zvolene). Z/Zo nehodí sa (lokál)."
+ },
+ "sj-pravopis-032": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://pravidla.juls.savba.sk/",
+  "evidence": "Pred a v zlučovacom vzťahu sa čiarka nepíše; pred ale, no, lebo sa píše.",
+  "note": ""
+ },
+ "sj-pravopis-036": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://pravidla.juls.savba.sk/",
+  "evidence": "Viacslovné zemepisné názvy pohorí: každé slovo veľkým – Nízke Tatry.",
+  "note": ""
+ },
+ "sj-pravopis-044": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://slovnik.juls.savba.sk/",
+  "evidence": "zemeguľa = zem + guľa (zložené slovo); ostatné odvodené príponou.",
+  "note": ""
+ },
+ "sj-pravopis-053": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://pravidla.juls.savba.sk/",
+  "evidence": "neznámy = ne- + známy; ostatné dvojice sú antonymá iných slov.",
+  "note": ""
+ },
+ "sj-pravopis-064": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://slovnik.juls.savba.sk/",
+  "evidence": "vari – častica (vyjadruje pochybnosť/prekvapenie v otázke).",
+  "note": ""
+ },
+ "sj-pravopis-069": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://slovnik.juls.savba.sk/",
+  "evidence": "dievča – podstatné meno stredného rodu (vzor dievča).",
+  "note": ""
+ },
+ "sj-pravopis-072": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://pravidla.juls.savba.sk/",
+  "evidence": "dve + N/A mn. č. → dve knihy.",
+  "note": ""
+ },
+ "sj-pravopis-078": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://pravidla.juls.savba.sk/",
+  "evidence": "nový – vzor pekný; cudzí/páví – vzor cudzí, otcov – vzor otcov.",
+  "note": ""
+ }
+}

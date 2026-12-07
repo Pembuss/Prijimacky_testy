@@ -1,0 +1,66 @@
+{
+  "sci-geo-013": {
+    "changed": [
+      "why"
+    ],
+    "note": "Opravená logika why."
+  },
+  "sci-geo-014": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory predĺžené na podobnú dĺžku ako správna odpoveď."
+  },
+  "sci-geo-019": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Správna odpoveď skrátená a neopisuje text doslova, dištraktory podobnej dĺžky."
+  },
+  "sci-geo-022": {
+    "changed": [
+      "passage"
+    ],
+    "note": "V texte p7 doplnené „aj“, aby nevyznieval, že na Dunaji ležia iba tieto dve hlavné mestá."
+  },
+  "sci-geo-031": {
+    "changed": [
+      "opts",
+      "why"
+    ],
+    "note": "Odstránený nepresný a prezrádzajúci doplnok „Greenwich pri Londýne“."
+  },
+  "sci-geo-037": {
+    "changed": [
+      "q",
+      "why"
+    ],
+    "note": "Zo zadania odstránené prezrádzajúce slovo „Pacifický“."
+  },
+  "sci-geo-041": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory uvedené plnými názvami národných parkov (rovnaká dĺžka a štýl)."
+  },
+  "sci-geo-073": {
+    "changed": [
+      "q",
+      "opts",
+      "why"
+    ],
+    "note": "Duplicita so sci-geo-010 nahradená výpočtom vzdialenosti podľa mierky (overené programom)."
+  },
+  "sci-geo-077": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Nezmyselný dištraktor „A metropolis village“ nahradený „A market town“."
+  },
+  "sci-geo-080": {
+    "changed": [
+      "q"
+    ],
+    "note": "Odstránený bohemizmus „srastajú“."
+  }
+}

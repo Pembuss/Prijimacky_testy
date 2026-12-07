@@ -1,0 +1,16 @@
+{
+"sj-skladba-008":{"v":"ok","sev":0,"note":"","fix":""},
+"sj-skladba-009":{"v":"ok","sev":0,"note":"","fix":""},
+"sj-skladba-010":{"v":"ok","sev":0,"note":"","fix":""},
+"sj-skladba-015":{"v":"ok","sev":0,"note":"","fix":""},
+"sj-skladba-025":{"v":"ok","sev":0,"note":"","fix":""},
+"sj-skladba-039":{"v":"ok","sev":0,"note":"","fix":""},
+"sj-skladba-041":{"v":"ok","sev":0,"note":"","fix":""},
+"sj-skladba-044":{"v":"ok","sev":0,"note":"","fix":""},
+"sj-skladba-055":{"v":"ok","sev":0,"note":"","fix":""},
+"sj-skladba-056":{"v":"ok","sev":0,"note":"","fix":""},
+"sj-skladba-059":{"v":"ok","sev":0,"note":"","fix":""},
+"sj-skladba-062":{"v":"ok","sev":0,"note":"","fix":""},
+"sj-skladba-071":{"v":"ok","sev":0,"note":"","fix":""},
+"sj-skladba-078":{"v":"bad_stem","sev":1,"note":"Zadanie sa pýta „na základe ktorého nárečia“, ale možnosť d „kultúrnej češtiny“ nie je nárečie – dištraktor sa vylučuje už zo znenia zadania.","fix":"Zadanie: „Na základe čoho sa Ľudovít Štúr a jeho spolupracovníci v roku 1843 rozhodli vytvoriť spisovnú slovenčinu?“ a možnosti „západoslovenského nárečia / stredoslovenského nárečia / východoslovenského nárečia / kultúrnej češtiny“."}
+}

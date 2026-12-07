@@ -1,0 +1,100 @@
+{
+ "en-vocab-011": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/dictionary/english/flower",
+  "evidence": "flower in a vase; flour = múka.",
+  "note": ""
+ },
+ "en-vocab-019": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/dictionary/english/break",
+  "evidence": "collocation: take a break.",
+  "note": ""
+ },
+ "en-vocab-029": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/dictionary/english/unwise",
+  "evidence": "It was + adjective + to-inf → unwise.",
+  "note": ""
+ },
+ "en-vocab-043": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/dictionary/english/lend",
+  "evidence": "lend = give for a time; borrow = take from someone.",
+  "note": ""
+ },
+ "en-vocab-045": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/dictionary/english/tell",
+  "evidence": "tell somebody a story (said/spoke/talked nemajú nepriamy predmet bez to).",
+  "note": ""
+ },
+ "en-vocab-058": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/dictionary/english/its",
+  "evidence": "its = possessive; it's = it is.",
+  "note": ""
+ },
+ "en-vocab-076": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/dictionary/english/cost-an-arm-and-a-leg",
+  "evidence": "cost an arm and a leg = to be extremely expensive.",
+  "note": ""
+ },
+ "en-vocab-078": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/dictionary/english/you-re-welcome",
+  "evidence": "You're welcome = polite reply to thanks.",
+  "note": ""
+ },
+ "en-vocab-080": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/dictionary/english/all-right",
+  "evidence": "That's all right – accepting an apology.",
+  "note": ""
+ },
+ "en-vocab-088": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/dictionary/english/reliable",
+  "evidence": "reliable = someone who can be trusted.",
+  "note": ""
+ },
+ "en-vocab-091": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/",
+  "evidence": "cousin, uncle, sister = family members; teacher nie.",
+  "note": ""
+ },
+ "en-vocab-093": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/",
+  "evidence": "Friday, Sunday, Monday = days; July = month.",
+  "note": ""
+ },
+ "en-vocab-094": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/",
+  "evidence": "fridge, cooker, microwave = kitchen appliances; sofa = furniture.",
+  "note": ""
+ },
+ "en-vocab-096": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/dictionary/english/lend",
+  "evidence": "požičať niekomu = lend; borrow = požičať si.",
+  "note": ""
+ }
+}

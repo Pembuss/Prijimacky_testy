@@ -1,0 +1,98 @@
+{
+ "sj-pravopis-005": {
+  "changed": [
+   "why"
+  ],
+  "note": "why opravené z „ku“ na „k“ podľa textu."
+ },
+ "sj-pravopis-006": {
+  "changed": [
+   "why"
+  ],
+  "note": "why: pôjdeme nie je dokonavé sloveso, ale budúci tvar nedokonavého ísť."
+ },
+ "sj-pravopis-007": {
+  "changed": [
+   "opts",
+   "why"
+  ],
+  "note": "Možnosti zjednotené na rovnako dlhé tvary (len číslo pádu), why spresnené."
+ },
+ "sj-pravopis-018": {
+  "changed": [
+   "opts",
+   "why"
+  ],
+  "note": "Vyrovnané dĺžky možností a spresnené why (čiarka pred a sa píše v odporovacom/dôsledkovom význame)."
+ },
+ "sj-pravopis-024": {
+  "changed": [
+   "why"
+  ],
+  "note": "why: odstránená nezmyselná časť o y po s."
+ },
+ "sj-pravopis-025": {
+  "changed": [
+   "why"
+  ],
+  "note": "why: doplnená koncovka -ia (susedia)."
+ },
+ "sj-pravopis-029": {
+  "changed": [
+   "q",
+   "why"
+  ],
+  "note": "Zadanie zodpovedá možnostiam (aj Z/Zo); why už netvrdí, že vo sa píše pred každým slovom na z."
+ },
+ "sj-pravopis-032": {
+  "changed": [
+   "why"
+  ],
+  "note": "why: „spájacou“ → „zlučovacou“, štylistická úprava."
+ },
+ "sj-pravopis-036": {
+  "changed": [
+   "why"
+  ],
+  "note": "why: opravené nepravdivé pravidlo o veľkých písmenách vo všetkých slovách."
+ },
+ "sj-pravopis-044": {
+  "changed": [
+   "opts",
+   "why"
+  ],
+  "note": "Správna možnosť vodopád (duplicita s 010) nahradená slovom zemeguľa."
+ },
+ "sj-pravopis-053": {
+  "changed": [
+   "opts",
+   "why"
+  ],
+  "note": "Vyrovnané dĺžky možností (nová dvojica známy – neznámy, dištraktor veselý – smutný)."
+ },
+ "sj-pravopis-064": {
+  "changed": [
+   "q",
+   "why"
+  ],
+  "note": "Citovaná veta v úvodzovkách, zadanie gramaticky upravené; spresnené why."
+ },
+ "sj-pravopis-069": {
+  "changed": [
+   "why"
+  ],
+  "note": "why: dievča má vlastný vzor, nie vzor mesto."
+ },
+ "sj-pravopis-072": {
+  "changed": [
+   "why"
+  ],
+  "note": "why: knihy je tu akuzatív, nie nominatív."
+ },
+ "sj-pravopis-078": {
+  "changed": [
+   "why"
+  ],
+  "note": "why: páví má vlastný vzor páví."
+ }
+}

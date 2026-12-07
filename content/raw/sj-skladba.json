@@ -1,1 +1,1314 @@
-{"batch":"sj-skladba","passages":{"p1":"Večerný les sa ticho ukladal na spánok. Zlatý lúč slnka sa kĺzal po mokrých listoch. Nad potokom sa vznášala hmla ako biely závoj. Z hĺbky lesa sa ozývalo len tiché šumenie vody.","p2":"Starý rybár včera pomaly zahadzoval sieť do jazera.","p3":"Ak zajtra neprší, pôjdeme na výlet. Mama pripravila obed a otec zbalil batohy. Je to dobrý nápad.","p4":"Vietor si pospevoval v korunách stromov. Na stanici som čakal na vlak celú večnosť. Jej hlas znel ako strieborný zvonček.","p5":"Vážená pani riaditeľka,\nžiadam Vás o uvoľnenie môjho syna Petra Nováka z vyučovania dňa 12. marca z dôvodu návštevy lekára. Za pochopenie Vám vopred ďakujem.\nS pozdravom\nJana Nováková","p6":"Včera ráno som zaspal. Vybehol som z domu bez raňajok a dobehol na zastávku v poslednej chvíli. Autobus však práve odišiel. Nakoniec som do školy došiel pešo a prišiel o päť minút neskôr.","p7":"Celé námestie tlieskalo. Večer sme si potom doma pustili Mozarta a dlho sme mlčky počúvali."},"questions":[{"id":"sj-skladba-001","cat":"sj","sub":"druh slohového útvaru","lang":"sk","diff":2,"pid":"p1","q":"O aký slohový útvar ide v ukážke?","opts":["opis","rozprávanie","úvaha","žiadosť"],"a":0,"why":"Text zachytáva vzhľad a atmosféru lesa – ide o opis."},{"id":"sj-skladba-002","cat":"sj","sub":"čítanie s porozumením","lang":"sk","diff":2,"pid":"p1","q":"V ktorom dennom čase sa podľa textu odohráva opis?","opts":["ráno","večer","na poludnie","v noci"],"a":1,"why":"Text hovorí o večernom lese, ktorý sa ukladá na spánok, a o slnečnom lúči."},{"id":"sj-skladba-003","cat":"sj","sub":"čítanie s porozumením","lang":"sk","diff":2,"pid":"p1","q":"S čím sa v texte prirovnáva hmla nad potokom?","opts":["so zlatým lúčom","s tichým šumením","s bielym závojom","s mokrým listom"],"a":2,"why":"Veta znie: hmla ako biely závoj."},{"id":"sj-skladba-004","cat":"sj","sub":"vetné členy","lang":"sk","diff":3,"pid":"p2","q":"Ktoré slová tvoria základnú skladobnú dvojicu vety „Starý rybár včera pomaly zahadzoval sieť do jazera.“?","opts":["rybár – sieť","starý – zahadzoval","rybár – pomaly","rybár – zahadzoval"],"a":3,"why":"Podmet je rybár a prísudok je zahadzoval."},{"id":"sj-skladba-005","cat":"sj","sub":"vetné členy","lang":"sk","diff":2,"pid":"p2","q":"Slovo včera je vo vete „Starý rybár včera pomaly zahadzoval sieť do jazera.“:","opts":["príslovkové určenie času","príslovkové určenie spôsobu","príslovkové určenie miesta","príslovkové určenie príčiny"],"a":0,"why":"Pýtame sa kedy zahadzoval? – včera."},{"id":"sj-skladba-006","cat":"sj","sub":"vetné členy","lang":"sk","diff":1,"pid":"p2","q":"Ktoré slovo je vo vete „Starý rybár včera pomaly zahadzoval sieť do jazera.“ prívlastok?","opts":["včera","starý","pomaly","sieť"],"a":1,"why":"Slovo starý bližšie určuje podstatné meno rybár (aký rybár?)."},{"id":"sj-skladba-007","cat":"sj","sub":"vetné členy","lang":"sk","diff":2,"pid":"p2","q":"Slovo sieť je vo vete „Starý rybár včera pomaly zahadzoval sieť do jazera.“:","opts":["podmet","prívlastok","predmet","prísudok"],"a":2,"why":"Pýtame sa koho? čo? zahadzoval – sieť, je to predmet."},{"id":"sj-skladba-008","cat":"sj","sub":"jednoduchá veta a súvetie","lang":"sk","diff":2,"pid":"p3","q":"Aký druh súvetia je prvá veta textu „Ak zajtra neprší, pôjdeme na výlet.“?","opts":["priraďovacie súvetie","jednoduchá veta","jednočlenná veta","podraďovacie súvetie"],"a":3,"why":"Spojka ak uvádza vedľajšiu vetu podmienkovú, preto ide o podraďovacie súvetie."},{"id":"sj-skladba-009","cat":"sj","sub":"priraďovacie súvetie","lang":"sk","diff":3,"pid":"p3","q":"Aký vzťah je medzi vetami v druhej vete textu „Mama pripravila obed a otec zbalil batohy.“?","opts":["zlučovací","odporovací","vylučovací","dôsledkový"],"a":0,"why":"Spojka a spája dva deje, ktoré prebiehajú vedľa seba – zlučovací vzťah."},{"id":"sj-skladba-010","cat":"sj","sub":"jednoduchá veta a súvetie","lang":"sk","diff":3,"pid":"p3","q":"Koľko viet v texte je súvetí?","opts":["0","2","1","3"],"a":1,"why":"Súvetia sú prvá a druhá veta, tretia veta (Je to dobrý nápad.) je jednoduchá."},{"id":"sj-skladba-011","cat":"sj","sub":"trópy v texte","lang":"sk","diff":2,"pid":"p4","q":"Ktorý umelecký prostriedok je vo vete „Vietor si pospevoval v korunách stromov.“?","opts":["hyperbola","prirovnanie","personifikácia","zdrobnenina"],"a":2,"why":"Vietor sa správa ako človek, ktorý si pospevuje."},{"id":"sj-skladba-012","cat":"sj","sub":"trópy v texte","lang":"sk","diff":3,"pid":"p4","q":"Ktorý umelecký prostriedok je vo vete „Na stanici som čakal na vlak celú večnosť.“?","opts":["personifikácia","metonymia","epiteton","hyperbola"],"a":3,"why":"Čakanie je zveličené – ide o hyperbolu."},{"id":"sj-skladba-013","cat":"sj","sub":"trópy v texte","lang":"sk","diff":2,"pid":"p4","q":"Ktorý umelecký prostriedok je vo vete „Jej hlas znel ako strieborný zvonček.“?","opts":["prirovnanie","metafora","personifikácia","hyperbola"],"a":0,"why":"Hlas sa porovnáva so zvončekom pomocou spojky ako."},{"id":"sj-skladba-014","cat":"sj","sub":"slohový útvar","lang":"sk","diff":1,"pid":"p5","q":"Aký slohový útvar predstavuje ukážka?","opts":["ospravedlnenie","žiadosť","pozvánka","oznam"],"a":1,"why":"Autor sa obracia na riaditeľku s prosbou („žiadam Vás o uvoľnenie“) – ide o žiadosť."},{"id":"sj-skladba-015","cat":"sj","sub":"slohový útvar","lang":"sk","diff":2,"pid":"p5","q":"Aká je funkcia vety „Za pochopenie Vám vopred ďakujem.“ v texte?","opts":["Je to oslovenie adresáta.","Je to opis udalosti.","Je to zdvorilostná záverečná formula.","Je to uvedenie dátumu."],"a":2,"why":"Ide o zdvorilostné zakončenie, typické pre úradné listy."},{"id":"sj-skladba-016","cat":"sj","sub":"štýly","lang":"sk","diff":1,"pid":"p5","q":"Do ktorého štýlu patrí text?","opts":["umelecký","hovorový","publicistický","administratívny"],"a":3,"why":"Žiadosť adresovaná riaditeľke školy je úradný text – administratívny štýl."},{"id":"sj-skladba-017","cat":"sj","sub":"slohový útvar","lang":"sk","diff":1,"pid":"p6","q":"Ktorému slohovému útvaru zodpovedá ukážka?","opts":["rozprávanie","opis","úvaha","životopis"],"a":0,"why":"Text zachytáva sled udalostí – ide o rozprávanie."},{"id":"sj-skladba-018","cat":"sj","sub":"čítanie s porozumením","lang":"sk","diff":2,"pid":"p6","q":"Prečo prišiel rozprávač do školy neskôr?","opts":["Ušiel mu vlak a musel ísť pešo.","Zaspal a ušiel mu autobus.","Zabudol si doma raňajky.","Cestou stretol kamaráta."],"a":1,"why":"Zaspal, dobehol na zastávku, ale autobus už odišiel, tak išiel pešo."},{"id":"sj-skladba-019","cat":"sj","sub":"trópy v texte","lang":"sk","diff":3,"pid":"p7","q":"Čo znamená výraz „pustili Mozarta“ v texte?","opts":["pustili si dokument o Mozartovi","pozvali Mozarta na návštevu","pustili si skladbu od Mozarta","kúpili si Mozartovu sochu"],"a":2,"why":"Ide o metonymiu – autor je použitý namiesto jeho diela."},{"id":"sj-skladba-020","cat":"sj","sub":"trópy v texte","lang":"sk","diff":3,"pid":"p7","q":"Ktorý umelecký prostriedok je vo vete „Celé námestie tlieskalo.“?","opts":["personifikácia","hyperbola","prirovnanie","metonymia"],"a":3,"why":"Námestie je použité namiesto ľudí na námestí – prenos podľa súvislosti miesta a ľudí (metonymia)."},{"id":"sj-skladba-021","cat":"sj","sub":"vetné členy","lang":"sk","diff":2,"q":"Vo vete „Do triedy vošiel nový žiak.“ je podmetom slovo:","opts":["žiak","triedy","vošiel","nový"],"a":0,"why":"Podmet odpovedá na otázku kto? čo? – kto vošiel? Žiak."},{"id":"sj-skladba-022","cat":"sj","sub":"jednočlenné vety","lang":"sk","diff":2,"q":"Ktorá z uvedených viet je jednočlenná?","opts":["Dážď padá.","Mrzne.","Ivan číta.","Žiaci píšu."],"a":1,"why":"Veta Mrzne. má len prísudok, podmet sa k nej nedá pridať. Ostatné majú podmet aj prísudok."},{"id":"sj-skladba-023","cat":"sj","sub":"podmet","lang":"sk","diff":2,"q":"V ktorej z viet je podmet nevyjadrený?","opts":["Marek prišiel neskoro.","Auto stálo pred domom.","Prišli sme neskoro.","Ona sa usmiala."],"a":2,"why":"V tvare „prišli sme“ vyplýva podmet (my) z koncovky slovesa, nie je vyjadrený samostatným slovom."},{"id":"sj-skladba-024","cat":"sj","sub":"jednoduchá veta a súvetie","lang":"sk","diff":1,"q":"Ktorá z uvedených viet je súvetie?","opts":["Po obede sme išli do parku.","Zajtra príde babka z Nitry.","Vonku fúkal studený vietor.","Tom hral futbal a Eva čítala knihu."],"a":3,"why":"Súvetie má aspoň dve základné skladobné dvojice (hral, čítala); ostatné vety majú iba jeden prísudok."},{"id":"sj-skladba-025","cat":"sj","sub":"súvetie","lang":"sk","diff":2,"q":"Z koľkých jednoduchých viet sa skladá súvetie „Keď prídem domov, umyjem sa a sadnem si k počítaču.“?","opts":["z troch","z dvoch","zo štyroch","z jednej"],"a":0,"why":"Sú tu tri prísudky (prídem, umyjem sa, sadnem si), teda tri jednoduché vety."},{"id":"sj-skladba-026","cat":"sj","sub":"podraďovacie súvetie","lang":"sk","diff":2,"q":"Ktoré z uvedených súvetí je podraďovacie?","opts":["Slnko zapadlo a ochladilo sa.","Ak mi pomôžeš, skončím skôr.","Buď zavolám, alebo napíšem.","Bol unavený, ale pracoval ďalej."],"a":1,"why":"Spojka ak uvádza vedľajšiu vetu, preto ide o podraďovacie súvetie. Spojky a, alebo, ale spájajú rovnocenné vety."},{"id":"sj-skladba-027","cat":"sj","sub":"priraďovacie súvetie","lang":"sk","diff":2,"q":"Aký vzťah je medzi vetami v súvetí „Pršalo, ale na výlet sme išli.“?","opts":["zlučovací","vylučovací","odporovací","stupňovací"],"a":2,"why":"Spojka ale vyjadruje odporovanie (protiklad) medzi obsahmi viet."},{"id":"sj-skladba-028","cat":"sj","sub":"spojky","lang":"sk","diff":1,"q":"Ktorá z uvedených spojok vyjadruje vylučovací vzťah medzi vetami?","opts":["a","ale","preto","alebo"],"a":3,"why":"Spojka alebo vyjadruje, že platí jedna z možností, a preto je vylučovacia."},{"id":"sj-skladba-029","cat":"sj","sub":"vedľajšie vety","lang":"sk","diff":2,"q":"Aký druh vedľajšej vety je vo vete „Zostal doma, pretože bol chorý.“?","opts":["príčinná","časová","účelová","podmienková"],"a":0,"why":"Vedľajšia veta odpovedá na otázku prečo? – a uvádza ju spojka pretože."},{"id":"sj-skladba-030","cat":"sj","sub":"vedľajšie vety","lang":"sk","diff":3,"q":"Aký druh vedľajšej vety je vo vete „Muž, ktorý stál pri okne, sa usmial.“?","opts":["predmetová","prívlastková","podmetová","príslovková miesta"],"a":1,"why":"Vedľajšia veta bližšie určuje podstatné meno muž (aký muž? ktorý stál pri okne), preto je prívlastková."},{"id":"sj-skladba-031","cat":"sj","sub":"druhy viet","lang":"sk","diff":3,"q":"Ktorá z viet je želacia?","opts":["Povedz mi, kde bývaš.","Kde bývaš?","Kiež by už bolo leto!","Bývam v Žiline."],"a":2,"why":"Želacia veta vyjadruje želanie, často sa začína slovom kiež."},{"id":"sj-skladba-032","cat":"sj","sub":"prívlastok","lang":"sk","diff":2,"q":"V ktorej vete je nezhodný prívlastok?","opts":["Kúpila som zlatý náramok.","Kúpila som náramok včera.","Kúpila som ho v obchode.","Kúpila som náramok zo zlata."],"a":3,"why":"Zo zlata je prívlastok, ktorý sa nezhoduje s určovaným slovom v páde, rode a čísle (aký náramok? zo zlata). Zlatý je zhodný prívlastok."},{"id":"sj-skladba-033","cat":"sj","sub":"základná skladobná dvojica","lang":"sk","diff":2,"q":"Ktoré slová tvoria základnú skladobnú dvojicu vo vete „Môj brat je lekár.“?","opts":["brat – je lekár","brat – je","môj – je lekár","lekár – je"],"a":0,"why":"Podmet je brat a prísudok je slovesno-menný je lekár; slovo môj je prívlastok."},{"id":"sj-skladba-034","cat":"sj","sub":"príslovkové určenie","lang":"sk","diff":2,"q":"V ktorej vete je príslovkové určenie spôsobu?","opts":["Učiteľka hovorila včera.","Učiteľka hovorila pomaly.","Učiteľka hovorila v triede.","Učiteľka hovorila pre chorobu."],"a":1,"why":"Pomaly odpovedá na otázku ako? – ide o určenie spôsobu. Včera je čas, v triede miesto, pre chorobu príčina."},{"id":"sj-skladba-035","cat":"sj","sub":"príslovkové určenie","lang":"sk","diff":2,"q":"Vo vete „Od strachu sa celý triasol.“ je výraz od strachu príslovkovým určením:","opts":["miesta","času","príčiny","spôsobu"],"a":2,"why":"Pýtame sa prečo sa triasol? – od strachu, preto ide o určenie príčiny."},{"id":"sj-skladba-036","cat":"sj","sub":"jednočlenné vety","lang":"sk","diff":2,"q":"Ktorá z uvedených viet je jednočlenná neslovesná?","opts":["Svitá.","Prišla noc.","Noc je tmavá.","Noc."],"a":3,"why":"Veta Noc. nemá sloveso ani druhý člen. Svitá je jednočlenná slovesná veta."},{"id":"sj-skladba-037","cat":"sj","sub":"vetné členy","lang":"sk","diff":1,"q":"Ktorá z viet je holá (obsahuje len základnú skladobnú dvojicu)?","opts":["Deti spievajú.","Malé deti spievajú.","Deti spievajú pieseň.","Deti spievajú nahlas."],"a":0,"why":"Holá veta má iba podmet a prísudok, bez rozvíjacích členov."},{"id":"sj-skladba-038","cat":"sj","sub":"interpunkcia v súvetí","lang":"sk","diff":2,"q":"Ktorá veta má správne napísané čiarky?","opts":["Mama varila obed, a otec čítal noviny.","Povedala nám, že zajtra prídu.","Prišiel domov a, sadol si.","Pozri sa, na tú starú mapu."],"a":1,"why":"Pred podraďovacou spojkou že sa píše čiarka. Pred spojkou a medzi hlavnými vetami sa čiarka nepíše."},{"id":"sj-skladba-039","cat":"sj","sub":"priraďovacie súvetie","lang":"sk","diff":2,"q":"Aký vzťah vyjadruje spojenie preto v súvetí „Pršalo, preto sme zostali doma.“?","opts":["zlučovací","odporovací","dôsledkový","vylučovací"],"a":2,"why":"Druhá veta uvádza dôsledok toho, čo sa povedalo v prvej vete."},{"id":"sj-skladba-040","cat":"sj","sub":"viacnásobné vetné členy","lang":"sk","diff":3,"q":"Vo vete „V košíku ležali jablká, hrušky a slivky.“ slová jablká, hrušky a slivky tvoria:","opts":["viacnásobný predmet","viacnásobný prívlastok","viacnásobné príslovkové určenie","viacnásobný podmet"],"a":3,"why":"Odpovedajú na otázku kto? čo? ležalo – ide o viacero rovnocenných podmetov."},{"id":"sj-skladba-041","cat":"sj","sub":"jednoduchá veta a súvetie","lang":"sk","diff":1,"q":"Ktoré tvrdenie je správne?","opts":["Súvetie sa skladá z dvoch alebo viacerých jednoduchých viet.","Priraďovacie súvetie vždy obsahuje vedľajšiu vetu.","Vedľajšia veta stojí v súvetí vždy na začiatku.","Súvetie má vždy len jeden prísudok."],"a":0,"why":"Súvetie je spojenie aspoň dvoch jednoduchých viet. Ostatné tvrdenia sú nepravdivé."},{"id":"sj-skladba-042","cat":"sj","sub":"melódia vety","lang":"sk","diff":3,"q":"Ktorá z viet sa končí stúpavou melódiou?","opts":["Zajtra pôjdeme k babke.","Môžeme ísť von?","Kedy sa vrátiš?","Otvor okno."],"a":1,"why":"Zisťovacia otázka (na ktorú odpovedáme áno/nie) má koncovú melódiu stúpavú."},{"id":"sj-skladba-043","cat":"sj","sub":"melódia vety","lang":"sk","diff":2,"q":"Ktorá z viet sa končí klesavou melódiou?","opts":["Prídeš aj ty?","Si doma?","Kde bývaš?","Môžeš mi pomôcť?"],"a":2,"why":"Doplňovacia otázka s opytovacím zámenom (kde) má klesavú melódiu; zisťovacie otázky stúpavú."},{"id":"sj-skladba-044","cat":"sj","sub":"prízvuk","lang":"sk","diff":3,"q":"Na ktorej slabike majú slovenské slová zvyčajne prízvuk?","opts":["na druhej","na predposlednej","na poslednej","na prvej"],"a":3,"why":"V slovenčine je prízvuk pevný – vždy na prvej slabike slova."},{"id":"sj-skladba-045","cat":"sj","sub":"prízvuk","lang":"sk","diff":2,"q":"Ktoré z uvedených slov zvyčajne nemá vlastný prízvuk (je príklonka)?","opts":["mi","strom","lúka","okno"],"a":0,"why":"Krátke slová ako mi, ti, sa, si sa prikláňajú k predchádzajúcemu slovu a nemajú vlastný prízvuk."},{"id":"sj-skladba-046","cat":"sj","sub":"fonetika","lang":"sk","diff":3,"q":"Koľko hlások má slovo chlieb?","opts":["3","4","5","6"],"a":1,"why":"Slovo sa skladá z hlások ch, l, ie (dvojhláska), b – teda zo štyroch hlások."},{"id":"sj-skladba-047","cat":"sj","sub":"slabiky","lang":"sk","diff":3,"q":"Koľko slabík má slovo mliečny?","opts":["3","4","2","5"],"a":2,"why":"Dvojhláska ie tvorí jednu slabiku: mlieč-ny."},{"id":"sj-skladba-048","cat":"sj","sub":"slabikotvorné spoluhlásky","lang":"sk","diff":2,"q":"Ktoré z uvedených slov obsahuje slabikotvornú spoluhlásku?","opts":["rada","lúka","mama","krk"],"a":3,"why":"V slove krk tvorí slabiku spoluhláska r (rovnako ako vo vlk, prst)."},{"id":"sj-skladba-049","cat":"sj","sub":"spodobovanie","lang":"sk","diff":1,"q":"Ako sa spisovne vyslovuje slovo hrob?","opts":["[hrop]","[hrob]","[hrof]","[hrod]"],"a":0,"why":"Znelá spoluhláska na konci slova sa vyslovuje ako neznelá: b → p."},{"id":"sj-skladba-050","cat":"sj","sub":"spodobovanie","lang":"sk","diff":2,"q":"Ako sa spisovne vyslovuje slovo kresba?","opts":["[kresba]","[krezba]","[kresma]","[krespa]"],"a":1,"why":"Neznelá s pred znelou b sa vyslovuje ako znelá z (spodobovanie vo vnútri slova)."},{"id":"sj-skladba-051","cat":"sj","sub":"spodobovanie","lang":"sk","diff":2,"q":"V ktorom z uvedených spojení sa predložka v vyslovuje ako [f]?","opts":["v lese","v rieke","v škole","v mori"],"a":2,"why":"Pred neznelou spoluhláskou (š) sa v vyslovuje ako f; pred sonórnymi (l, r, m) ostáva [v]."},{"id":"sj-skladba-052","cat":"sj","sub":"spoluhlásky","lang":"sk","diff":3,"q":"Ktorá dvojica spoluhlások tvorí pár znelá – neznelá?","opts":["m – n","l – r","j – ď","d – t"],"a":3,"why":"Znelé a neznelé spoluhlásky tvoria páry, napr. b – p, d – t, ď – ť, z – s."},{"id":"sj-skladba-053","cat":"sj","sub":"spoluhlásky","lang":"sk","diff":1,"q":"Ktorý rad obsahuje len mäkké spoluhlásky?","opts":["ď, ť, ň, ľ","d, t, n, l","h, ch, k, g","b, p, m, v"],"a":0,"why":"Mäkké sú ď, ť, ň, ľ (aj č, š, ž, c, dz, dž, j). Ostatné rady obsahujú tvrdé a obojaké spoluhlásky."},{"id":"sj-skladba-054","cat":"sj","sub":"samohlásky a dvojhlásky","lang":"sk","diff":2,"q":"Ktorý rad obsahuje len dvojhlásky?","opts":["á, é, í, ó","ia, ie, iu, ô","a, e, i, o","ä, a, y, u"],"a":1,"why":"Dvojhlásky v slovenčine sú ia, ie, iu, ô."},{"id":"sj-skladba-055","cat":"sj","sub":"rytmický zákon","lang":"sk","diff":2,"q":"Ktoré slovo je napísané nesprávne (porušuje rytmický zákon)?","opts":["hrubý","vrchný","bielý","biely"],"a":2,"why":"Po dlhej slabike (bie-) nasleduje krátka, preto sa píše biely."},{"id":"sj-skladba-056","cat":"sj","sub":"samohlásky a dvojhlásky","lang":"sk","diff":3,"q":"Ktorý rad obsahuje len dlhé samohlásky?","opts":["a, e, i, o","ia, ie, iu, ô","ä, a, y, u","á, é, í, ó"],"a":3,"why":"Dlhé samohlásky sú á, é, í, ó, ú, ý (a ŕ, ĺ); ostatné rady obsahujú krátke samohlásky a dvojhlásky."},{"id":"sj-skladba-057","cat":"sj","sub":"epiteton","lang":"sk","diff":1,"q":"Básnický prívlastok, ktorý zvýrazňuje vlastnosť pomenovanej veci, sa nazýva:","opts":["epiteton","metonymia","hyperbola","personifikácia"],"a":0,"why":"Epiteton je básnický (umelecký) prívlastok."},{"id":"sj-skladba-058","cat":"sj","sub":"metafora","lang":"sk","diff":2,"q":"Ktorá veta obsahuje metaforu?","opts":["Jeho slová boli ostré ako nože.","Jeho slová boli ostré nože.","Jeho slová znejú pokojne.","Jeho slová si pamätám dodnes."],"a":1,"why":"Metafora spája dve veci na základe podobnosti bez spojky ako; so spojkou ako by išlo o prirovnanie."},{"id":"sj-skladba-059","cat":"sj","sub":"personifikácia","lang":"sk","diff":2,"q":"Ktorá veta obsahuje personifikáciu?","opts":["Jeho nápad bol ľahký ako pierko.","Mám ťa rád milión rokov.","Mesiac sa usmieval na spiacu krajinu.","Z domčeka vyšiel malý psík."],"a":2,"why":"Mesiac sa usmieva ako človek – neživej veci sa pripisujú ľudské vlastnosti."},{"id":"sj-skladba-060","cat":"sj","sub":"trópy","lang":"sk","diff":3,"q":"Označ nesprávnu dvojicu (výraz – umelecký prostriedok).","opts":["Slnko sa smeje – personifikácia","Je silný ako lev – prirovnanie","Čakám tisíc rokov – hyperbola","Zbalil si malý kufrík – metonymia"],"a":3,"why":"Kufrík je zdrobnenina, nie metonymia."},{"id":"sj-skladba-061","cat":"sj","sub":"zdrobneniny","lang":"sk","diff":1,"q":"Ktoré z uvedených slov je zdrobnenina?","opts":["domček","domový","domáci","domovina"],"a":0,"why":"Domček je zdrobnenina slova dom."},{"id":"sj-skladba-062","cat":"sj","sub":"metonymia","lang":"sk","diff":3,"q":"V čom sa metonymia líši od metafory?","opts":["Zveličuje vlastnosť predmetu do neuveriteľnej miery.","Pomenovanie prenáša na základe súvislosti, nie podobnosti.","Pripisuje neživým veciam ľudské vlastnosti.","Porovnáva dve veci pomocou spojky ako."],"a":1,"why":"Metafora vychádza z podobnosti, metonymia z vecnej súvislosti (napr. autor – dielo, obsah – nádoba)."},{"id":"sj-skladba-063","cat":"sj","sub":"zvukomalebné slová","lang":"sk","diff":2,"q":"Ktoré z uvedených slov je zvukomalebné (onomatopoické)?","opts":["nosiť","zeleň","šuchotať","chodiť"],"a":2,"why":"Šuchotať napodobňuje zvuk, ktorý označuje."},{"id":"sj-skladba-064","cat":"sj","sub":"slohové útvary","lang":"sk","diff":3,"q":"Ktorý údaj sa v životopise zvyčajne neuvádza?","opts":["dátum narodenia","absolvované školy","jazykové znalosti","obľúbený film"],"a":3,"why":"Životopis obsahuje osobné údaje, vzdelanie, praxi a znalosti, nie obľúbený film."},{"id":"sj-skladba-065","cat":"sj","sub":"opis","lang":"sk","diff":2,"q":"Čo je typické pre opis?","opts":["Prevládajú prídavné mená a podstatné mená.","Prevládajú dejové slovesá v minulom čase.","Používa sa oslovenie a zdvorilostná formula.","Uvádzajú sa údaje v časovom poradí života."],"a":0,"why":"Opis zachytáva vzhľad a vlastnosti, preto v ňom prevládajú prídavné a podstatné mená."},{"id":"sj-skladba-066","cat":"sj","sub":"rozprávanie","lang":"sk","diff":2,"q":"Ktorá časť kompozície rozprávania obsahuje najväčšie napätie?","opts":["úvod","vyvrcholenie","záver","rozuzlenie"],"a":1,"why":"Najväčšie napätie je vo vyvrcholení deja, potom nasleduje rozuzlenie."},{"id":"sj-skladba-067","cat":"sj","sub":"úvaha","lang":"sk","diff":2,"q":"Ktorá veta by sa najpravdepodobnejšie nachádzala v úvahe?","opts":["Vážená pani riaditeľka, žiadam Vás o prijatie.","Narodil som sa 4. mája 2010 v Žiline.","Čo vlastne znamená byť skutočným priateľom?","Ráno sme vyrazili na výlet o šiestej."],"a":2,"why":"Úvaha obsahuje otázky a vlastné premýšľanie autora."},{"id":"sj-skladba-068","cat":"sj","sub":"štýly","lang":"sk","diff":2,"q":"Do ktorého štýlu patrí novinová reportáž o mestskom festivale?","opts":["administratívny","umelecký","hovorový","publicistický"],"a":3,"why":"Reportáž v novinách patrí do publicistického štýlu."},{"id":"sj-skladba-069","cat":"sj","sub":"slohové útvary","lang":"sk","diff":1,"q":"Pozývame Vás na vernisáž výstavy žiackych prác, ktorá sa uskutoční v piatok 5. mája o 17.00 hod. v obecnej knižnici. O aký slohový útvar ide?","opts":["pozvánka","žiadosť","životopis","opis"],"a":0,"why":"Text pozýva na podujatie a uvádza čas a miesto – ide o pozvánku."},{"id":"sj-skladba-070","cat":"sj","sub":"slohové útvary","lang":"sk","diff":3,"q":"Ak máš opísať povahu, správanie a vzhľad postavy z knihy, napíšeš:","opts":["životopis","charakteristiku","žiadosť","pozvánku"],"a":1,"why":"Charakteristika opisuje vlastnosti a povahu osoby alebo postavy."},{"id":"sj-skladba-071","cat":"sj","sub":"opis pracovného postupu","lang":"sk","diff":2,"q":"Čo je typické pre opis pracovného postupu?","opts":["Používa sa veľa zveličení a prirovnaní.","Zdôrazňujú sa pocity a osobné dojmy autora.","Kroky sú uvedené v presnom poradí, napr. najprv, potom, nakoniec.","Text sa skladá z priamych rečí postáv."],"a":2,"why":"Pracovný postup je vecný text s presným poradím krokov."},{"id":"sj-skladba-072","cat":"sj","sub":"administratívny štýl","lang":"sk","diff":3,"q":"Do ktorého štýlu patrí text vyhlášky mesta, napríklad o zákaze parkovania?","opts":["publicistický","hovorový","umelecký","administratívny"],"a":3,"why":"Vyhlášky, úradné listy a žiadosti patria do administratívneho štýlu."},{"id":"sj-skladba-073","cat":"sj","sub":"slovanské jazyky","lang":"sk","diff":1,"q":"Ktorý z jazykov nepatrí medzi západoslovanské?","opts":["ruština","slovenčina","čeština","poľština"],"a":0,"why":"Ruština je východoslovanský jazyk."},{"id":"sj-skladba-074","cat":"sj","sub":"slovanské jazyky","lang":"sk","diff":2,"q":"Ktorý z jazykov je juhoslovanský?","opts":["ukrajinčina","slovinčina","poľština","čeština"],"a":1,"why":"Slovinčina je juhoslovanský jazyk; ukrajinčina je východoslovanská, poľština a čeština západoslovanské."},{"id":"sj-skladba-075","cat":"sj","sub":"slovanské jazyky","lang":"sk","diff":3,"q":"V ktorom z uvedených štátov nie je úradným jazykom slovanský jazyk?","opts":["Poľsko","Chorvátsko","Maďarsko","Slovinsko"],"a":2,"why":"V Maďarsku je úradným jazykom maďarčina (ugrofínsky jazyk)."},{"id":"sj-skladba-076","cat":"sj","sub":"spisovný jazyk","lang":"sk","diff":1,"q":"Ktorá forma národného jazyka má kodifikované pravidlá (pravopis, slovníky)?","opts":["nárečie","slang","hovorový jazyk","spisovný jazyk"],"a":3,"why":"Spisovný jazyk je kodifikovaný a jeho pravidlá sú zapísané v kodifikačných príručkách."},{"id":"sj-skladba-077","cat":"sj","sub":"nárečia","lang":"sk","diff":2,"q":"Ktorá skupina nepatrí medzi základné skupiny slovenských nárečí?","opts":["juhoslovenské","západoslovenské","stredoslovenské","východoslovenské"],"a":0,"why":"Slovenské nárečia sa členia na západoslovenské, stredoslovenské a východoslovenské."},{"id":"sj-skladba-078","cat":"sj","sub":"spisovná slovenčina","lang":"sk","diff":3,"q":"Na základe ktorého nárečia kodifikoval Ľudovít Štúr spisovnú slovenčinu v roku 1843?","opts":["západoslovenského","stredoslovenského","východoslovenského","kultúrnej češtiny"],"a":1,"why":"Štúrova spisovná slovenčina vychádza zo stredoslovenského nárečia."},{"id":"sj-skladba-079","cat":"sj","sub":"písma","lang":"sk","diff":2,"q":"Ktoré písmo vytvoril na zápis slovanského jazyka Konštantín (Cyril) pred príchodom na Veľkú Moravu?","opts":["latinka","runové písmo","hlaholika","grécka majuskula"],"a":2,"why":"Konštantín vytvoril hlaholiku, prvé slovanské písmo."},{"id":"sj-skladba-080","cat":"sj","sub":"písma","lang":"sk","diff":1,"q":"Ktorý z uvedených jazykov sa zapisuje cyrilikou?","opts":["poľština","slovinčina","čeština","bulharčina"],"a":3,"why":"Bulharčina používa cyriliku, ostatné jazyky latinku."}]}
+{
+ "batch": "sj-skladba",
+ "passages": {
+  "p1": "Večerný les sa ticho ukladal na spánok. Zlatý lúč slnka sa kĺzal po mokrých listoch. Nad potokom sa vznášala hmla ako biely závoj. Z hĺbky lesa sa ozývalo len tiché šumenie vody.",
+  "p2": "Starý rybár včera pomaly zahadzoval sieť do jazera.",
+  "p3": "Ak zajtra neprší, pôjdeme na výlet. Mama pripravila obed a otec zbalil batohy. Je to dobrý nápad.",
+  "p4": "Vietor si pospevoval v korunách stromov. Na stanici som čakal na vlak celú večnosť. Jej hlas znel ako strieborný zvonček.",
+  "p5": "Vážená pani riaditeľka,\nžiadam Vás o uvoľnenie môjho syna Petra Nováka z vyučovania dňa 12. marca z dôvodu návštevy lekára. Za pochopenie Vám vopred ďakujem.\nS pozdravom\nJana Nováková",
+  "p6": "Včera ráno som zaspal. Vybehol som z domu bez raňajok a dobehol na zastávku v poslednej chvíli. Autobus však práve odišiel. Nakoniec som do školy došiel pešo a prišiel o päť minút neskôr.",
+  "p7": "Celé námestie tlieskalo. Večer sme si potom doma pustili Mozarta a dlho sme mlčky počúvali."
+ },
+ "questions": [
+  {
+   "id": "sj-skladba-001",
+   "cat": "sj",
+   "sub": "druh slohového útvaru",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p1",
+   "q": "O aký slohový útvar ide v ukážke?",
+   "opts": [
+    "opis",
+    "rozprávanie",
+    "úvaha",
+    "žiadosť"
+   ],
+   "a": 0,
+   "why": "Text zachytáva vzhľad a atmosféru lesa – ide o opis."
+  },
+  {
+   "id": "sj-skladba-002",
+   "cat": "sj",
+   "sub": "čítanie s porozumením",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p1",
+   "q": "V ktorom dennom čase sa podľa textu odohráva opis?",
+   "opts": [
+    "ráno",
+    "večer",
+    "na poludnie",
+    "v noci"
+   ],
+   "a": 1,
+   "why": "Text hovorí o večernom lese, ktorý sa ukladá na spánok, a o slnečnom lúči."
+  },
+  {
+   "id": "sj-skladba-003",
+   "cat": "sj",
+   "sub": "čítanie s porozumením",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p1",
+   "q": "S čím sa v texte prirovnáva hmla nad potokom?",
+   "opts": [
+    "so zlatým lúčom",
+    "s tichým šumením",
+    "s bielym závojom",
+    "s mokrým listom"
+   ],
+   "a": 2,
+   "why": "Veta znie: hmla ako biely závoj."
+  },
+  {
+   "id": "sj-skladba-004",
+   "cat": "sj",
+   "sub": "vetné členy",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "p2",
+   "q": "Ktoré slová tvoria základnú skladobnú dvojicu vety „Starý rybár včera pomaly zahadzoval sieť do jazera.“?",
+   "opts": [
+    "rybár – sieť",
+    "starý – zahadzoval",
+    "rybár – pomaly",
+    "rybár – zahadzoval"
+   ],
+   "a": 3,
+   "why": "Podmet je rybár a prísudok je zahadzoval."
+  },
+  {
+   "id": "sj-skladba-005",
+   "cat": "sj",
+   "sub": "vetné členy",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p2",
+   "q": "Slovo včera je vo vete „Starý rybár včera pomaly zahadzoval sieť do jazera.“:",
+   "opts": [
+    "príslovkové určenie času",
+    "príslovkové určenie spôsobu",
+    "príslovkové určenie miesta",
+    "príslovkové určenie príčiny"
+   ],
+   "a": 0,
+   "why": "Pýtame sa kedy zahadzoval? – včera."
+  },
+  {
+   "id": "sj-skladba-006",
+   "cat": "sj",
+   "sub": "vetné členy",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "p2",
+   "q": "Ktoré slovo je vo vete „Starý rybár včera pomaly zahadzoval sieť do jazera.“ prívlastok?",
+   "opts": [
+    "včera",
+    "starý",
+    "pomaly",
+    "sieť"
+   ],
+   "a": 1,
+   "why": "Slovo starý bližšie určuje podstatné meno rybár (aký rybár?)."
+  },
+  {
+   "id": "sj-skladba-007",
+   "cat": "sj",
+   "sub": "vetné členy",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p2",
+   "q": "Slovo sieť je vo vete „Starý rybár včera pomaly zahadzoval sieť do jazera.“:",
+   "opts": [
+    "podmet",
+    "prívlastok",
+    "predmet",
+    "prísudok"
+   ],
+   "a": 2,
+   "why": "Pýtame sa koho? čo? zahadzoval – sieť, je to predmet."
+  },
+  {
+   "id": "sj-skladba-008",
+   "cat": "sj",
+   "sub": "jednoduchá veta a súvetie",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p3",
+   "q": "Akou vetou je prvá veta textu „Ak zajtra neprší, pôjdeme na výlet.“?",
+   "opts": [
+    "priraďovacie súvetie",
+    "jednoduchá veta",
+    "jednočlenná veta",
+    "podraďovacie súvetie"
+   ],
+   "a": 3,
+   "why": "Spojka ak uvádza vedľajšiu vetu podmienkovú, preto ide o podraďovacie súvetie."
+  },
+  {
+   "id": "sj-skladba-009",
+   "cat": "sj",
+   "sub": "priraďovacie súvetie",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "p3",
+   "q": "Aký vzťah je medzi vetami v súvetí „Mama pripravila obed a otec zbalil batohy.“?",
+   "opts": [
+    "zlučovací",
+    "odporovací",
+    "vylučovací",
+    "dôsledkový"
+   ],
+   "a": 0,
+   "why": "Spojka a spája dva deje, ktoré prebiehajú vedľa seba – zlučovací vzťah."
+  },
+  {
+   "id": "sj-skladba-010",
+   "cat": "sj",
+   "sub": "jednoduchá veta a súvetie",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "p3",
+   "q": "Koľko súvetí je v texte?",
+   "opts": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "a": 2,
+   "why": "Súvetia sú prvá a druhá veta; tretia veta (Je to dobrý nápad.) je jednoduchá."
+  },
+  {
+   "id": "sj-skladba-011",
+   "cat": "sj",
+   "sub": "trópy v texte",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p4",
+   "q": "Ktorý umelecký prostriedok je vo vete „Vietor si pospevoval v korunách stromov.“?",
+   "opts": [
+    "hyperbola",
+    "prirovnanie",
+    "personifikácia",
+    "zdrobnenina"
+   ],
+   "a": 2,
+   "why": "Vietor sa správa ako človek, ktorý si pospevuje."
+  },
+  {
+   "id": "sj-skladba-012",
+   "cat": "sj",
+   "sub": "trópy v texte",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "p4",
+   "q": "Ktorý umelecký prostriedok je vo vete „Na stanici som čakal na vlak celú večnosť.“?",
+   "opts": [
+    "personifikácia",
+    "metonymia",
+    "epiteton",
+    "hyperbola"
+   ],
+   "a": 3,
+   "why": "Čakanie je zveličené – ide o hyperbolu."
+  },
+  {
+   "id": "sj-skladba-013",
+   "cat": "sj",
+   "sub": "trópy v texte",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p4",
+   "q": "Ktorý umelecký prostriedok je vo vete „Jej hlas znel ako strieborný zvonček.“?",
+   "opts": [
+    "prirovnanie",
+    "metafora",
+    "personifikácia",
+    "hyperbola"
+   ],
+   "a": 0,
+   "why": "Hlas sa porovnáva so zvončekom pomocou spojky ako."
+  },
+  {
+   "id": "sj-skladba-014",
+   "cat": "sj",
+   "sub": "slohový útvar",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "p5",
+   "q": "Aký slohový útvar predstavuje ukážka?",
+   "opts": [
+    "ospravedlnenie",
+    "žiadosť",
+    "pozvánka",
+    "oznam"
+   ],
+   "a": 1,
+   "why": "Autor sa obracia na riaditeľku s prosbou („žiadam Vás o uvoľnenie“) – ide o žiadosť."
+  },
+  {
+   "id": "sj-skladba-015",
+   "cat": "sj",
+   "sub": "slohový útvar",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p5",
+   "q": "Aká je funkcia vety „Za pochopenie Vám vopred ďakujem.“ v texte?",
+   "opts": [
+    "Je to úvodné oslovenie adresáta listu.",
+    "Je to podrobný opis dôvodu žiadosti.",
+    "Je to zdvorilostná záverečná formula.",
+    "Je to presné uvedenie dátumu udalosti."
+   ],
+   "a": 2,
+   "why": "Ide o zdvorilostné zakončenie, typické pre úradné listy."
+  },
+  {
+   "id": "sj-skladba-016",
+   "cat": "sj",
+   "sub": "štýly",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "p5",
+   "q": "Do ktorého štýlu patrí text?",
+   "opts": [
+    "umelecký",
+    "hovorový",
+    "publicistický",
+    "administratívny"
+   ],
+   "a": 3,
+   "why": "Žiadosť adresovaná riaditeľke školy je úradný text – administratívny štýl."
+  },
+  {
+   "id": "sj-skladba-017",
+   "cat": "sj",
+   "sub": "slohový útvar",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "p6",
+   "q": "Ktorému slohovému útvaru zodpovedá ukážka?",
+   "opts": [
+    "rozprávanie",
+    "opis",
+    "úvaha",
+    "životopis"
+   ],
+   "a": 0,
+   "why": "Text zachytáva sled udalostí – ide o rozprávanie."
+  },
+  {
+   "id": "sj-skladba-018",
+   "cat": "sj",
+   "sub": "čítanie s porozumením",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p6",
+   "q": "Prečo prišiel rozprávač do školy neskôr?",
+   "opts": [
+    "Ušiel mu vlak a musel ísť pešo.",
+    "Zaspal a ušiel mu autobus.",
+    "Zabudol si doma raňajky.",
+    "Cestou stretol kamaráta."
+   ],
+   "a": 1,
+   "why": "Zaspal, dobehol na zastávku, ale autobus už odišiel, tak išiel pešo."
+  },
+  {
+   "id": "sj-skladba-019",
+   "cat": "sj",
+   "sub": "trópy v texte",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "p7",
+   "q": "Čo znamená výraz „pustili Mozarta“ v texte?",
+   "opts": [
+    "pustili si dokument o Mozartovi",
+    "pozvali Mozarta na návštevu",
+    "pustili si skladbu od Mozarta",
+    "kúpili si Mozartovu sochu"
+   ],
+   "a": 2,
+   "why": "Ide o metonymiu – autor je použitý namiesto jeho diela."
+  },
+  {
+   "id": "sj-skladba-020",
+   "cat": "sj",
+   "sub": "trópy v texte",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "p7",
+   "q": "Ktorý umelecký prostriedok je vo vete „Celé námestie tlieskalo.“?",
+   "opts": [
+    "personifikácia",
+    "hyperbola",
+    "prirovnanie",
+    "metonymia"
+   ],
+   "a": 3,
+   "why": "Námestie je použité namiesto ľudí na námestí – prenos podľa súvislosti miesta a ľudí (metonymia)."
+  },
+  {
+   "id": "sj-skladba-021",
+   "cat": "sj",
+   "sub": "vetné členy",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Vo vete „Do triedy vošiel nový žiak.“ je podmetom slovo:",
+   "opts": [
+    "žiak",
+    "triedy",
+    "vošiel",
+    "nový"
+   ],
+   "a": 0,
+   "why": "Podmet odpovedá na otázku kto? čo? – kto vošiel? Žiak."
+  },
+  {
+   "id": "sj-skladba-022",
+   "cat": "sj",
+   "sub": "jednočlenné vety",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá z uvedených viet je jednočlenná?",
+   "opts": [
+    "Dážď padá.",
+    "Mrzne.",
+    "Ivan číta.",
+    "Žiaci píšu."
+   ],
+   "a": 1,
+   "why": "Veta Mrzne. má len prísudok, podmet sa k nej nedá pridať. Ostatné majú podmet aj prísudok."
+  },
+  {
+   "id": "sj-skladba-023",
+   "cat": "sj",
+   "sub": "podmet",
+   "lang": "sk",
+   "diff": 2,
+   "q": "V ktorej z viet je podmet nevyjadrený?",
+   "opts": [
+    "Marek prišiel neskoro.",
+    "Auto stálo pred domom.",
+    "Prišli sme neskoro.",
+    "Ona sa usmiala."
+   ],
+   "a": 2,
+   "why": "V tvare „prišli sme“ vyplýva podmet (my) z koncovky slovesa, nie je vyjadrený samostatným slovom."
+  },
+  {
+   "id": "sj-skladba-024",
+   "cat": "sj",
+   "sub": "jednoduchá veta a súvetie",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorá z uvedených viet je súvetie?",
+   "opts": [
+    "Po obede sme išli do parku.",
+    "Zajtra príde babka z Nitry.",
+    "Vonku fúkal studený vietor.",
+    "Tom hral futbal a Eva čítala knihu."
+   ],
+   "a": 3,
+   "why": "Súvetie má aspoň dve základné skladobné dvojice (hral, čítala); ostatné vety majú iba jeden prísudok."
+  },
+  {
+   "id": "sj-skladba-025",
+   "cat": "sj",
+   "sub": "súvetie",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Z koľkých jednoduchých viet sa skladá súvetie „Keď prídem domov, umyjem sa a brat zapne počítač.“?",
+   "opts": [
+    "z troch",
+    "z dvoch",
+    "zo štyroch",
+    "z jednej"
+   ],
+   "a": 0,
+   "why": "Súvetie tvorí vedľajšia veta (Keď prídem domov) a dve hlavné vety (umyjem sa; brat zapne počítač) s vlastnými prísudkami prídem, umyjem sa, zapne – teda tri jednoduché vety."
+  },
+  {
+   "id": "sj-skladba-026",
+   "cat": "sj",
+   "sub": "podraďovacie súvetie",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré z uvedených súvetí je podraďovacie?",
+   "opts": [
+    "Slnko zapadlo a ochladilo sa.",
+    "Ak mi pomôžeš, skončím skôr.",
+    "Buď zavolám, alebo napíšem.",
+    "Bol unavený, ale pracoval ďalej."
+   ],
+   "a": 1,
+   "why": "Spojka ak uvádza vedľajšiu vetu, preto ide o podraďovacie súvetie. Spojky a, alebo, ale spájajú rovnocenné vety."
+  },
+  {
+   "id": "sj-skladba-027",
+   "cat": "sj",
+   "sub": "priraďovacie súvetie",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Aký vzťah je medzi vetami v súvetí „Pršalo, ale na výlet sme išli.“?",
+   "opts": [
+    "zlučovací",
+    "vylučovací",
+    "odporovací",
+    "stupňovací"
+   ],
+   "a": 2,
+   "why": "Spojka ale vyjadruje odporovanie (protiklad) medzi obsahmi viet."
+  },
+  {
+   "id": "sj-skladba-028",
+   "cat": "sj",
+   "sub": "spojky",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorá z uvedených spojok vyjadruje vylučovací vzťah medzi vetami?",
+   "opts": [
+    "a",
+    "ale",
+    "preto",
+    "alebo"
+   ],
+   "a": 3,
+   "why": "Spojka alebo vyjadruje, že platí jedna z možností, a preto je vylučovacia."
+  },
+  {
+   "id": "sj-skladba-029",
+   "cat": "sj",
+   "sub": "vedľajšie vety",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Aký druh vedľajšej vety je vo vete „Zostal doma, pretože bol chorý.“?",
+   "opts": [
+    "príčinná",
+    "časová",
+    "účelová",
+    "podmienková"
+   ],
+   "a": 0,
+   "why": "Vedľajšia veta odpovedá na otázku prečo? – a uvádza ju spojka pretože."
+  },
+  {
+   "id": "sj-skladba-030",
+   "cat": "sj",
+   "sub": "vedľajšie vety",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Aký druh vedľajšej vety je vo vete „Muž, ktorý stál pri okne, sa usmial.“?",
+   "opts": [
+    "predmetová",
+    "prívlastková",
+    "podmetová",
+    "príslovková miesta"
+   ],
+   "a": 1,
+   "why": "Vedľajšia veta bližšie určuje podstatné meno muž (aký muž? ktorý stál pri okne), preto je prívlastková."
+  },
+  {
+   "id": "sj-skladba-031",
+   "cat": "sj",
+   "sub": "druhy viet",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorá z viet je želacia?",
+   "opts": [
+    "Povedz mi, kde bývaš.",
+    "Kde bývaš?",
+    "Kiež by už bolo leto!",
+    "Bývam v Žiline."
+   ],
+   "a": 2,
+   "why": "Želacia veta vyjadruje želanie, často sa začína slovom kiež."
+  },
+  {
+   "id": "sj-skladba-032",
+   "cat": "sj",
+   "sub": "prívlastok",
+   "lang": "sk",
+   "diff": 2,
+   "q": "V ktorej vete je nezhodný prívlastok?",
+   "opts": [
+    "Kúpila som zlatý náramok.",
+    "Kúpila som náramok včera.",
+    "Kúpila som ho v obchode.",
+    "Kúpila som náramok zo zlata."
+   ],
+   "a": 3,
+   "why": "Zo zlata je prívlastok, ktorý sa nezhoduje s určovaným slovom v páde, rode a čísle (aký náramok? zo zlata). Zlatý je zhodný prívlastok."
+  },
+  {
+   "id": "sj-skladba-033",
+   "cat": "sj",
+   "sub": "základná skladobná dvojica",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré slová tvoria základnú skladobnú dvojicu vo vete „Môj brat je lekár.“?",
+   "opts": [
+    "brat – je lekár",
+    "brat – je",
+    "môj – je lekár",
+    "lekár – je"
+   ],
+   "a": 0,
+   "why": "Podmet je brat a prísudok je slovesno-menný je lekár; slovo môj je prívlastok."
+  },
+  {
+   "id": "sj-skladba-034",
+   "cat": "sj",
+   "sub": "príslovkové určenie",
+   "lang": "sk",
+   "diff": 2,
+   "q": "V ktorej vete je príslovkové určenie spôsobu?",
+   "opts": [
+    "Učiteľka hovorila včera.",
+    "Učiteľka hovorila pomaly.",
+    "Učiteľka hovorila v triede.",
+    "Učiteľka hovorila pre chorobu."
+   ],
+   "a": 1,
+   "why": "Pomaly odpovedá na otázku ako? – ide o určenie spôsobu. Včera je čas, v triede miesto, pre chorobu príčina."
+  },
+  {
+   "id": "sj-skladba-035",
+   "cat": "sj",
+   "sub": "príslovkové určenie",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Vo vete „Od strachu sa celý triasol.“ je výraz od strachu príslovkovým určením:",
+   "opts": [
+    "miesta",
+    "času",
+    "príčiny",
+    "spôsobu"
+   ],
+   "a": 2,
+   "why": "Pýtame sa prečo sa triasol? – od strachu, preto ide o určenie príčiny."
+  },
+  {
+   "id": "sj-skladba-036",
+   "cat": "sj",
+   "sub": "jednočlenné vety",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá z uvedených viet je jednočlenná neslovesná?",
+   "opts": [
+    "Svitá.",
+    "Prišla noc.",
+    "Noc je tmavá.",
+    "Noc."
+   ],
+   "a": 3,
+   "why": "Veta Noc. nemá sloveso ani druhý člen. Svitá je jednočlenná slovesná veta."
+  },
+  {
+   "id": "sj-skladba-037",
+   "cat": "sj",
+   "sub": "vetné členy",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorá z viet je holá (obsahuje len základnú skladobnú dvojicu)?",
+   "opts": [
+    "Deti spievajú.",
+    "Malé deti spievajú.",
+    "Deti spievajú pieseň.",
+    "Deti spievajú nahlas."
+   ],
+   "a": 0,
+   "why": "Holá veta má iba podmet a prísudok, bez rozvíjacích členov."
+  },
+  {
+   "id": "sj-skladba-038",
+   "cat": "sj",
+   "sub": "interpunkcia v súvetí",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá veta má správne napísané čiarky?",
+   "opts": [
+    "Mama varila obed, a otec čítal noviny.",
+    "Povedala nám, že zajtra prídu.",
+    "Prišiel domov a, sadol si.",
+    "Pozri sa, na tú starú mapu."
+   ],
+   "a": 1,
+   "why": "Pred podraďovacou spojkou že sa píše čiarka. Pred spojkou a medzi hlavnými vetami sa čiarka nepíše."
+  },
+  {
+   "id": "sj-skladba-039",
+   "cat": "sj",
+   "sub": "priraďovacie súvetie",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Aký vzťah vyjadruje spojka preto v súvetí „Pršalo, preto sme zostali doma.“?",
+   "opts": [
+    "zlučovací",
+    "odporovací",
+    "dôsledkový",
+    "vylučovací"
+   ],
+   "a": 2,
+   "why": "Druhá veta uvádza dôsledok toho, čo sa povedalo v prvej vete."
+  },
+  {
+   "id": "sj-skladba-040",
+   "cat": "sj",
+   "sub": "viacnásobné vetné členy",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Vo vete „V košíku ležali jablká, hrušky a slivky.“ slová jablká, hrušky a slivky tvoria:",
+   "opts": [
+    "viacnásobný predmet",
+    "viacnásobný prívlastok",
+    "viacnásobné príslovkové určenie",
+    "viacnásobný podmet"
+   ],
+   "a": 3,
+   "why": "Odpovedajú na otázku kto? čo? ležalo – ide o viacero rovnocenných podmetov."
+  },
+  {
+   "id": "sj-skladba-041",
+   "cat": "sj",
+   "sub": "jednoduchá veta a súvetie",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktoré tvrdenie je správne?",
+   "opts": [
+    "Súvetie sa skladá aspoň z dvoch jednoduchých viet.",
+    "Priraďovacie súvetie vždy obsahuje vedľajšiu vetu.",
+    "Vedľajšia veta stojí v súvetí vždy na začiatku.",
+    "Súvetie má vždy iba jeden prísudok a jeden podmet."
+   ],
+   "a": 0,
+   "why": "Súvetie je spojenie aspoň dvoch jednoduchých viet. Ostatné tvrdenia sú nepravdivé."
+  },
+  {
+   "id": "sj-skladba-042",
+   "cat": "sj",
+   "sub": "melódia vety",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorá z viet sa končí stúpavou melódiou?",
+   "opts": [
+    "Zajtra pôjdeme k babke.",
+    "Môžeme ísť von?",
+    "Kedy sa vrátiš?",
+    "Otvor okno."
+   ],
+   "a": 1,
+   "why": "Zisťovacia otázka (na ktorú odpovedáme áno/nie) má koncovú melódiu stúpavú."
+  },
+  {
+   "id": "sj-skladba-043",
+   "cat": "sj",
+   "sub": "melódia vety",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá z viet sa končí klesavou melódiou?",
+   "opts": [
+    "Prídeš aj ty?",
+    "Si doma?",
+    "Kde bývaš?",
+    "Môžeš mi pomôcť?"
+   ],
+   "a": 2,
+   "why": "Doplňovacia otázka s opytovacím zámenom (kde) má klesavú melódiu; zisťovacie otázky stúpavú."
+  },
+  {
+   "id": "sj-skladba-044",
+   "cat": "sj",
+   "sub": "prízvuk",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Na ktorej slabike majú slovenské slová zvyčajne prízvuk?",
+   "opts": [
+    "na druhej",
+    "na predposlednej",
+    "na poslednej",
+    "na prvej"
+   ],
+   "a": 3,
+   "why": "V slovenčine je prízvuk ustálený na prvej slabike slova; s jednoslabičnou predložkou prechádza prízvuk na predložku (napr. v spojení na stole je prízvuk na slabike na)."
+  },
+  {
+   "id": "sj-skladba-045",
+   "cat": "sj",
+   "sub": "prízvuk",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré z uvedených slov zvyčajne nemá vlastný prízvuk (je príklonka)?",
+   "opts": [
+    "mi",
+    "strom",
+    "lúka",
+    "okno"
+   ],
+   "a": 0,
+   "why": "Krátke slová ako mi, ti, sa, si sa prikláňajú k predchádzajúcemu slovu a nemajú vlastný prízvuk."
+  },
+  {
+   "id": "sj-skladba-046",
+   "cat": "sj",
+   "sub": "fonetika",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Koľko hlások má slovo chlieb?",
+   "opts": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "a": 1,
+   "why": "Slovo sa skladá z hlások ch, l, ie (dvojhláska), b – teda zo štyroch hlások."
+  },
+  {
+   "id": "sj-skladba-047",
+   "cat": "sj",
+   "sub": "slabiky",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Koľko slabík má slovo mliečny?",
+   "opts": [
+    "3",
+    "4",
+    "2",
+    "5"
+   ],
+   "a": 2,
+   "why": "Dvojhláska ie tvorí jednu slabiku: mlieč-ny."
+  },
+  {
+   "id": "sj-skladba-048",
+   "cat": "sj",
+   "sub": "slabikotvorné spoluhlásky",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré z uvedených slov obsahuje slabikotvornú spoluhlásku?",
+   "opts": [
+    "rada",
+    "lúka",
+    "mama",
+    "krk"
+   ],
+   "a": 3,
+   "why": "V slove krk tvorí slabiku spoluhláska r (rovnako ako vo vlk, prst)."
+  },
+  {
+   "id": "sj-skladba-049",
+   "cat": "sj",
+   "sub": "spodobovanie",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ako sa spisovne vyslovuje slovo hrob?",
+   "opts": [
+    "[hrop]",
+    "[hrob]",
+    "[hrof]",
+    "[hrod]"
+   ],
+   "a": 0,
+   "why": "Znelá spoluhláska na konci slova sa vyslovuje ako neznelá: b → p."
+  },
+  {
+   "id": "sj-skladba-050",
+   "cat": "sj",
+   "sub": "spodobovanie",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ako sa spisovne vyslovuje slovo kresba?",
+   "opts": [
+    "[kresba]",
+    "[krezba]",
+    "[kresma]",
+    "[krespa]"
+   ],
+   "a": 1,
+   "why": "Neznelá s pred znelou b sa vyslovuje ako znelá z (spodobovanie vo vnútri slova)."
+  },
+  {
+   "id": "sj-skladba-051",
+   "cat": "sj",
+   "sub": "spodobovanie",
+   "lang": "sk",
+   "diff": 2,
+   "q": "V ktorom z uvedených spojení sa predložka v vyslovuje ako [f]?",
+   "opts": [
+    "v lese",
+    "v rieke",
+    "v škole",
+    "v mori"
+   ],
+   "a": 2,
+   "why": "Pred neznelou spoluhláskou (š) sa v vyslovuje ako f; pred sonórnymi (l, r, m) ostáva [v]."
+  },
+  {
+   "id": "sj-skladba-052",
+   "cat": "sj",
+   "sub": "spoluhlásky",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorá dvojica spoluhlások tvorí pár znelá – neznelá?",
+   "opts": [
+    "m – n",
+    "l – r",
+    "j – ď",
+    "d – t"
+   ],
+   "a": 3,
+   "why": "Znelé a neznelé spoluhlásky tvoria páry, napr. b – p, d – t, ď – ť, z – s."
+  },
+  {
+   "id": "sj-skladba-053",
+   "cat": "sj",
+   "sub": "spoluhlásky",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorý rad obsahuje len mäkké spoluhlásky?",
+   "opts": [
+    "ď, ť, ň, ľ",
+    "d, t, n, l",
+    "h, ch, k, g",
+    "b, p, m, v"
+   ],
+   "a": 0,
+   "why": "Mäkké sú ď, ť, ň, ľ (aj č, š, ž, c, dz, dž, j). Ostatné rady obsahujú tvrdé a obojaké spoluhlásky."
+  },
+  {
+   "id": "sj-skladba-054",
+   "cat": "sj",
+   "sub": "samohlásky a dvojhlásky",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý rad obsahuje len dvojhlásky?",
+   "opts": [
+    "á, é, í, ó",
+    "ia, ie, iu, ô",
+    "a, e, i, o",
+    "ä, a, y, u"
+   ],
+   "a": 1,
+   "why": "Dvojhlásky v slovenčine sú ia, ie, iu, ô."
+  },
+  {
+   "id": "sj-skladba-055",
+   "cat": "sj",
+   "sub": "rytmický zákon",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré slovo je napísané nesprávne (porušuje rytmický zákon)?",
+   "opts": [
+    "hrubý",
+    "vrchný",
+    "bielý",
+    "múdry"
+   ],
+   "a": 2,
+   "why": "Podľa rytmického zákona po dlhej slabike (s dvojhláskou ie: bie-) nasleduje krátka, preto sa píše biely."
+  },
+  {
+   "id": "sj-skladba-056",
+   "cat": "sj",
+   "sub": "samohlásky a dvojhlásky",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý rad obsahuje len dlhé samohlásky?",
+   "opts": [
+    "u, y, e, i",
+    "ia, ie, á, a",
+    "ô, o, ó, u",
+    "ú, ý, é, í"
+   ],
+   "a": 3,
+   "why": "Dlhé samohlásky sú á, é, í, ó, ú, ý. Ostatné rady obsahujú aj krátke samohlásky (a, e, i, o, u, y) alebo dvojhlásky (ia, ie, ô)."
+  },
+  {
+   "id": "sj-skladba-057",
+   "cat": "sj",
+   "sub": "epiteton",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Básnický prívlastok, ktorý zvýrazňuje vlastnosť pomenovanej veci, sa nazýva:",
+   "opts": [
+    "epiteton",
+    "metonymia",
+    "hyperbola",
+    "personifikácia"
+   ],
+   "a": 0,
+   "why": "Epiteton je básnický (umelecký) prívlastok."
+  },
+  {
+   "id": "sj-skladba-058",
+   "cat": "sj",
+   "sub": "metafora",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá veta obsahuje metaforu?",
+   "opts": [
+    "Jeho slová boli ostré ako nože.",
+    "Jeho slová boli ostré nože.",
+    "Jeho slová znejú pokojne.",
+    "Jeho slová si pamätám dodnes."
+   ],
+   "a": 1,
+   "why": "Metafora spája dve veci na základe podobnosti bez spojky ako; so spojkou ako by išlo o prirovnanie."
+  },
+  {
+   "id": "sj-skladba-059",
+   "cat": "sj",
+   "sub": "personifikácia",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá veta obsahuje personifikáciu?",
+   "opts": [
+    "Jeho nápad bol ľahký ako pierko.",
+    "Hovoril som ti to už miliónkrát.",
+    "Mesiac sa usmieval na spiacu krajinu.",
+    "Z domčeka pomaly vyšiel malý psík."
+   ],
+   "a": 2,
+   "why": "Mesiac sa usmieva ako človek – neživej veci sa pripisujú ľudské vlastnosti."
+  },
+  {
+   "id": "sj-skladba-060",
+   "cat": "sj",
+   "sub": "trópy",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Označ nesprávnu dvojicu (výraz – umelecký prostriedok).",
+   "opts": [
+    "Slnko sa smeje – personifikácia",
+    "Je silný ako lev – prirovnanie",
+    "Čakám tisíc rokov – hyperbola",
+    "Zbalil si malý kufrík – metonymia"
+   ],
+   "a": 3,
+   "why": "Kufrík je zdrobnenina, nie metonymia."
+  },
+  {
+   "id": "sj-skladba-061",
+   "cat": "sj",
+   "sub": "zdrobneniny",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktoré z uvedených slov je zdrobnenina?",
+   "opts": [
+    "domček",
+    "domový",
+    "domáci",
+    "domovina"
+   ],
+   "a": 0,
+   "why": "Domček je zdrobnenina slova dom."
+  },
+  {
+   "id": "sj-skladba-062",
+   "cat": "sj",
+   "sub": "metonymia",
+   "lang": "sk",
+   "diff": 3,
+   "q": "V čom sa metonymia líši od metafory?",
+   "opts": [
+    "Zveličuje vlastnosť predmetu do neuveriteľnej miery.",
+    "Prenáša pomenovanie podľa súvislosti, nie podobnosti.",
+    "Pripisuje neživým veciam a javom ľudské vlastnosti.",
+    "Porovnáva dve veci výslovne pomocou spojky ako."
+   ],
+   "a": 1,
+   "why": "Metafora vychádza z podobnosti, metonymia z vecnej súvislosti (napr. autor – dielo, obsah – nádoba)."
+  },
+  {
+   "id": "sj-skladba-063",
+   "cat": "sj",
+   "sub": "zvukomalebné slová",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré z uvedených slov je zvukomalebné (onomatopoické)?",
+   "opts": [
+    "nosiť",
+    "zeleň",
+    "šuchotať",
+    "chodiť"
+   ],
+   "a": 2,
+   "why": "Šuchotať napodobňuje zvuk, ktorý označuje."
+  },
+  {
+   "id": "sj-skladba-064",
+   "cat": "sj",
+   "sub": "slohové útvary",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý údaj sa v životopise zvyčajne neuvádza?",
+   "opts": [
+    "dátum narodenia",
+    "absolvované školy",
+    "jazykové znalosti",
+    "obľúbený film"
+   ],
+   "a": 3,
+   "why": "Životopis obsahuje osobné údaje, vzdelanie, praxi a znalosti, nie obľúbený film."
+  },
+  {
+   "id": "sj-skladba-065",
+   "cat": "sj",
+   "sub": "opis",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Čo je typické pre opis?",
+   "opts": [
+    "Prevládajú prídavné mená a podstatné mená.",
+    "Prevládajú dejové slovesá v minulom čase.",
+    "Používa sa oslovenie a zdvorilostná formula.",
+    "Uvádzajú sa údaje v časovom poradí života."
+   ],
+   "a": 0,
+   "why": "Opis zachytáva vzhľad a vlastnosti, preto v ňom prevládajú prídavné a podstatné mená."
+  },
+  {
+   "id": "sj-skladba-066",
+   "cat": "sj",
+   "sub": "rozprávanie",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá časť kompozície rozprávania obsahuje najväčšie napätie?",
+   "opts": [
+    "úvod",
+    "vyvrcholenie",
+    "záver",
+    "rozuzlenie"
+   ],
+   "a": 1,
+   "why": "Najväčšie napätie je vo vyvrcholení deja, potom nasleduje rozuzlenie."
+  },
+  {
+   "id": "sj-skladba-067",
+   "cat": "sj",
+   "sub": "úvaha",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá veta by sa najpravdepodobnejšie nachádzala v úvahe?",
+   "opts": [
+    "Vážená pani riaditeľka, žiadam Vás o prijatie.",
+    "Narodil som sa 4. mája 2010 v Žiline.",
+    "Čo vlastne znamená byť skutočným priateľom?",
+    "Ráno sme vyrazili na výlet o šiestej."
+   ],
+   "a": 2,
+   "why": "Úvaha obsahuje otázky a vlastné premýšľanie autora."
+  },
+  {
+   "id": "sj-skladba-068",
+   "cat": "sj",
+   "sub": "štýly",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Do ktorého štýlu patrí novinová reportáž o mestskom festivale?",
+   "opts": [
+    "administratívny",
+    "umelecký",
+    "hovorový",
+    "publicistický"
+   ],
+   "a": 3,
+   "why": "Reportáž v novinách patrí do publicistického štýlu."
+  },
+  {
+   "id": "sj-skladba-069",
+   "cat": "sj",
+   "sub": "slohové útvary",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Pozývame Vás na vernisáž výstavy žiackych prác, ktorá sa uskutoční v piatok 5. mája o 17.00 hod. v obecnej knižnici. O aký slohový útvar ide?",
+   "opts": [
+    "pozvánka",
+    "žiadosť",
+    "životopis",
+    "opis"
+   ],
+   "a": 0,
+   "why": "Text pozýva na podujatie a uvádza čas a miesto – ide o pozvánku."
+  },
+  {
+   "id": "sj-skladba-070",
+   "cat": "sj",
+   "sub": "slohové útvary",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ak máš opísať povahu, správanie a vzhľad postavy z knihy, napíšeš:",
+   "opts": [
+    "životopis",
+    "charakteristiku",
+    "žiadosť",
+    "pozvánku"
+   ],
+   "a": 1,
+   "why": "Charakteristika opisuje vlastnosti a povahu osoby alebo postavy."
+  },
+  {
+   "id": "sj-skladba-071",
+   "cat": "sj",
+   "sub": "opis pracovného postupu",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Čo je typické pre opis pracovného postupu?",
+   "opts": [
+    "Používa sa veľa zveličení a prirovnaní.",
+    "Zdôrazňujú sa pocity a osobné dojmy autora.",
+    "Kroky nasledujú v presnom časovom poradí.",
+    "Text sa skladá z priamych rečí postáv."
+   ],
+   "a": 2,
+   "why": "Pracovný postup je vecný text s presným poradím krokov."
+  },
+  {
+   "id": "sj-skladba-072",
+   "cat": "sj",
+   "sub": "administratívny štýl",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Do ktorého štýlu patrí text vyhlášky mesta, napríklad o zákaze parkovania?",
+   "opts": [
+    "publicistický",
+    "hovorový",
+    "umelecký",
+    "administratívny"
+   ],
+   "a": 3,
+   "why": "Vyhlášky, úradné listy a žiadosti patria do administratívneho štýlu."
+  },
+  {
+   "id": "sj-skladba-073",
+   "cat": "sj",
+   "sub": "slovanské jazyky",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorý z jazykov nepatrí medzi západoslovanské?",
+   "opts": [
+    "ruština",
+    "slovenčina",
+    "čeština",
+    "poľština"
+   ],
+   "a": 0,
+   "why": "Ruština je východoslovanský jazyk."
+  },
+  {
+   "id": "sj-skladba-074",
+   "cat": "sj",
+   "sub": "slovanské jazyky",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý z jazykov je juhoslovanský?",
+   "opts": [
+    "ukrajinčina",
+    "slovinčina",
+    "poľština",
+    "čeština"
+   ],
+   "a": 1,
+   "why": "Slovinčina je juhoslovanský jazyk; ukrajinčina je východoslovanská, poľština a čeština západoslovanské."
+  },
+  {
+   "id": "sj-skladba-075",
+   "cat": "sj",
+   "sub": "slovanské jazyky",
+   "lang": "sk",
+   "diff": 3,
+   "q": "V ktorom z uvedených štátov nie je úradným jazykom slovanský jazyk?",
+   "opts": [
+    "Poľsko",
+    "Chorvátsko",
+    "Maďarsko",
+    "Slovinsko"
+   ],
+   "a": 2,
+   "why": "V Maďarsku je úradným jazykom maďarčina (ugrofínsky jazyk)."
+  },
+  {
+   "id": "sj-skladba-076",
+   "cat": "sj",
+   "sub": "spisovný jazyk",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorá forma národného jazyka má kodifikované pravidlá (pravopis, slovníky)?",
+   "opts": [
+    "nárečie",
+    "slang",
+    "hovorový jazyk",
+    "spisovný jazyk"
+   ],
+   "a": 3,
+   "why": "Spisovný jazyk je kodifikovaný a jeho pravidlá sú zapísané v kodifikačných príručkách."
+  },
+  {
+   "id": "sj-skladba-077",
+   "cat": "sj",
+   "sub": "nárečia",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá skupina nepatrí medzi základné skupiny slovenských nárečí?",
+   "opts": [
+    "juhoslovenské",
+    "západoslovenské",
+    "stredoslovenské",
+    "východoslovenské"
+   ],
+   "a": 0,
+   "why": "Slovenské nárečia sa členia na západoslovenské, stredoslovenské a východoslovenské."
+  },
+  {
+   "id": "sj-skladba-078",
+   "cat": "sj",
+   "sub": "spisovná slovenčina",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Na základe čoho sa Ľudovít Štúr a jeho spolupracovníci v roku 1843 rozhodli vytvoriť spisovnú slovenčinu?",
+   "opts": [
+    "západoslovenského nárečia",
+    "stredoslovenského nárečia",
+    "východoslovenského nárečia",
+    "kultúrnej češtiny"
+   ],
+   "a": 1,
+   "why": "Štúrovci sa v roku 1843 dohodli na spisovnej slovenčine založenej na stredoslovenskom nárečí; kodifikovaná bola v dielach z roku 1846 (Nárečja slovenskuo…, Náuka reči slovenskej)."
+  },
+  {
+   "id": "sj-skladba-079",
+   "cat": "sj",
+   "sub": "písma",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré písmo vytvoril na zápis slovanského jazyka Konštantín (Cyril) pred príchodom na Veľkú Moravu?",
+   "opts": [
+    "latinka",
+    "runové písmo",
+    "hlaholika",
+    "grécka majuskula"
+   ],
+   "a": 2,
+   "why": "Konštantín vytvoril hlaholiku, prvé slovanské písmo."
+  },
+  {
+   "id": "sj-skladba-080",
+   "cat": "sj",
+   "sub": "písma",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorý z uvedených jazykov sa zapisuje cyrilikou?",
+   "opts": [
+    "poľština",
+    "slovinčina",
+    "čeština",
+    "bulharčina"
+   ],
+   "a": 3,
+   "why": "Bulharčina používa cyriliku, ostatné jazyky latinku."
+  }
+ ]
+}

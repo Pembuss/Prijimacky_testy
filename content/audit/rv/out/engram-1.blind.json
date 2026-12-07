@@ -1,0 +1,72 @@
+{
+ "en-gram-002": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/articles-a-an-the",
+  "evidence": "play + the + musical instrument: plays the piano.",
+  "note": ""
+ },
+ "en-gram-007": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/dictionary/english/hard",
+  "evidence": "study hard (adverb hard = with effort); hardly = almost not.",
+  "note": ""
+ },
+ "en-gram-015": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/dictionary/english/dangerous",
+  "evidence": "It is + adjective + to-infinitive → dangerous.",
+  "note": ""
+ },
+ "en-gram-036": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/future-be-going-to-i-am-going-to-work",
+  "evidence": "be going to for plans/intentions already decided (tickets booked).",
+  "note": ""
+ },
+ "en-gram-039": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/passive-forms",
+  "evidence": "Passive present simple: English is spoken.",
+  "note": ""
+ },
+ "en-gram-082": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/dictionary/english/glass",
+  "evidence": "two glasses of water (plural countable).",
+  "note": ""
+ },
+ "en-gram-087": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/reported-speech-indirect-speech",
+  "evidence": "Backshift: am → was.",
+  "note": ""
+ },
+ "en-gram-088": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/reported-speech-indirect-speech",
+  "evidence": "Backshift: will → would.",
+  "note": ""
+ },
+ "en-gram-089": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/reported-speech-indirect-speech",
+  "evidence": "Backshift: have finished → had finished.",
+  "note": ""
+ },
+ "en-gram-099": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/dictionary/english/wait",
+  "evidence": "wait for somebody/something: waiting for the bus.",
+  "note": ""
+ }
+}

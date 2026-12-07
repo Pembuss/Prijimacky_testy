@@ -1,0 +1,816 @@
+{
+ "pack": "real-2",
+ "passages": {},
+ "questions": [
+  {
+   "id": "real-057",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý Slovák stál v roku 1968 na čele komunistickej strany a presadzoval reformy Pražskej jari?",
+   "opts": [
+    "Alexander Dubček",
+    "Gustáv Husák",
+    "Vladimír Mečiar",
+    "Milan Hodža"
+   ],
+   "correct": "a",
+   "why": "Dubček bol v roku 1968 prvým tajomníkom KSČ."
+  },
+  {
+   "id": "real-058",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktoré mesto bolo v roku 1944 centrom Slovenského národného povstania?",
+   "opts": [
+    "Žilina",
+    "Banská Bystrica",
+    "Košice",
+    "Nitra"
+   ],
+   "correct": "b",
+   "why": "Centrom povstania bola Banská Bystrica."
+  },
+  {
+   "id": "real-059",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorého legendárneho zbojníka popravili v roku 1713 v Liptovskom Mikuláši?",
+   "opts": [
+    "Ľudovíta Štúra",
+    "Juraja Jánošíka",
+    "Jozefa Murgaša",
+    "Pavla Országha Hviezdoslava"
+   ],
+   "correct": "b",
+   "why": "Juraj Jánošík bol popravený v roku 1713 v Liptovskom Mikuláši."
+  },
+  {
+   "id": "real-060",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Aký dokument z roku 1861 žiadal rovnoprávnosť slovenského národa v Uhorsku?",
+   "opts": [
+    "Memorandum národa slovenského",
+    "Martinská deklarácia",
+    "Žilinská dohoda",
+    "Pittsburská dohoda"
+   ],
+   "correct": "a",
+   "why": "Memorandum národa slovenského bolo prijaté v Martine v roku 1861."
+  },
+  {
+   "id": "real-061",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Čo vyhlásila Martinská deklarácia z 30. októbra 1918?",
+   "opts": [
+    "Slovensko sa stáva samostatným štátom",
+    "Slovensko ostáva súčasťou Uhorska",
+    "Slovensko sa pripája k Poľsku",
+    "Slováci chcú žiť v spoločnom štáte s Čechmi"
+   ],
+   "correct": "d",
+   "why": "Deklarácia sa vyslovila za spoločný štát Čechov a Slovákov."
+  },
+  {
+   "id": "real-062",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý slovenský vynálezca sa preslávil konštrukciou vrtuľníka?",
+   "opts": [
+    "Jozef Murgaš",
+    "Štefan Jedlík",
+    "Ján Bahýľ",
+    "Aurel Stodola"
+   ],
+   "correct": "c",
+   "why": "Ján Bahýľ je autorom prvého slovenského vrtuľníka."
+  },
+  {
+   "id": "real-063",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý rodák zo Spišskej Belej vypočítal v 19. storočí objektív pre fotografiu?",
+   "opts": [
+    "Jozef Murgaš",
+    "Ján Andrej Segner",
+    "Jozef Maximilián Petzval",
+    "Wolfgang Kempelen"
+   ],
+   "correct": "c",
+   "why": "Petzval vypočítal slávny portrétny objektív."
+  },
+  {
+   "id": "real-064",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý rodák z Bratislavy zostrojil šachový automat nazývaný Turek?",
+   "opts": [
+    "Aurel Stodola",
+    "Ján Bahýľ",
+    "Štefan Banič",
+    "Wolfgang Kempelen"
+   ],
+   "correct": "d",
+   "why": "Šachový automat zostrojil Wolfgang Kempelen."
+  },
+  {
+   "id": "real-065",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Rodičia ktorého svetoznámeho amerického výtvarníka pochádzali z obce Miková na východe Slovenska?",
+   "opts": [
+    "Andyho Warhola",
+    "Jacksona Pollocka",
+    "Marka Rothka",
+    "Roya Lichtensteina"
+   ],
+   "correct": "a",
+   "why": "Rodičia Andyho Warhola pochádzali z Mikovej; v Medzilaborciach je jeho múzeum."
+  },
+  {
+   "id": "real-066",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý slovenský cyklista získal tri tituly majstra sveta v cestných pretekoch s hromadným štartom po sebe v rokoch 2015 až 2017?",
+   "opts": [
+    "Michal Martikán",
+    "Zdeno Chára",
+    "Marián Hossa",
+    "Peter Sagan"
+   ],
+   "correct": "d",
+   "why": "Peter Sagan vyhral tri tituly majstra sveta po sebe."
+  },
+  {
+   "id": "real-067",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý ľudový hudobný nástroj, dlhá pastierska píšťala, je zapísaný v zozname nehmotného dedičstva UNESCO?",
+   "opts": [
+    "Cimbal",
+    "Husle",
+    "Fujara",
+    "Heligónka"
+   ],
+   "correct": "c",
+   "why": "Fujara a jej hudba sú v zozname nehmotného dedičstva UNESCO."
+  },
+  {
+   "id": "real-068",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Aký zvyk sa na Smrtnú nedeľu v minulosti konal na dedinách?",
+   "opts": [
+    "Stavanie mája pred domom",
+    "Pálenie Judáša pri kostole",
+    "Vynášanie Moreny a jej hodenie do vody",
+    "Chodenie Lucií po domoch"
+   ],
+   "correct": "c",
+   "why": "Morenu, symbol zimy a smrti, vynášali z dediny a hádzali do potoka."
+  },
+  {
+   "id": "real-069",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorý zvyk sa tradične koná na Veľkonočný pondelok?",
+   "opts": [
+    "Stavanie mája",
+    "Pálenie ohňov",
+    "Koledovanie",
+    "Šibačka a oblievačka"
+   ],
+   "correct": "d",
+   "why": "Chlapci šibali dievčatá korbáčmi a polievali ich vodou."
+  },
+  {
+   "id": "real-070",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Čo sa oslavuje na dožinkách?",
+   "opts": [
+    "Ukončenie žatvy",
+    "Začiatok jari",
+    "Začiatok školského roka",
+    "Zber hrozna na jeseň"
+   ],
+   "correct": "a",
+   "why": "Dožinky sú sviatkom ukončenia žatvy."
+  },
+  {
+   "id": "real-071",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Aký syr sa používa do bryndzových halušiek?",
+   "opts": [
+    "Kravský tvaroh",
+    "Ovčia bryndza",
+    "Údená parenica",
+    "Strúhaný eidam"
+   ],
+   "correct": "b",
+   "why": "Bryndzové halušky sa pripravujú zo zemiakových halušiek a ovčej bryndze."
+  },
+  {
+   "id": "real-072",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý slovenský syr sa vyrába parením a zvinutím do tvaru špirály?",
+   "opts": [
+    "Oštiepok",
+    "Parenica",
+    "Korbáčik",
+    "Žinčica"
+   ],
+   "correct": "b",
+   "why": "Parenica je parený syr zvinutý do špirály."
+  },
+  {
+   "id": "real-073",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Čo zobrazujú tri vrchy v slovenskom štátnom znaku podľa tradičného výkladu?",
+   "opts": [
+    "Tatry, Beskydy a Karpaty",
+    "Tri kraje Slovenska",
+    "Tatru, Fatru a Matru",
+    "Tri hlavné rieky Slovenska"
+   ],
+   "correct": "c",
+   "why": "Trojvršie sa tradične vykladá ako Tatra, Fatra a Matra."
+  },
+  {
+   "id": "real-074",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Kto je autorom textu štátnej hymny Nad Tatrou sa blýska?",
+   "opts": [
+    "Andrej Sládkovič",
+    "Samo Chalupka",
+    "Ján Botto",
+    "Janko Matúška"
+   ],
+   "correct": "d",
+   "why": "Text hymny napísal Janko Matúška (1844)."
+  },
+  {
+   "id": "real-075",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré z uvedených nepatrí medzi štátne symboly Slovenskej republiky?",
+   "opts": [
+    "Štátny strom",
+    "Štátna pečať",
+    "Štátna hymna",
+    "Štátny znak"
+   ],
+   "correct": "a",
+   "why": "Štátne symboly sú znak, vlajka, pečať a hymna."
+  },
+  {
+   "id": "real-076",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Aký motív je na slovenských dvojeurových minciach?",
+   "opts": [
+    "Bratislavský hrad",
+    "Dvojkríž na troch vrchoch",
+    "Kriváň",
+    "Spišský hrad"
+   ],
+   "correct": "b",
+   "why": "Na 1- a 2-eurových minciach je dvojkríž na trojvrší."
+  },
+  {
+   "id": "real-077",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Na ktoré tri hlavné skupiny sa členia slovenské nárečia?",
+   "opts": [
+    "Severné, južné, západné",
+    "Západoslovenské, stredoslovenské, východoslovenské",
+    "Oravské, spišské, zemplínske",
+    "Horské, nížinné, mestské"
+   ],
+   "correct": "b",
+   "why": "Slovenské nárečia sa delia na západoslovenské, stredoslovenské a východoslovenské."
+  },
+  {
+   "id": "real-078",
+   "cat": "real",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which river flows through Bratislava?",
+   "opts": [
+    "The Danube",
+    "The Váh",
+    "The Hron",
+    "The Morava"
+   ],
+   "correct": "a",
+   "why": "Bratislava lies on the Danube."
+  },
+  {
+   "id": "real-079",
+   "cat": "real",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which city is the second largest in Slovakia?",
+   "opts": [
+    "Žilina",
+    "Nitra",
+    "Prešov",
+    "Košice"
+   ],
+   "correct": "d",
+   "why": "Košice in the east is the second largest city."
+  },
+  {
+   "id": "real-080",
+   "cat": "real",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which mountains are the highest in Slovakia?",
+   "opts": [
+    "The Low Tatras",
+    "The Small Carpathians",
+    "The High Tatras",
+    "The Slovak Ore Mountains"
+   ],
+   "correct": "c",
+   "why": "The highest peaks are in the High Tatras."
+  },
+  {
+   "id": "real-081",
+   "cat": "real",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which of these countries does NOT border Slovakia?",
+   "opts": [
+    "Poland",
+    "Romania",
+    "Austria",
+    "Hungary"
+   ],
+   "correct": "b",
+   "why": "Slovakia borders the Czech Republic, Poland, Ukraine, Hungary and Austria."
+  },
+  {
+   "id": "real-082",
+   "cat": "real",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which colour is NOT used on the Slovak flag?",
+   "opts": [
+    "White",
+    "Green",
+    "Blue",
+    "Red"
+   ],
+   "correct": "b",
+   "why": "The Slovak flag is white, blue and red."
+  },
+  {
+   "id": "real-083",
+   "cat": "real",
+   "lang": "en",
+   "diff": 3,
+   "q": "Which words begin the Slovak national anthem?",
+   "opts": [
+    "Nad Tatrou sa blýska",
+    "Kopala studienku",
+    "Hej, Slováci",
+    "Slovensko, moja zem"
+   ],
+   "correct": "a",
+   "why": "The anthem begins with Nad Tatrou sa blýska."
+  },
+  {
+   "id": "real-084",
+   "cat": "real",
+   "lang": "en",
+   "diff": 3,
+   "q": "Why are Cyril and Methodius important for Slovaks?",
+   "opts": [
+    "They built the first castle in Bratislava",
+    "They founded the first Slovak parliament",
+    "They united all Slavs in one empire",
+    "They brought writing and Christian teaching in a language people understood"
+   ],
+   "correct": "d",
+   "why": "They created the Glagolitic script and taught in a language the people understood."
+  },
+  {
+   "id": "real-085",
+   "cat": "real",
+   "lang": "en",
+   "diff": 2,
+   "q": "In which year did the independent Slovak Republic begin?",
+   "opts": [
+    "1989",
+    "1968",
+    "1993",
+    "2004"
+   ],
+   "correct": "c",
+   "why": "Czechoslovakia split on 1 January 1993."
+  },
+  {
+   "id": "real-086",
+   "cat": "real",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which Slovak town is famous for silver and gold mining and is on the UNESCO list?",
+   "opts": [
+    "Trnava",
+    "Skalica",
+    "Banská Štiavnica",
+    "Žilina"
+   ],
+   "correct": "c",
+   "why": "Banská Štiavnica was an important mining town."
+  },
+  {
+   "id": "real-087",
+   "cat": "real",
+   "lang": "en",
+   "diff": 3,
+   "q": "Which castle stands high on a rock above the Orava River?",
+   "opts": [
+    "Spiš Castle",
+    "Bojnice Castle",
+    "Devín Castle",
+    "Orava Castle"
+   ],
+   "correct": "d",
+   "why": "Orava Castle stands above the Orava River."
+  },
+  {
+   "id": "real-088",
+   "cat": "real",
+   "lang": "en",
+   "diff": 3,
+   "q": "Which castle stands where the Morava River meets the Danube?",
+   "opts": [
+    "Devín Castle",
+    "Orava Castle",
+    "Bojnice Castle",
+    "Trenčín Castle"
+   ],
+   "correct": "a",
+   "why": "Devín Castle stands at the confluence of the Morava and the Danube."
+  },
+  {
+   "id": "real-089",
+   "cat": "real",
+   "lang": "en",
+   "diff": 1,
+   "q": "What are bryndzové halušky?",
+   "opts": [
+    "Rice with chicken",
+    "Pasta with tomato sauce",
+    "Pancakes with poppy seeds",
+    "Potato dumplings with sheep cheese"
+   ],
+   "correct": "d",
+   "why": "Bryndzové halušky are potato dumplings with bryndza, a soft sheep cheese."
+  },
+  {
+   "id": "real-090",
+   "cat": "real",
+   "lang": "en",
+   "diff": 2,
+   "q": "What is parenica?",
+   "opts": [
+    "A sweet pastry with poppy seeds",
+    "A soup made from cabbage",
+    "A cheese rolled into a spiral",
+    "A drink made from juniper"
+   ],
+   "correct": "c",
+   "why": "Parenica is a steamed, smoked cheese rolled into a spiral."
+  },
+  {
+   "id": "real-091",
+   "cat": "real",
+   "lang": "en",
+   "diff": 2,
+   "q": "What is oštiepok?",
+   "opts": [
+    "A kind of sausage",
+    "A sweet pastry",
+    "A smoked cheese",
+    "A pickled vegetable"
+   ],
+   "correct": "c",
+   "why": "Oštiepok is a traditional smoked Slovak cheese."
+  },
+  {
+   "id": "real-092",
+   "cat": "real",
+   "lang": "en",
+   "diff": 2,
+   "q": "On 6 December Slovak children celebrate St Nicholas Day. Where do they traditionally find small presents?",
+   "opts": [
+    "Under the Christmas tree",
+    "In their stockings",
+    "Hidden in the garden",
+    "In their shoes or boots"
+   ],
+   "correct": "d",
+   "why": "Children put out their boots or shoes and find sweets in them."
+  },
+  {
+   "id": "real-093",
+   "cat": "real",
+   "lang": "en",
+   "diff": 3,
+   "q": "What happens on Easter Monday in traditional Slovak villages?",
+   "opts": [
+    "Boys sprinkle girls with water and whip them gently with willow twigs",
+    "Everyone plants a tree in the village",
+    "People light bonfires on the hills",
+    "Children go from house to house singing carols"
+   ],
+   "correct": "a",
+   "why": "This custom is called šibačka and oblievačka."
+  },
+  {
+   "id": "real-094",
+   "cat": "real",
+   "lang": "en",
+   "diff": 1,
+   "q": "What is Dožinky?",
+   "opts": [
+    "A winter carnival",
+    "A harvest festival",
+    "A school graduation party",
+    "A flower festival in spring"
+   ],
+   "correct": "b",
+   "why": "Dožinky celebrate the end of the harvest."
+  },
+  {
+   "id": "real-095",
+   "cat": "real",
+   "lang": "en",
+   "diff": 1,
+   "q": "What is a kraslica in Slovak Easter traditions?",
+   "opts": [
+    "A willow whip",
+    "A decorated egg",
+    "A wooden cross",
+    "A hair ribbon"
+   ],
+   "correct": "b",
+   "why": "A kraslica is a painted or decorated Easter egg."
+  },
+  {
+   "id": "real-096",
+   "cat": "real",
+   "lang": "en",
+   "diff": 2,
+   "q": "What is fašiangy in Slovak traditions?",
+   "opts": [
+    "The carnival season before Lent",
+    "A harvest festival",
+    "A spring flower festival",
+    "A school graduation party"
+   ],
+   "correct": "a",
+   "why": "Fašiangy is the carnival period before Lent."
+  },
+  {
+   "id": "real-097",
+   "cat": "real",
+   "lang": "en",
+   "diff": 1,
+   "q": "What is Štedrý večer in English?",
+   "opts": [
+    "New Year's Eve",
+    "Easter Sunday",
+    "Harvest Day",
+    "Christmas Eve"
+   ],
+   "correct": "d",
+   "why": "Štedrý večer is 24 December, Christmas Eve."
+  },
+  {
+   "id": "real-098",
+   "cat": "real",
+   "lang": "en",
+   "diff": 2,
+   "q": "What is a fujara?",
+   "opts": [
+    "A very long shepherd's pipe",
+    "A small drum",
+    "A kind of violin",
+    "A folk dance"
+   ],
+   "correct": "a",
+   "why": "The fujara is a large traditional pipe played by shepherds."
+  },
+  {
+   "id": "real-099",
+   "cat": "real",
+   "lang": "en",
+   "diff": 2,
+   "q": "What is a valaška?",
+   "opts": [
+    "A traditional hat",
+    "A decorated shepherd's axe",
+    "A kind of soup",
+    "A folk dance"
+   ],
+   "correct": "b",
+   "why": "The valaška is a decorated shepherd's axe used as a walking stick."
+  },
+  {
+   "id": "real-100",
+   "cat": "real",
+   "lang": "en",
+   "diff": 2,
+   "q": "What were the Slovak drotári, travelling craftsmen?",
+   "opts": [
+    "Craftsmen who worked with glass",
+    "Craftsmen who worked with wire",
+    "Craftsmen who worked with leather",
+    "Craftsmen who worked with stone"
+   ],
+   "correct": "b",
+   "why": "Drotári made and repaired things from wire."
+  },
+  {
+   "id": "real-101",
+   "cat": "real",
+   "lang": "en",
+   "diff": 2,
+   "q": "Who was Milan Rastislav Štefánik?",
+   "opts": [
+    "An astronomer and general who helped create Czechoslovakia",
+    "A king of Great Moravia",
+    "A famous Slovak poet",
+    "The first president of Slovakia"
+   ],
+   "correct": "a",
+   "why": "Štefánik was an astronomer, a general in the French army and a founder of Czechoslovakia."
+  },
+  {
+   "id": "real-102",
+   "cat": "real",
+   "lang": "en",
+   "diff": 2,
+   "q": "What was Matica slovenská, founded in 1863?",
+   "opts": [
+    "A political party",
+    "A bank for farmers",
+    "A football club",
+    "A national cultural and scientific institution"
+   ],
+   "correct": "d",
+   "why": "Matica slovenská was founded in Martin to support Slovak culture and science."
+  },
+  {
+   "id": "real-103",
+   "cat": "real",
+   "lang": "en",
+   "diff": 1,
+   "q": "Who was Juraj Jánošík?",
+   "opts": [
+    "A king of Hungary",
+    "A famous painter",
+    "A legendary highwayman and folk hero",
+    "A Slovak scientist"
+   ],
+   "correct": "c",
+   "why": "Jánošík is a legendary hero of folk tales and songs."
+  },
+  {
+   "id": "real-104",
+   "cat": "real",
+   "lang": "en",
+   "diff": 1,
+   "q": "Peter Sagan is a world-famous Slovak athlete. Which sport does he do?",
+   "opts": [
+    "Ice hockey",
+    "Tennis",
+    "Cycling",
+    "Skiing"
+   ],
+   "correct": "c",
+   "why": "Peter Sagan is a champion road cyclist."
+  },
+  {
+   "id": "real-105",
+   "cat": "real",
+   "lang": "en",
+   "diff": 3,
+   "q": "Which river forms part of the border between Slovakia and the Czech Republic?",
+   "opts": [
+    "The Hornád",
+    "The Morava",
+    "The Nitra",
+    "The Slaná"
+   ],
+   "correct": "b",
+   "why": "The Morava forms a part of the border with the Czech Republic."
+  },
+  {
+   "id": "real-106",
+   "cat": "real",
+   "lang": "en",
+   "diff": 3,
+   "q": "Which national park in the far north-east of Slovakia lies on the borders with Poland and Ukraine?",
+   "opts": [
+    "Poloniny",
+    "Pieniny",
+    "Muránska planina",
+    "Slovak Karst"
+   ],
+   "correct": "a",
+   "why": "Poloniny lies in the north-east where the borders of Slovakia, Poland and Ukraine meet."
+  },
+  {
+   "id": "real-107",
+   "cat": "real",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which language is the most similar to Slovak?",
+   "opts": [
+    "Hungarian",
+    "German",
+    "Romanian",
+    "Czech"
+   ],
+   "correct": "d",
+   "why": "Slovak and Czech are closely related Slavic languages."
+  },
+  {
+   "id": "real-108",
+   "cat": "real",
+   "lang": "en",
+   "diff": 1,
+   "q": "In which part of Europe is Slovakia?",
+   "opts": [
+    "Northern Europe",
+    "Western Europe",
+    "Central Europe",
+    "Southern Europe"
+   ],
+   "correct": "c",
+   "why": "Slovakia is in Central Europe."
+  },
+  {
+   "id": "real-109",
+   "cat": "real",
+   "lang": "en",
+   "diff": 1,
+   "q": "Slovakia has no sea. Which word describes such a country?",
+   "opts": [
+    "Peninsular",
+    "Coastal",
+    "Landlocked",
+    "Island"
+   ],
+   "correct": "c",
+   "why": "A country without access to the sea is landlocked."
+  },
+  {
+   "id": "real-110",
+   "cat": "real",
+   "lang": "en",
+   "diff": 2,
+   "q": "What was the German name of Bratislava in the past?",
+   "opts": [
+    "Salzburg",
+    "Marburg",
+    "Hamburg",
+    "Pressburg"
+   ],
+   "correct": "d",
+   "why": "Bratislava was known as Pressburg in German."
+  }
+ ]
+}

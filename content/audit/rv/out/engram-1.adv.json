@@ -1,0 +1,62 @@
+{
+ "en-gram-002": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-007": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-015": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-036": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-039": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-082": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-087": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Kľúč je správny, ale 'why' tvrdí, že výpoveď 'už neplatí' – to z vety nevyplýva; posun času po minulom uvádzacom slovese je tu správny bez ohľadu na to.",
+  "fix": "why: 'Po minulom uvádzacom slovese (said) sa prítomný čas v nepriamej reči zvyčajne posúva do minulého: am → was; were sa s he nespája.'"
+ },
+ "en-gram-088": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-089": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-099": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

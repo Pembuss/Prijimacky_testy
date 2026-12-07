@@ -1,0 +1,14 @@
+{
+"sci-geo-013": {"ans":"a","how":"source","src":"passage sci-geo:p4","evidence":"in June the Northern Hemisphere leans towards the Sun and has long days and summer. In December the situation is reversed.","note":"Text explicitne neuvádza južnú pologuľu; vyplýva z naklonenia osi (opačné ročné obdobia) – zima"},
+"sci-geo-014": {"ans":"d","how":"source","src":"passage sci-geo:p5","evidence":"home to more than half of all plant and animal species ... which threatens many species","note":""},
+"sci-geo-019": {"ans":"b","how":"source","src":"passage sci-geo:p6","evidence":"Vznikali počas miliónov rokov z odumretých organizmov, preto sa po vyčerpaní zásob v ľudskom živote neobnovia.","note":""},
+"sci-geo-020": {"ans":"b","how":"source","src":"passage sci-geo:p7","evidence":"Pramení v Čiernom lese v Nemecku a ústi do Čierneho mora.","note":""},
+"sci-geo-021": {"ans":"a","how":"source","src":"passage sci-geo:p7","evidence":"Dunaj je po Volge druhou najdlhšou riekou Európy.","note":""},
+"sci-geo-022": {"ans":"c","how":"source","src":"passage sci-geo:p7","evidence":"Na jeho brehoch ležia aj hlavné mestá Slovenska a Rakúska.","note":""},
+"sci-geo-031": {"ans":"a","how":"source","src":"https://sk.wikipedia.org/wiki/Nultý_poludník","evidence":"prechádzajúci hvezdárňou v Greenwichi","note":"Greenwich je súčasťou Londýna"},
+"sci-geo-037": {"ans":"a","how":"source","src":"https://en.wikipedia.org/wiki/Ring_of_Fire","evidence":"surrounds most of the Pacific Ocean","note":""},
+"sci-geo-041": {"ans":"a","how":"source","src":"https://sk.wikipedia.org/wiki/Tatranský_národný_park","evidence":"Bol založený 1. januára 1949","note":"najstarší NP na Slovensku"},
+"sci-geo-073": {"ans":"b","how":"computed","src":"node","evidence":"4 cm * 25000 = 100000 cm = 1 km","note":""},
+"sci-geo-077": {"ans":"b","how":"source","src":"https://en.wikipedia.org/wiki/Megacity","evidence":"typically with a population of more than 10 million people","note":""},
+"sci-geo-080": {"ans":"c","how":"source","src":"https://sk.wikipedia.org/wiki/Aglomerácia","evidence":"mesto so svojim okolím (predmestia, satelitné mestá)","note":""}
+}

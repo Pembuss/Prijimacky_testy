@@ -1,0 +1,233 @@
+{
+ "en-vocab-034": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/adjectives-prepositions",
+  "evidence": "We use 'at' with adjectives like good, bad, amazing, brilliant, terrible to talk about skills and abilities.",
+  "note": ""
+ },
+ "en-vocab-035": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/adjectives-prepositions",
+  "evidence": "interested in: 'She's interested in the project.'",
+  "note": ""
+ },
+ "en-vocab-036": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/adjectives-prepositions",
+  "evidence": "afraid of + thing that makes you afraid: 'I'm afraid of spiders.'",
+  "note": ""
+ },
+ "en-vocab-037": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/married",
+  "evidence": "be married to someone (Cambridge/Oxford: 'She's married to a doctor')",
+  "note": ""
+ },
+ "en-vocab-039": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://www.oxfordlearnersdictionaries.com/definition/english/fond",
+  "evidence": "be fond of something/somebody (Oxford Learner's).",
+  "note": ""
+ },
+ "en-vocab-040": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/different-from-different-to-or-different-than",
+  "evidence": "different from (standard); 'to'/'than' variants not in options; 'with' incorrect.",
+  "note": ""
+ },
+ "en-vocab-041": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/look-forward-to",
+  "evidence": "look forward to + -ing: 'I'm looking forward to seeing you.'",
+  "note": ""
+ },
+ "en-vocab-042": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/apologise",
+  "evidence": "apologise (to someone) for something; 'for being late'.",
+  "note": ""
+ },
+ "en-vocab-043": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://learnercraft.github.io/docugrammar/english-grammar/egt/easily-confused-words/Lendorborrow",
+  "evidence": "If you lend something, you give it; 'lend me' is correct, 'borrow me' is not.",
+  "note": "'bring me your pen' je gramaticky možné, no kontext 'I forgot mine' jasne cieli na lend"
+ },
+ "en-vocab-044": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://learnercraft.github.io/docugrammar/english-grammar/egt/easily-confused-words/Lendorborrow",
+  "evidence": "If you borrow something, you get/take it: 'May I borrow your dictionary?'",
+  "note": ""
+ },
+ "en-vocab-045": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/say-or-tell",
+  "evidence": "tell someone a story (tell + indirect object); say/speak/talk not used with 'us a story'.",
+  "note": ""
+ },
+ "en-vocab-046": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/speak-or-talk",
+  "evidence": "speak a language: 'Can you speak English?'",
+  "note": ""
+ },
+ "en-vocab-047": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/look-at-see-or-watch",
+  "evidence": "look at = direct your eyes towards something.",
+  "note": ""
+ },
+ "en-vocab-048": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/look-at-see-or-watch",
+  "evidence": "watch TV (watch = look at something moving for a period).",
+  "note": ""
+ },
+ "en-vocab-049": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://www.englishgrammar.org/bring-vs-take",
+  "evidence": "bring = move toward the speaker (party is at speaker's place).",
+  "note": ""
+ },
+ "en-vocab-050": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://www.englishgrammar.org/bring-vs-take",
+  "evidence": "take = move away from the speaker (to the post office).",
+  "note": ""
+ },
+ "en-vocab-051": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://www.oxfordlearnersdictionaries.com/definition/english/lose",
+  "evidence": "lose = be unable to find something: 'I've lost my keys.'",
+  "note": ""
+ },
+ "en-vocab-052": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/look",
+  "evidence": "look + adjective (appearance): 'It looks great on you.'",
+  "note": ""
+ },
+ "en-vocab-053": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/pronouns-possessive-my-mine",
+  "evidence": "possessive pronoun without noun: 'It is hers.'",
+  "note": ""
+ },
+ "en-vocab-054": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/pronouns-possessive-my-mine",
+  "evidence": "possessive determiner before noun: 'our new flat'.",
+  "note": ""
+ },
+ "en-vocab-055": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/pronouns-possessive-my-mine",
+  "evidence": "possessive pronoun standing alone: 'It is theirs.'",
+  "note": ""
+ },
+ "en-vocab-056": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/pronouns-reflexive-myself-themselves-etc",
+  "evidence": "reflexive when subject = object: 'He hurt himself.'",
+  "note": ""
+ },
+ "en-vocab-057": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/pronouns-possessive-my-mine",
+  "evidence": "'Is it yours?' possessive pronouns have no apostrophe.",
+  "note": ""
+ },
+ "en-vocab-058": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/its-or-it-s",
+  "evidence": "its = possessive determiner; it's = it is/has.",
+  "note": ""
+ },
+ "en-vocab-059": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/much-many-a-lot-of-lots-of-quantifiers",
+  "evidence": "much with uncountable nouns (milk).",
+  "note": ""
+ },
+ "en-vocab-060": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/much-many-a-lot-of-lots-of-quantifiers",
+  "evidence": "many with plural countable nouns in negatives (eggs).",
+  "note": ""
+ },
+ "en-vocab-061": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/little-a-little-few-a-few",
+  "evidence": "little + uncountable = not much (negative sense, 'so I cannot meet you').",
+  "note": ""
+ },
+ "en-vocab-062": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/little-a-little-few-a-few",
+  "evidence": "a few + plural countable (students); 'only a few'.",
+  "note": ""
+ },
+ "en-vocab-063": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/too-much-too-many",
+  "evidence": "too many + plural countable (sweets), excessive quantity -> felt sick.",
+  "note": ""
+ },
+ "en-vocab-064": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/either",
+  "evidence": "not ... either (of two); 'neither' would make a double negative with 'do not'.",
+  "note": ""
+ },
+ "en-vocab-065": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/although-or-though",
+  "evidence": "although introduces a contrasting clause at sentence start.",
+  "note": ""
+ },
+ "en-vocab-066": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/because-because-of",
+  "evidence": "because introduces the reason (rain -> stayed at home).",
+  "note": ""
+ },
+ "en-vocab-067": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/however",
+  "evidence": "However, + comma, sentence-initial contrast linker; 'Although/Unless' need a clause.",
+  "note": ""
+ }
+}

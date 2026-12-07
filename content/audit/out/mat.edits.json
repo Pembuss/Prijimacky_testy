@@ -1,0 +1,36 @@
+{
+  "mat-026": {
+    "changed": [
+      "why"
+    ],
+    "note": "Gramaticky prepísané why."
+  },
+  "mat-051": {
+    "changed": [
+      "q",
+      "why"
+    ],
+    "note": "Delenie zapísané anglickým symbolom ÷ v zadaní aj why."
+  },
+  "mat-068": {
+    "changed": [
+      "q",
+      "opts",
+      "why"
+    ],
+    "note": "Podľa DIRECTIVE zmenené na „In 20 years“, syn 10 rokov (overené programom, jediné riešenie), nové dištraktory."
+  },
+  "mat-087": {
+    "changed": [
+      "opts",
+      "why"
+    ],
+    "note": "Správna možnosť skrátená na „všeobecný rovnobežník“ kvôli dĺžkovej indícii."
+  },
+  "mat-093": {
+    "changed": [
+      "q"
+    ],
+    "note": "Idiomatická formulácia zadania."
+  }
+}

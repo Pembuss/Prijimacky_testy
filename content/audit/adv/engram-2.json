@@ -1,0 +1,741 @@
+{
+ "pack": "engram-2",
+ "passages": {},
+ "questions": [
+  {
+   "id": "en-gram-051",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "This is the ...... film I have ever seen.",
+   "opts": [
+    "more boring",
+    "boringest",
+    "most boring",
+    "boringer"
+   ],
+   "correct": "c",
+   "why": "Dlhé prídavné meno v 3. stupni: the most + adj."
+  },
+  {
+   "id": "en-gram-052",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "My English is ...... than it was last year.",
+   "opts": [
+    "gooder",
+    "more good",
+    "best",
+    "better"
+   ],
+   "correct": "d",
+   "why": "Nepravidelné stupňovanie: good - better - best."
+  },
+  {
+   "id": "en-gram-053",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "The more you practise, ...... you play.",
+   "opts": [
+    "better",
+    "the better",
+    "the best",
+    "the good"
+   ],
+   "correct": "b",
+   "why": "Konštrukcia the + 2. stupeň, the + 2. stupeň."
+  },
+  {
+   "id": "en-gram-054",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "This exercise is ...... difficult than the last one.",
+   "opts": [
+    "least",
+    "lesser",
+    "less",
+    "fewer"
+   ],
+   "correct": "c",
+   "why": "Less + adj + than = menej ... ako."
+  },
+  {
+   "id": "en-gram-056",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "If it rains tomorrow, we ...... at home.",
+   "opts": [
+    "will stay",
+    "would stay",
+    "stayed",
+    "had stayed"
+   ],
+   "correct": "a",
+   "why": "1. kondicionál: if + prítomný, will + základný tvar."
+  },
+  {
+   "id": "en-gram-057",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "If I ...... a million euros, I would buy a big house.",
+   "opts": [
+    "have",
+    "would have",
+    "had",
+    "will have"
+   ],
+   "correct": "c",
+   "why": "2. kondicionál: if + minulý, would + základný tvar."
+  },
+  {
+   "id": "en-gram-058",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "If she had studied harder, she ...... the exam.",
+   "opts": [
+    "would pass",
+    "will pass",
+    "had passed",
+    "would have passed"
+   ],
+   "correct": "d",
+   "why": "3. kondicionál: if + had + 3. tvar, would have + 3. tvar."
+  },
+  {
+   "id": "en-gram-059",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "What would you do if you ...... lost in a big city?",
+   "opts": [
+    "were",
+    "are",
+    "will be",
+    "would be"
+   ],
+   "correct": "a",
+   "why": "2. kondicionál: po if sa používa minulý tvar (were)."
+  },
+  {
+   "id": "en-gram-060",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "If they ...... the bus, they wouldn't have been late.",
+   "opts": [
+    "didn't miss",
+    "hadn't missed",
+    "wouldn't miss",
+    "haven't missed"
+   ],
+   "correct": "b",
+   "why": "3. kondicionál: if + had + 3. tvar."
+  },
+  {
+   "id": "en-gram-061",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "There is ...... in the fridge. It is completely empty.",
+   "opts": [
+    "anything",
+    "something",
+    "everything",
+    "nothing"
+   ],
+   "correct": "d",
+   "why": "Kladná veta „is“ + nothing = nič."
+  },
+  {
+   "id": "en-gram-062",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Nobody ...... how to open this door.",
+   "opts": [
+    "knows",
+    "know",
+    "don't know",
+    "doesn't know"
+   ],
+   "correct": "a",
+   "why": "Nobody je 3. osoba jednotného čísla a už obsahuje zápor."
+  },
+  {
+   "id": "en-gram-063",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Everybody ...... happy after the match yesterday.",
+   "opts": [
+    "were",
+    "was",
+    "are",
+    "have been"
+   ],
+   "correct": "b",
+   "why": "Everybody je jednotné číslo; yesterday - minulý čas."
+  },
+  {
+   "id": "en-gram-064",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "The film starts ...... 8 o'clock.",
+   "opts": [
+    "on",
+    "in",
+    "at",
+    "by"
+   ],
+   "correct": "c",
+   "why": "Presný čas - at."
+  },
+  {
+   "id": "en-gram-065",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "My birthday is ...... 14 March.",
+   "opts": [
+    "on",
+    "in",
+    "at",
+    "by"
+   ],
+   "correct": "a",
+   "why": "Konkrétny dátum - on."
+  },
+  {
+   "id": "en-gram-066",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "She was born ...... 2010.",
+   "opts": [
+    "on",
+    "in",
+    "at",
+    "since"
+   ],
+   "correct": "b",
+   "why": "Rok - in."
+  },
+  {
+   "id": "en-gram-067",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "He is afraid ...... spiders.",
+   "opts": [
+    "from",
+    "with",
+    "of",
+    "about"
+   ],
+   "correct": "c",
+   "why": "Závislá predložka: afraid of."
+  },
+  {
+   "id": "en-gram-068",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "I'm interested ...... history.",
+   "opts": [
+    "on",
+    "at",
+    "for",
+    "in"
+   ],
+   "correct": "d",
+   "why": "Závislá predložka: interested in."
+  },
+  {
+   "id": "en-gram-069",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "She is good ...... maths.",
+   "opts": [
+    "in",
+    "at",
+    "on",
+    "with"
+   ],
+   "correct": "b",
+   "why": "Závislá predložka: good at."
+  },
+  {
+   "id": "en-gram-070",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "He arrived ...... the airport at noon.",
+   "opts": [
+    "to",
+    "on",
+    "at",
+    "into"
+   ],
+   "correct": "c",
+   "why": "Arrive at (miesto/budova), arrive in (mesto)."
+  },
+  {
+   "id": "en-gram-071",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "The bank is ...... the post office and the library.",
+   "opts": [
+    "among",
+    "over",
+    "across",
+    "between"
+   ],
+   "correct": "d",
+   "why": "Medzi dvoma vecami - between."
+  },
+  {
+   "id": "en-gram-072",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Jane is ...... holiday this week.",
+   "opts": [
+    "on",
+    "in",
+    "at",
+    "by"
+   ],
+   "correct": "a",
+   "why": "Ustálené spojenie: on holiday."
+  },
+  {
+   "id": "en-gram-073",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "What time ...... the film begin?",
+   "opts": [
+    "is",
+    "do",
+    "does",
+    "has"
+   ],
+   "correct": "c",
+   "why": "Otázka v prítomnom jednoduchom: does + podmet + základný tvar."
+  },
+  {
+   "id": "en-gram-074",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "She can swim, ......?",
+   "opts": [
+    "doesn't she",
+    "isn't she",
+    "won't she",
+    "can't she"
+   ],
+   "correct": "d",
+   "why": "Otázka na konci opakuje pomocné sloveso v opačnej polarite."
+  },
+  {
+   "id": "en-gram-075",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "You haven't got a pen, ......?",
+   "opts": [
+    "have you",
+    "haven't you",
+    "do you",
+    "did you"
+   ],
+   "correct": "a",
+   "why": "Po zápornej vete nasleduje kladná otázka s tým istým pomocným slovesom."
+  },
+  {
+   "id": "en-gram-076",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Who ...... the window yesterday?",
+   "opts": [
+    "did break",
+    "broke",
+    "breaks",
+    "was breaking"
+   ],
+   "correct": "b",
+   "why": "Otázka na podmet nemá did: Who broke...?"
+  },
+  {
+   "id": "en-gram-077",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "He doesn't like fish, and ...... I.",
+   "opts": [
+    "so do",
+    "neither don't",
+    "either do",
+    "neither do"
+   ],
+   "correct": "d",
+   "why": "Neither + pomocné sloveso + podmet = ani ja."
+  },
+  {
+   "id": "en-gram-078",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "'I love pizza.' '...... do I.'",
+   "opts": [
+    "So",
+    "Neither",
+    "Too",
+    "Also"
+   ],
+   "correct": "a",
+   "why": "Súhlas s kladnou vetou: So + pomocné sloveso + podmet."
+  },
+  {
+   "id": "en-gram-079",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "How ...... sugar do you take in your coffee?",
+   "opts": [
+    "many",
+    "much",
+    "few",
+    "a few"
+   ],
+   "correct": "b",
+   "why": "Cukor je nepočítateľný - how much."
+  },
+  {
+   "id": "en-gram-080",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "There aren't ...... chairs in the room.",
+   "opts": [
+    "much",
+    "little",
+    "many",
+    "a little"
+   ],
+   "correct": "c",
+   "why": "Chairs je počítateľné - many."
+  },
+  {
+   "id": "en-gram-081",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Can you give me ...... advice?",
+   "opts": [
+    "some",
+    "an",
+    "many",
+    "a few"
+   ],
+   "correct": "a",
+   "why": "Advice je nepočítateľné - nemá a/an ani množné číslo."
+  },
+  {
+   "id": "en-gram-082",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "I'd like two ...... of water, please.",
+   "opts": [
+    "glass",
+    "glasses",
+    "glassis",
+    "glassing"
+   ],
+   "correct": "b",
+   "why": "Počítateľná nádoba v množnom čísle: two glasses of water."
+  },
+  {
+   "id": "en-gram-083",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "She has ...... her wallet on the bus.",
+   "opts": [
+    "leaved",
+    "lefted",
+    "left",
+    "leaven"
+   ],
+   "correct": "c",
+   "why": "Leave - left - left."
+  },
+  {
+   "id": "en-gram-084",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "He ...... a beautiful picture last week.",
+   "opts": [
+    "drawed",
+    "drawn",
+    "drawing",
+    "drew"
+   ],
+   "correct": "d",
+   "why": "Draw - drew - drawn."
+  },
+  {
+   "id": "en-gram-085",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "The glass fell and ...... into pieces.",
+   "opts": [
+    "breaked",
+    "broke",
+    "broken",
+    "breaks"
+   ],
+   "correct": "b",
+   "why": "Break - broke - broken; minulý čas je broke."
+  },
+  {
+   "id": "en-gram-086",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "We have already ...... lunch.",
+   "opts": [
+    "ate",
+    "eat",
+    "eaten",
+    "eated"
+   ],
+   "correct": "c",
+   "why": "Eat - ate - eaten; po have je 3. tvar."
+  },
+  {
+   "id": "en-gram-087",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "He said, \"I am tired.\" -> He said that he ...... tired.",
+   "opts": [
+    "is",
+    "were",
+    "has been",
+    "was"
+   ],
+   "correct": "d",
+   "why": "V nepriamej reči sa prítomný čas posúva do minulého."
+  },
+  {
+   "id": "en-gram-088",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "She said, \"I will call you.\" -> She said she ...... call me.",
+   "opts": [
+    "would",
+    "will",
+    "can",
+    "did"
+   ],
+   "correct": "a",
+   "why": "Will sa v nepriamej reči mení na would."
+  },
+  {
+   "id": "en-gram-089",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "He said, \"I have finished.\" -> He said that he ...... finished.",
+   "opts": [
+    "has",
+    "have",
+    "had",
+    "was"
+   ],
+   "correct": "c",
+   "why": "Prítomný perfektum sa v nepriamej reči mení na past perfect."
+  },
+  {
+   "id": "en-gram-090",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "\"Do you like pizza?\" she asked me. -> She asked me ...... I liked pizza.",
+   "opts": [
+    "that",
+    "what",
+    "do",
+    "if"
+   ],
+   "correct": "d",
+   "why": "Zisťovacia otázka v nepriamej reči sa uvádza if/whether."
+  },
+  {
+   "id": "en-gram-091",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "\"Open the door,\" the teacher said to us. -> The teacher told us ...... the door.",
+   "opts": [
+    "to open",
+    "open",
+    "opening",
+    "that open"
+   ],
+   "correct": "a",
+   "why": "Rozkaz v nepriamej reči: told + os. + to + infinitív."
+  },
+  {
+   "id": "en-gram-092",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "\"Don't touch it!\" he said to me. -> He told me ...... touch it.",
+   "opts": [
+    "don't",
+    "not to",
+    "didn't",
+    "no"
+   ],
+   "correct": "b",
+   "why": "Zákaz v nepriamej reči: told + os. + not to + infinitív."
+  },
+  {
+   "id": "en-gram-093",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "We spent our holiday at ...... seaside in Croatia.",
+   "opts": [
+    "the",
+    "a",
+    "an",
+    "no article"
+   ],
+   "correct": "a",
+   "why": "Seaside sa používa s určitým členom: at the seaside."
+  },
+  {
+   "id": "en-gram-094",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "She ...... football on Saturdays.",
+   "opts": [
+    "don't play",
+    "doesn't play",
+    "isn't playing",
+    "doesn't plays"
+   ],
+   "correct": "b",
+   "why": "Zvyk (on Saturdays) - prítomný jednoduchý; po doesn't základný tvar."
+  },
+  {
+   "id": "en-gram-095",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "When ...... you move to this town?",
+   "opts": [
+    "have",
+    "do",
+    "did",
+    "were"
+   ],
+   "correct": "c",
+   "why": "When + ukončená minulosť - did."
+  },
+  {
+   "id": "en-gram-096",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "We haven't met ...... last Christmas.",
+   "opts": [
+    "for",
+    "ago",
+    "in",
+    "since"
+   ],
+   "correct": "d",
+   "why": "Since + časový bod."
+  },
+  {
+   "id": "en-gram-097",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "The thief ...... by the police yesterday.",
+   "opts": [
+    "was caught",
+    "caught",
+    "is caught",
+    "has caught"
+   ],
+   "correct": "a",
+   "why": "Minulé pasívum: was + 3. tvar."
+  },
+  {
+   "id": "en-gram-098",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Her ...... is to become a doctor.",
+   "opts": [
+    "ambitious",
+    "ambition",
+    "ambitiously",
+    "ambitions"
+   ],
+   "correct": "b",
+   "why": "Po her je podstatné meno; is vyžaduje jednotné číslo."
+  },
+  {
+   "id": "en-gram-099",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "I'm waiting ...... the bus.",
+   "opts": [
+    "to",
+    "at",
+    "for",
+    "on"
+   ],
+   "correct": "c",
+   "why": "Závislá predložka: wait for."
+  },
+  {
+   "id": "en-gram-100",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "There is ...... traffic in the city centre today.",
+   "opts": [
+    "many",
+    "few",
+    "a few",
+    "a lot of"
+   ],
+   "correct": "d",
+   "why": "Traffic je nepočítateľné - a lot of."
+  }
+ ]
+}

@@ -1,0 +1,357 @@
+{
+ "pack": "real-3",
+ "cat": "real",
+ "passages": {},
+ "questions": [
+  {
+   "id": "real-076",
+   "q": "Aký motív je na slovenských dvojeurových minciach?",
+   "opts": [
+    "Dvojkríž na troch vrchoch",
+    "Kriváň",
+    "Bratislavský hrad",
+    "Spišský hrad"
+   ]
+  },
+  {
+   "id": "real-077",
+   "q": "Na ktoré tri hlavné skupiny sa členia slovenské nárečia?",
+   "opts": [
+    "Západoslovenské, stredoslovenské, východoslovenské",
+    "Horské, nížinné, mestské",
+    "Severné, južné, západné",
+    "Oravské, spišské, zemplínske"
+   ]
+  },
+  {
+   "id": "real-078",
+   "q": "Which river flows through Bratislava?",
+   "opts": [
+    "The Morava",
+    "The Váh",
+    "The Hron",
+    "The Danube"
+   ]
+  },
+  {
+   "id": "real-079",
+   "q": "Which city is the second largest in Slovakia?",
+   "opts": [
+    "Nitra",
+    "Prešov",
+    "Žilina",
+    "Košice"
+   ]
+  },
+  {
+   "id": "real-080",
+   "q": "Which mountains are the highest in Slovakia?",
+   "opts": [
+    "The High Tatras",
+    "The Low Tatras",
+    "The Slovak Ore Mountains",
+    "The Small Carpathians"
+   ]
+  },
+  {
+   "id": "real-081",
+   "q": "Which of these countries does NOT border Slovakia?",
+   "opts": [
+    "Hungary",
+    "Romania",
+    "Poland",
+    "Austria"
+   ]
+  },
+  {
+   "id": "real-082",
+   "q": "Which colour is NOT used on the Slovak flag?",
+   "opts": [
+    "Red",
+    "White",
+    "Blue",
+    "Green"
+   ]
+  },
+  {
+   "id": "real-083",
+   "q": "Which words begin the Slovak national anthem?",
+   "opts": [
+    "Slovensko, moja zem",
+    "Kopala studienku",
+    "Hej, Slováci",
+    "Nad Tatrou sa blýska"
+   ]
+  },
+  {
+   "id": "real-084",
+   "q": "Why are Cyril and Methodius important for Slovaks?",
+   "opts": [
+    "They united all Slavs in one empire",
+    "They founded the first Slovak parliament",
+    "They built the first castle in Bratislava",
+    "They brought writing and Christian teaching in a language people understood"
+   ]
+  },
+  {
+   "id": "real-085",
+   "q": "In which year did the independent Slovak Republic begin?",
+   "opts": [
+    "1968",
+    "2004",
+    "1993",
+    "1989"
+   ]
+  },
+  {
+   "id": "real-086",
+   "q": "Which Slovak town is famous for silver and gold mining and is on the UNESCO list?",
+   "opts": [
+    "Trnava",
+    "Žilina",
+    "Skalica",
+    "Banská Štiavnica"
+   ]
+  },
+  {
+   "id": "real-087",
+   "q": "Which castle stands high on a rock above the Orava River?",
+   "opts": [
+    "Spiš Castle",
+    "Bojnice Castle",
+    "Orava Castle",
+    "Devín Castle"
+   ]
+  },
+  {
+   "id": "real-088",
+   "q": "Which castle stands where the Morava River meets the Danube?",
+   "opts": [
+    "Orava Castle",
+    "Devín Castle",
+    "Trenčín Castle",
+    "Bojnice Castle"
+   ]
+  },
+  {
+   "id": "real-089",
+   "q": "What are bryndzové halušky?",
+   "opts": [
+    "Potato dumplings with sheep cheese",
+    "Pancakes with poppy seeds",
+    "Pasta with tomato sauce",
+    "Rice with chicken"
+   ]
+  },
+  {
+   "id": "real-090",
+   "q": "What is parenica?",
+   "opts": [
+    "A cheese rolled into a spiral",
+    "A sweet pastry with poppy seeds",
+    "A drink made from juniper",
+    "A soup made from cabbage"
+   ]
+  },
+  {
+   "id": "real-091",
+   "q": "What is oštiepok?",
+   "opts": [
+    "A kind of sausage",
+    "A smoked cheese",
+    "A pickled vegetable",
+    "A sweet pastry"
+   ]
+  },
+  {
+   "id": "real-092",
+   "q": "On 6 December Slovak children celebrate St Nicholas Day. Where do they traditionally find small presents?",
+   "opts": [
+    "Under the Christmas tree",
+    "In their shoes or boots",
+    "In their stockings",
+    "Hidden in the garden"
+   ]
+  },
+  {
+   "id": "real-093",
+   "q": "What happens on Easter Monday in traditional Slovak villages?",
+   "opts": [
+    "People light bonfires on the hills",
+    "Everyone plants a tree in the village",
+    "Children go from house to house singing carols",
+    "Boys sprinkle girls with water and whip them gently with willow twigs"
+   ]
+  },
+  {
+   "id": "real-094",
+   "q": "What is Dožinky?",
+   "opts": [
+    "A school graduation party",
+    "A flower festival in spring",
+    "A harvest festival",
+    "A winter carnival"
+   ]
+  },
+  {
+   "id": "real-095",
+   "q": "What is a kraslica in Slovak Easter traditions?",
+   "opts": [
+    "A wooden cross",
+    "A hair ribbon",
+    "A willow whip",
+    "A decorated egg"
+   ]
+  },
+  {
+   "id": "real-096",
+   "q": "What is fašiangy in Slovak traditions?",
+   "opts": [
+    "A spring flower festival",
+    "A school graduation party",
+    "A harvest festival",
+    "The carnival season before Lent"
+   ]
+  },
+  {
+   "id": "real-097",
+   "q": "What is Štedrý večer in English?",
+   "opts": [
+    "Easter Sunday",
+    "Christmas Eve",
+    "Harvest Day",
+    "New Year's Eve"
+   ]
+  },
+  {
+   "id": "real-098",
+   "q": "What is a fujara?",
+   "opts": [
+    "A kind of violin",
+    "A small drum",
+    "A very long shepherd's pipe",
+    "A folk dance"
+   ]
+  },
+  {
+   "id": "real-099",
+   "q": "What is a valaška?",
+   "opts": [
+    "A decorated shepherd's axe",
+    "A folk dance",
+    "A kind of soup",
+    "A traditional hat"
+   ]
+  },
+  {
+   "id": "real-100",
+   "q": "What were the Slovak drotári, travelling craftsmen?",
+   "opts": [
+    "Craftsmen who worked with stone",
+    "Craftsmen who worked with wire",
+    "Craftsmen who worked with glass",
+    "Craftsmen who worked with leather"
+   ]
+  },
+  {
+   "id": "real-101",
+   "q": "Who was Milan Rastislav Štefánik?",
+   "opts": [
+    "A king of Great Moravia",
+    "The first president of Slovakia",
+    "A famous Slovak poet",
+    "An astronomer and general who helped create Czechoslovakia"
+   ]
+  },
+  {
+   "id": "real-102",
+   "q": "What was Matica slovenská, founded in 1863?",
+   "opts": [
+    "A national cultural and scientific institution",
+    "A political party",
+    "A bank for farmers",
+    "A football club"
+   ]
+  },
+  {
+   "id": "real-103",
+   "q": "Who was Juraj Jánošík?",
+   "opts": [
+    "A famous painter",
+    "A Slovak scientist",
+    "A king of Hungary",
+    "A legendary highwayman and folk hero"
+   ]
+  },
+  {
+   "id": "real-104",
+   "q": "Peter Sagan is a world-famous Slovak athlete. Which sport does he do?",
+   "opts": [
+    "Ice hockey",
+    "Cycling",
+    "Tennis",
+    "Skiing"
+   ]
+  },
+  {
+   "id": "real-105",
+   "q": "Which river forms part of the border between Slovakia and the Czech Republic?",
+   "opts": [
+    "The Nitra",
+    "The Slaná",
+    "The Morava",
+    "The Hornád"
+   ]
+  },
+  {
+   "id": "real-106",
+   "q": "Which national park in the far north-east of Slovakia lies on the borders with Poland and Ukraine?",
+   "opts": [
+    "Muránska planina",
+    "Pieniny",
+    "Poloniny",
+    "Slovak Karst"
+   ]
+  },
+  {
+   "id": "real-107",
+   "q": "Which language is the most similar to Slovak?",
+   "opts": [
+    "Romanian",
+    "German",
+    "Czech",
+    "Hungarian"
+   ]
+  },
+  {
+   "id": "real-108",
+   "q": "In which part of Europe is Slovakia?",
+   "opts": [
+    "Central Europe",
+    "Western Europe",
+    "Northern Europe",
+    "Southern Europe"
+   ]
+  },
+  {
+   "id": "real-109",
+   "q": "Slovakia has no sea. Which word describes such a country?",
+   "opts": [
+    "Island",
+    "Coastal",
+    "Landlocked",
+    "Peninsular"
+   ]
+  },
+  {
+   "id": "real-110",
+   "q": "What was the German name of Bratislava in the past?",
+   "opts": [
+    "Pressburg",
+    "Hamburg",
+    "Salzburg",
+    "Marburg"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,482 @@
+{
+ "sj-lex-001": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-002": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-003": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-004": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-005": {
+  "v": "ambiguous",
+  "sev": 2,
+  "note": "KSSJ uvádza pri „reálny“ aj význam „uskutočniteľný, splniteľný“ (reálny plán), takže dištraktor „možný“ je obhájiteľný.",
+  "fix": "Nahraď možnosť a) „možný“ napr. slovom „vymyslený“ alebo „slávnostný“."
+ },
+ "sj-lex-006": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-007": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-008": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-009": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-010": {
+  "v": "bad_stem",
+  "sev": 2,
+  "note": "Gramatická chyba v dištraktore c): „učili sme sa pomaly, ale rada“ – podmet je v pl. (my), správne „radi“.",
+  "fix": "c) „učili sme sa pomaly, ale radi“."
+ },
+ "sj-lex-011": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-012": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-013": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-014": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-015": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-016": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-017": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Kľúč je správny, ale „Dobrý deň“ nie je vhodné oslovenie v úradnom liste a zámeno by malo byť „Vás“; správna možnosť je zároveň výrazne najdlhšia.",
+  "fix": "b) „Vážený pán riaditeľ, obraciam sa na Vás s prosbou o uvoľnenie z vyučovania.“ a dištraktory predĺžiť na podobnú dĺžku."
+ },
+ "sj-lex-018": {
+  "v": "hint",
+  "sev": 1,
+  "note": "Správna možnosť d) je najdlhšia a jediná dvojzložková; ostatné sú krátke a zjavne nesprávne.",
+  "fix": "Dištraktory urobiť rovnako zložené, napr. „chváli prejavy, scénku považuje za zbytočnú“."
+ },
+ "sj-lex-019": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-020": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-021": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-022": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-023": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-024": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-025": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-026": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Zadanie stotožňuje hovorovú vrstvu s citovým zafarbením; hovorové slová nie sú nutne expresívne (ide o odlišné kategórie).",
+  "fix": "Vypustiť zátvorku: „Ktoré slovo patrí do hovorovej vrstvy slovnej zásoby?“"
+ },
+ "sj-lex-027": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-028": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-029": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Ustálená slovenská podoba príslovia je skôr „Veľa kuchárov – presolená kaša“ / „Mnoho kuchárov presolí kašu“; „pokazí kašu“ pôsobí ako kalk z angl. „Too many cooks spoil the broth“ (to isté v 079 a).",
+  "fix": "Použiť podobu „Veľa kuchárov – presolená kaša.“ (aj v sj-lex-079)."
+ },
+ "sj-lex-030": {
+  "v": "hint",
+  "sev": 1,
+  "note": "Správna možnosť a) je takmer dvakrát dlhšia ako dištraktory a jediná rozvinutá; dištraktory sú zjavne absurdné.",
+  "fix": "Dištraktory predĺžiť a urobiť vierohodnejšími, napr. „Obyvatelia sa spoliehali len na pomoc starostu.“"
+ },
+ "sj-lex-031": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-032": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "„Pospolitosť“ znamená primárne spoločenstvo, celok ľudí (kniž.), nie vlastnosť držať spolu; kľúč je síce najlepší z ponúknutých, ale presnejšie synonymum je „spolupatričnosť/jednota“.",
+  "fix": "b) „spolupatričnosť“."
+ },
+ "sj-lex-033": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-034": {
+  "v": "hint",
+  "sev": 1,
+  "note": "Správna možnosť d) je výrazne najdlhšia a najkonkrétnejšia; ostatné sú krátke absolutizujúce tvrdenia.",
+  "fix": "Dištraktory predĺžiť, napr. „Tablety by sa v škole mali používať čo najčastejšie, lebo zvyšujú záujem.“"
+ },
+ "sj-lex-035": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-036": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Zadanie sa pýta na „slovo“, ale všetky možnosti sú slovné spojenia.",
+  "fix": "„Ktoré spojenie najlepšie vystihuje význam slovesa „zapájať sa“ v texte?“"
+ },
+ "sj-lex-037": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-038": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-039": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-040": {
+  "v": "hint",
+  "sev": 2,
+  "note": "Glosa v zadaní „zachovávajúci mlčanlivosť“ obsahuje koreň správnej odpovede „mlčanlivý“ – odpoveď sa dá uhádnuť bez znalosti slova.",
+  "fix": "„Ktorý slovenský výraz je ekvivalentom cudzieho slova „diskrétny“ v spojení diskrétny priateľ?“"
+ },
+ "sj-lex-041": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-042": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Zadanie je redundantné/mätúce („nesprávnu dvojicu, ktorá NIE JE synonymná“).",
+  "fix": "„Ktorá dvojica slov NIE JE synonymná?“"
+ },
+ "sj-lex-043": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-044": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-045": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-046": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-047": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Dištraktor b) „fraza“ nie je slovenské slovo (správne „fráza“).",
+  "fix": "b) „fráza“."
+ },
+ "sj-lex-048": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-049": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-050": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-051": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Neobratné zadanie („Aký je z textu vyvodený postoj“); why tvrdí, že Jozef „prácu postráda“, čo text výslovne neuvádza (smútok môže súvisieť s chorobou či vekom).",
+  "fix": "„Aký postoj Jozefa k jeho terajšiemu životu možno vyvodiť z textu?“; why: „Úsmev je spokojný, no zároveň smutný – Jozef je pokojný, ale cíti ľútosť nad tým, o čo prišiel.“"
+ },
+ "sj-lex-052": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-053": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-054": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-055": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-056": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-057": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Formálne neobratné zadanie s bodkami „......“ – pôsobí, akoby sa mal rad doplniť, hoci sa hľadá slovo, ktoré doň nepatrí.",
+  "fix": "„Ktoré slovo nepatrí do synonymického radu slov hovoriť, rozprávať, vravieť?“"
+ },
+ "sj-lex-058": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-059": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-060": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "„Ísť s kožou na trh“ znamená vystaviť sa riziku vo všeobecnosti, nie nutne „kvôli druhému“; zadanie pridáva nepresné obmedzenie.",
+  "fix": "„Ktorý frazeologizmus vyjadruje, že sa niekto vystavuje riziku?“"
+ },
+ "sj-lex-061": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-062": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-063": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-064": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-065": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-066": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Vysvetlenie je tautologické („Lesk súvisí s leskom“).",
+  "fix": "why: „Lesk súvisí so slovesom lesknúť sa, nie so slovom les. Ostatné slová sú odvodené od slova les.“"
+ },
+ "sj-lex-067": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-068": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-069": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-070": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-071": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-072": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-073": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-074": {
+  "v": "hint",
+  "sev": 1,
+  "note": "Správna možnosť d) je najdlhšia a takmer doslovne opakuje text; why je neobratné („preto im bol nový remeselník proti“).",
+  "fix": "Dištraktory predĺžiť (napr. „majster, ktorý v ceche rozhodoval o učňoch“); why: „Cechy sťažovali vstup novým konkurentom, preto by ich najskôr kritizoval nový remeselník.“"
+ },
+ "sj-lex-075": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Veta c) „Nad pohárom sa zlatil dubový list“ je významovo zvláštna a neprirodzená.",
+  "fix": "c) „Na chodníku sa zlatil dubový list.“"
+ },
+ "sj-lex-076": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-077": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-078": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-079": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-080": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

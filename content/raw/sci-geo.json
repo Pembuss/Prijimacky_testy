@@ -7,7 +7,7 @@
   "p4": "The Earth rotates once around its axis in about 24 hours, which causes day and night. It also travels around the Sun, a journey that takes about 365 days. The Earth's axis is tilted, so in June the Northern Hemisphere leans towards the Sun and has long days and summer. In December the situation is reversed.",
   "p5": "Tropical rainforests grow close to the equator, where it is warm and wet all year round. They cover only a small part of the Earth's land, yet they are home to more than half of all plant and animal species. The largest rainforest in the world is in the Amazon basin in South America. Trees are cut down for timber and to make room for farms, which threatens many species.",
   "p6": "Ropa, zemný plyn a uhlie sa nazývajú fosílne palivá. Vznikali počas miliónov rokov z odumretých organizmov, preto sa po vyčerpaní zásob v ľudskom živote neobnovia. Energia vetra, vody a Slnka sa naopak stále obnovuje. Slovensko má vlastné zásoby uhlia, no ropu a zemný plyn musí väčšinou dovážať.",
-  "p7": "Dunaj je po Volge druhou najdlhšou riekou Európy. Pramení v Čiernom lese v Nemecku a ústi do Čierneho mora. Preteká desiatimi štátmi, medzi nimi aj Slovenskom, kde tvorí časť hranice s Rakúskom a Maďarskom. Na jeho brehoch ležia hlavné mestá Slovenska a Rakúska."
+  "p7": "Dunaj je po Volge druhou najdlhšou riekou Európy. Pramení v Čiernom lese v Nemecku a ústi do Čierneho mora. Preteká desiatimi štátmi, medzi nimi aj Slovenskom, kde tvorí časť hranice s Rakúskom a Maďarskom. Na jeho brehoch ležia aj hlavné mestá Slovenska a Rakúska."
  },
  "questions": [
   {
@@ -229,7 +229,7 @@
     "There are no seasons"
    ],
    "a": 1,
-   "why": "In December the situation is reversed, so in June the south has the opposite season to the north: winter."
+   "why": "In June the Northern Hemisphere leans towards the Sun and has summer, so the Southern Hemisphere leans away from it and has winter."
   },
   {
    "id": "sci-geo-014",
@@ -241,8 +241,8 @@
    "q": "What is the main idea of the text?",
    "opts": [
     "Rainforests cover most of the Earth's land",
-    "Farms are better than forests",
-    "Rainforests exist only in South America",
+    "Farms are more useful to people than rainforests",
+    "Rainforests are found only in South America",
     "Rainforests are rich in wildlife but under threat"
    ],
    "a": 3,
@@ -325,9 +325,9 @@
    "pid": "p6",
    "q": "Prečo sa fosílne palivá nazývajú neobnoviteľné?",
    "opts": [
-    "Vznikajú tak pomaly, že sa po vyčerpaní v ľudskom živote neobnovia.",
-    "Nachádzajú sa len v jednej časti sveta.",
-    "Po spálení sa znova vytvoria za niekoľko týždňov.",
+    "Ich nové zásoby by vznikali milióny rokov.",
+    "Nachádzajú sa iba v niekoľkých štátoch sveta.",
+    "Pri ich spaľovaní vzniká škodlivý oxid uhličitý.",
     "Vznikajú len z rastlín, ktoré už nerastú."
    ],
    "a": 0,
@@ -522,11 +522,11 @@
    "opts": [
     "cez Paríž",
     "cez Rím",
-    "cez Greenwich pri Londýne",
+    "cez Londýn",
     "cez Berlín"
    ],
    "a": 2,
-   "why": "Nultý poludník prechádza londýnskou štvrťou Greenwich."
+   "why": "Nultý poludník prechádza londýnskou štvrťou Greenwich (cez tamojšiu hvezdáreň)."
   },
   {
    "id": "sci-geo-032",
@@ -614,7 +614,7 @@
    "sub": "vulkány",
    "lang": "sk",
    "diff": 3,
-   "q": "Okolo ktorého oceánu leží Pacifický ohnivý kruh s častými sopkami a zemetraseniami?",
+   "q": "Okolo ktorého oceánu leží tzv. ohnivý kruh s častými sopkami a zemetraseniami?",
    "opts": [
     "okolo Tichého oceánu",
     "okolo Atlantického oceánu",
@@ -622,7 +622,7 @@
     "okolo Severného ľadového oceánu"
    ],
    "a": 0,
-   "why": "Ohnivý kruh obklopuje Tichý (Pacifický) oceán."
+   "why": "Tzv. ohnivý kruh (nazývaný aj Pacifický ohnivý kruh) obklopuje Tichý oceán."
   },
   {
    "id": "sci-geo-038",
@@ -680,10 +680,10 @@
    "diff": 3,
    "q": "Ktorý národný park je najstarším národným parkom na Slovensku?",
    "opts": [
-    "Slovenský raj",
-    "Malá Fatra",
+    "Národný park Slovenský raj",
+    "Národný park Malá Fatra",
     "Tatranský národný park",
-    "Poloniny"
+    "Národný park Poloniny"
    ],
    "a": 2,
    "why": "TANAP vznikol ako prvý národný park na Slovensku v roku 1949."
@@ -1190,15 +1190,15 @@
    "sub": "mapa a mierka",
    "lang": "en",
    "diff": 2,
-   "q": "Which map scale shows the MOST detail?",
+   "q": "On a 1 : 25 000 map, how many kilometres does 4 cm represent?",
    "opts": [
-    "1 : 10 000",
-    "1 : 100 000",
-    "1 : 1 000 000",
-    "1 : 10 000 000"
+    "1 km",
+    "0.1 km",
+    "10 km",
+    "100 km"
    ],
    "a": 0,
-   "why": "The smaller the number after the colon, the more detailed the map."
+   "why": "4 cm · 25 000 = 100 000 cm = 1 km."
   },
   {
    "id": "sci-geo-074",
@@ -1257,7 +1257,7 @@
    "q": "What is a city with more than 10 million inhabitants usually called?",
    "opts": [
     "A megacity",
-    "A metropolis village",
+    "A market town",
     "A conurbation",
     "A suburb"
    ],
@@ -1302,7 +1302,7 @@
    "sub": "obyvateľstvo a sídla",
    "lang": "sk",
    "diff": 3,
-   "q": "Ako sa nazýva zoskupenie viacerých miest a obcí, ktoré spolu srastajú okolo veľkého mesta?",
+   "q": "Ako sa nazýva zoskupenie viacerých miest a obcí, ktoré sa spájajú s veľkým mestom do súvislého osídlenia?",
    "opts": [
     "periféria",
     "regionalizmus",

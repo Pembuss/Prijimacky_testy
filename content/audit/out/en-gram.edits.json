@@ -1,0 +1,69 @@
+{
+  "en-gram-002": {
+    "changed": [
+      "opts",
+      "why"
+    ],
+    "note": "Dištraktor 'no article' (obhájiteľný v AmE) nahradený 'these'; why upresnené na britskú angličtinu."
+  },
+  "en-gram-007": {
+    "changed": [
+      "q",
+      "why"
+    ],
+    "note": "Do zadania pridané 'very', aby 'harder' nebolo prijateľné."
+  },
+  "en-gram-015": {
+    "changed": [
+      "why"
+    ],
+    "note": "Why už nezovšeobecňuje, že po it is vždy nasleduje prídavné meno."
+  },
+  "en-gram-036": {
+    "changed": [
+      "opts",
+      "why"
+    ],
+    "note": "Obhájiteľný dištraktor 'will' nahradený 'am used to' (rovnaká štruktúra ako správna)."
+  },
+  "en-gram-039": {
+    "changed": [
+      "why"
+    ],
+    "note": "Opravená chybná slovenčina vo why."
+  },
+  "en-gram-082": {
+    "changed": [
+      "opts",
+      "why"
+    ],
+    "note": "Neexistujúce tvary glassis/glassing nahradené reálnymi slovami glassful/glassy."
+  },
+  "en-gram-087": {
+    "changed": [
+      "q",
+      "why"
+    ],
+    "note": "Podľa DIRECTIVE pridaný minulý časový kontext (Yesterday), aby bol posun času jednoznačný."
+  },
+  "en-gram-088": {
+    "changed": [
+      "q",
+      "why"
+    ],
+    "note": "Podľa DIRECTIVE pridaný minulý časový kontext (Last week, the next day)."
+  },
+  "en-gram-089": {
+    "changed": [
+      "q",
+      "why"
+    ],
+    "note": "Podľa DIRECTIVE pridaný minulý časový kontext a opravená slovenčina vo why (perfektum je stredného rodu)."
+  },
+  "en-gram-099": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Čiastočne obhájiteľný dištraktor 'on' (AmE wait on) nahradený 'from'."
+  }
+}

@@ -1,0 +1,187 @@
+{
+ "pack": "civ-1",
+ "cat": "civ",
+ "passages": {
+  "civ:p1": "Obec je základnou jednotkou územnej samosprávy. Obyvatelia obce si vo voľbách volia starostu a poslancov obecného zastupiteľstva. Zastupiteľstvo schvaľuje rozpočet obce a všeobecne záväzné nariadenia, napríklad o čistote ulíc. Starosta zastupuje obec navonok a dohliada na to, aby sa prijaté rozhodnutia vykonávali.",
+  "civ:p4": "In a democracy, power is shared among three branches of government. The legislature makes laws, the executive carries them out, and the courts decide whether the laws have been broken. This separation of powers prevents any one person or group from becoming too strong. Citizens also take part by voting in free elections.",
+  "civ:p5": "The Olympic Games began in ancient Greece more than two thousand years ago, in a place called Olympia. They were held every four years in honour of the god Zeus. The modern Games were revived in 1896 in Athens, thanks to a Frenchman, Pierre de Coubertin. Today, the Summer and Winter Games take place in different cities around the world.",
+  "civ:p6": "Not everything you read online is true. Some websites publish shocking headlines just to get more clicks, even when the story inside is weak. Before sharing a news story, a careful reader checks who wrote it, looks for the same news on other trustworthy sites, and reads beyond the headline. Sharing without checking can spread false information quickly."
+ },
+ "questions": [
+  {
+   "id": "civ-003",
+   "q": "Kto volí prezidenta Slovenskej republiky?",
+   "opts": [
+    "občania v priamych voľbách",
+    "poslanci Národnej rady SR",
+    "sudcovia Ústavného súdu SR",
+    "vláda Slovenskej republiky"
+   ]
+  },
+  {
+   "id": "civ-012",
+   "q": "V ktorom roku vypuklo Slovenské národné povstanie?",
+   "opts": [
+    "1942",
+    "1945",
+    "1939",
+    "1944"
+   ]
+  },
+  {
+   "id": "civ-013",
+   "q": "Čo sa stalo v auguste 1968 v Československu?",
+   "opts": [
+    "pád komunistického režimu",
+    "rozdelenie spoločného štátu",
+    "vstup vojsk Varšavskej zmluvy",
+    "vznik Československej federácie"
+   ]
+  },
+  {
+   "id": "civ-021",
+   "q": "Daň z pridanej hodnoty (DPH) je:",
+   "opts": [
+    "miestna daň platená z nehnuteľnosti",
+    "správny poplatok za vybavenie na úrade",
+    "priama daň zrážaná zo mzdy zamestnanca",
+    "nepriama daň zahrnutá v cene tovaru"
+   ]
+  },
+  {
+   "id": "civ-023",
+   "q": "Čo je hoax?",
+   "opts": [
+    "reklama propagujúca nový výrobok",
+    "oficiálne oznámenie vydané úradom obce",
+    "osobný názor čitateľa v diskusii",
+    "vymyslená správa šírená ako pravdivá"
+   ]
+  },
+  {
+   "id": "civ-025",
+   "q": "Čo je najlepšie urobiť, ak ti niekto na sociálnej sieti opakovane zasiela urážlivé správy?",
+   "opts": [
+    "uložiť dôkazy a povedať to dôveryhodnej dospelej osobe",
+    "zverejniť jeho správy a jeho meno na svojom profile",
+    "odpovedať rovnako urážlivo a vyhrážať sa mu odvetou",
+    "správy vymazať a o ničom nikomu radšej nehovoriť"
+   ]
+  },
+  {
+   "id": "civ-027",
+   "q": "Ktorý Slovák si dal patentovať padák?",
+   "opts": [
+    "Štefan Banič",
+    "Ján Bahýľ",
+    "Jozef Murgaš",
+    "Aurel Stodola"
+   ]
+  },
+  {
+   "id": "civ-032",
+   "pid": "civ:p1",
+   "q": "Čo podľa textu schvaľuje obecné zastupiteľstvo?",
+   "opts": [
+    "zákony a nariadenia platné pre celé Slovensko",
+    "rozsudky a rozhodnutia súdov v sporoch obyvateľov",
+    "rozpočet obce a všeobecne záväzné nariadenia",
+    "rozpočet a územný plán samosprávneho kraja"
+   ]
+  },
+  {
+   "id": "civ-046",
+   "q": "What are taxes?",
+   "opts": [
+    "money paid to the state to fund public services",
+    "prices that shops charge for goods and services",
+    "money that banks lend to people and companies",
+    "money given to charities to help people in need"
+   ]
+  },
+  {
+   "id": "civ-048",
+   "q": "Who painted The Starry Night?",
+   "opts": [
+    "Salvador Dalí",
+    "Claude Monet",
+    "Vincent van Gogh",
+    "Pablo Picasso"
+   ]
+  },
+  {
+   "id": "civ-057",
+   "q": "What is two-factor authentication?",
+   "opts": [
+    "logging in with a password and a second proof of identity",
+    "having two separate email accounts in case one gets hacked",
+    "logging in from two different devices at the same time",
+    "using the same password to log in on two different websites"
+   ]
+  },
+  {
+   "id": "civ-058",
+   "q": "What is malware?",
+   "opts": [
+    "a cable used to connect a computer to a printer",
+    "a program designed to make a computer run faster",
+    "software designed to damage a device or steal data",
+    "a website designed for sharing photos with friends"
+   ]
+  },
+  {
+   "id": "civ-059",
+   "q": "What is cyberbullying?",
+   "opts": [
+    "using the internet to watch educational videos every day",
+    "using digital devices to repeatedly hurt or harass someone",
+    "using social media to regularly send greetings to friends",
+    "using online games to compete with players you do not know"
+   ]
+  },
+  {
+   "id": "civ-062",
+   "pid": "civ:p4",
+   "q": "What is the main idea of the text?",
+   "opts": [
+    "Citizens should leave all important decisions to elected leaders.",
+    "Laws should be made and carried out only by the executive branch.",
+    "Sharing power among branches stops any one group from becoming too strong.",
+    "Courts are more important than the legislature and the executive."
+   ]
+  },
+  {
+   "id": "civ-065",
+   "pid": "civ:p5",
+   "q": "Where did the Olympic Games begin, according to the text?",
+   "opts": [
+    "in Olympia, in ancient Greece",
+    "in Athens, in the year 1896",
+    "in Paris, in northern France",
+    "in Rome, in ancient Italy"
+   ]
+  },
+  {
+   "id": "civ-066",
+   "pid": "civ:p5",
+   "q": "Who is described in the text as the person who revived the Games?",
+   "opts": [
+    "the Greek god Zeus, king of the gods",
+    "a Greek athlete named Spyridon Louis",
+    "a Roman emperor named Theodosius",
+    "a Frenchman named Pierre de Coubertin"
+   ]
+  },
+  {
+   "id": "civ-068",
+   "pid": "civ:p6",
+   "q": "What is the main message of this text?",
+   "opts": [
+    "Shocking stories should be shared as fast as possible.",
+    "Headlines are more important than the story itself.",
+    "Online news is always false and should be ignored.",
+    "Readers should check news before they share it."
+   ]
+  }
+ ]
+}

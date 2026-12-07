@@ -1,0 +1,171 @@
+{
+  "sj-literatura-006": {
+    "changed": [
+      "q",
+      "opts",
+      "why"
+    ],
+    "note": "Opravená interpunkcia zadania, odstránený sporný termín a zátvorka v správnej možnosti, vyrovnané dĺžky."
+  },
+  "sj-literatura-013": {
+    "changed": [
+      "passage",
+      "opts",
+      "why"
+    ],
+    "note": "V ukážke p4 opravené „rudy“ → „červena“ (011, 012 nedotknuté); správna možnosť skrátená bez sporného termínu."
+  },
+  "sj-literatura-014": {
+    "changed": [
+      "opts",
+      "why"
+    ],
+    "note": "Odstránená zátvorka zvýrazňujúca správnu možnosť, vyrovnané dĺžky."
+  },
+  "sj-literatura-015": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Správna možnosť skrátená, dištraktory predĺžené."
+  },
+  "sj-literatura-018": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Absurdné dištraktory nahradené vierohodnými myšlienkami, správna skrátená."
+  },
+  "sj-literatura-019": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory predĺžené na dĺžku správnej odpovede."
+  },
+  "sj-literatura-021": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Opravený gramaticky chybný dištraktor c), správna možnosť skrátená."
+  },
+  "sj-literatura-022": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Správna možnosť skrátená na rovnakú štruktúru ako dištraktory."
+  },
+  "sj-literatura-024": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory vyrovnané dĺžkou."
+  },
+  "sj-literatura-027": {
+    "changed": [
+      "q",
+      "why"
+    ],
+    "note": "„autora“ → „lyrického subjektu“ v súlade s učebnicovou terminológiou."
+  },
+  "sj-literatura-032": {
+    "changed": [
+      "why"
+    ],
+    "note": "Odstránený sporný príklad (príslovie) z why."
+  },
+  "sj-literatura-037": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Správna skrátená, dištraktory bez absolutizujúcich slov a podobne dlhé."
+  },
+  "sj-literatura-039": {
+    "changed": [
+      "q",
+      "opts"
+    ],
+    "note": "Protiklad k autorskej literatúre namiesto umeleckej; dištraktory vyrovnané."
+  },
+  "sj-literatura-040": {
+    "changed": [
+      "why"
+    ],
+    "note": "Why opravené podľa slovenských učebníc."
+  },
+  "sj-literatura-041": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Asonančné dvojice nahradené dvojicami bez zvukovej zhody."
+  },
+  "sj-literatura-044": {
+    "changed": [
+      "why"
+    ],
+    "note": "Neustálený termín vo why nahradený synonymom „sloha“."
+  },
+  "sj-literatura-045": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory predĺžené na podobnú dĺžku."
+  },
+  "sj-literatura-047": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Správna skrátená, dištraktory predĺžené."
+  },
+  "sj-literatura-048": {
+    "changed": [
+      "opts"
+    ],
+    "note": "„popisom“ → „opisom“; dištraktory predĺžené."
+  },
+  "sj-literatura-049": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Správna skrátená, dištraktory vyrovnané."
+  },
+  "sj-literatura-051": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Správna skrátená, dištraktory vyrovnané."
+  },
+  "sj-literatura-053": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory nahradené autormi s podobne dlhými menami."
+  },
+  "sj-literatura-055": {
+    "changed": [
+      "q",
+      "opts",
+      "why"
+    ],
+    "note": "Odstránené sporné žánrové označenie (poviedka/novela); dištraktory s podobne dlhými menami."
+  },
+  "sj-literatura-056": {
+    "changed": [
+      "q",
+      "why"
+    ],
+    "note": "Sporné „lyricko-epická“ nahradené neutrálnym „básnická skladba“."
+  },
+  "sj-literatura-063": {
+    "changed": [
+      "q",
+      "opts",
+      "why"
+    ],
+    "note": "Nesprávna dvojica už nie je najdlhšia možnosť; preformulované zadanie."
+  },
+  "sj-literatura-067": {
+    "changed": [
+      "q",
+      "opts"
+    ],
+    "note": "Krátke mená nahradené podobne dlhými; neutrálne „knihy“ namiesto sporného žánru."
+  }
+}

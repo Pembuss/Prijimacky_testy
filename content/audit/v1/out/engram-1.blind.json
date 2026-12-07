@@ -1,0 +1,233 @@
+{
+ "en-gram-001": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/comment/162771",
+  "evidence": "an before vowel sound; a/an used for jobs: \"be an engineer\"",
+  "note": ""
+ },
+ "en-gram-002": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/definite-article",
+  "evidence": "\"Joe plays the piano really well\" – the with musical instruments",
+  "note": ""
+ },
+ "en-gram-003": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/articles-the-or-no-article",
+  "evidence": "we don't normally use an article in expressions with school, university, prison and hospital",
+  "note": ""
+ },
+ "en-gram-004": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/comment/162771",
+  "evidence": "\"university\" begins with /j/ consonant sound -> \"a university\"; first mention, indefinite",
+  "note": ""
+ },
+ "en-gram-005": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/definite-article",
+  "evidence": "the used when the listener already knows which thing because it was mentioned before",
+  "note": ""
+ },
+ "en-gram-006": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/adverbials-manner",
+  "evidence": "adverb of manner modifies verb \"spoke\" -> quietly (so + adverb ... that)",
+  "note": ""
+ },
+ "en-gram-007": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/adverbials-manner",
+  "evidence": "\"They all worked hard\"; hardly has a different meaning (almost not)",
+  "note": ""
+ },
+ "en-gram-008": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/so-such",
+  "evidence": "Such goes before a noun or an adjective + noun: \"such an interesting book\"",
+  "note": ""
+ },
+ "en-gram-009": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/so-such",
+  "evidence": "too + adjective + to-infinitive (more than enough); so needs \"that\" clause, enough follows adjective",
+  "note": ""
+ },
+ "en-gram-010": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/adverbials-manner",
+  "evidence": "\"She usually arrives late\"; lately means \"recently\"",
+  "note": ""
+ },
+ "en-gram-011": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/adjectives-ending-ed-ing",
+  "evidence": "-ing adjectives describe the thing that causes the emotion (boring film)",
+  "note": ""
+ },
+ "en-gram-012": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/adjectives-ending-ed-ing",
+  "evidence": "-ed adjectives describe emotions/how someone feels",
+  "note": ""
+ },
+ "en-gram-013": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/adjectives-ending-ed-ing",
+  "evidence": "-ed adjective for how someone feels: interested in",
+  "note": ""
+ },
+ "en-gram-014": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/nouns",
+  "evidence": "after \"The ... of\" a noun is required -> construction",
+  "note": ""
+ },
+ "en-gram-015": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/adjectives",
+  "evidence": "It is + adjective + to-infinitive -> dangerous",
+  "note": ""
+ },
+ "en-gram-016": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/present-continuous",
+  "evidence": "present continuous for actions happening now (\"Look!\")",
+  "note": ""
+ },
+ "en-gram-017": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/present-simple",
+  "evidence": "present simple for habits; 3rd person singular -s",
+  "note": ""
+ },
+ "en-gram-018": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/present-simple",
+  "evidence": "present simple for general truths/facts",
+  "note": ""
+ },
+ "en-gram-019": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/present-simple",
+  "evidence": "questions in present simple: does + he/she/it + base verb",
+  "note": ""
+ },
+ "en-gram-020": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/present-continuous",
+  "evidence": "present continuous for now/at the moment",
+  "note": ""
+ },
+ "en-gram-021": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/talking-about-past",
+  "evidence": "past simple for finished past action with past time (yesterday)",
+  "note": ""
+ },
+ "en-gram-022": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/talking-about-past",
+  "evidence": "past simple negative: didn't + base verb (last night)",
+  "note": ""
+ },
+ "en-gram-023": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/talking-about-past",
+  "evidence": "past simple question: Did + subject + base verb (on Sunday)",
+  "note": ""
+ },
+ "en-gram-024": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/talking-about-past",
+  "evidence": "past simple for finished period/dead person; passive \"was written\" ungrammatical with object",
+  "note": ""
+ },
+ "en-gram-025": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect",
+  "evidence": "for + period of time with present perfect (\"for two years\")",
+  "note": ""
+ },
+ "en-gram-026": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect",
+  "evidence": "since + point in time with present perfect (\"since 2022\")",
+  "note": ""
+ },
+ "en-gram-027": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect",
+  "evidence": "ever means \"at any time\" in life, used in present perfect questions: Have you ever been",
+  "note": ""
+ },
+ "en-gram-028": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect-simple-continuous",
+  "evidence": "for + period of time with present perfect continuous",
+  "note": ""
+ },
+ "en-gram-029": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect-simple-continuous",
+  "evidence": "How long have you been + -ing (present perfect continuous)",
+  "note": ""
+ },
+ "en-gram-030": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect-simple-continuous",
+  "evidence": "present perfect continuous for activity up to now with visible present result",
+  "note": ""
+ },
+ "en-gram-031": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect-just-yet-still-already",
+  "evidence": "yet used with the present perfect means 'at any time up to now'; in negatives and questions, end of clause",
+  "note": "\"just now\" (= a moment ago) goes with past simple; ago/yesterday incompatible with present perfect"
+ },
+ "en-gram-032": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/talking-about-past",
+  "evidence": "past continuous for action in progress interrupted by past simple event",
+  "note": ""
+ },
+ "en-gram-033": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/talking-about-past",
+  "evidence": "past continuous question: were + you + -ing at a past time",
+  "note": ""
+ }
+}

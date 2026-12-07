@@ -1,0 +1,296 @@
+{
+ "en-gram-051": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-052": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-053": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-054": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-056": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-057": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-058": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-059": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-060": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-061": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-062": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-063": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-064": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-065": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-066": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-067": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-068": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-069": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-070": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-071": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-072": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-073": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-074": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-075": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-076": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-077": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-078": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-079": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-080": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-081": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-082": {
+  "v": "level",
+  "sev": 1,
+  "note": "Dištraktory \"glassis\" a \"glassing\" sú zjavne neexistujúce tvary, takže reálne sa vyberá len medzi glass/glasses; otázka je triviálna.",
+  "fix": "Nahradiť dištraktory napr. \"glass\", \"glasses\", \"glassful\", \"cups\" alebo zmeniť na \"two ...... of water\" s možnosťami glass / glasses / glasss / glass's."
+ },
+ "en-gram-083": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-084": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-085": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-086": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-087": {
+  "v": "ambiguous",
+  "sev": 1,
+  "note": "Podľa Cambridge English Grammar Today sa čas v nepriamej reči nemusí posúvať, ak situácia stále platí; \"He said that he is tired\" je obhájiteľné, keďže chýba časový kontext.",
+  "fix": "Doplniť časový posun: \"Yesterday he said, \\\"I am tired.\\\" -> He said that he ...... tired.\""
+ },
+ "en-gram-088": {
+  "v": "ambiguous",
+  "sev": 1,
+  "note": "Bez časového kontextu je \"She said she will call me\" prijateľné (sľub stále platí, backshift je nepovinný); dištraktor b je obhájiteľný.",
+  "fix": "Doplniť: \"Last week she said, \\\"I will call you.\\\" -> She said she ...... call me.\" (a dištraktor \"will\" prípadne nahradiť \"shall\")."
+ },
+ "en-gram-089": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Vo why je gramatická chyba \"Prítomný perfektum\" (perfektum je stredného rodu); navyše bez časového kontextu je \"has finished\" pri nepovinnom backshifte obhájiteľné.",
+  "fix": "why: \"Predprítomný čas (present perfect) sa v nepriamej reči mení na predminulý (past perfect).\" Zadanie: \"Yesterday he said, \\\"I have finished.\\\" -> ...\""
+ },
+ "en-gram-090": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-091": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-092": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-093": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-094": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-095": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-096": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-097": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-098": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-099": {
+  "v": "ambiguous",
+  "sev": 1,
+  "note": "\"wait on\" sa v americkej angličtine neformálne používa vo význame \"wait for\" (Cambridge Dictionary), a \"waiting on the bus\" môže znamenať aj čakanie vo vnútri autobusu; dištraktor d je čiastočne obhájiteľný.",
+  "fix": "Nahradiť možnosť \"on\" možnosťou \"from\" (to / at / for / from)."
+ },
+ "en-gram-100": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

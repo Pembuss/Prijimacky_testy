@@ -1,0 +1,125 @@
+[
+ {
+  "id": "mat-026",
+  "current": {
+   "q": "Koľko žiakov školy hrá futbal?",
+   "opts": [
+    "65",
+    "50",
+    "55",
+    "75"
+   ],
+   "a": "a",
+   "why": "Chlapcov 90 : 2 = 45 hrá futbal a dievčat 60 : 3 = 20; spolu 65.",
+   "passage": "V škole je 150 žiakov, z toho 60 % tvoria chlapci. Futbal hrá polovica chlapcov a tretina dievčat."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Kľúč správny (45+20=65, overené programom). Veta vo why je gramaticky kostrbatá: „Chlapcov 90 : 2 = 45 hrá futbal“.",
+    "fix": "why: \"Futbal hrá 90 : 2 = 45 chlapcov a 60 : 3 = 20 dievčat, spolu 65 žiakov.\""
+   }
+  ]
+ },
+ {
+  "id": "mat-051",
+  "current": {
+   "q": "Calculate: 2.4 : 0.06 =",
+   "opts": [
+    "4",
+    "40",
+    "0.4",
+    "400"
+   ],
+   "a": "b",
+   "why": "2.4 : 0.06 = 240 : 6 = 40."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "V anglickom zadaní je delenie zapísané dvojbodkou (2.4 : 0.06), čo v angličtine značí pomer; anglický zápis delenia je ÷ alebo /. Výpočet 40 je správny (node: 2.4/0.06 = 40).",
+    "fix": "Calculate: 2.4 ÷ 0.06 ="
+   }
+  ]
+ },
+ {
+  "id": "mat-068",
+  "current": {
+   "q": "A father is 4 times as old as his son. In 10 years he will be twice as old as his son. How old is the son now?",
+   "opts": [
+    "10",
+    "6",
+    "5",
+    "4"
+   ],
+   "a": "c",
+   "why": "4s + 10 = 2(s + 10), so 2s = 10 and s = 5 (father 20 now, 30 vs 15 in 10 years)."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 2,
+    "note": "Riešenie dáva otca 20 a syna 5 rokov, teda otec mal pri narodení syna 15 rokov – nerealistické a pre 14–15-ročných nevhodné. Kľúč je výpočtovo správny (node: 4s+10=2(s+10) → s=5).",
+    "fix": "Zmeniť \"In 10 years\" na \"In 20 years\": 4s + 20 = 2(s + 20) → s = 10 (otec 40; o 20 rokov 60 vs 30). correct = \"a\" (10); why: \"4s + 20 = 2(s + 20), so 2s = 20 and s = 10 (father 40 now, 60 vs 30 in 20 years).\""
+   },
+   {
+    "type": "DIRECTIVE",
+    "sev": 3,
+    "note": "ROZHODNUTIE: zmeň v zadaní „In 10 years“ na „In 20 years“ (otec 4× starší; o 20 rokov 2× starší). Výsledok: syn je 10 rokov (otec 40). Aktualizuj možnosti tak, aby 10 bola správna a ostatné vierohodné (napr. 10, 5, 8, 12 – bez dalších správnych), nastav správny index `a` a uprav `why`. Výsledok over programom.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "mat-087",
+  "current": {
+   "q": "Ktorý z týchto štvoruholníkov nemá žiadnu os súmernosti?",
+   "opts": [
+    "štvorec",
+    "kosoštvorec",
+    "rovnoramenný lichobežník",
+    "rovnobežník, ktorý nie je obdĺžnik ani kosoštvorec"
+   ],
+   "a": "d",
+   "why": "Štvorec, kosoštvorec aj rovnoramenný lichobežník majú os súmernosti, všeobecný rovnobežník nie."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 2,
+    "note": "Správna možnosť d je výrazne dlhšia a konkrétnejšia ako ostatné (jednoslovné/dvojslovné) a zúženie \"ktorý nie je obdĺžnik ani kosoštvorec\" prezrádza, že ide o špeciálny prípad bez súmernosti.",
+    "fix": "Možnosti: \"štvorec\", \"kosoštvorec\", \"rovnoramenný lichobežník\", \"všeobecný rovnobežník\" (prípadne vymeniť jeden dištraktor za \"obdĺžnik\"); why ponechať."
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "mat-093",
+  "current": {
+   "q": "Five friends meet and each two of them shake hands exactly once. How many handshakes are there in total?",
+   "opts": [
+    "10",
+    "20",
+    "15",
+    "25"
+   ],
+   "a": "a",
+   "why": "5 · 4 : 2 = 10."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Formulácia \"each two of them shake hands\" je neidiomatická; prirodzene \"each pair of them\" / \"every two of them\". Kľúč 10 je správny (node: C(5,2) = 10).",
+    "fix": "Five friends meet and each of them shakes hands with every other friend exactly once. How many handshakes are there in total?"
+   }
+  ]
+ }
+]

@@ -6,7 +6,10 @@
   import { exportProgress } from '../lib/export';
   import type { Attempt, Cat, Profile } from '../lib/types';
 
-  let tab = $state<'progress' | 'users'>('progress');
+  let tab = $state<'progress' | 'users' | 'questions'>('progress');
+  let reports = $state<api.Report[]>([]);
+  let stats = $state<api.QStat[]>([]);
+  let qLoaded = $state(false);
   let users = $state<Profile[]>([]);
   let attempts = $state<Attempt[]>([]);
   let loading = $state(true);
@@ -60,6 +63,28 @@
   }
   async function xlsx() { try { await exportProgress(users, attempts); } catch (e) { err = 'Export zlyhal: ' + (e as Error).message; } }
   const kindLabel = (a: Attempt) => (a.kind && a.kind !== 'test' ? KIND_NAMES[a.kind] + (a.area ? ` · ${CAT_NAMES[a.area]}` : '') : `Test ${a.mode} min`);
+  import { app } from '../lib/state.svelte';
+  async function loadQ() {
+    if (qLoaded) return;
+    try { [reports, stats] = await Promise.all([api.adminListReports(), api.adminQuestionStats()]); qLoaded = true; }
+    catch (e) { err = 'Načítanie zlyhalo: ' + (e as Error).message; }
+  }
+  async function setStatus(r: api.Report, st: api.Report['status']) {
+    try { await api.adminSetReportStatus(r.id, st); r.status = st; reports = [...reports]; } catch (e) { err = (e as Error).message; }
+  }
+  const newReports = $derived(reports.filter((r) => r.status === 'new').length);
+  /** Štatistické podozrenie: úspešnosť pod náhodou alebo jeden nesprávny dištraktor výrazne dominuje. */
+  const suspicious = $derived(
+    stats.map((s) => {
+      const q = app.qmap.get(s.qid); if (!q) return null;
+      const counts = [s.c0, s.c1, s.c2, s.c3]; const answered = s.shown - s.skipped; const ok = counts[q.a];
+      if (answered < 5) return null;
+      const rate = ok / answered; let bad = -1, badN = 0;
+      counts.forEach((c, i) => { if (i !== q.a && c > badN) { bad = i; badN = c; } });
+      const reason = rate < 0.15 ? `Úspešnosť ${Math.round(rate * 100)} % je pod náhodou (25 %)` : answered >= 8 && badN / answered >= 0.5 && badN > 2 * ok ? `Možnosť „${q.opts[bad]}“ volilo ${Math.round((badN / answered) * 100)} % žiakov` : '';
+      return reason ? { q, counts, answered, rate, reason } : null;
+    }).filter((x): x is NonNullable<typeof x> => !!x).sort((a, b) => a.rate - b.rate)
+  );
   const pct = (a: Attempt) => Math.round((a.score / a.max_score) * 100);
 </script>
 
@@ -68,6 +93,7 @@
   <div class="tabs">
     <button class:on={tab === 'progress'} onclick={() => (tab = 'progress')}>Pokrok žiakov</button>
     <button class:on={tab === 'users'} onclick={() => (tab = 'users')}>Používatelia</button>
+    <button class:on={tab === 'questions'} onclick={() => { tab = 'questions'; void loadQ(); }}>Podozrivé otázky{newReports ? ` (${newReports})` : ''}</button>
   </div>
   {#if err}<div class="err">{err}</div>{/if}
   {#if msg}<div class="card okmsg">{msg}</div>{/if}
@@ -124,6 +150,33 @@
       </div>
     {/if}
 
+  {:else if tab === 'questions'}
+    {#if !qLoaded}<p class="muted">Načítavam…</p>{:else}
+      <h2 style="margin-top:0">Nahlásenia od žiakov</h2>
+      {#if !reports.length}<div class="card muted">Zatiaľ žiadne nahlásenia.</div>{/if}
+      {#each reports as r}
+        {@const q = app.qmap.get(r.question_id)}
+        <div class="card" style={r.status !== 'new' ? 'opacity:.6' : ''}>
+          <div class="row sp small muted"><span>{r.question_id} · {fmtDate(r.created_at)} · {users.find((u) => u.id === r.user_id)?.username ?? ''}</span>
+            <span class="pill" class:warn={r.status === 'new'} class:ok={r.status === 'fixed'}>{r.status === 'new' ? 'nové' : r.status === 'fixed' ? 'vybavené' : 'zamietnuté'}</span></div>
+          {#if q}<div class="qtext" style="font-size:.95rem;margin:6px 0">{q.q}</div>
+            <div class="small">{#each q.opts as o, i}<div>{'abcd'[i]}) {o}{#if i === q.a} ✓{/if}</div>{/each}</div>{/if}
+          {#if r.note}<div class="explain">💬 {r.note}</div>{/if}
+          {#if r.status === 'new'}<div class="row" style="margin-top:8px"><button class="btn sm" onclick={() => setStatus(r, 'fixed')}>Vybavené</button><button class="btn alt sm" onclick={() => setStatus(r, 'dismissed')}>Zamietnuť</button></div>{/if}
+        </div>
+      {/each}
+      <h2>Štatisticky podozrivé otázky</h2>
+      <p class="muted small">Otázky s aspoň 5 odpoveďami, kde je úspešnosť pod náhodou (menej než 15 %), alebo jedna nesprávna možnosť dominuje. Môže ísť o chybný kľúč alebo nejednoznačnú otázku. Celkovo sleduje {stats.length} otázok.</p>
+      {#if !suspicious.length}<div class="card muted">Zatiaľ nič podozrivé (alebo málo údajov).</div>{/if}
+      {#each suspicious as x}
+        <div class="card">
+          <div class="row sp small muted"><span>{x.q.id}</span><span>{x.answered} odpovedí · úspešnosť {Math.round(x.rate * 100)} %</span></div>
+          <div class="qtext" style="font-size:.95rem;margin:6px 0">{x.q.q}</div>
+          <div class="small">{#each x.q.opts as o, i}<div>{'abcd'[i]}) {o} <span class="muted">({x.counts[i]}×)</span>{#if i === x.q.a} <b>✓ kľúč</b>{/if}</div>{/each}</div>
+          <div class="err small">⚠ {x.reason}</div>
+        </div>
+      {/each}
+    {/if}
   {:else}
     <form class="card" onsubmit={create}>
       <h3 style="margin-top:0">Nový používateľ</h3>

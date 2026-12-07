@@ -1,0 +1,316 @@
+[
+ {
+  "id": "en-vocab-011",
+  "current": {
+   "q": "Doplň.  She put the beautiful ...... in a vase on the table.",
+   "opts": [
+    "flour",
+    "floor",
+    "flower",
+    "flavour"
+   ],
+   "a": "c",
+   "why": "flower = kvet."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "Takmer duplikát en-vocab-010 s rovnakou sadou možností (flour/floor/flower/flavour); pri zobrazení oboch jedna otázka napovedá druhú.",
+    "fix": "Zmeniť sadu možností, napr. 'flower / flour / follower / flow', alebo otázky nezaraďovať do toho istého testu."
+   }
+  ]
+ },
+ {
+  "id": "en-vocab-019",
+  "current": {
+   "q": "Doplň.  Let us ...... a break and eat a snack.",
+   "opts": [
+    "make",
+    "do",
+    "take",
+    "get"
+   ],
+   "a": "c",
+   "why": "take a break = dať si prestávku."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "'Let us take a break' je nezvyčajne formálne; prirodzený návrh je 'Let's ...' (plné 'Let us' znie ako prosba o dovolenie).",
+    "fix": "Doplň.  Let's ...... a break and eat a snack."
+   }
+  ]
+ },
+ {
+  "id": "en-vocab-029",
+  "current": {
+   "q": "Doplň.  It was ...... to leave the door open at night. (wise)",
+   "opts": [
+    "unwise",
+    "inwise",
+    "miswise",
+    "nonwise"
+   ],
+   "a": "a",
+   "why": "Opak: unwise."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "Tri dištraktory (inwise, miswise, nonwise) nie sú existujúce slová, správnu odpoveď uhádne aj žiak bez znalosti predpôn.",
+    "fix": "Použiť reálne slová ako dištraktory, napr. 'unwise / wisely / wisdom / wiser'."
+   }
+  ]
+ },
+ {
+  "id": "en-vocab-043",
+  "current": {
+   "q": "Doplň.  Can you ...... me your pen, please? I forgot mine.",
+   "opts": [
+    "borrow",
+    "take",
+    "lend",
+    "bring"
+   ],
+   "a": "c",
+   "why": "lend = požičať niekomu; borrow = požičať si od niekoho."
+  },
+  "issues": [
+   {
+    "type": "ambiguous",
+    "sev": 1,
+    "note": "'Can you bring me your pen, please? I forgot mine.' je gramaticky aj významovo obhájiteľné (ak je spolužiak inde), hoci zamýšľané je lend.",
+    "fix": "Nahradiť dištraktor 'bring' napr. 'rent': borrow / take / lend / rent."
+   }
+  ]
+ },
+ {
+  "id": "en-vocab-045",
+  "current": {
+   "q": "Doplň.  My grandmother ...... us a funny story yesterday.",
+   "opts": [
+    "told",
+    "said",
+    "spoke",
+    "talked"
+   ],
+   "a": "a",
+   "why": "tell somebody something; say sa používa bez osoby."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Vysvetlenie 'say sa používa bez osoby' je nepresné – say môže mať osobu s predložkou to (say something to somebody).",
+    "fix": "why: tell somebody something (osoba bez predložky); say something (to somebody)."
+   }
+  ]
+ },
+ {
+  "id": "en-vocab-058",
+  "current": {
+   "q": "Doplň.  A dog wagged ...... tail happily.",
+   "opts": [
+    "it's",
+    "its",
+    "their",
+    "itself"
+   ],
+   "a": "b",
+   "why": "its = jeho (o zvierati/veci); it's = it is."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "'A dog wagged its tail happily' – neurčitý člen pôsobí neprirodzene v izolovanej vete; prirodzenejšie je 'The dog'. Kľúč je správny.",
+    "fix": "Doplň.  The dog wagged ...... tail happily."
+   }
+  ]
+ },
+ {
+  "id": "en-vocab-076",
+  "current": {
+   "q": "What does 'It costs an arm and a leg' mean?",
+   "opts": [
+    "It is very cheap.",
+    "It is dangerous.",
+    "It is heavy.",
+    "It is very expensive."
+   ],
+   "a": "d",
+   "why": "Stojí to majland."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-vocab-078",
+  "current": {
+   "q": "'Thanks a lot!' — ......",
+   "opts": [
+    "I am sorry.",
+    "You are welcome.",
+    "Excuse me.",
+    "Good luck."
+   ],
+   "a": "b",
+   "why": "You are welcome = nie je začo."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "V dialógu sú nekontrahované tvary ('You are welcome.'), čo v hovorenej angličtine znie strnulo; ustálené je 'You're welcome.' Kľúč je správny.",
+    "fix": "Možnosti: \"I'm sorry.\" / \"You're welcome.\" / \"Excuse me.\" / \"Good luck.\""
+   }
+  ]
+ },
+ {
+  "id": "en-vocab-080",
+  "current": {
+   "q": "'I am sorry I am late.' — ......",
+   "opts": [
+    "You are welcome.",
+    "The same to you.",
+    "Here you are.",
+    "Do not worry about it."
+   ],
+   "a": "d",
+   "why": "Prirodzená odpoveď na ospravedlnenie."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Dialóg bez kontrakcií ('I am sorry I am late.' – 'Do not worry about it.') je neprirodzený; v reči sa hovorí 'I'm sorry I'm late' – 'Don't worry about it.' Kľúč je správny.",
+    "fix": "'I'm sorry I'm late.' — ......  ; možnosť d: \"Don't worry about it.\", a: \"You're welcome.\""
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-vocab-088",
+  "current": {
+   "q": "She is a reliable friend: she never breaks a promise. 'Reliable' means ......",
+   "opts": [
+    "someone very funny",
+    "someone very rich",
+    "someone very quiet",
+    "someone you can trust"
+   ],
+   "a": "d",
+   "why": "Reliable = spoľahlivý."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "Tri dištraktory majú rovnakú šablónu 'someone very + adj.', iba správna možnosť má odlišnú štruktúru ('someone you can trust') – dá sa uhádnuť podľa formy.",
+    "fix": "Zjednotiť formu, napr.: 'someone you can laugh with' / 'someone with a lot of money' / 'someone who rarely speaks' / 'someone you can trust'."
+   }
+  ]
+ },
+ {
+  "id": "en-vocab-091",
+  "current": {
+   "q": "Which word is different? (sister, uncle, cousin, teacher)",
+   "opts": [
+    "sister",
+    "uncle",
+    "teacher",
+    "cousin"
+   ],
+   "a": "c",
+   "why": "Ostatné sú členovia rodiny."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Poradie slov v zátvorke v zadaní nezodpovedá poradiu možností (možnosti boli premiešané), čo môže zmiasť žiaka. Zátvorka: sister, uncle, cousin, teacher; možnosti: sister, uncle, teacher, cousin.",
+    "fix": "Odstrániť zátvorku so zoznamom zo zadania: 'Which word is different?' (slová sú v možnostiach), alebo zosúladiť poradie so zoznamom možností."
+   }
+  ]
+ },
+ {
+  "id": "en-vocab-093",
+  "current": {
+   "q": "Which word is different? (Monday, July, Friday, Sunday)",
+   "opts": [
+    "July",
+    "Monday",
+    "Friday",
+    "Sunday"
+   ],
+   "a": "a",
+   "why": "July je mesiac, ostatné sú dni."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Poradie slov v zátvorke v zadaní nezodpovedá poradiu možností (možnosti boli premiešané), čo môže zmiasť žiaka. Zátvorka: Monday, July, Friday, Sunday; možnosti: July, Monday, Friday, Sunday.",
+    "fix": "Odstrániť zátvorku so zoznamom zo zadania: 'Which word is different?' (slová sú v možnostiach), alebo zosúladiť poradie so zoznamom možností."
+   }
+  ]
+ },
+ {
+  "id": "en-vocab-094",
+  "current": {
+   "q": "Which word is different? (fridge, cooker, sofa, microwave)",
+   "opts": [
+    "fridge",
+    "sofa",
+    "cooker",
+    "microwave"
+   ],
+   "a": "b",
+   "why": "Ostatné sú kuchynské spotrebiče."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Poradie slov v zátvorke v zadaní nezodpovedá poradiu možností (možnosti boli premiešané), čo môže zmiasť žiaka. Zátvorka: fridge, cooker, sofa, microwave; možnosti: fridge, sofa, cooker, microwave.",
+    "fix": "Odstrániť zátvorku so zoznamom zo zadania: 'Which word is different?' (slová sú v možnostiach), alebo zosúladiť poradie so zoznamom možností."
+   }
+  ]
+ },
+ {
+  "id": "en-vocab-096",
+  "current": {
+   "q": "Choose the correct translation: 'Požičaj mi, prosím, ceruzku.'",
+   "opts": [
+    "Borrow me a pencil, please.",
+    "Bring me a pencil, thank.",
+    "Take me a pencil, please.",
+    "Lend me a pencil, please."
+   ],
+   "a": "d",
+   "why": "lend = požičať niekomu."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Dištraktor b 'Bring me a pencil, thank.' obsahuje zjavnú chybu ('thank' namiesto 'thanks/please'), takže sa vylúči bez znalosti rozdielu lend/borrow; ostatné možnosti končia 'please'.",
+    "fix": "b: 'Bring me a pencil, please.'"
+   }
+  ]
+ }
+]

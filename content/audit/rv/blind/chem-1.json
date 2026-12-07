@@ -1,0 +1,100 @@
+{
+ "pack": "chem-1",
+ "cat": "sci",
+ "passages": {
+  "sci-chemfyz:p4": "Maya placed a lit candle on a plate and covered it with a glass jar. After a few seconds the flame went out. She repeated the test with a much larger jar and this time the candle burned for longer. Maya wrote in her notebook that a flame needs a certain gas from the air to keep burning, and that this gas runs out inside the jar."
+ },
+ "questions": [
+  {
+   "id": "sci-chemfyz-001",
+   "q": "Ktorá z uvedených látok je homogénna zmes?",
+   "opts": [
+    "Slaná voda",
+    "Voda s pieskom",
+    "Olej s vodou",
+    "Múka s cukrom"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-005",
+   "q": "Ktorý z roztokov má pH väčšie ako 7?",
+   "opts": [
+    "roztok hydroxidu sodného",
+    "roztok kyseliny octovej",
+    "roztok kyseliny citrónovej",
+    "čistá destilovaná voda"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-007",
+   "q": "Značka ortuti je:",
+   "opts": [
+    "Hg",
+    "Mn",
+    "Ag",
+    "Mg"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-010",
+   "q": "Ktorý z plynov obsiahnutých vo vzduchu je nevyhnutný na horenie?",
+   "opts": [
+    "vodná para",
+    "argón",
+    "kyslík",
+    "dusík"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-015",
+   "q": "Kto v roku 1869 zostavil periodickú tabuľku prvkov?",
+   "opts": [
+    "Antoine Lavoisier",
+    "Dmitrij Mendelejev",
+    "Ernest Rutherford",
+    "Albert Einstein"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-023",
+   "q": "Astronaut prejde zo Zeme na Mesiac. Čo platí?",
+   "opts": [
+    "Hmotnosť sa nezmení, tiažová sila bude menšia.",
+    "Hmotnosť aj tiažová sila budú menšie.",
+    "Hmotnosť bude menšia, tiažová sila rovnaká.",
+    "Hmotnosť aj tiažová sila sa nezmenia."
+   ]
+  },
+  {
+   "id": "sci-chemfyz-059",
+   "pid": "sci-chemfyz:p4",
+   "q": "Why did the candle burn longer under the larger jar?",
+   "opts": [
+    "The larger jar held less of the gas that stops flames.",
+    "The larger jar let fresh air in under its rim.",
+    "The larger jar held more of the gas needed for burning.",
+    "The glass of the larger jar kept the flame cooler."
+   ]
+  },
+  {
+   "id": "sci-chemfyz-061",
+   "q": "What is the SI unit of power?",
+   "opts": [
+    "joule",
+    "newton",
+    "pascal",
+    "watt"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-066",
+   "q": "An object with a mass of 5 kg on Earth (g = 10 N/kg) has a weight of:",
+   "opts": [
+    "500 N",
+    "0.5 N",
+    "50 N",
+    "5 N"
+   ]
+  }
+ ]
+}

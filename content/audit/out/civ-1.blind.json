@@ -1,0 +1,247 @@
+{
+ "civ-001": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://www.zakonypreludi.sk/zz/1992-460",
+  "evidence": "Čl. 73 ods. 1: Národná rada Slovenskej republiky má 150 poslancov, ktorí sú volení na štyri roky.",
+  "note": ""
+ },
+ "civ-002": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://www.zakonypreludi.sk/zz/1992-460",
+  "evidence": "Čl. 73 ods. 1: ... má 150 poslancov, ktorí sú volení na štyri roky.",
+  "note": ""
+ },
+ "civ-003": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://www.zakonypreludi.sk/zz/1992-460",
+  "evidence": "Čl. 101 ods. 2: Prezidenta volia občania Slovenskej republiky v priamych voľbách tajným hlasovaním na päť rokov.",
+  "note": ""
+ },
+ "civ-004": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://www.zakonypreludi.sk/zz/1992-460",
+  "evidence": "Čl. 103 ods. 1: ... ktorý v deň voľby dosiahol vek 40 rokov.",
+  "note": ""
+ },
+ "civ-005": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Vyšší_územný_celok",
+  "evidence": "Existuje osem samosprávnych krajov",
+  "note": ""
+ },
+ "civ-006": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Ústavný_súd_Slovenskej_republiky",
+  "evidence": "Sídli v Košiciach.",
+  "note": ""
+ },
+ "civ-007": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://www.zakonypreludi.sk/zz/1992-460",
+  "evidence": "Ústava SR, hlava šiesta „Výkonná moc“ zahŕňa prezidenta a vládu SR (súdy a NR SR sú v iných hlavách).",
+  "note": ""
+ },
+ "civ-008": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://static.slov-lex.sk/static/SK/ZZ/1993/241/20251101.html",
+  "evidence": "§ 1 písm. d) 1. september - Deň Ústavy Slovenskej republiky",
+  "note": ""
+ },
+ "civ-009": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://static.slov-lex.sk/static/SK/ZZ/1993/241/20251101.html",
+  "evidence": "§ 1 písm. c) 29. august - výročie Slovenského národného povstania",
+  "note": ""
+ },
+ "civ-010": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Czechoslovakia",
+  "evidence": "was founded in October 1918, as one of the successor states of the Austro-Hungarian Empire",
+  "note": ""
+ },
+ "civ-011": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Slovak_Republic_(1939–1945)",
+  "evidence": "created 14 March 1939; officially Slovak State (Slovenský štát) until 21 July 1939",
+  "note": ""
+ },
+ "civ-012": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Slovak_National_Uprising",
+  "evidence": "which began on 29 August 1944",
+  "note": ""
+ },
+ "civ-013": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Warsaw_Pact_invasion_of_Czechoslovakia",
+  "evidence": "20–21 August 1968, the Czechoslovak Socialist Republic was jointly invaded by four fellow Warsaw Pact countries",
+  "note": ""
+ },
+ "civ-014": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Velvet_Revolution",
+  "evidence": "began on 17 November 1989",
+  "note": ""
+ },
+ "civ-015": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Prezident_Slovenskej_republiky",
+  "evidence": "Michal Kováč (1993 – 1998)",
+  "note": ""
+ },
+ "civ-016": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Saints_Cyril_and_Methodius",
+  "evidence": "in 863 the brothers travelled to Great Moravia",
+  "note": ""
+ },
+ "civ-017": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://www.zakonypreludi.sk/zz/1992-460",
+  "evidence": "Čl. 9 ods. 1: na červenom ranogotickom štíte dvojitý strieborný kríž ... na modrom trojvrší",
+  "note": ""
+ },
+ "civ-018": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://www.zakonypreludi.sk/zz/1992-460",
+  "evidence": "Čl. 9 ods. 2: sa skladá z troch pozdĺžnych pruhov - bieleho, modrého a červeného.",
+  "note": ""
+ },
+ "civ-019": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://www.zakonypreludi.sk/zz/1964-40",
+  "evidence": "§ 7 ods. 1: Spôsobilosť fyzickej osoby mať práva a povinnosti vzniká narodením.",
+  "note": ""
+ },
+ "civ-020": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://www.zakonypreludi.sk/zz/2005-300",
+  "evidence": "§ 22 ods. 1: Kto v čase spáchania činu inak trestného nedovŕšil štrnásty rok svojho veku, nie je trestne zodpovedný.",
+  "note": ""
+ },
+ "civ-021": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Daň_z_pridanej_hodnoty",
+  "evidence": "základný druh univerzálnej nepriamej dane ... zaplatí v cene výrobku",
+  "note": ""
+ },
+ "civ-022": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://www.ecb.europa.eu/press/pr/date/2009/html/pr090101.sk.html",
+  "evidence": "1. januára 2009 sa euro stalo zákonným platidlom na Slovensku (ECB).",
+  "note": ""
+ },
+ "civ-023": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Hoax",
+  "evidence": "podvod (klamstvo) ... zo žartu alebo so zlými úmyslami ... zneužiť jeho dôverčivosť",
+  "note": ""
+ },
+ "civ-024": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://www.cisa.gov/secure-our-world/use-strong-passwords",
+  "evidence": "a random string of mixed-case letters, numbers and symbols",
+  "note": ""
+ },
+ "civ-025": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://www.unicef.org/end-violence/how-to-stop-cyberbullying",
+  "evidence": "it can be helpful to collect evidence ... seek help from someone you trust",
+  "note": ""
+ },
+ "civ-026": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://www.teraz.sk/slovensko/pred-11-rokmi-vstupila-slovenska-repub/127268-clanok.html",
+  "evidence": "Slovensko sa stalo členom NATO 29. marca 2004 (TASR).",
+  "note": ""
+ },
+ "civ-027": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Štefan_Banič",
+  "evidence": "vydal Americký patentový úrad vo Washingtone patent na Baničov padák",
+  "note": ""
+ },
+ "civ-028": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Mona_Lisa",
+  "evidence": "a half-length portrait painting by the Italian artist Leonardo da Vinci",
+  "note": ""
+ },
+ "civ-029": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights",
+  "evidence": "adopted by the General Assembly as UN Resolution A/RES/217(III)[A] on 10 December 1948",
+  "note": ""
+ },
+ "civ-030": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/United_Nations",
+  "evidence": "established by the signing of the Charter of the United Nations on 26 June 1945",
+  "note": ""
+ },
+ "civ-031": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/The_Four_Seasons_(Vivaldi)",
+  "evidence": "a group of four violin concerti by Italian composer Antonio Vivaldi",
+  "note": ""
+ },
+ "civ-032": {
+  "ans": "c",
+  "how": "source",
+  "src": "text civ:p1",
+  "evidence": "Zastupiteľstvo schvaľuje rozpočet obce a všeobecne záväzné nariadenia",
+  "note": ""
+ },
+ "civ-033": {
+  "ans": "d",
+  "how": "source",
+  "src": "text civ:p1",
+  "evidence": "Starosta zastupuje obec navonok",
+  "note": ""
+ },
+ "civ-034": {
+  "ans": "c",
+  "how": "source",
+  "src": "text civ:p1",
+  "evidence": "Obyvatelia obce si vo voľbách volia starostu a poslancov obecného zastupiteľstva.",
+  "note": ""
+ },
+ "civ-035": {
+  "ans": "c",
+  "how": "source",
+  "src": "text civ:p2",
+  "evidence": "za rovnakú sumu si človek kúpi menej tovaru ako predtým",
+  "note": ""
+ }
+}

@@ -1,0 +1,231 @@
+{
+  "en-reading-002": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory predĺžené na dĺžku správnej odpovede (stále jednoznačne iné dni)."
+  },
+  "en-reading-006": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Správna odpoveď presne podľa textu (all year round), dištraktory vyrovnané dĺžkou."
+  },
+  "en-reading-011": {
+    "changed": [
+      "diff"
+    ],
+    "note": "Doslovné vyhľadanie – diff znížené na 1."
+  },
+  "en-reading-012": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory vyrovnané dĺžkou."
+  },
+  "en-reading-013": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory vyrovnané dĺžkou."
+  },
+  "en-reading-018": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Skrátená správna odpoveď, dištraktor o sadoch (obhájiteľný cez turistov) nahradený."
+  },
+  "en-reading-019": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Skrátená správna odpoveď a dištraktory rovnakého štýlu/dĺžky."
+  },
+  "en-reading-020": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory vyrovnané dĺžkou."
+  },
+  "en-reading-023": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory dvojčlenné ako správna odpoveď."
+  },
+  "en-reading-024": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory vyrovnané dĺžkou a štruktúrou."
+  },
+  "en-reading-025": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory vyrovnané dĺžkou."
+  },
+  "en-reading-026": {
+    "changed": [
+      "opts",
+      "q",
+      "why"
+    ],
+    "note": "Zadanie cituje celý výrok, správna odpoveď skrátená, why presne cituje text."
+  },
+  "en-reading-027": {
+    "changed": [
+      "opts",
+      "why"
+    ],
+    "note": "Opravený citát vo why, dištraktory vyrovnané."
+  },
+  "en-reading-029": {
+    "changed": [
+      "opts",
+      "why"
+    ],
+    "note": "Why už netvrdí nepodložený fakt, dištraktory dvojslovné."
+  },
+  "en-reading-031": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory vyrovnané dĺžkou."
+  },
+  "en-reading-033": {
+    "changed": [
+      "opts",
+      "q"
+    ],
+    "note": "Opravené zadanie a všetky možnosti rovnako dlhé."
+  },
+  "en-reading-034": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Skrátená správna odpoveď podľa návrhu audítora."
+  },
+  "en-reading-036": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory vyrovnané dĺžkou."
+  },
+  "en-reading-037": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory vyrovnané dĺžkou."
+  },
+  "en-reading-043": {
+    "changed": [
+      "q"
+    ],
+    "note": "Zadanie nepredpokladá pohlavie pisateľa."
+  },
+  "en-reading-045": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Skrátená správna odpoveď, dištraktory vyrovnané."
+  },
+  "en-reading-050": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Odstránené takmer synonymné dištraktory, dĺžky vyrovnané."
+  },
+  "en-reading-051": {
+    "changed": [
+      "opts",
+      "diff"
+    ],
+    "note": "Diff znížené na 1, dĺžka a štruktúra (spojka or) vyrovnaná."
+  },
+  "en-reading-055": {
+    "changed": [
+      "q",
+      "why"
+    ],
+    "note": "Zadanie označené ako inferencia, why presne cituje text."
+  },
+  "en-reading-057": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory vyrovnané dĺžkou."
+  },
+  "en-reading-058": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Skrátená správna odpoveď, dištraktory už nie všetky s „too“."
+  },
+  "en-reading-059": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory vyrovnané dĺžkou."
+  },
+  "en-reading-061": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory vyrovnané dĺžkou."
+  },
+  "en-reading-066": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory vyrovnané dĺžkou."
+  },
+  "en-reading-070": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory vyrovnané dĺžkou."
+  },
+  "en-reading-072": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Odstránené „Probably still“, dĺžky vyrovnané."
+  },
+  "en-reading-077": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory vyrovnané dĺžkou."
+  },
+  "en-reading-078": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory vyrovnané dĺžkou."
+  },
+  "en-reading-081": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory vyrovnané dĺžkou."
+  },
+  "en-reading-083": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory vyrovnané dĺžkou."
+  },
+  "en-reading-084": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory vyrovnané dĺžkou."
+  },
+  "en-reading-089": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory dvojčlenné a podobne dlhé."
+  }
+}

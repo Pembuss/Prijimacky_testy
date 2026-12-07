@@ -1,0 +1,247 @@
+{
+ "sj-lex-001": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "https://english.radio.cz/node/8070305",
+  "evidence": "Czech equivalent \"má za ušima\" = very clever and cunning (Radio Prague)",
+  "note": "slovnik.juls.savba.sk začal vyžadovať CAPTCHA, heslo sa nedalo dohľadať; webové vyhľadávanie nenašlo slovenský slovníkový zdroj; slovenský význam „byť prefíkaný“ je ustálený, dištraktory zjavne nesprávne"
+ },
+ "sj-lex-005": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://slovnik.juls.savba.sk/?w=reálny (KSSJ)",
+  "evidence": "reálny: „skutočne jestvujúci, skutočný, op. fiktívny“",
+  "note": ""
+ },
+ "sj-lex-008": {
+  "ans": "d",
+  "how": "source",
+  "src": "text sj-lex:p8",
+  "evidence": "„Choďte spať, ráno bude jasnejšie.“ … po spánku sme si pamätali viac",
+  "note": ""
+ },
+ "sj-lex-010": {
+  "ans": "c",
+  "how": "source",
+  "src": "text sj-lex:p8",
+  "evidence": "„trápili s učivom“ pred skúškou = namáhavo sa potýkali; ostatné možnosti odporujú kontextu",
+  "note": ""
+ },
+ "sj-lex-011": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://slovnik.juls.savba.sk/?w=kritérium (KSSJ)",
+  "evidence": "kritérium: „miera posudzovania, meradlo“",
+  "note": ""
+ },
+ "sj-lex-014": {
+  "ans": "c",
+  "how": "source",
+  "src": "text sj-lex:p3",
+  "evidence": "„sedel nad knihami a nedal si pokoj … pustil zubami-nechtami“ = húževnato",
+  "note": ""
+ },
+ "sj-lex-015": {
+  "ans": "b",
+  "how": "source",
+  "src": "text sj-lex:p3",
+  "evidence": "po päťke usilovné učenie → „V ďalšom diktáte získal jednotku.“",
+  "note": ""
+ },
+ "sj-lex-017": {
+  "ans": "d",
+  "how": "rule",
+  "src": "štylistika – úradný štýl",
+  "evidence": "jediná veta s oslovením „Vážený pán riaditeľ“ a vykaním; ostatné hovorové (čau, ahoj, tykanie)",
+  "note": ""
+ },
+ "sj-lex-018": {
+  "ans": "d",
+  "how": "source",
+  "src": "text sj-lex:p5",
+  "evidence": "„Prejavy trvali tak dlho…“; po scénke „konečne ozval úprimný smiech“",
+  "note": ""
+ },
+ "sj-lex-019": {
+  "ans": "d",
+  "how": "source",
+  "src": "text sj-lex:p5",
+  "evidence": "„hostia začali pozerať na hodinky skôr než na rečníka“",
+  "note": ""
+ },
+ "sj-lex-023": {
+  "ans": "a",
+  "how": "source",
+  "src": "text sj-lex:p4",
+  "evidence": "„Netopiere sa často mylne považujú za hlodavce. V skutočnosti…“",
+  "note": ""
+ },
+ "sj-lex-026": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://slovnik.juls.savba.sk/?w=kamoš (SSSJ)",
+  "evidence": "SSSJ: „kamoš … hovor. expr.“ (KSSJ uvádza „subšt.“); ostatné slová sú neutrálne",
+  "note": "KSSJ kvalifikuje ako subštandardné, SSSJ ako hovorové; v ponuke jediné nespisovné/hovorové slovo"
+ },
+ "sj-lex-029": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "príslovie",
+  "evidence": "„Veľa kuchárov – presolená kaša“ = keď rozhoduje priveľa ľudí, výsledok je zlý",
+  "note": "slovnik.juls.savba.sk začal vyžadovať CAPTCHA, heslo sa nedalo dohľadať; webové vyhľadávanie nenašlo slovenský slovníkový zdroj; význam príslovia všeobecne známy, ostatné príslovia sa k situácii nehodia"
+ },
+ "sj-lex-030": {
+  "ans": "d",
+  "how": "source",
+  "src": "text sj-lex:p6",
+  "evidence": "„Spoločne vypratávali dvory … pomáhali starším susedom“",
+  "note": ""
+ },
+ "sj-lex-031": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "text sj-lex:p6",
+  "evidence": "„neklesnúť na duchu“ = nestratiť odvahu, nádej",
+  "note": "slovnik.juls.savba.sk začal vyžadovať CAPTCHA, heslo sa nedalo dohľadať; webové vyhľadávanie nenašlo slovenský slovníkový zdroj; ustálený frazeologizmus (čes. neklesat na duchu)"
+ },
+ "sj-lex-032": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "text sj-lex:p6",
+  "evidence": "súdržnosť = držanie spolu, spolupatričnosť („Spoločne vypratávali dvory“)",
+  "note": "slovnik.juls.savba.sk začal vyžadovať CAPTCHA, heslo sa nedalo dohľadať; webové vyhľadávanie nenašlo slovenský slovníkový zdroj; heslo súdržnosť v KSSJ bez definície (odvodené od súdržný)"
+ },
+ "sj-lex-034": {
+  "ans": "b",
+  "how": "source",
+  "src": "text sj-lex:p2",
+  "evidence": "„Dôležité je, na čo ich človek používa.“",
+  "note": ""
+ },
+ "sj-lex-035": {
+  "ans": "a",
+  "how": "source",
+  "src": "text sj-lex:p2",
+  "evidence": "„žiaci, ktorí používajú tablet na vyhľadávanie informácií, sa na hodinách zapájajú viac“",
+  "note": ""
+ },
+ "sj-lex-036": {
+  "ans": "a",
+  "how": "source",
+  "src": "text sj-lex:p2",
+  "evidence": "zapájať sa na hodinách = aktívne sa zúčastňovať (kontrast s pasívnym prepisovaním)",
+  "note": ""
+ },
+ "sj-lex-040": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://slovnik.juls.savba.sk/?w=diskrétny (KSSJ)",
+  "evidence": "diskrétny: „zachovávajúci takt, ohľaduplnosť, mlčanlivosť ap.“",
+  "note": ""
+ },
+ "sj-lex-042": {
+  "ans": "d",
+  "how": "rule",
+  "src": "lexikológia – antonymá",
+  "evidence": "smelý × bojazlivý sú antonymá; ostatné dvojice synonymá",
+  "note": ""
+ },
+ "sj-lex-044": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://slovnik.juls.savba.sk/?w=hrach (KSSJ)",
+  "evidence": "„hádzať, sypať h. na stenu márne hovoriť, napomínať“",
+  "note": ""
+ },
+ "sj-lex-047": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://slovnik.juls.savba.sk/?w=fraktúra (KSSJ)",
+  "evidence": "„fraktúra … lek. zlomenina“",
+  "note": ""
+ },
+ "sj-lex-051": {
+  "ans": "c",
+  "how": "source",
+  "src": "text sj-lex:p1",
+  "evidence": "„mihne spokojný, no zároveň trochu smutný úsmev“",
+  "note": ""
+ },
+ "sj-lex-057": {
+  "ans": "c",
+  "how": "rule",
+  "src": "lexikológia – synonymá",
+  "evidence": "mlčať je antonymum k hovoriť; debatovať, hlásať, vyjadrovať sa sú významovo blízke",
+  "note": ""
+ },
+ "sj-lex-060": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://slovnik.juls.savba.sk/?w=koža (KSSJ)",
+  "evidence": "„niesť k-u na trh riskovať“",
+  "note": "frazeologizmus v KSSJ vo variante „niesť kožu na trh“; „ísť s kožou na trh“ je bežný variant"
+ },
+ "sj-lex-063": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "imigrant = prisťahovalec",
+  "evidence": "imigrant = prisťahovalec (lat. immigrare – vsťahovať sa); op. emigrant",
+  "note": "slovnik.juls.savba.sk začal vyžadovať CAPTCHA, heslo sa nedalo dohľadať; webové vyhľadávanie nenašlo slovenský slovníkový zdroj"
+ },
+ "sj-lex-064": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://slovnik.juls.savba.sk/?w=flinta (KSSJ)",
+  "evidence": "„hodiť f-u do žita vzdať sa“",
+  "note": ""
+ },
+ "sj-lex-066": {
+  "ans": "d",
+  "how": "rule",
+  "src": "slovotvorba – slovotvorný základ",
+  "evidence": "lesk patrí k lesknúť sa (iný koreň); lesník, lesný, zalesniť sú od les",
+  "note": ""
+ },
+ "sj-lex-072": {
+  "ans": "c",
+  "how": "source",
+  "src": "text sj-lex:p7",
+  "evidence": "„Hoci cechy chránili kvalitu výrobkov, zároveň sťažovali vstup novým konkurentom.“",
+  "note": ""
+ },
+ "sj-lex-073": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://slovnik.juls.savba.sk/?w=konkurent (KSSJ)",
+  "evidence": "konkurent: „kto niekomu konkuruje“",
+  "note": ""
+ },
+ "sj-lex-074": {
+  "ans": "d",
+  "how": "source",
+  "src": "text sj-lex:p7",
+  "evidence": "cechy „sťažovali vstup novým konkurentom“ → odmietnutý remeselník",
+  "note": ""
+ },
+ "sj-lex-075": {
+  "ans": "b",
+  "how": "rule",
+  "src": "lexikológia – homonymia/polysémia",
+  "evidence": "v b) list = písomná zásielka; v a, c, d list = časť rastliny",
+  "note": ""
+ },
+ "sj-lex-078": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://slovnik.juls.savba.sk/?w=iniciatíva (KSSJ)",
+  "evidence": "iniciatíva: „1. začiatočný podnet na činnosť“",
+  "note": ""
+ },
+ "sj-lex-079": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "príslovie",
+  "evidence": "„Lepší vrabec v hrsti ako holub na streche“ = radšej menej isté ako viac neistého",
+  "note": "slovnik.juls.savba.sk začal vyžadovať CAPTCHA, heslo sa nedalo dohľadať; webové vyhľadávanie nenašlo slovenský slovníkový zdroj; všeobecne známe príslovie, ostatné majú zjavne iný význam"
+ }
+}

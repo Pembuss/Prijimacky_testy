@@ -29,10 +29,10 @@
     "a",
     "the",
     "an",
-    "no article"
+    "these"
    ],
    "a": 1,
-   "why": "S názvami hudobných nástrojov pri hraní sa používa the."
+   "why": "V britskej angličtine sa pri hre na hudobnom nástroji používa určitý člen: play the piano."
   },
   {
    "id": "en-gram-003",
@@ -104,7 +104,7 @@
    "sub": "príslovky a prídavné mená",
    "lang": "en",
    "diff": 2,
-   "q": "Anna studied ...... for the exam, so she passed.",
+   "q": "Anna studied very ...... for the exam, so she passed.",
    "opts": [
     "hardly",
     "harder",
@@ -112,7 +112,7 @@
     "hard"
    ],
    "a": 3,
-   "why": "Hard je aj príslovka (usilovne); hardly znamená sotva."
+   "why": "Hard je aj príslovka (usilovne): study very hard; hardly znamená sotva, pred harder by nemohlo stáť very."
   },
   {
    "id": "en-gram-008",
@@ -240,7 +240,7 @@
     "endanger"
    ],
    "a": 1,
-   "why": "Po it is nasleduje prídavné meno: dangerous."
+   "why": "Po it is + to-neurčitok tu potrebujeme prídavné meno: dangerous (nebezpečný)."
   },
   {
    "id": "en-gram-016",
@@ -570,13 +570,13 @@
    "diff": 3,
    "q": "Next summer I ...... visit my grandparents; we have already booked the tickets.",
    "opts": [
-    "will",
+    "am used to",
     "would",
     "did",
     "am going to"
    ],
    "a": 3,
-   "why": "Vopred pripravený plán - going to."
+   "why": "Vopred dohodnutý plán (lístky sú kúpené) – be going to + neurčitok; am used to by vyžadovalo tvar visiting."
   },
   {
    "id": "en-gram-037",
@@ -624,7 +624,7 @@
     "is spoken"
    ],
    "a": 3,
-   "why": "Podmet sa nevykonáva dej - prítomné pasívum: is + 3. tvar."
+   "why": "Podmet (English) dej nevykonáva – prítomné pasívum: is + 3. tvar (spoken)."
   },
   {
    "id": "en-gram-040",
@@ -1308,11 +1308,11 @@
    "opts": [
     "glass",
     "glasses",
-    "glassis",
-    "glassing"
+    "glassful",
+    "glassy"
    ],
    "a": 1,
-   "why": "Počítateľná nádoba v množnom čísle: two glasses of water."
+   "why": "Po two nasleduje počítateľné podstatné meno v množnom čísle: two glasses of water (glassful by muselo byť glassfuls, glassy je prídavné meno)."
   },
   {
    "id": "en-gram-083",
@@ -1384,7 +1384,7 @@
    "sub": "reported speech",
    "lang": "en",
    "diff": 2,
-   "q": "He said, \"I am tired.\" -> He said that he ...... tired.",
+   "q": "Yesterday Tom said, \"I am tired.\" -> Tom said that he ...... tired.",
    "opts": [
     "is",
     "were",
@@ -1392,7 +1392,7 @@
     "was"
    ],
    "a": 3,
-   "why": "V nepriamej reči sa prítomný čas posúva do minulého."
+   "why": "Po minulom uvádzacom slovese (said) sa prítomný čas v nepriamej reči posúva do minulého: am → was."
   },
   {
    "id": "en-gram-088",
@@ -1400,7 +1400,7 @@
    "sub": "reported speech",
    "lang": "en",
    "diff": 3,
-   "q": "She said, \"I will call you.\" -> She said she ...... call me.",
+   "q": "Last week Anna said, \"I will call you tomorrow.\" -> Anna said she ...... call me the next day.",
    "opts": [
     "would",
     "will",
@@ -1408,7 +1408,7 @@
     "did"
    ],
    "a": 0,
-   "why": "Will sa v nepriamej reči mení na would."
+   "why": "Výpoveď spred týždňa sa v nepriamej reči posúva: will → would (tomorrow → the next day)."
   },
   {
    "id": "en-gram-089",
@@ -1416,7 +1416,7 @@
    "sub": "reported speech",
    "lang": "en",
    "diff": 1,
-   "q": "He said, \"I have finished.\" -> He said that he ...... finished.",
+   "q": "Yesterday Tom said, \"I have finished my homework.\" -> Tom said that he ...... finished his homework.",
    "opts": [
     "has",
     "have",
@@ -1424,7 +1424,7 @@
     "was"
    ],
    "a": 2,
-   "why": "Prítomný perfektum sa v nepriamej reči mení na past perfect."
+   "why": "Predprítomný čas (present perfect) sa v nepriamej reči po minulom uvádzacom slovese mení na predminulý (past perfect): have finished → had finished."
   },
   {
    "id": "en-gram-090",
@@ -1581,7 +1581,7 @@
     "to",
     "at",
     "for",
-    "on"
+    "from"
    ],
    "a": 2,
    "why": "Závislá predložka: wait for."

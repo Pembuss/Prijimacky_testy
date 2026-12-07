@@ -1,0 +1,154 @@
+{
+ "pack": "sjskl-1",
+ "cat": "sj",
+ "passages": {
+  "sj-skladba:p3": "Ak zajtra neprší, pôjdeme na výlet. Mama pripravila obed a otec zbalil batohy. Je to dobrý nápad.",
+  "sj-skladba:p5": "Vážená pani riaditeľka,\nžiadam Vás o uvoľnenie môjho syna Petra Nováka z vyučovania dňa 12. marca z dôvodu návštevy lekára. Za pochopenie Vám vopred ďakujem.\nS pozdravom\nJana Nováková"
+ },
+ "questions": [
+  {
+   "id": "sj-skladba-008",
+   "pid": "sj-skladba:p3",
+   "q": "Akou vetou je prvá veta textu „Ak zajtra neprší, pôjdeme na výlet.“?",
+   "opts": [
+    "jednoduchá veta",
+    "priraďovacie súvetie",
+    "podraďovacie súvetie",
+    "jednočlenná veta"
+   ]
+  },
+  {
+   "id": "sj-skladba-009",
+   "pid": "sj-skladba:p3",
+   "q": "Aký vzťah je medzi vetami v súvetí „Mama pripravila obed a otec zbalil batohy.“?",
+   "opts": [
+    "zlučovací",
+    "odporovací",
+    "vylučovací",
+    "dôsledkový"
+   ]
+  },
+  {
+   "id": "sj-skladba-010",
+   "pid": "sj-skladba:p3",
+   "q": "Koľko súvetí je v texte?",
+   "opts": [
+    "2",
+    "3",
+    "0",
+    "1"
+   ]
+  },
+  {
+   "id": "sj-skladba-015",
+   "pid": "sj-skladba:p5",
+   "q": "Aká je funkcia vety „Za pochopenie Vám vopred ďakujem.“ v texte?",
+   "opts": [
+    "Je to úvodné oslovenie adresáta listu.",
+    "Je to presné uvedenie dátumu udalosti.",
+    "Je to podrobný opis dôvodu žiadosti.",
+    "Je to zdvorilostná záverečná formula."
+   ]
+  },
+  {
+   "id": "sj-skladba-025",
+   "q": "Z koľkých jednoduchých viet sa skladá súvetie „Keď prídem domov, umyjem sa a brat zapne počítač.“?",
+   "opts": [
+    "z jednej",
+    "z troch",
+    "z dvoch",
+    "zo štyroch"
+   ]
+  },
+  {
+   "id": "sj-skladba-039",
+   "q": "Aký vzťah vyjadruje spojka preto v súvetí „Pršalo, preto sme zostali doma.“?",
+   "opts": [
+    "dôsledkový",
+    "odporovací",
+    "vylučovací",
+    "zlučovací"
+   ]
+  },
+  {
+   "id": "sj-skladba-041",
+   "q": "Ktoré tvrdenie je správne?",
+   "opts": [
+    "Súvetie sa skladá aspoň z dvoch jednoduchých viet.",
+    "Súvetie má vždy iba jeden prísudok a jeden podmet.",
+    "Priraďovacie súvetie vždy obsahuje vedľajšiu vetu.",
+    "Vedľajšia veta stojí v súvetí vždy na začiatku."
+   ]
+  },
+  {
+   "id": "sj-skladba-044",
+   "q": "Na ktorej slabike majú slovenské slová zvyčajne prízvuk?",
+   "opts": [
+    "na predposlednej",
+    "na prvej",
+    "na poslednej",
+    "na druhej"
+   ]
+  },
+  {
+   "id": "sj-skladba-055",
+   "q": "Ktoré slovo je napísané nesprávne (porušuje rytmický zákon)?",
+   "opts": [
+    "múdry",
+    "hrubý",
+    "bielý",
+    "vrchný"
+   ]
+  },
+  {
+   "id": "sj-skladba-056",
+   "q": "Ktorý rad obsahuje len dlhé samohlásky?",
+   "opts": [
+    "ú, ý, é, í",
+    "ô, o, ó, u",
+    "u, y, e, i",
+    "ia, ie, á, a"
+   ]
+  },
+  {
+   "id": "sj-skladba-059",
+   "q": "Ktorá veta obsahuje personifikáciu?",
+   "opts": [
+    "Mesiac sa usmieval na spiacu krajinu.",
+    "Hovoril som ti to už miliónkrát.",
+    "Jeho nápad bol ľahký ako pierko.",
+    "Z domčeka pomaly vyšiel malý psík."
+   ]
+  },
+  {
+   "id": "sj-skladba-062",
+   "q": "V čom sa metonymia líši od metafory?",
+   "opts": [
+    "Prenáša pomenovanie podľa súvislosti, nie podobnosti.",
+    "Zveličuje vlastnosť predmetu do neuveriteľnej miery.",
+    "Porovnáva dve veci výslovne pomocou spojky ako.",
+    "Pripisuje neživým veciam a javom ľudské vlastnosti."
+   ]
+  },
+  {
+   "id": "sj-skladba-071",
+   "q": "Čo je typické pre opis pracovného postupu?",
+   "opts": [
+    "Používa sa veľa zveličení a prirovnaní.",
+    "Kroky nasledujú v presnom časovom poradí.",
+    "Text sa skladá z priamych rečí postáv.",
+    "Zdôrazňujú sa pocity a osobné dojmy autora."
+   ]
+  },
+  {
+   "id": "sj-skladba-078",
+   "q": "Na základe ktorého nárečia sa Ľudovít Štúr a jeho spolupracovníci v roku 1843 rozhodli vytvoriť spisovnú slovenčinu?",
+   "opts": [
+    "kultúrnej češtiny",
+    "západoslovenského",
+    "stredoslovenského",
+    "východoslovenského"
+   ]
+  }
+ ]
+}

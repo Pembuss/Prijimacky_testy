@@ -1,0 +1,542 @@
+{
+ "en-reading-001": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-002": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-003": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-004": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-005": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-006": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Možnosť 'flowers for most of the year' oslabuje znenie textu 'flowers all year round'; stále správna, ale nepresná parafráza.",
+  "fix": "Parks and gardens have flowers all year round"
+ },
+ "en-reading-007": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-008": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-009": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-010": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-011": {
+  "v": "level",
+  "sev": 1,
+  "note": "Doslovné vyhľadanie jednej vety ('After a few seconds, her fear disappeared'), bez dištraktora-pasce; diff 3 je nadhodnotené.",
+  "fix": "Zmeniť diff na 1."
+ },
+ "en-reading-012": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-013": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-014": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-015": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-016": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-017": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-018": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-019": {
+  "v": "hint",
+  "sev": 1,
+  "note": "Správna možnosť (55 znakov, s nuansou 'although...') je výrazne dlhšia a jemnejšia ako jednoduché dištraktory (~30 znakov).",
+  "fix": "a) Positive, despite a hard start; alebo predĺžiť dištraktory, napr. b) Disappointed, although the curry was a success"
+ },
+ "en-reading-020": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-021": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-022": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-023": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-024": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-025": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-026": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Samotné 'I was scared' ukazuje len strach; odpoveď a) vyplýva až z pokračovania citátu ('but I remembered...'). Správna možnosť je navyše najdlhšia.",
+  "fix": "What does Harry's comment 'I was scared, but I remembered that you should never go on thin ice' show?"
+ },
+ "en-reading-027": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Vo 'why' je vytrhnutý citát so zvyšnou čiarkou: 'Mrs Parker, thanked him...'.",
+  "fix": "why: \"'The dog's owner, Mrs Parker, thanked him with a box of chocolates.'\""
+ },
+ "en-reading-028": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-029": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "'why' tvrdí, že na ostrove je len domov strážcu majáka – text to neuvádza (hovorí len 'a remote island').",
+  "fix": "why: \"Mia moves to 'a remote island' with a lighthouse keeper - a place far away from other places.\""
+ },
+ "en-reading-030": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-031": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-032": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-033": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "'this time' je v jednej vete; 'in the last sentences' je nepresné/neprirodzené.",
+  "fix": "What does 'this time' in Kate's last sentence suggest?"
+ },
+ "en-reading-034": {
+  "v": "hint",
+  "sev": 1,
+  "note": "Správna možnosť d) má 59 znakov a dve časti, dištraktory ~35 znakov; uhádnuteľné z dĺžky.",
+  "fix": "d) To correct a common mistake about camels"
+ },
+ "en-reading-035": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-036": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-037": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-038": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-039": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-040": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-041": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-042": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-043": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Zadanie predpokladá mužského pisateľa ('his grandfather'), text pohlavie neuvádza.",
+  "fix": "What does the writer say about the grandfather's age?"
+ },
+ "en-reading-044": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-045": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-046": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-047": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-048": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-049": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-050": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Dištraktory b) 'too small' a d) 'the wrong size' sú takmer synonymá – vzájomne sa vylučujú, čím sa zúži výber.",
+  "fix": "d) One shoe was broken"
+ },
+ "en-reading-051": {
+  "v": "level",
+  "sev": 1,
+  "note": "Doslovná odpoveď z jednej vety, diff 3 nadhodnotené; obsahovo sa prekrýva s 049 ('complain and ask for a solution').",
+  "fix": "Zmeniť diff na 1, prípadne nahradiť otázkou napr. 'How many times did Peter contact customer service?' (twice)."
+ },
+ "en-reading-052": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-053": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-054": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-055": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Príčina únavy nie je v texte explicitne uvedená (výstup ráno aj veľký obed); ide o inferenciu, zadanie znie ako faktická otázka.",
+  "fix": "Why was the writer probably too tired to enjoy the castle?"
+ },
+ "en-reading-056": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-057": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-058": {
+  "v": "hint",
+  "sev": 1,
+  "note": "Správna d) je najdlhšia a jediná pozitívne formulovaná, dištraktory sú krátke a všetky s 'too'; uhádnuteľné zo štýlu.",
+  "fix": "c) Plastic bottles are impossible to recycle (zmeniť štýl dištraktorov, aby nie všetky obsahovali 'too')"
+ },
+ "en-reading-059": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-060": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-061": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-062": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-063": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-064": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-065": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-066": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-067": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-068": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-069": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-070": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-071": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-072": {
+  "v": "hint",
+  "sev": 1,
+  "note": "Správna c) je jediná s výrazom neistoty 'Probably still' a výrazne najdlhšia (36 vs 10–20 znakov).",
+  "fix": "c) In the washing machine"
+ },
+ "en-reading-073": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-074": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-075": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-076": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-077": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-078": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-079": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-080": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-081": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-082": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-083": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-084": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-085": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-086": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-087": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-088": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-089": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-090": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

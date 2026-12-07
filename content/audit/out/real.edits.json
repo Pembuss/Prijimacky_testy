@@ -1,0 +1,255 @@
+{
+ "real-005": {
+  "changed": [
+   "opts",
+   "why"
+  ],
+  "note": "Zjednotená stavba možností (všetky 'Obe ...'), vyrovnané dĺžky, 'objekty' -> 'obce' vo why."
+ },
+ "real-008": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Predĺžený krátky dištraktor kvôli vyrovnaniu dĺžok."
+ },
+ "real-009": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Skrátená správna možnosť, predĺžené dištraktory na podobnú dĺžku."
+ },
+ "real-012": {
+  "changed": [
+   "q",
+   "why",
+   "passage"
+  ],
+  "note": "Zadanie zúžené na jazyk na západoslovenskom základe (latinčina/biblická čeština už nie sú obhájiteľné); v p4 'Pred tým' -> 'Predtým'."
+ },
+ "real-013": {
+  "changed": [
+   "q",
+   "opts",
+   "why",
+   "passage"
+  ],
+  "note": "Presnejšie zadanie 'do ktorého dňa trvajú', vyrovnané možnosti; v p5 zjednotený čas ('začína ... trvá')."
+ },
+ "real-015": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Správna možnosť skrátená a bez slova 'pôst' (neprezrádza real-014), dištraktory vyrovnané."
+ },
+ "real-021": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Predĺžené krátke dištraktory."
+ },
+ "real-023": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Vyrovnané dĺžky dištraktorov."
+ },
+ "real-024": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Dištraktory s podobne dlhými názvami; odstránený Bardejov (sám je na zozname UNESCO)."
+ },
+ "real-029": {
+  "changed": [
+   "q"
+  ],
+  "note": "Opravené nepresné tvrdenie o ústí riek na 'povodie Dunaja'."
+ },
+ "real-035": {
+  "changed": [
+   "opts",
+   "why"
+  ],
+  "note": "Správna možnosť už neobsahuje slová 'národný park' zo zadania."
+ },
+ "real-038": {
+  "changed": [
+   "q",
+   "opts",
+   "a",
+   "why"
+  ],
+  "note": "DIRECTIVE: nahradené otázkou o Ľubovnianskom hrade (Spiš, overené na sk.wikipedia), kľúč presunutý na index 2."
+ },
+ "real-040": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Krátky dištraktor Domica nahradený Ochtinskou aragonitovou jaskyňou (Slovenský kras), správna už nie je najdlhšia."
+ },
+ "real-041": {
+  "changed": [
+   "q",
+   "opts",
+   "why"
+  ],
+  "note": "DIRECTIVE: preformulované podľa návrhu, bez prezrádzajúceho 'ľadová' v zadaní, doplnený ľadový dištraktor."
+ },
+ "real-046": {
+  "changed": [
+   "why"
+  ],
+  "note": "Opravený tvar 'dreveným' vo why."
+ },
+ "real-049": {
+  "changed": [
+   "q",
+   "opts",
+   "why"
+  ],
+  "note": "Spisovné 'franský', štylisticky opravené zadanie."
+ },
+ "real-056": {
+  "changed": [
+   "q",
+   "opts"
+  ],
+  "note": "Zjednotený inštrumentál v zadaní, dištraktory s podobne dlhými menami."
+ },
+ "real-059": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Dištraktory nahradené inými zbojníkmi z povestí."
+ },
+ "real-060": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Pridané podobne znejúce dokumenty z iných rokov (1848, 1918) na vyrovnanie dĺžky a štýlu."
+ },
+ "real-061": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Predĺžené dištraktory."
+ },
+ "real-063": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Dištraktory s trojslovnými menami vynálezcov z územia Slovenska."
+ },
+ "real-066": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Dištraktory nahradené slovenskými cyklistami."
+ },
+ "real-068": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Skrátená správna možnosť."
+ },
+ "real-069": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Predĺžené dištraktory."
+ },
+ "real-071": {
+  "changed": [
+   "q",
+   "opts",
+   "why"
+  ],
+  "note": "Preformulované, aby odpoveď nebola v zadaní."
+ },
+ "real-072": {
+  "changed": [
+   "q",
+   "opts",
+   "why"
+  ],
+  "note": "Zadanie bez slova 'parením', nápoj žinčica nahradený bryndzou."
+ },
+ "real-076": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Skrátená správna možnosť, predĺžené dištraktory."
+ },
+ "real-077": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Dva dištraktory v rovnakom štýle a dĺžke ako správna možnosť."
+ },
+ "real-078": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Morava (tečie po hranici Bratislavy) nahradená Nitrou."
+ },
+ "real-084": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Skrátená správna možnosť."
+ },
+ "real-089": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Predĺžené dištraktory."
+ },
+ "real-093": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Skrátená správna možnosť, predĺžené dištraktory."
+ },
+ "real-096": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Vyrovnané dĺžky dištraktorov."
+ },
+ "real-098": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Vyrovnané dĺžky dištraktorov."
+ },
+ "real-099": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Vyrovnané dĺžky; 'shepherd's' už nie je len v správnej možnosti."
+ },
+ "real-101": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Dištraktory predĺžené na dva údaje a podobnú dĺžku."
+ },
+ "real-102": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Vierohodné, podobne dlhé dištraktory."
+ },
+ "real-103": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Predĺžené dištraktory."
+ },
+ "real-109": {
+  "changed": [
+   "opts"
+  ],
+  "note": "'Island' (podst. meno) nahradené prídavným menom 'Insular'."
+ }
+}

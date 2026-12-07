@@ -1,7 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte';
   import { app } from '../lib/state.svelte';
-  import { getAttempt } from '../lib/api';
+  import { getAttempt, reportQuestion } from '../lib/api';
   import { fmtDate, fmtTime, isCorrect } from '../lib/test';
   import { CAT_NAMES, CAT_ORDER, KIND_NAMES } from '../lib/types';
   import type { Attempt } from '../lib/types';
@@ -25,6 +25,15 @@
     }) ?? []
   );
   const L = ['a', 'b', 'c', 'd'];
+  let reporting = $state<string | null>(null);
+  let note = $state('');
+  let sent = $state<Record<string, boolean>>({});
+  let repErr = $state('');
+  async function sendReport(qid: string) {
+    repErr = '';
+    try { await reportQuestion(qid, note, a?.id); sent[qid] = true; reporting = null; note = ''; }
+    catch { repErr = 'Nahlásenie sa nepodarilo, skús neskôr.'; }
+  }
 </script>
 
 <div class="wrap">
@@ -80,6 +89,14 @@
               </div>
             {/each}
             <div class="explain">💡 {r.q.why}</div>
+            <div class="no-print" style="margin-top:6px">
+              {#if sent[r.q.id]}<span class="muted small">✓ Ďakujeme, nahlásenie sme prijali.</span>
+              {:else if reporting === r.q.id}
+                <textarea rows="2" placeholder="Čo je v otázke zle? (voliteľné)" bind:value={note} style="width:100%;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--text)"></textarea>
+                {#if repErr}<div class="err small">{repErr}</div>{/if}
+                <div class="row" style="margin-top:4px"><button class="btn sm" onclick={() => sendReport(r.q!.id)}>Odoslať</button><button class="btn alt sm" onclick={() => (reporting = null)}>Zrušiť</button></div>
+              {:else}<button class="linkbtn small" onclick={() => { reporting = r.q!.id; note = ''; }}>⚑ Nahlásiť chybu v otázke</button>{/if}
+            </div>
           </div>
         {/if}
       {/each}

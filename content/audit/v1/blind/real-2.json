@@ -1,0 +1,377 @@
+{
+ "pack": "real-2",
+ "cat": "real",
+ "passages": {},
+ "questions": [
+  {
+   "id": "real-038",
+   "q": "V ktorom regióne Slovenska leží Oravský hrad?",
+   "opts": [
+    "Spiš",
+    "Zemplín",
+    "Gemer",
+    "Orava"
+   ]
+  },
+  {
+   "id": "real-039",
+   "q": "V ktorom regióne Slovenska leží mesto Rožňava?",
+   "opts": [
+    "Záhorie",
+    "Orava",
+    "Liptov",
+    "Gemer"
+   ]
+  },
+  {
+   "id": "real-040",
+   "q": "Ktorá jaskyňa v Nízkych Tatrách patrí medzi najznámejšie sprístupnené jaskyne Slovenska?",
+   "opts": [
+    "Demänovská jaskyňa slobody",
+    "Domica",
+    "Dobšinská ľadová jaskyňa",
+    "Belianska jaskyňa"
+   ]
+  },
+  {
+   "id": "real-041",
+   "q": "Ktorá jaskyňa je známa ľadovou výzdobou a patrí do Jaskýň Slovenského krasu zapísaných na zozname UNESCO?",
+   "opts": [
+    "Belianska jaskyňa",
+    "Demänovská jaskyňa slobody",
+    "Dobšinská ľadová jaskyňa",
+    "Bystrianska jaskyňa"
+   ]
+  },
+  {
+   "id": "real-042",
+   "q": "Ktorá z uvedených pamiatok nie je zapísaná na Zozname svetového dedičstva UNESCO?",
+   "opts": [
+    "Vlkolínec",
+    "Bardejov",
+    "Bratislavský hrad",
+    "Spišský hrad"
+   ]
+  },
+  {
+   "id": "real-043",
+   "q": "V ktorom meste stojí Dóm svätej Alžbety, najväčší kostol na Slovensku?",
+   "opts": [
+    "V Nitre",
+    "V Prešove",
+    "V Košiciach",
+    "V Trnave"
+   ]
+  },
+  {
+   "id": "real-045",
+   "q": "Ktoré mesto sa pre množstvo kostolov nazývalo Malý Rím?",
+   "opts": [
+    "Martin",
+    "Trnava",
+    "Nitra",
+    "Žilina"
+   ]
+  },
+  {
+   "id": "real-046",
+   "q": "V ktorom meste na Spiši stojí v Chráme svätého Jakuba najvyšší gotický drevený oltár sveta?",
+   "opts": [
+    "V Levoči",
+    "V Spišskej Novej Vsi",
+    "V Kežmarku",
+    "V Poprade"
+   ]
+  },
+  {
+   "id": "real-047",
+   "q": "Ktoré slovenské mesto je známe stredovekou mincovňou, v ktorej sa razia mince dodnes?",
+   "opts": [
+    "Zvolen",
+    "Nitra",
+    "Trenčín",
+    "Kremnica"
+   ]
+  },
+  {
+   "id": "real-048",
+   "q": "Ktorý vrch Vysokých Tatier je považovaný za symbol Slovenska a je na slovenských euromincách?",
+   "opts": [
+    "Slavkovský štít",
+    "Rysy",
+    "Kriváň",
+    "Lomnický štít"
+   ]
+  },
+  {
+   "id": "real-049",
+   "q": "Aký bol pôvodne panovník Samo, ktorý stál na čele prvej známej slovanskej ríše?",
+   "opts": [
+    "Bulharský kňaz",
+    "Byzantský vojak",
+    "Frankský kupec",
+    "Avarský chán"
+   ]
+  },
+  {
+   "id": "real-050",
+   "q": "Ktorý panovník Veľkej Moravy, nástupca Rastislava, rozšíril ríšu do najväčšieho rozsahu?",
+   "opts": [
+    "Samo",
+    "Mojmír",
+    "Svätopluk",
+    "Pribina"
+   ]
+  },
+  {
+   "id": "real-051",
+   "q": "Čo chcel podľa povesti o Svätoplukových prútoch povedať synom panovník, keď im dal zlomiť zväzok prútov?",
+   "opts": [
+    "Že panovník musí byť prísny",
+    "Že jednota dáva silu",
+    "Že vojna prináša bohatstvo",
+    "Že dedičstvo sa má rozdeliť rovným dielom"
+   ]
+  },
+  {
+   "id": "real-052",
+   "q": "Z ktorého mesta pochádzali bratia Konštantín a Metod?",
+   "opts": [
+    "Z Ríma",
+    "Z Atén",
+    "Z Kyjeva",
+    "Zo Solúna"
+   ]
+  },
+  {
+   "id": "real-053",
+   "q": "Na ktorý deň pripadá štátny sviatok Sviatok svätého Cyrila a Metoda?",
+   "opts": [
+    "17. novembra",
+    "1. mája",
+    "5. júla",
+    "8. mája"
+   ]
+  },
+  {
+   "id": "real-054",
+   "q": "Kto vypracoval v roku 1787 prvú kodifikáciu spisovnej slovenčiny?",
+   "opts": [
+    "Ľudovít Štúr",
+    "Ján Kollár",
+    "Michal Miloslav Hodža",
+    "Anton Bernolák"
+   ]
+  },
+  {
+   "id": "real-055",
+   "q": "Ktorá kultúrna a vedecká inštitúcia založená v roku 1863 v Martine sa starala o slovenskú literatúru a vzdelanosť?",
+   "opts": [
+    "Slovenská národná knižnica",
+    "Slovenská akadémia vied",
+    "Matica slovenská",
+    "Slovenské národné divadlo"
+   ]
+  },
+  {
+   "id": "real-056",
+   "q": "Ktorý Slovák bol astronóm, generál francúzskej armády a spoluzakladateľom Československa?",
+   "opts": [
+    "Milan Hodža",
+    "Ľudovít Štúr",
+    "Alexander Dubček",
+    "Milan Rastislav Štefánik"
+   ]
+  },
+  {
+   "id": "real-057",
+   "q": "Ktorý Slovák stál v roku 1968 na čele komunistickej strany a presadzoval reformy Pražskej jari?",
+   "opts": [
+    "Alexander Dubček",
+    "Gustáv Husák",
+    "Vladimír Mečiar",
+    "Milan Hodža"
+   ]
+  },
+  {
+   "id": "real-058",
+   "q": "Ktoré mesto bolo v roku 1944 centrom Slovenského národného povstania?",
+   "opts": [
+    "Banská Bystrica",
+    "Nitra",
+    "Košice",
+    "Žilina"
+   ]
+  },
+  {
+   "id": "real-059",
+   "q": "Ktorého legendárneho zbojníka popravili v roku 1713 v Liptovskom Mikuláši?",
+   "opts": [
+    "Jozefa Murgaša",
+    "Pavla Országha Hviezdoslava",
+    "Juraja Jánošíka",
+    "Ľudovíta Štúra"
+   ]
+  },
+  {
+   "id": "real-060",
+   "q": "Aký dokument z roku 1861 žiadal rovnoprávnosť slovenského národa v Uhorsku?",
+   "opts": [
+    "Žilinská dohoda",
+    "Martinská deklarácia",
+    "Pittsburská dohoda",
+    "Memorandum národa slovenského"
+   ]
+  },
+  {
+   "id": "real-061",
+   "q": "Čo vyhlásila Martinská deklarácia z 30. októbra 1918?",
+   "opts": [
+    "Slovensko sa pripája k Poľsku",
+    "Slovensko sa stáva samostatným štátom",
+    "Slovensko ostáva súčasťou Uhorska",
+    "Slováci chcú žiť v spoločnom štáte s Čechmi"
+   ]
+  },
+  {
+   "id": "real-062",
+   "q": "Ktorý slovenský vynálezca sa preslávil konštrukciou vrtuľníka?",
+   "opts": [
+    "Aurel Stodola",
+    "Štefan Jedlík",
+    "Jozef Murgaš",
+    "Ján Bahýľ"
+   ]
+  },
+  {
+   "id": "real-063",
+   "q": "Ktorý rodák zo Spišskej Belej vypočítal v 19. storočí objektív pre fotografiu?",
+   "opts": [
+    "Ján Andrej Segner",
+    "Jozef Maximilián Petzval",
+    "Jozef Murgaš",
+    "Wolfgang Kempelen"
+   ]
+  },
+  {
+   "id": "real-064",
+   "q": "Ktorý rodák z Bratislavy zostrojil šachový automat nazývaný Turek?",
+   "opts": [
+    "Aurel Stodola",
+    "Štefan Banič",
+    "Ján Bahýľ",
+    "Wolfgang Kempelen"
+   ]
+  },
+  {
+   "id": "real-065",
+   "q": "Rodičia ktorého svetoznámeho amerického výtvarníka pochádzali z obce Miková na východe Slovenska?",
+   "opts": [
+    "Jacksona Pollocka",
+    "Marka Rothka",
+    "Andyho Warhola",
+    "Roya Lichtensteina"
+   ]
+  },
+  {
+   "id": "real-066",
+   "q": "Ktorý slovenský cyklista získal tri tituly majstra sveta v cestných pretekoch s hromadným štartom po sebe v rokoch 2015 až 2017?",
+   "opts": [
+    "Marián Hossa",
+    "Zdeno Chára",
+    "Peter Sagan",
+    "Michal Martikán"
+   ]
+  },
+  {
+   "id": "real-067",
+   "q": "Ktorý ľudový hudobný nástroj, dlhá pastierska píšťala, je zapísaný v zozname nehmotného dedičstva UNESCO?",
+   "opts": [
+    "Heligónka",
+    "Cimbal",
+    "Fujara",
+    "Husle"
+   ]
+  },
+  {
+   "id": "real-068",
+   "q": "Aký zvyk sa na Smrtnú nedeľu v minulosti konal na dedinách?",
+   "opts": [
+    "Vynášanie Moreny a jej hodenie do vody",
+    "Pálenie Judáša pri kostole",
+    "Chodenie Lucií po domoch",
+    "Stavanie mája pred domom"
+   ]
+  },
+  {
+   "id": "real-069",
+   "q": "Ktorý zvyk sa tradične koná na Veľkonočný pondelok?",
+   "opts": [
+    "Šibačka a oblievačka",
+    "Koledovanie",
+    "Stavanie mája",
+    "Pálenie ohňov"
+   ]
+  },
+  {
+   "id": "real-070",
+   "q": "Čo sa oslavuje na dožinkách?",
+   "opts": [
+    "Ukončenie žatvy",
+    "Zber hrozna na jeseň",
+    "Začiatok školského roka",
+    "Začiatok jari"
+   ]
+  },
+  {
+   "id": "real-071",
+   "q": "Aký syr sa používa do bryndzových halušiek?",
+   "opts": [
+    "Kravský tvaroh",
+    "Ovčia bryndza",
+    "Strúhaný eidam",
+    "Údená parenica"
+   ]
+  },
+  {
+   "id": "real-072",
+   "q": "Ktorý slovenský syr sa vyrába parením a zvinutím do tvaru špirály?",
+   "opts": [
+    "Parenica",
+    "Korbáčik",
+    "Oštiepok",
+    "Žinčica"
+   ]
+  },
+  {
+   "id": "real-073",
+   "q": "Čo zobrazujú tri vrchy v slovenskom štátnom znaku podľa tradičného výkladu?",
+   "opts": [
+    "Tatru, Fatru a Matru",
+    "Tatry, Beskydy a Karpaty",
+    "Tri kraje Slovenska",
+    "Tri hlavné rieky Slovenska"
+   ]
+  },
+  {
+   "id": "real-074",
+   "q": "Kto je autorom textu štátnej hymny Nad Tatrou sa blýska?",
+   "opts": [
+    "Janko Matúška",
+    "Ján Botto",
+    "Andrej Sládkovič",
+    "Samo Chalupka"
+   ]
+  },
+  {
+   "id": "real-075",
+   "q": "Ktoré z uvedených nepatrí medzi štátne symboly Slovenskej republiky?",
+   "opts": [
+    "Štátna hymna",
+    "Štátny znak",
+    "Štátna pečať",
+    "Štátny strom"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,416 @@
+{
+ "pack": "chem-2",
+ "cat": "sci",
+ "passages": {
+  "sci-chemfyz:p4": "Maya placed a lit candle on a plate and covered it with a glass jar. After a few seconds the flame went out. She repeated the test with a much larger jar and this time the candle burned for longer. Maya wrote in her notebook that a flame needs a certain gas from the air to keep burning, and that this gas runs out inside the jar.",
+  "sci-chemfyz:p2": "Tom has two blocks, one made of wood and one of iron. Each block has a volume of 100 cm³. The wooden block has a mass of 70 g and the iron block has a mass of 790 g. When Tom puts both blocks into a large container of water, the wooden block floats and the iron block sinks. The density of water is 1 g/cm³."
+ },
+ "questions": [
+  {
+   "id": "sci-chemfyz-041",
+   "q": "Which of these is a mixture?",
+   "opts": [
+    "iron",
+    "air",
+    "gold",
+    "oxygen"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-042",
+   "q": "What is the chemical symbol for sodium?",
+   "opts": [
+    "Ni",
+    "N",
+    "S",
+    "Na"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-043",
+   "q": "What is the chemical symbol for iron?",
+   "opts": [
+    "Fe",
+    "Ir",
+    "F",
+    "Fr"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-044",
+   "q": "The symbol K in the periodic table stands for:",
+   "opts": [
+    "carbon",
+    "calcium",
+    "krypton",
+    "potassium"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-045",
+   "q": "Which gas do green plants take in from the air for photosynthesis?",
+   "opts": [
+    "oxygen",
+    "carbon dioxide",
+    "nitrogen",
+    "hydrogen"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-046",
+   "q": "Which of these metals is liquid at room temperature?",
+   "opts": [
+    "mercury",
+    "lead",
+    "silver",
+    "copper"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-047",
+   "q": "Which statement describes the particles in a gas?",
+   "opts": [
+    "They are far apart and move quickly in all directions.",
+    "They are tightly packed in a fixed pattern.",
+    "They are close together but slide past each other.",
+    "They only vibrate around fixed positions."
+   ]
+  },
+  {
+   "id": "sci-chemfyz-048",
+   "q": "A solution with a pH of 7 is:",
+   "opts": [
+    "neutral",
+    "alkaline",
+    "acidic",
+    "salty"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-049",
+   "q": "Which of these substances is acidic?",
+   "opts": [
+    "soap solution",
+    "baking soda solution",
+    "bleach",
+    "lemon juice"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-050",
+   "q": "What is condensation?",
+   "opts": [
+    "liquid changing into solid",
+    "gas changing into liquid",
+    "liquid changing into gas",
+    "solid changing into liquid"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-051",
+   "q": "Which two things must be present for iron to rust?",
+   "opts": [
+    "oxygen and water",
+    "nitrogen and water",
+    "oxygen and carbon dioxide",
+    "carbon dioxide and light"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-052",
+   "q": "Which of these substances is an element?",
+   "opts": [
+    "water",
+    "copper",
+    "sodium chloride",
+    "carbon dioxide"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-053",
+   "q": "Which method would you use to obtain pure water from salt water?",
+   "opts": [
+    "using a magnet",
+    "filtration",
+    "distillation",
+    "sieving"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-054",
+   "q": "Steel is an alloy of iron and a small amount of which non-metal?",
+   "opts": [
+    "helium",
+    "chlorine",
+    "carbon",
+    "iodine"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-055",
+   "q": "Approximately what percentage of air is oxygen?",
+   "opts": [
+    "21 %",
+    "50 %",
+    "78 %",
+    "0.04 %"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-056",
+   "q": "What is the chemical formula of water?",
+   "opts": [
+    "H₂O₂",
+    "CO₂",
+    "HO₂",
+    "H₂O"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-057",
+   "q": "Which of these is a noble gas?",
+   "opts": [
+    "nitrogen",
+    "oxygen",
+    "helium",
+    "hydrogen"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-058",
+   "pid": "sci-chemfyz:p4",
+   "q": "Which gas was most probably used up under the jar?",
+   "opts": [
+    "helium",
+    "oxygen",
+    "argon",
+    "nitrogen"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-059",
+   "pid": "sci-chemfyz:p4",
+   "q": "Why did the candle burn longer under the larger jar?",
+   "opts": [
+    "The larger jar held less of the gas that stops flames.",
+    "The larger jar let fresh air in from outside.",
+    "The larger jar held more air, so more of the gas needed for burning.",
+    "The glass of the larger jar stayed cooler."
+   ]
+  },
+  {
+   "id": "sci-chemfyz-060",
+   "pid": "sci-chemfyz:p4",
+   "q": "What did Maya change between her first and second test?",
+   "opts": [
+    "the colour of the flame",
+    "the size of the jar",
+    "the plate under the candle",
+    "the type of candle"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-061",
+   "q": "What is the SI unit of force?",
+   "opts": [
+    "joule",
+    "watt",
+    "pascal",
+    "newton"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-062",
+   "q": "A car travels 150 km in 3 hours at a constant speed. What is its speed?",
+   "opts": [
+    "50 km/h",
+    "450 km/h",
+    "153 km/h",
+    "30 km/h"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-063",
+   "q": "A current of 2 A flows through a resistor of 12 Ω. What is the voltage across it?",
+   "opts": [
+    "24 V",
+    "6 V",
+    "14 V",
+    "0.17 V"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-064",
+   "q": "A 12 V battery drives a current of 3 A through a resistor. What is its resistance?",
+   "opts": [
+    "9 Ω",
+    "0.25 Ω",
+    "4 Ω",
+    "36 Ω"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-065",
+   "q": "A pump does 5 000 J of work in 10 s. What is its power?",
+   "opts": [
+    "500 W",
+    "50 W",
+    "5 000 W",
+    "50 000 W"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-066",
+   "q": "A mass of 5 kg on Earth (g = 10 N/kg) has a weight of:",
+   "opts": [
+    "500 N",
+    "0.5 N",
+    "50 N",
+    "5 N"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-067",
+   "q": "Through which of these does light travel fastest?",
+   "opts": [
+    "a vacuum",
+    "water",
+    "glass",
+    "air"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-068",
+   "q": "Which term describes the bending of light as it passes from air into water?",
+   "opts": [
+    "refraction",
+    "conduction",
+    "reflection",
+    "absorption"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-069",
+   "q": "Sound is produced by:",
+   "opts": [
+    "vibrating objects",
+    "moving light",
+    "electric charge at rest",
+    "magnetic fields"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-070",
+   "q": "Which of these materials is a good electrical conductor?",
+   "opts": [
+    "dry wood",
+    "rubber",
+    "copper",
+    "glass"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-071",
+   "q": "What energy change takes place in a solar panel?",
+   "opts": [
+    "light energy to electrical energy",
+    "electrical energy to heat energy",
+    "chemical energy to light energy",
+    "kinetic energy to sound energy"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-072",
+   "q": "A force of 60 N acts evenly on an area of 3 m². What is the pressure?",
+   "opts": [
+    "0.05 Pa",
+    "20 Pa",
+    "57 Pa",
+    "180 Pa"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-073",
+   "q": "Which of these metals is attracted by a magnet?",
+   "opts": [
+    "gold",
+    "copper",
+    "iron",
+    "aluminium"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-074",
+   "q": "What is the SI base unit of temperature?",
+   "opts": [
+    "kelvin",
+    "joule",
+    "degree Fahrenheit",
+    "degree Celsius"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-075",
+   "q": "A block has a mass of 600 g and a volume of 200 cm³. What is its density?",
+   "opts": [
+    "30 g/cm³",
+    "3 g/cm³",
+    "0.33 g/cm³",
+    "400 g/cm³"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-076",
+   "q": "Which of these is a renewable source of energy?",
+   "opts": [
+    "coal",
+    "natural gas",
+    "wind",
+    "oil"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-077",
+   "q": "In a parallel circuit, one bulb is removed. What happens to the other bulbs?",
+   "opts": [
+    "They all go out.",
+    "They stay lit.",
+    "They become brighter and blow.",
+    "They get dimmer."
+   ]
+  },
+  {
+   "id": "sci-chemfyz-078",
+   "pid": "sci-chemfyz:p2",
+   "q": "What is the density of the wooden block?",
+   "opts": [
+    "7 g/cm³",
+    "0.07 g/cm³",
+    "0.7 g/cm³",
+    "1.7 g/cm³"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-079",
+   "pid": "sci-chemfyz:p2",
+   "q": "Why does the iron block sink?",
+   "opts": [
+    "Its volume is greater than that of the wood.",
+    "Its density is greater than the density of water.",
+    "It has a smaller mass than the wooden block.",
+    "Its volume is greater than that of water."
+   ]
+  },
+  {
+   "id": "sci-chemfyz-080",
+   "pid": "sci-chemfyz:p2",
+   "q": "What would be the mass of an iron block of volume 200 cm³, made of the same iron?",
+   "opts": [
+    "158 g",
+    "790 g",
+    "1 400 g",
+    "1 580 g"
+   ]
+  }
+ ]
+}

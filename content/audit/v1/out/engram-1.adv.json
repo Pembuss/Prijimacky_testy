@@ -1,0 +1,302 @@
+{
+ "en-gram-001": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-002": {
+  "v": "ambiguous",
+  "sev": 1,
+  "note": "V americkej angličtine je bežné aj 'plays piano' bez člena (Cambridge Grammar uvádza the s nástrojmi, ale AmE ho často vynecháva); 'no article' je teda čiastočne obhájiteľné.",
+  "fix": "Doplniť do why: „V britskej angličtine play the piano; v americkej sa člen niekedy vynecháva.“ alebo zmeniť dištraktor 'no article' na iný (napr. ponechať a, an, the + 'some')."
+ },
+ "en-gram-003": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-004": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-005": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-006": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-007": {
+  "v": "ambiguous",
+  "sev": 2,
+  "note": "'Anna studied harder for the exam, so she passed.' je gramaticky správne (harder = usilovnejšie než predtým), takže dištraktor b je obhájiteľný.",
+  "fix": "Zadanie: „Anna studied very ...... for the exam, so she passed.“ (very harder nie je možné), alebo nahradiť 'harder' tvarom 'hardest'."
+ },
+ "en-gram-008": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-009": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-010": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-011": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-012": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-013": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-014": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-015": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Why je prehnane zovšeobecnené: po 'it is' môže nasledovať aj podstatné meno (It is a danger). Kľúč je správny.",
+  "fix": "why: „Po it is + to-infinitív tu potrebujeme prídavné meno: dangerous (nebezpečný).“"
+ },
+ "en-gram-016": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-017": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-018": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-019": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-020": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-021": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-022": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-023": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-024": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-025": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-026": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-027": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-028": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-029": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-030": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-031": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-032": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-033": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-034": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-035": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-036": {
+  "v": "ambiguous",
+  "sev": 1,
+  "note": "'I will visit my grandparents next summer' je v bežnej angličtine prijateľné; kontext 'already booked' síce smeruje k going to, ale will nie je gramaticky chybné.",
+  "fix": "Nahradiť dištraktor 'will' tvarom 'visit' alebo 'visited'; alebo doplniť do why, že will by bol menej vhodný pre vopred dohodnutý plán."
+ },
+ "en-gram-037": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-038": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-039": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Why obsahuje chybnú slovenčinu: „Podmet sa nevykonáva dej“ (zvratné sa navyše).",
+  "fix": "why: „Podmet (English) dej nevykonáva – prítomné pasívum: is + 3. tvar (spoken).“"
+ },
+ "en-gram-040": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-041": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-042": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-043": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-044": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-045": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-046": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-047": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-048": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-049": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-050": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

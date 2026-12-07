@@ -11,6 +11,8 @@ export interface Q {
   opts: string[];
   a: number;
   why: string;
+  grp?: string; // otázky z jednej skupiny sa v teste neobjavia spolu
+  ver?: string; // stav overenia z auditu
 }
 
 export interface Bank {

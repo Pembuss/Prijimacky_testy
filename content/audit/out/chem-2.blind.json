@@ -1,0 +1,282 @@
+{
+ "sci-chemfyz-041": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://www.britannica.com/place/Earth/The-atmosphere",
+  "evidence": "atmosphere (commonly called air) consisting of a mixture of gases",
+  "note": ""
+ },
+ "sci-chemfyz-042": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Sodium",
+  "evidence": "Sodium is a chemical element; it has symbol Na",
+  "note": ""
+ },
+ "sci-chemfyz-043": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Iron",
+  "evidence": "Iron is a chemical element; it has symbol Fe",
+  "note": ""
+ },
+ "sci-chemfyz-044": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Potassium",
+  "evidence": "Potassium is a chemical element; it has symbol K",
+  "note": ""
+ },
+ "sci-chemfyz-045": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Photosynthesis",
+  "evidence": "plants take in carbon dioxide (CO2) from the air for photosynthesis",
+  "note": ""
+ },
+ "sci-chemfyz-046": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Mercury_(element)",
+  "evidence": "Mercury is the only metallic element that is liquid at standard temperature and pressure",
+  "note": ""
+ },
+ "sci-chemfyz-047": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Gas",
+  "evidence": "gas particles are widely separated and move freely and rapidly in all directions",
+  "note": ""
+ },
+ "sci-chemfyz-048": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/PH",
+  "evidence": "pH 7 is neutral; below 7 acidic, above 7 basic (alkaline)",
+  "note": ""
+ },
+ "sci-chemfyz-049": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Lemon",
+  "evidence": "lemon juice is acidic (pH about 2.2) due to citric acid; soap, baking soda, bleach are alkaline",
+  "note": ""
+ },
+ "sci-chemfyz-050": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Condensation",
+  "evidence": "Condensation is the change of the state of matter from the gas phase into the liquid phase",
+  "note": ""
+ },
+ "sci-chemfyz-051": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://www.chemguide.co.uk/14to16/metals/rusting.html",
+  "evidence": "both oxygen and water must be present for rusting to occur",
+  "note": ""
+ },
+ "sci-chemfyz-052": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Copper",
+  "evidence": "copper is a chemical element (Cu); water, NaCl, CO2 are compounds",
+  "note": ""
+ },
+ "sci-chemfyz-053": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Distillation",
+  "evidence": "distillation of seawater yields pure water; filtration cannot remove dissolved salt",
+  "note": ""
+ },
+ "sci-chemfyz-054": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Steel",
+  "evidence": "Steel is an alloy of iron and carbon",
+  "note": ""
+ },
+ "sci-chemfyz-055": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://weather.metoffice.gov.uk/climate/climate-explained/earths-atmosphere",
+  "evidence": "Nitrogen – about 78% of the atmosphere; Oxygen – about 21%",
+  "note": ""
+ },
+ "sci-chemfyz-056": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Water",
+  "evidence": "chemical formula H2O",
+  "note": ""
+ },
+ "sci-chemfyz-057": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://www.britannica.com/science/noble-gas",
+  "evidence": "noble gases: helium, neon, argon, krypton, xenon, radon, oganesson (group 18)",
+  "note": ""
+ },
+ "sci-chemfyz-058": {
+  "ans": "b",
+  "how": "source",
+  "src": "passage",
+  "evidence": "\"a flame needs a certain gas from the air to keep burning\" – combustion consumes oxygen",
+  "note": ""
+ },
+ "sci-chemfyz-059": {
+  "ans": "c",
+  "how": "source",
+  "src": "passage",
+  "evidence": "larger jar = more air = more oxygen; jar covered, no fresh air",
+  "note": ""
+ },
+ "sci-chemfyz-060": {
+  "ans": "b",
+  "how": "source",
+  "src": "passage",
+  "evidence": "\"She repeated the test with a much larger jar\"",
+  "note": ""
+ },
+ "sci-chemfyz-061": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/International_System_of_Units",
+  "evidence": "newton | N | force, weight | kg⋅m⋅s−2",
+  "note": ""
+ },
+ "sci-chemfyz-062": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "v = 150/3 = 50 km/h",
+  "note": ""
+ },
+ "sci-chemfyz-063": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "U = I*R = 2*12 = 24 V",
+  "note": ""
+ },
+ "sci-chemfyz-064": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "R = U/I = 12/3 = 4 Ω",
+  "note": ""
+ },
+ "sci-chemfyz-065": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "P = W/t = 5000/10 = 500 W",
+  "note": ""
+ },
+ "sci-chemfyz-066": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "G = m*g = 5*10 = 50 N",
+  "note": ""
+ },
+ "sci-chemfyz-067": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Refractive_index",
+  "evidence": "n = c/v; vacuum has index 1, all media >1, so light is fastest in vacuum",
+  "note": ""
+ },
+ "sci-chemfyz-068": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Refraction",
+  "evidence": "Refraction is the redirection of a wave as it passes from one medium to another",
+  "note": ""
+ },
+ "sci-chemfyz-069": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Sound",
+  "evidence": "sound is a vibration that propagates as an acoustic wave; produced by vibrating objects",
+  "note": ""
+ },
+ "sci-chemfyz-070": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Copper",
+  "evidence": "copper has very high thermal and electrical conductivity",
+  "note": ""
+ },
+ "sci-chemfyz-071": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Solar_panel",
+  "evidence": "solar panel converts sunlight (light) into electricity",
+  "note": ""
+ },
+ "sci-chemfyz-072": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "p = F/S = 60/3 = 20 Pa",
+  "note": ""
+ },
+ "sci-chemfyz-073": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Ferromagnetism",
+  "evidence": "iron is ferromagnetic; gold, copper, aluminium are not attracted noticeably",
+  "note": ""
+ },
+ "sci-chemfyz-074": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://www.bipm.org/en/si-base-units/kelvin",
+  "evidence": "The kelvin, symbol K, is the SI unit of thermodynamic temperature",
+  "note": ""
+ },
+ "sci-chemfyz-075": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "ρ = m/V = 600/200 = 3 g/cm³",
+  "note": ""
+ },
+ "sci-chemfyz-076": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Renewable_energy",
+  "evidence": "wind is a renewable source; coal, oil, natural gas are fossil fuels",
+  "note": ""
+ },
+ "sci-chemfyz-077": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://www.ukpowernetworks.co.uk/power-up/over-11s/circuits",
+  "evidence": "if a light bulb blows, the other light bulbs stay lit",
+  "note": ""
+ },
+ "sci-chemfyz-078": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "ρ = 70/100 = 0.7 g/cm³",
+  "note": ""
+ },
+ "sci-chemfyz-079": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "ρ_iron = 790/100 = 7.9 g/cm³ > 1 g/cm³ (water) → sinks",
+  "note": ""
+ },
+ "sci-chemfyz-080": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "m = (790/100)*200 = 1580 g",
+  "note": ""
+ }
+}

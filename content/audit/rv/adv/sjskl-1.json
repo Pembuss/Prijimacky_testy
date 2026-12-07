@@ -1,0 +1,223 @@
+{
+ "pack": "sjskl-1",
+ "passages": {
+  "sj-skladba:p3": "Ak zajtra neprší, pôjdeme na výlet. Mama pripravila obed a otec zbalil batohy. Je to dobrý nápad.",
+  "sj-skladba:p5": "Vážená pani riaditeľka,\nžiadam Vás o uvoľnenie môjho syna Petra Nováka z vyučovania dňa 12. marca z dôvodu návštevy lekára. Za pochopenie Vám vopred ďakujem.\nS pozdravom\nJana Nováková"
+ },
+ "questions": [
+  {
+   "id": "sj-skladba-008",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "sj-skladba:p3",
+   "q": "Akou vetou je prvá veta textu „Ak zajtra neprší, pôjdeme na výlet.“?",
+   "opts": [
+    "priraďovacie súvetie",
+    "jednoduchá veta",
+    "jednočlenná veta",
+    "podraďovacie súvetie"
+   ],
+   "correct": "d",
+   "why": "Spojka ak uvádza vedľajšiu vetu podmienkovú, preto ide o podraďovacie súvetie."
+  },
+  {
+   "id": "sj-skladba-009",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "sj-skladba:p3",
+   "q": "Aký vzťah je medzi vetami v súvetí „Mama pripravila obed a otec zbalil batohy.“?",
+   "opts": [
+    "zlučovací",
+    "odporovací",
+    "vylučovací",
+    "dôsledkový"
+   ],
+   "correct": "a",
+   "why": "Spojka a spája dva deje, ktoré prebiehajú vedľa seba – zlučovací vzťah."
+  },
+  {
+   "id": "sj-skladba-010",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "sj-skladba:p3",
+   "q": "Koľko súvetí je v texte?",
+   "opts": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "correct": "c",
+   "why": "Súvetia sú prvá a druhá veta; tretia veta (Je to dobrý nápad.) je jednoduchá."
+  },
+  {
+   "id": "sj-skladba-015",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "sj-skladba:p5",
+   "q": "Aká je funkcia vety „Za pochopenie Vám vopred ďakujem.“ v texte?",
+   "opts": [
+    "Je to úvodné oslovenie adresáta listu.",
+    "Je to podrobný opis dôvodu žiadosti.",
+    "Je to zdvorilostná záverečná formula.",
+    "Je to presné uvedenie dátumu udalosti."
+   ],
+   "correct": "c",
+   "why": "Ide o zdvorilostné zakončenie, typické pre úradné listy."
+  },
+  {
+   "id": "sj-skladba-025",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Z koľkých jednoduchých viet sa skladá súvetie „Keď prídem domov, umyjem sa a brat zapne počítač.“?",
+   "opts": [
+    "z troch",
+    "z dvoch",
+    "zo štyroch",
+    "z jednej"
+   ],
+   "correct": "a",
+   "why": "Súvetie tvorí vedľajšia veta (Keď prídem domov) a dve hlavné vety (umyjem sa; brat zapne počítač) s vlastnými prísudkami prídem, umyjem sa, zapne – teda tri jednoduché vety."
+  },
+  {
+   "id": "sj-skladba-039",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Aký vzťah vyjadruje spojka preto v súvetí „Pršalo, preto sme zostali doma.“?",
+   "opts": [
+    "zlučovací",
+    "odporovací",
+    "dôsledkový",
+    "vylučovací"
+   ],
+   "correct": "c",
+   "why": "Druhá veta uvádza dôsledok toho, čo sa povedalo v prvej vete."
+  },
+  {
+   "id": "sj-skladba-041",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktoré tvrdenie je správne?",
+   "opts": [
+    "Súvetie sa skladá aspoň z dvoch jednoduchých viet.",
+    "Priraďovacie súvetie vždy obsahuje vedľajšiu vetu.",
+    "Vedľajšia veta stojí v súvetí vždy na začiatku.",
+    "Súvetie má vždy iba jeden prísudok a jeden podmet."
+   ],
+   "correct": "a",
+   "why": "Súvetie je spojenie aspoň dvoch jednoduchých viet. Ostatné tvrdenia sú nepravdivé."
+  },
+  {
+   "id": "sj-skladba-044",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Na ktorej slabike majú slovenské slová zvyčajne prízvuk?",
+   "opts": [
+    "na druhej",
+    "na predposlednej",
+    "na poslednej",
+    "na prvej"
+   ],
+   "correct": "d",
+   "why": "V slovenčine je prízvuk ustálený na prvej slabike slova; s jednoslabičnou predložkou prechádza prízvuk na predložku (napr. v spojení na stole je prízvuk na slabike na)."
+  },
+  {
+   "id": "sj-skladba-055",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré slovo je napísané nesprávne (porušuje rytmický zákon)?",
+   "opts": [
+    "hrubý",
+    "vrchný",
+    "bielý",
+    "múdry"
+   ],
+   "correct": "c",
+   "why": "Podľa rytmického zákona po dlhej slabike (s dvojhláskou ie: bie-) nasleduje krátka, preto sa píše biely."
+  },
+  {
+   "id": "sj-skladba-056",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý rad obsahuje len dlhé samohlásky?",
+   "opts": [
+    "u, y, e, i",
+    "ia, ie, á, a",
+    "ô, o, ó, u",
+    "ú, ý, é, í"
+   ],
+   "correct": "d",
+   "why": "Dlhé samohlásky sú á, é, í, ó, ú, ý. Ostatné rady obsahujú aj krátke samohlásky (a, e, i, o, u, y) alebo dvojhlásky (ia, ie, ô)."
+  },
+  {
+   "id": "sj-skladba-059",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá veta obsahuje personifikáciu?",
+   "opts": [
+    "Jeho nápad bol ľahký ako pierko.",
+    "Hovoril som ti to už miliónkrát.",
+    "Mesiac sa usmieval na spiacu krajinu.",
+    "Z domčeka pomaly vyšiel malý psík."
+   ],
+   "correct": "c",
+   "why": "Mesiac sa usmieva ako človek – neživej veci sa pripisujú ľudské vlastnosti."
+  },
+  {
+   "id": "sj-skladba-062",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "V čom sa metonymia líši od metafory?",
+   "opts": [
+    "Zveličuje vlastnosť predmetu do neuveriteľnej miery.",
+    "Prenáša pomenovanie podľa súvislosti, nie podobnosti.",
+    "Pripisuje neživým veciam a javom ľudské vlastnosti.",
+    "Porovnáva dve veci výslovne pomocou spojky ako."
+   ],
+   "correct": "b",
+   "why": "Metafora vychádza z podobnosti, metonymia z vecnej súvislosti (napr. autor – dielo, obsah – nádoba)."
+  },
+  {
+   "id": "sj-skladba-071",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Čo je typické pre opis pracovného postupu?",
+   "opts": [
+    "Používa sa veľa zveličení a prirovnaní.",
+    "Zdôrazňujú sa pocity a osobné dojmy autora.",
+    "Kroky nasledujú v presnom časovom poradí.",
+    "Text sa skladá z priamych rečí postáv."
+   ],
+   "correct": "c",
+   "why": "Pracovný postup je vecný text s presným poradím krokov."
+  },
+  {
+   "id": "sj-skladba-078",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Na základe ktorého nárečia sa Ľudovít Štúr a jeho spolupracovníci v roku 1843 rozhodli vytvoriť spisovnú slovenčinu?",
+   "opts": [
+    "západoslovenského",
+    "stredoslovenského",
+    "východoslovenského",
+    "kultúrnej češtiny"
+   ],
+   "correct": "b",
+   "why": "Štúrovci sa v roku 1843 dohodli na spisovnej slovenčine založenej na stredoslovenskom nárečí; kodifikovaná bola v dielach z roku 1846 (Nárečja slovenskuo…, Náuka reči slovenskej)."
+  }
+ ]
+}

@@ -1,0 +1,407 @@
+{
+ "pack": "sjskl-2",
+ "cat": "sj",
+ "passages": {},
+ "questions": [
+  {
+   "id": "sj-skladba-041",
+   "q": "Ktoré tvrdenie je správne?",
+   "opts": [
+    "Súvetie sa skladá z dvoch alebo viacerých jednoduchých viet.",
+    "Súvetie má vždy len jeden prísudok.",
+    "Priraďovacie súvetie vždy obsahuje vedľajšiu vetu.",
+    "Vedľajšia veta stojí v súvetí vždy na začiatku."
+   ]
+  },
+  {
+   "id": "sj-skladba-042",
+   "q": "Ktorá z viet sa končí stúpavou melódiou?",
+   "opts": [
+    "Otvor okno.",
+    "Môžeme ísť von?",
+    "Kedy sa vrátiš?",
+    "Zajtra pôjdeme k babke."
+   ]
+  },
+  {
+   "id": "sj-skladba-043",
+   "q": "Ktorá z viet sa končí klesavou melódiou?",
+   "opts": [
+    "Môžeš mi pomôcť?",
+    "Si doma?",
+    "Kde bývaš?",
+    "Prídeš aj ty?"
+   ]
+  },
+  {
+   "id": "sj-skladba-044",
+   "q": "Na ktorej slabike majú slovenské slová zvyčajne prízvuk?",
+   "opts": [
+    "na predposlednej",
+    "na prvej",
+    "na poslednej",
+    "na druhej"
+   ]
+  },
+  {
+   "id": "sj-skladba-045",
+   "q": "Ktoré z uvedených slov zvyčajne nemá vlastný prízvuk (je príklonka)?",
+   "opts": [
+    "strom",
+    "okno",
+    "lúka",
+    "mi"
+   ]
+  },
+  {
+   "id": "sj-skladba-046",
+   "q": "Koľko hlások má slovo chlieb?",
+   "opts": [
+    "6",
+    "3",
+    "5",
+    "4"
+   ]
+  },
+  {
+   "id": "sj-skladba-047",
+   "q": "Koľko slabík má slovo mliečny?",
+   "opts": [
+    "2",
+    "4",
+    "5",
+    "3"
+   ]
+  },
+  {
+   "id": "sj-skladba-048",
+   "q": "Ktoré z uvedených slov obsahuje slabikotvornú spoluhlásku?",
+   "opts": [
+    "krk",
+    "lúka",
+    "rada",
+    "mama"
+   ]
+  },
+  {
+   "id": "sj-skladba-049",
+   "q": "Ako sa spisovne vyslovuje slovo hrob?",
+   "opts": [
+    "[hrof]",
+    "[hrod]",
+    "[hrob]",
+    "[hrop]"
+   ]
+  },
+  {
+   "id": "sj-skladba-050",
+   "q": "Ako sa spisovne vyslovuje slovo kresba?",
+   "opts": [
+    "[kresba]",
+    "[kresma]",
+    "[krezba]",
+    "[krespa]"
+   ]
+  },
+  {
+   "id": "sj-skladba-051",
+   "q": "V ktorom z uvedených spojení sa predložka v vyslovuje ako [f]?",
+   "opts": [
+    "v mori",
+    "v rieke",
+    "v lese",
+    "v škole"
+   ]
+  },
+  {
+   "id": "sj-skladba-052",
+   "q": "Ktorá dvojica spoluhlások tvorí pár znelá – neznelá?",
+   "opts": [
+    "d – t",
+    "j – ď",
+    "l – r",
+    "m – n"
+   ]
+  },
+  {
+   "id": "sj-skladba-053",
+   "q": "Ktorý rad obsahuje len mäkké spoluhlásky?",
+   "opts": [
+    "ď, ť, ň, ľ",
+    "h, ch, k, g",
+    "b, p, m, v",
+    "d, t, n, l"
+   ]
+  },
+  {
+   "id": "sj-skladba-054",
+   "q": "Ktorý rad obsahuje len dvojhlásky?",
+   "opts": [
+    "a, e, i, o",
+    "ia, ie, iu, ô",
+    "ä, a, y, u",
+    "á, é, í, ó"
+   ]
+  },
+  {
+   "id": "sj-skladba-055",
+   "q": "Ktoré slovo je napísané nesprávne (porušuje rytmický zákon)?",
+   "opts": [
+    "biely",
+    "hrubý",
+    "bielý",
+    "vrchný"
+   ]
+  },
+  {
+   "id": "sj-skladba-056",
+   "q": "Ktorý rad obsahuje len dlhé samohlásky?",
+   "opts": [
+    "á, é, í, ó",
+    "ä, a, y, u",
+    "a, e, i, o",
+    "ia, ie, iu, ô"
+   ]
+  },
+  {
+   "id": "sj-skladba-057",
+   "q": "Básnický prívlastok, ktorý zvýrazňuje vlastnosť pomenovanej veci, sa nazýva:",
+   "opts": [
+    "hyperbola",
+    "personifikácia",
+    "epiteton",
+    "metonymia"
+   ]
+  },
+  {
+   "id": "sj-skladba-058",
+   "q": "Ktorá veta obsahuje metaforu?",
+   "opts": [
+    "Jeho slová boli ostré ako nože.",
+    "Jeho slová si pamätám dodnes.",
+    "Jeho slová boli ostré nože.",
+    "Jeho slová znejú pokojne."
+   ]
+  },
+  {
+   "id": "sj-skladba-059",
+   "q": "Ktorá veta obsahuje personifikáciu?",
+   "opts": [
+    "Mesiac sa usmieval na spiacu krajinu.",
+    "Mám ťa rád milión rokov.",
+    "Jeho nápad bol ľahký ako pierko.",
+    "Z domčeka vyšiel malý psík."
+   ]
+  },
+  {
+   "id": "sj-skladba-060",
+   "q": "Označ nesprávnu dvojicu (výraz – umelecký prostriedok).",
+   "opts": [
+    "Je silný ako lev – prirovnanie",
+    "Slnko sa smeje – personifikácia",
+    "Zbalil si malý kufrík – metonymia",
+    "Čakám tisíc rokov – hyperbola"
+   ]
+  },
+  {
+   "id": "sj-skladba-061",
+   "q": "Ktoré z uvedených slov je zdrobnenina?",
+   "opts": [
+    "domáci",
+    "domový",
+    "domček",
+    "domovina"
+   ]
+  },
+  {
+   "id": "sj-skladba-062",
+   "q": "V čom sa metonymia líši od metafory?",
+   "opts": [
+    "Pomenovanie prenáša na základe súvislosti, nie podobnosti.",
+    "Zveličuje vlastnosť predmetu do neuveriteľnej miery.",
+    "Porovnáva dve veci pomocou spojky ako.",
+    "Pripisuje neživým veciam ľudské vlastnosti."
+   ]
+  },
+  {
+   "id": "sj-skladba-063",
+   "q": "Ktoré z uvedených slov je zvukomalebné (onomatopoické)?",
+   "opts": [
+    "chodiť",
+    "šuchotať",
+    "zeleň",
+    "nosiť"
+   ]
+  },
+  {
+   "id": "sj-skladba-064",
+   "q": "Ktorý údaj sa v životopise zvyčajne neuvádza?",
+   "opts": [
+    "obľúbený film",
+    "dátum narodenia",
+    "jazykové znalosti",
+    "absolvované školy"
+   ]
+  },
+  {
+   "id": "sj-skladba-065",
+   "q": "Čo je typické pre opis?",
+   "opts": [
+    "Prevládajú dejové slovesá v minulom čase.",
+    "Používa sa oslovenie a zdvorilostná formula.",
+    "Uvádzajú sa údaje v časovom poradí života.",
+    "Prevládajú prídavné mená a podstatné mená."
+   ]
+  },
+  {
+   "id": "sj-skladba-066",
+   "q": "Ktorá časť kompozície rozprávania obsahuje najväčšie napätie?",
+   "opts": [
+    "rozuzlenie",
+    "vyvrcholenie",
+    "úvod",
+    "záver"
+   ]
+  },
+  {
+   "id": "sj-skladba-067",
+   "q": "Ktorá veta by sa najpravdepodobnejšie nachádzala v úvahe?",
+   "opts": [
+    "Ráno sme vyrazili na výlet o šiestej.",
+    "Čo vlastne znamená byť skutočným priateľom?",
+    "Narodil som sa 4. mája 2010 v Žiline.",
+    "Vážená pani riaditeľka, žiadam Vás o prijatie."
+   ]
+  },
+  {
+   "id": "sj-skladba-068",
+   "q": "Do ktorého štýlu patrí novinová reportáž o mestskom festivale?",
+   "opts": [
+    "publicistický",
+    "hovorový",
+    "administratívny",
+    "umelecký"
+   ]
+  },
+  {
+   "id": "sj-skladba-069",
+   "q": "Pozývame Vás na vernisáž výstavy žiackych prác, ktorá sa uskutoční v piatok 5. mája o 17.00 hod. v obecnej knižnici. O aký slohový útvar ide?",
+   "opts": [
+    "životopis",
+    "žiadosť",
+    "pozvánka",
+    "opis"
+   ]
+  },
+  {
+   "id": "sj-skladba-070",
+   "q": "Ak máš opísať povahu, správanie a vzhľad postavy z knihy, napíšeš:",
+   "opts": [
+    "životopis",
+    "charakteristiku",
+    "pozvánku",
+    "žiadosť"
+   ]
+  },
+  {
+   "id": "sj-skladba-071",
+   "q": "Čo je typické pre opis pracovného postupu?",
+   "opts": [
+    "Používa sa veľa zveličení a prirovnaní.",
+    "Kroky sú uvedené v presnom poradí, napr. najprv, potom, nakoniec.",
+    "Text sa skladá z priamych rečí postáv.",
+    "Zdôrazňujú sa pocity a osobné dojmy autora."
+   ]
+  },
+  {
+   "id": "sj-skladba-072",
+   "q": "Do ktorého štýlu patrí text vyhlášky mesta, napríklad o zákaze parkovania?",
+   "opts": [
+    "administratívny",
+    "publicistický",
+    "hovorový",
+    "umelecký"
+   ]
+  },
+  {
+   "id": "sj-skladba-073",
+   "q": "Ktorý z jazykov nepatrí medzi západoslovanské?",
+   "opts": [
+    "ruština",
+    "poľština",
+    "slovenčina",
+    "čeština"
+   ]
+  },
+  {
+   "id": "sj-skladba-074",
+   "q": "Ktorý z jazykov je juhoslovanský?",
+   "opts": [
+    "ukrajinčina",
+    "poľština",
+    "čeština",
+    "slovinčina"
+   ]
+  },
+  {
+   "id": "sj-skladba-075",
+   "q": "V ktorom z uvedených štátov nie je úradným jazykom slovanský jazyk?",
+   "opts": [
+    "Chorvátsko",
+    "Slovinsko",
+    "Maďarsko",
+    "Poľsko"
+   ]
+  },
+  {
+   "id": "sj-skladba-076",
+   "q": "Ktorá forma národného jazyka má kodifikované pravidlá (pravopis, slovníky)?",
+   "opts": [
+    "nárečie",
+    "slang",
+    "spisovný jazyk",
+    "hovorový jazyk"
+   ]
+  },
+  {
+   "id": "sj-skladba-077",
+   "q": "Ktorá skupina nepatrí medzi základné skupiny slovenských nárečí?",
+   "opts": [
+    "východoslovenské",
+    "západoslovenské",
+    "juhoslovenské",
+    "stredoslovenské"
+   ]
+  },
+  {
+   "id": "sj-skladba-078",
+   "q": "Na základe ktorého nárečia kodifikoval Ľudovít Štúr spisovnú slovenčinu v roku 1843?",
+   "opts": [
+    "kultúrnej češtiny",
+    "západoslovenského",
+    "stredoslovenského",
+    "východoslovenského"
+   ]
+  },
+  {
+   "id": "sj-skladba-079",
+   "q": "Ktoré písmo vytvoril na zápis slovanského jazyka Konštantín (Cyril) pred príchodom na Veľkú Moravu?",
+   "opts": [
+    "grécka majuskula",
+    "latinka",
+    "hlaholika",
+    "runové písmo"
+   ]
+  },
+  {
+   "id": "sj-skladba-080",
+   "q": "Ktorý z uvedených jazykov sa zapisuje cyrilikou?",
+   "opts": [
+    "slovinčina",
+    "poľština",
+    "čeština",
+    "bulharčina"
+   ]
+  }
+ ]
+}

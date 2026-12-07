@@ -1,0 +1,401 @@
+{
+ "pack": "bio-2",
+ "cat": "bio",
+ "passages": {
+  "bio:p1": "Pri športovaní srdce bije rýchlejšie, pretože svaly potrebujú viac kyslíka a živín. Krv ich k svalom privádza tepnami a z nich odvádza oxid uhličitý žilami. Pravidelný pohyb srdce posilňuje, takže jedným úderom prečerpá viac krvi než srdce nešportujúceho človeka.",
+  "bio:p2": "V malom jazere žijú riasy, perloočky, plotice a šťuka. Riasy využívajú svetlo na tvorbu organických látok, perloočky sa nimi živia, plotice požierajú perloočky a šťuka loví plotice. Keď sa do jazera dostalo veľa hnojív, riasy sa premnožili. Pri rozklade odumretých rias sa spotrebovalo toľko kyslíka, že v jazere začali hynúť ryby.",
+  "bio:p3": "Námorníci na dlhých plavbách sa v minulosti často nakazili chorobou zvanou skorbut. Prejavovala sa krvácaním ďasien a slabosťou. Lekári neskôr zistili, že ochoreniu možno predísť, ak sa ľudia stravujú čerstvým ovocím, najmä citrusmi, ktoré obsahujú vitamín C.",
+  "bio:p4": "Hnedá farba očí je dominantná nad modrou. Alelu pre hnedé oči označíme H, alelu pre modré oči h. Otec má genotyp Hh, matka genotyp hh. Obaja rodičia majú ďalej v rodine aj modrookých príbuzných.",
+  "bio:p5": "Pri silnom krvácaní z rany na ruke zachránca najprv zavolal na číslo 112. Potom si nasadil jednorazové rukavice, ranu prekryl čistou gázou a pevne ju stlačil. Zranenú ruku pridržal nad úrovňou srdca, kým nedorazila záchranná služba.",
+  "bio:p6": "The human heart is a muscular organ about the size of a fist. It has four chambers: two atria at the top and two ventricles at the bottom. The right side pumps blood to the lungs, where it picks up oxygen, while the left side pumps this oxygen-rich blood around the rest of the body."
+ },
+ "questions": [
+  {
+   "id": "bio-039",
+   "q": "Ktorý z uvedených živočíchov je cicavec?",
+   "opts": [
+    "krokodíl",
+    "delfín",
+    "tučniak",
+    "žralok"
+   ]
+  },
+  {
+   "id": "bio-040",
+   "q": "Ktoré tvrdenie o vývine obojživelníkov je správne?",
+   "opts": [
+    "z vajíčka sa vyvinie larva (napr. pulec), potom dospelý jedinec",
+    "z vajíčka sa hneď vyliahne mláďa podobné dospelému",
+    "z vajíčka sa vyvinie kukla a z nej imágo",
+    "mláďa sa rodí živé a živí sa mliekom"
+   ]
+  },
+  {
+   "id": "bio-041",
+   "q": "Lišajníky sú príkladom spolužitia. Ktoré organizmy ich tvoria?",
+   "opts": [
+    "huba a riasa (alebo sinica)",
+    "mach a papraď",
+    "huba a baktéria v koreňoch",
+    "riasa a machorast"
+   ]
+  },
+  {
+   "id": "bio-042",
+   "pid": "bio:p1",
+   "q": "Prečo sa pri športovaní zrýchľuje činnosť srdca?",
+   "opts": [
+    "krv treba ochladiť na nižšiu teplotu",
+    "svaly potrebujú menej kyslíka",
+    "žily sa pri pohybe zužujú",
+    "svaly potrebujú viac kyslíka a živín"
+   ]
+  },
+  {
+   "id": "bio-043",
+   "pid": "bio:p1",
+   "q": "Čo z textu vyplýva o srdci pravidelne športujúceho človeka?",
+   "opts": [
+    "nepotrebuje odpočinok",
+    "je menšie než u iných ľudí",
+    "bije v pokoji rýchlejšie",
+    "jedným úderom prečerpá viac krvi"
+   ]
+  },
+  {
+   "id": "bio-044",
+   "pid": "bio:p1",
+   "q": "Čo odvádzajú žily zo svalov podľa textu?",
+   "opts": [
+    "kyslík",
+    "živiny",
+    "oxid uhličitý",
+    "glukózu"
+   ]
+  },
+  {
+   "id": "bio-045",
+   "pid": "bio:p2",
+   "q": "Ktoré organizmy sú v potravnom reťazci z textu producentmi?",
+   "opts": [
+    "riasy",
+    "šťuka",
+    "plotice",
+    "perloočky"
+   ]
+  },
+  {
+   "id": "bio-046",
+   "pid": "bio:p2",
+   "q": "Ktorý organizmus je v tomto potravnom reťazci konzumentom tretieho rádu?",
+   "opts": [
+    "perloočky",
+    "plotice",
+    "riasy",
+    "šťuka"
+   ]
+  },
+  {
+   "id": "bio-047",
+   "pid": "bio:p2",
+   "q": "Aká bola podľa textu bezprostredná príčina hynutia rýb?",
+   "opts": [
+    "premnoženie šťuky po vypustení hnojív",
+    "nedostatok kyslíka po rozklade odumretých rias",
+    "nedostatok svetla pre ryby",
+    "vyhubenie perloočiek rybami"
+   ]
+  },
+  {
+   "id": "bio-048",
+   "pid": "bio:p3",
+   "q": "Čo bolo podľa textu príčinou skorbutu?",
+   "opts": [
+    "dlhá plavba na mori",
+    "nadbytok citrusových plodov",
+    "nedostatok bielkovín v krvi",
+    "nedostatok vitamínu C v strave"
+   ]
+  },
+  {
+   "id": "bio-049",
+   "pid": "bio:p3",
+   "q": "Ktorá potravina by námorníkom podľa textu najlepšie pomohla predísť skorbutu?",
+   "opts": [
+    "solené mäso",
+    "rum",
+    "citrón",
+    "sucháre"
+   ]
+  },
+  {
+   "id": "bio-050",
+   "pid": "bio:p3",
+   "q": "Čo z textu najlepšie vystihuje hlavnú myšlienku?",
+   "opts": [
+    "niektorým chorobám možno predísť vhodnou stravou",
+    "skorbut sa prejavuje len v zime",
+    "každé ovocie lieči každú chorobu",
+    "námorníci boli menej odolní ako ostatní"
+   ]
+  },
+  {
+   "id": "bio-051",
+   "pid": "bio:p4",
+   "q": "Aká je pravdepodobnosť, že dieťa rodičov z textu bude mať modré oči?",
+   "opts": [
+    "100 %",
+    "0 %",
+    "25 %",
+    "50 %"
+   ]
+  },
+  {
+   "id": "bio-052",
+   "pid": "bio:p4",
+   "q": "Akú farbu očí má podľa textu matka?",
+   "opts": [
+    "sivú",
+    "zelenú",
+    "modrú",
+    "hnedú"
+   ]
+  },
+  {
+   "id": "bio-053",
+   "pid": "bio:p5",
+   "q": "Prečo si zachránca nasadil jednorazové rukavice?",
+   "opts": [
+    "aby sa chránil pred prenosom infekcie z krvi",
+    "aby zraneného upokojil",
+    "aby ranu rýchlejšie prekryl",
+    "aby ranu zahrial"
+   ]
+  },
+  {
+   "id": "bio-054",
+   "pid": "bio:p5",
+   "q": "Prečo zachránca pridržal ruku nad úrovňou srdca?",
+   "opts": [
+    "aby sa rana rýchlejšie zahojila",
+    "aby zranený nepocítil bolesť",
+    "aby sa zmenšil prítok krvi a krvácanie",
+    "aby sa krv rýchlejšie vrátila"
+   ]
+  },
+  {
+   "id": "bio-055",
+   "pid": "bio:p5",
+   "q": "Čo urobil zachránca ako prvé?",
+   "opts": [
+    "prekryl ranu gázou",
+    "pridržal ruku nad srdcom",
+    "zavolal na číslo 112",
+    "nasadil si rukavice"
+   ]
+  },
+  {
+   "id": "bio-056",
+   "q": "Which organ pumps blood around the human body?",
+   "opts": [
+    "the liver",
+    "the heart",
+    "the stomach",
+    "the kidney"
+   ]
+  },
+  {
+   "id": "bio-057",
+   "q": "Which organs do we use for breathing?",
+   "opts": [
+    "the kidneys",
+    "the lungs",
+    "the intestines",
+    "the ribs"
+   ]
+  },
+  {
+   "id": "bio-058",
+   "q": "What is the outermost layer of the skin called?",
+   "opts": [
+    "the cartilage",
+    "the hypodermis",
+    "the dermis",
+    "the epidermis"
+   ]
+  },
+  {
+   "id": "bio-059",
+   "q": "How many bones does an adult human skeleton have?",
+   "opts": [
+    "312",
+    "206",
+    "260",
+    "106"
+   ]
+  },
+  {
+   "id": "bio-060",
+   "q": "Which blood cells carry oxygen around the body?",
+   "opts": [
+    "red blood cells",
+    "plasma cells",
+    "platelets",
+    "white blood cells"
+   ]
+  },
+  {
+   "id": "bio-061",
+   "q": "Which organs filter the blood and produce urine?",
+   "opts": [
+    "the lungs",
+    "the liver",
+    "the bladder",
+    "the kidneys"
+   ]
+  },
+  {
+   "id": "bio-062",
+   "q": "Which part of the brain controls balance and coordination of movement?",
+   "opts": [
+    "the spinal cord",
+    "the cerebellum",
+    "the hypothalamus",
+    "the cerebrum"
+   ]
+  },
+  {
+   "id": "bio-063",
+   "q": "In which organ does most absorption of nutrients take place?",
+   "opts": [
+    "the oesophagus",
+    "the large intestine",
+    "the stomach",
+    "the small intestine"
+   ]
+  },
+  {
+   "id": "bio-064",
+   "q": "Which gas do plants take in from the air for photosynthesis?",
+   "opts": [
+    "carbon dioxide",
+    "nitrogen",
+    "oxygen",
+    "hydrogen"
+   ]
+  },
+  {
+   "id": "bio-065",
+   "q": "Which is the smallest bone in the human body?",
+   "opts": [
+    "the femur",
+    "the radius",
+    "the patella",
+    "the stapes"
+   ]
+  },
+  {
+   "id": "bio-066",
+   "q": "Which vitamin is needed for normal blood clotting?",
+   "opts": [
+    "vitamin K",
+    "vitamin A",
+    "vitamin C",
+    "vitamin D"
+   ]
+  },
+  {
+   "id": "bio-067",
+   "q": "What do we call an animal that eats only plants?",
+   "opts": [
+    "a carnivore",
+    "an omnivore",
+    "a herbivore",
+    "a predator"
+   ]
+  },
+  {
+   "id": "bio-068",
+   "q": "Which part of the eye is coloured and controls the size of the pupil?",
+   "opts": [
+    "the iris",
+    "the retina",
+    "the lens",
+    "the cornea"
+   ]
+  },
+  {
+   "id": "bio-069",
+   "q": "What is the main job of white blood cells?",
+   "opts": [
+    "to fight infections",
+    "to clot the blood",
+    "to carry oxygen",
+    "to carry glucose"
+   ]
+  },
+  {
+   "id": "bio-070",
+   "q": "In a food chain, what is a producer?",
+   "opts": [
+    "an organism that breaks down dead matter",
+    "an animal that eats only seeds",
+    "an animal that hunts other animals",
+    "an organism that makes its own food"
+   ]
+  },
+  {
+   "id": "bio-071",
+   "q": "Which hormone, made in the pancreas, controls the level of sugar in the blood?",
+   "opts": [
+    "oestrogen",
+    "thyroxine",
+    "insulin",
+    "adrenaline"
+   ]
+  },
+  {
+   "id": "bio-072",
+   "q": "Which type of muscle is found in the walls of the stomach?",
+   "opts": [
+    "cardiac muscle",
+    "skeletal muscle",
+    "smooth muscle",
+    "striated muscle"
+   ]
+  },
+  {
+   "id": "bio-073",
+   "pid": "bio:p6",
+   "q": "How many chambers does the human heart have?",
+   "opts": [
+    "three",
+    "four",
+    "two",
+    "six"
+   ]
+  },
+  {
+   "id": "bio-074",
+   "pid": "bio:p6",
+   "q": "Which side of the heart pumps oxygen-rich blood to the body?",
+   "opts": [
+    "the left side",
+    "the right side",
+    "both sides equally",
+    "the upper side"
+   ]
+  },
+  {
+   "id": "bio-075",
+   "pid": "bio:p6",
+   "q": "What happens to the blood in the lungs, according to the text?",
+   "opts": [
+    "it is cleaned by the atria",
+    "it loses oxygen",
+    "it is stored",
+    "it picks up oxygen"
+   ]
+  }
+ ]
+}

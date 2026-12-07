@@ -1,0 +1,326 @@
+{
+ "real-057": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-058": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-059": {
+  "v": "hint",
+  "sev": 1,
+  "note": "Jediná možnosť je zbojník; Štúr, Murgaš a Hviezdoslav sú zjavne nesúvisiace osobnosti, takže stačí slovo 'zbojník' v zadaní.",
+  "fix": "Nahradiť dištraktory inými zbojníkmi z povestí, napr. Tomáš Uhorčík, Jakub Surovec, Ondráš Fuček."
+ },
+ "real-060": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-061": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-062": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-063": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-064": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-065": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-066": {
+  "v": "hint",
+  "sev": 1,
+  "note": "Martikán (vodný slalom), Chára a Hossa (hokej) nie sú cyklisti, takže zadanie 'slovenský cyklista' samo prezrádza odpoveď. Navyše sa prekrýva s real-104.",
+  "fix": "Nahradiť dištraktory slovenskými cyklistami, napr. Juraj Sagan, Ján Svorada, Peter Velits."
+ },
+ "real-067": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-068": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-069": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-070": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-071": {
+  "v": "hint",
+  "sev": 1,
+  "note": "Slovo 'bryndza' je už v názve jedla v zadaní, takže odpoveď je samozrejmá.",
+  "fix": "Preformulovať: 'Z akého mlieka sa tradične vyrába bryndza na bryndzové halušky?' a možnosti: ovčieho / kravského / kozieho / byvolieho."
+ },
+ "real-072": {
+  "v": "hint",
+  "sev": 1,
+  "note": "'Parením' upomína na názov parenica (oštiepok aj korbáčik sú tiež parené syry, takže to neodlišuje). Žinčica je nápoj, nie syr, preto je slabý dištraktor.",
+  "fix": "'Ktorý slovenský syr má tvar zvinutej špirály?' a Žinčicu nahradiť Bryndzou."
+ },
+ "real-073": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-074": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-075": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-076": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-077": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-078": {
+  "v": "ambiguous",
+  "sev": 1,
+  "note": "Morava sa vlieva do Dunaja pri Devíne, ktorý je mestskou časťou Bratislavy, a tečie po hranici mesta, takže dištraktor sa dá čiastočne obhájiť.",
+  "fix": "Nahradiť 'The Morava' riekou 'The Hornád' alebo 'The Nitra'."
+ },
+ "real-079": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-080": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-081": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-082": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-083": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-084": {
+  "v": "hint",
+  "sev": 1,
+  "note": "Správna možnosť je výrazne dlhšia a konkrétnejšia než dištraktory.",
+  "fix": "Vyrovnať dĺžku, napr. kratšie d) 'They brought Slavic writing and liturgy' alebo predĺžiť dištraktory."
+ },
+ "real-085": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-086": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-087": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-088": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-089": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-090": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-091": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-092": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-093": {
+  "v": "hint",
+  "sev": 1,
+  "note": "Správna možnosť je asi dvojnásobne dlhšia a podrobnejšia než ostatné.",
+  "fix": "Skrátiť a) na 'Boys pour water on girls and whip them with willow twigs' a predĺžiť dištraktory podobnými detailmi."
+ },
+ "real-094": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-095": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-096": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-097": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-098": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-099": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-100": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-101": {
+  "v": "hint",
+  "sev": 1,
+  "note": "Správna možnosť je najdlhšia a jediná obsahuje dva údaje.",
+  "fix": "Predĺžiť dištraktory, napr. 'A poet and priest who wrote the first Slovak grammar', 'A king of Great Moravia who invited Cyril and Methodius'."
+ },
+ "real-102": {
+  "v": "hint",
+  "sev": 1,
+  "note": "Správna možnosť je zreteľne najdlhšia a najkonkrétnejšia, zatiaľ čo dištraktory sú krátke a zjavne nevhodné (futbalový klub).",
+  "fix": "Dištraktory: 'A political party fighting for Slovak autonomy', 'A savings bank for Slovak farmers', 'A secondary school teaching in Slovak'."
+ },
+ "real-103": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-104": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-105": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-106": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-107": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-108": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-109": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Možnosť 'Island' je podstatné meno, kým ostatné sú prídavné mená, takže nesedí do vety 'Which word describes such a country?'.",
+  "fix": "Zmeniť 'Island' na 'Insular' (alebo 'Island-based')."
+ },
+ "real-110": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

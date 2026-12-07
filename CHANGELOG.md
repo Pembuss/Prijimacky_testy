@@ -1,5 +1,14 @@
 # Zmeny
 
+## 1.4.0
+- **Audit celej banky otázok** (1 108 otázok): nezávislé riešenie naslepo so zdrojom/výpočtom (1 018 otázok, 0 rozporov s kľúčom),
+  adverzárna kontrola všetkých otázok, opravy 266 otázok a ich opätovné overenie (229/229 naslepo zhoda, 0 nesprávnych kľúčov).
+- Opravené vecne nesprávne vysvetlenia (napr. vzory dievča, páví; vid slovesa), nejednoznačné dištraktory, odpovede prezradené zadaním,
+  jazykové chyby; prvá pomoc podľa aktuálnych zásad (tlak na ranu namiesto zdvíhania končatiny).
+- Odstránené skreslenie dĺžky odpovedí (správna bola najdlhšia v 29 % otázok, teraz 20 %).
+- Podobné otázky sa už neobjavia v tom istom teste (skupiny).
+- **Nahlásenie chyby v otázke** pri vyhodnotení; v administrácii záložka **Podozrivé otázky** (nahlásenia + štatistika odpovedí žiakov).
+
 ## 1.3.0
 - Pri otvorení stránky **návod na inštaláciu/uloženie na plochu** pre iPhone/iPad (Safari) aj Android (Chrome, Samsung Internet), s tlačidlom Nainštalovať tam, kde ho prehliadač ponúka. Dá sa skryť a znova otvoriť v pätičke.
 

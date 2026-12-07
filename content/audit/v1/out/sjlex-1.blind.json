@@ -1,0 +1,282 @@
+{
+ "sj-lex-001": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://english.radio.cz/node/8070305",
+  "evidence": "Czech 'mít za ušima' describes a person who is very clever and cunning (Czech Radio).",
+  "note": "KSSJ frazému neuvádza; význam overený na českom ekvivalente, zhodný so slovenským úzom."
+ },
+ "sj-lex-002": {
+  "ans": "b",
+  "how": "rule",
+  "src": "porovnanie významov prísloví",
+  "evidence": "'Dvakrát meraj, raz rež' = pred konaním dôkladne uváž; ostatné príslovia majú iný význam.",
+  "note": ""
+ },
+ "sj-lex-003": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://slovnik.aktuality.sk/pravopis/kratky-slovnik/?q=poddaný",
+  "evidence": "poddaný m. vo feud. človek závislý od feudála, nevoľník",
+  "note": "KSSJ uvádza aj význam 'v monarchii človek podriadený monarchovi', v slovenskom kontexte však historizmus."
+ },
+ "sj-lex-004": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://slovnik.aktuality.sk/pravopis/kratky-slovnik/?q=zdĺhavý",
+  "evidence": "zdĺhavý príd. neprimerane dlho trvajúci, vlečúci sa, rozvláčny",
+  "note": ""
+ },
+ "sj-lex-005": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://slovnik.aktuality.sk/pravopis/kratky-slovnik/?q=reálny",
+  "evidence": "reálny príd. 1. skutočne jestvujúci, skutočný, op. fiktívny",
+  "note": ""
+ },
+ "sj-lex-006": {
+  "ans": "c",
+  "how": "rule",
+  "src": "KSSJ heslo tvrdý (viac významov v jednom hesle)",
+  "evidence": "Polysémia: jedno slovo s viacerými súvisiacimi (prenesenými) významami; tvrdý chlieb/človek/zima.",
+  "note": ""
+ },
+ "sj-lex-007": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://slovnik.aktuality.sk/pravopis/kratky-slovnik/?q=konzumovať",
+  "evidence": "konzumovať nedok. i dok. spotrebo(vá)vať, spotrebúvať: k. potravu",
+  "note": ""
+ },
+ "sj-lex-008": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage sj-lex:p8",
+  "evidence": "„Choďte spať, ráno bude jasnejšie.“ ... po spánku sme si pamätali viac než večer.",
+  "note": ""
+ },
+ "sj-lex-009": {
+  "ans": "a",
+  "how": "source",
+  "src": "passage sj-lex:p8",
+  "evidence": "po spánku sme si pamätali viac než večer",
+  "note": ""
+ },
+ "sj-lex-010": {
+  "ans": "c",
+  "how": "source",
+  "src": "passage sj-lex:p8",
+  "evidence": "Keď sme sa s bratom pred skúškou trápili s učivom – trápiť sa = namáhať sa, mať ťažkosti.",
+  "note": ""
+ },
+ "sj-lex-011": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://slovnik.aktuality.sk/pravopis/kratky-slovnik/?q=kritérium",
+  "evidence": "kritérium s. miera posudzovania, meradlo",
+  "note": ""
+ },
+ "sj-lex-012": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://slovnik.aktuality.sk/pravopis/kratky-slovnik/?q=krumpeľ",
+  "evidence": "krumpeľ m., krumpľa ž. obyč. mn. hovor. al. expr. zemiak",
+  "note": "KSSJ kvalifikuje ako hovor./expr., nie nár.; ako regionalizmus je to bežne chápané a z možností jediná vyhovuje."
+ },
+ "sj-lex-013": {
+  "ans": "a",
+  "how": "source",
+  "src": "passage sj-lex:p3",
+  "evidence": "Keď Mišo dostal z diktátu päťku, vzal si to k srdcu. Do konca týždňa sedel nad knihami",
+  "note": ""
+ },
+ "sj-lex-014": {
+  "ans": "c",
+  "how": "source",
+  "src": "passage sj-lex:p3",
+  "evidence": "sedel nad knihami a nedal si pokoj ... pustil zubami-nechtami = zo všetkých síl, húževnato",
+  "note": ""
+ },
+ "sj-lex-015": {
+  "ans": "b",
+  "how": "source",
+  "src": "passage sj-lex:p3",
+  "evidence": "nehodil flintu do žita. V ďalšom diktáte získal jednotku.",
+  "note": ""
+ },
+ "sj-lex-016": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://slovnik.aktuality.sk/pravopis/kratky-slovnik/?q=tolerancia",
+  "evidence": "tolerancia ž. 1. znášanlivosť voči presvedčeniu, spôsobom ap. iných",
+  "note": ""
+ },
+ "sj-lex-017": {
+  "ans": "d",
+  "how": "rule",
+  "src": "štylistika – úradný štýl",
+  "evidence": "Úradný list vyžaduje spisovný, zdvorilý oslovovací prejav (Dobrý deň, vykanie); ostatné sú hovorové (Čau, Ahoj).",
+  "note": ""
+ },
+ "sj-lex-018": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage sj-lex:p5",
+  "evidence": "Prejavy trvali tak dlho ... Až keď žiaci predviedli krátku scénku, v sále sa konečne ozval úprimný smiech.",
+  "note": ""
+ },
+ "sj-lex-019": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage sj-lex:p5",
+  "evidence": "niektorí hostia začali pozerať na hodinky skôr než na rečníka",
+  "note": ""
+ },
+ "sj-lex-020": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage sj-lex:p5",
+  "evidence": "v sále sa konečne ozval úprimný smiech (po scénke, nie z povinnosti)",
+  "note": ""
+ },
+ "sj-lex-021": {
+  "ans": "a",
+  "how": "rule",
+  "src": "lexikológia – viacslovné pomenovanie",
+  "evidence": "materská škola = ustálený názov jednej inštitúcie; ostatné sú voľné spojenia prídavného mena a podstatného mena.",
+  "note": ""
+ },
+ "sj-lex-022": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://slovnik.aktuality.sk/pravopis/kratky-slovnik/?q=evidentný",
+  "evidence": "evidentný príd. zrejmý, zjavný, očividný",
+  "note": ""
+ },
+ "sj-lex-023": {
+  "ans": "a",
+  "how": "source",
+  "src": "passage sj-lex:p4",
+  "evidence": "Netopiere sa často mylne považujú za hlodavce. V skutočnosti patria do samostatného radu cicavcov",
+  "note": ""
+ },
+ "sj-lex-024": {
+  "ans": "a",
+  "how": "source",
+  "src": "passage sj-lex:p4",
+  "evidence": "až v súmraku vyletia na lov",
+  "note": ""
+ },
+ "sj-lex-025": {
+  "ans": "a",
+  "how": "rule",
+  "src": "passage sj-lex:p4",
+  "evidence": "mylne = omylom, nesprávne; nasleduje 'V skutočnosti patria...'",
+  "note": ""
+ },
+ "sj-lex-026": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://slovnik.juls.savba.sk/?w=kamoš&s=exact&d=kssj4",
+  "evidence": "kamoš -a m. subšt. kamarát",
+  "note": "KSSJ kvalifikuje ako subštandardné (nie hovorové); z možností jediné nespisovné/citovo zafarbené."
+ },
+ "sj-lex-027": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://slovnik.iz.sk/?word=excel",
+  "evidence": "excellent – vynikajúci (excelentný < lat. excellens)",
+  "note": "KSSJ heslo excelentný neobsahuje; význam podľa prekladového slovníka."
+ },
+ "sj-lex-028": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://slovnik.aktuality.sk/pravopis/kratky-slovnik/?q=odvážny",
+  "evidence": "odvážny príd. kt. sa nebojí, smelý, nebojazlivý; op. zbabelý",
+  "note": ""
+ },
+ "sj-lex-029": {
+  "ans": "a",
+  "how": "rule",
+  "src": "význam prísloví",
+  "evidence": "Príslovie o tom, že veľa rozhodujúcich pokazí výsledok, zodpovedá situácii chaotickej spolupráce.",
+  "note": ""
+ },
+ "sj-lex-030": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage sj-lex:p6",
+  "evidence": "Spoločne vypratávali dvory ... pomáhali starším susedom ... takú súdržnosť nezažil",
+  "note": ""
+ },
+ "sj-lex-031": {
+  "ans": "b",
+  "how": "source",
+  "src": "passage sj-lex:p6",
+  "evidence": "no obyvatelia dediny neklesli na duchu (klesnúť na duchu = stratiť odvahu, nádej)",
+  "note": ""
+ },
+ "sj-lex-032": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://slovnik.aktuality.sk/pravopis/kratky-slovnik/?q=súdržný",
+  "evidence": "súdržný príd. 2. jednotný, jednoliaty, ucelený: s. kolektív, s-á rodina",
+  "note": ""
+ },
+ "sj-lex-033": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://slovnik.aktuality.sk/pravopis/kratky-slovnik/?q=pokora",
+  "evidence": "pokora ž. ... poníženosť, op. pýcha",
+  "note": "povýšenosť je blízka pýche; ostatné možnosti nie sú antonymá."
+ },
+ "sj-lex-034": {
+  "ans": "b",
+  "how": "source",
+  "src": "passage sj-lex:p2",
+  "evidence": "Neznamená to, že obrazovky sú vždy dobré ... Dôležité je, na čo ich človek používa.",
+  "note": ""
+ },
+ "sj-lex-035": {
+  "ans": "a",
+  "how": "source",
+  "src": "passage sj-lex:p2",
+  "evidence": "žiaci, ktorí používajú tablet na vyhľadávanie informácií, sa na hodinách zapájajú viac",
+  "note": ""
+ },
+ "sj-lex-036": {
+  "ans": "a",
+  "how": "rule",
+  "src": "passage sj-lex:p2",
+  "evidence": "zapájať sa (na hodinách) = aktívne sa zúčastňovať",
+  "note": ""
+ },
+ "sj-lex-037": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://slovnik.aktuality.sk/pravopis/kratky-slovnik/?q=hlupák",
+  "evidence": "hlupák m. hlúpy al. nerozvážny človek, sprosták (obyč. nadávka)",
+  "note": ""
+ },
+ "sj-lex-038": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://slovnik.aktuality.sk/pravopis/kratky-slovnik/?q=príbytok",
+  "evidence": "príbytok -tku m. kniž. obydlie, byt, dom; izba",
+  "note": ""
+ },
+ "sj-lex-039": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://slovnik.aktuality.sk/pravopis/kratky-slovnik/?q=prezentovať",
+  "evidence": "prezentovať 2. predvádzať, predviesť, predstavovať, predstaviť",
+  "note": ""
+ },
+ "sj-lex-040": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://slovnik.aktuality.sk/pravopis/kratky-slovnik/?q=diskrétny",
+  "evidence": "diskrétny príd. 1. zachovávajúci takt, ohľaduplnosť, mlčanlivosť ap.",
+  "note": ""
+ }
+}

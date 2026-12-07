@@ -1,0 +1,868 @@
+{
+ "pack": "real-1",
+ "passages": {
+  "real:p1": "Veľká Morava bola v 9. storočí jedným z prvých veľkých slovanských štátov v strednej Európe a zasahovala aj na dnešné Slovensko. Knieža Rastislav požiadal byzantského cisára o učiteľov, ktorí by ľudu hovorili v zrozumiteľnej reči. V roku 863 prišli z Byzancie bratia Konštantín a Metod. Pre Slovanov vytvorili písmo hlaholiku a preložili do staroslovienčiny bohoslužobné knihy.",
+  "real:p2": "Čičmany sú obec v Strážovských vrchoch, známa drevenicami s bielymi ornamentmi na tmavom dreve. Ornamenty maľovali ženy vápnom a domy tým získali ozdobný vzhľad. Čičmany sú dnes pamiatkovou rezerváciou ľudovej architektúry. Takou rezerváciou je aj Vlkolínec pri Ružomberku, ktorý je zapísaný na zozname UNESCO. Domy v oboch dedinách sa stavali z dreva, lebo to bol dostupný stavebný materiál.",
+  "real:p3": "Banská Štiavnica patrila v stredoveku k najvýznamnejším banským mestám Uhorska. Ťažilo sa tu striebro a zlato. Pretože bane zaplavovala podzemná voda, baníci vybudovali systém umelých jazier, takzvaných tajchov, ktoré zásobovali čerpadlá a stroje vodou. Mesto je zapísané na Zozname svetového dedičstva UNESCO. V roku 1762 tu vznikla Banícka akadémia, jedna z prvých technických škôl na svete.",
+  "real:p4": "Ľudovít Štúr sa narodil v Uhrovci a patril k vedúcim osobnostiam slovenského národného obrodenia. V roku 1843 sa na fare v Hlbokom stretol s Jozefom Miloslavom Hurbanom a Michalom Miloslavom Hodžom, aby sa dohodli na novom spisovnom jazyku. Základom sa stalo stredoslovenské nárečie, ktorým hovorila veľká časť obyvateľov. Pred tým sa používala bernolákovčina, založená na západoslovenskom nárečí.",
+  "real:p5": "Fašiangy sú obdobím zábav a veselíc, ktoré sa začínalo po Troch kráľoch a trvalo do Popolcovej stredy. Konali sa v ňom zábavy, svadby a sprievody maskovaných postáv. Posledné dni boli najveselšie: robili sa zabíjačky a pripravovali sa hojné jedlá, napríklad šišky a oškvarky. Po fašiangoch nasledoval pôst, počas ktorého sa ľudia zdržiavali zábav a mäsitých jedál.",
+  "real:p6": "Bratislava is the capital of Slovakia and lies on the Danube, close to the borders with Austria and Hungary. Above the river stands Bratislava Castle, which is one of the symbols of the city. In the past, Hungarian kings were crowned in St Martin's Cathedral in the old town. Because Vienna is so near, many tourists visit both cities in one trip.",
+  "real:p7": "In Slovakia, the main Christmas celebration takes place on 24 December, on Christmas Eve. The family sits down to a festive supper, which traditionally begins with a thin wafer eaten with honey. Cabbage soup, called kapustnica, is a popular dish on the table. Many families do not eat anything during the day before the supper, because they believe that a good fast will bring them luck.",
+  "real:p8": "Spiš Castle is one of the largest castle complexes in Central Europe. It stands on a hill above the town of Spišské Podhradie in eastern Slovakia. The castle was first built in the 12th century and rebuilt several times later. Today it is a ruin, but visitors can walk through its courtyards and towers. Together with Levoča and Spišská Kapitula, it is on the UNESCO World Heritage List.",
+  "real:p9": "Slovakia has given the world several inventors. Štefan Banič, a Slovak living in the USA, designed a parachute and tested it by jumping from a high tower. Jozef Murgaš, who was a priest and a painter, worked on wireless telegraphy, which means sending messages without wires. Aurel Stodola, a professor in Zurich, became famous for his work on steam and gas turbines."
+ },
+ "questions": [
+  {
+   "id": "real-001",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "real:p1",
+   "q": "Koho požiadal podľa textu knieža Rastislav o učiteľov pre svoj ľud?",
+   "opts": [
+    "Byzantského cisára",
+    "Franského kráľa",
+    "Pápeža v Ríme",
+    "Bulharského chána"
+   ],
+   "correct": "a",
+   "why": "V texte: Rastislav požiadal byzantského cisára."
+  },
+  {
+   "id": "real-002",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "real:p1",
+   "q": "Aké písmo podľa textu vytvorili Konštantín a Metod pre Slovanov?",
+   "opts": [
+    "Latinku",
+    "Azbuku",
+    "Runové písmo",
+    "Hlaholiku"
+   ],
+   "correct": "d",
+   "why": "Text uvádza, že bratia vytvorili písmo hlaholiku."
+  },
+  {
+   "id": "real-003",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "real:p1",
+   "q": "Prečo podľa textu Rastislav žiadal učiteľov z Byzancie?",
+   "opts": [
+    "Aby naučili vojsko nové spôsoby boja",
+    "Aby postavili kostoly z kameňa",
+    "Aby ľudu hovorili v zrozumiteľnej reči",
+    "Aby zostavili zákony v latinčine"
+   ],
+   "correct": "c",
+   "why": "Rastislav chcel učiteľov, ktorí by ľudu hovorili v zrozumiteľnej reči."
+  },
+  {
+   "id": "real-004",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "real:p2",
+   "q": "Čím podľa textu ženy maľovali biele ornamenty na drevenice v Čičmanoch?",
+   "opts": [
+    "Sadzami",
+    "Hlinou",
+    "Vápnom",
+    "Farebným lakom"
+   ],
+   "correct": "c",
+   "why": "Text: ornamenty maľovali ženy vápnom."
+  },
+  {
+   "id": "real-005",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "real:p2",
+   "q": "Čo majú podľa textu spoločné Čičmany a Vlkolínec?",
+   "opts": [
+    "Obe ležia v Strážovských vrchoch",
+    "Obe sú zapísané na zozname UNESCO",
+    "Obe ležia pri Ružomberku",
+    "Sú pamiatkovými rezerváciami ľudovej architektúry"
+   ],
+   "correct": "d",
+   "why": "Podľa textu sú oba objekty rezerváciami ľudovej architektúry; UNESCO a Ružomberok sa v texte týkajú len Vlkolínca."
+  },
+  {
+   "id": "real-006",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "real:p2",
+   "q": "Prečo sa podľa textu domy v oboch dedinách stavali z dreva?",
+   "opts": [
+    "Drevo bolo dostupným stavebným materiálom",
+    "Drevo lepšie odoláva ohňu ako kameň",
+    "Stavbu z dreva nariadil panovník",
+    "Drevo bolo drahšie, a preto vzácnejšie"
+   ],
+   "correct": "a",
+   "why": "Text uvádza, že drevo bolo dostupným stavebným materiálom."
+  },
+  {
+   "id": "real-007",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "real:p3",
+   "q": "Ktoré kovy sa podľa textu ťažili v Banskej Štiavnici?",
+   "opts": [
+    "Železo a meď",
+    "Striebro a zlato",
+    "Olovo a cín",
+    "Meď a zinok"
+   ],
+   "correct": "b",
+   "why": "Text: ťažilo sa tu striebro a zlato."
+  },
+  {
+   "id": "real-008",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "real:p3",
+   "q": "Na čo podľa textu slúžili umelé jazerá, takzvané tajchy?",
+   "opts": [
+    "Chránili mesto pred povodňami",
+    "Zásobovali vodou čerpadlá a stroje",
+    "Slúžili na chov rýb",
+    "Zásobovali mesto pitnou vodou"
+   ],
+   "correct": "b",
+   "why": "Tajchy zásobovali čerpadlá a stroje vodou."
+  },
+  {
+   "id": "real-009",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "real:p3",
+   "q": "Ktoré tvrdenie vyplýva z textu?",
+   "opts": [
+    "Bane v meste sa zatvorili ešte v stredoveku",
+    "Tajchy vybudovali až v 20. storočí",
+    "V 18. storočí tu vznikla jedna z prvých technických škôl na svete",
+    "Mesto leží mimo územia Uhorska"
+   ],
+   "correct": "c",
+   "why": "Banícka akadémia vznikla v roku 1762, teda v 18. storočí."
+  },
+  {
+   "id": "real-010",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "real:p4",
+   "q": "Ktoré nárečie sa podľa textu stalo základom Štúrovej spisovnej slovenčiny?",
+   "opts": [
+    "Západoslovenské",
+    "Východoslovenské",
+    "Zemplínske",
+    "Stredoslovenské"
+   ],
+   "correct": "d",
+   "why": "Základom sa stalo stredoslovenské nárečie."
+  },
+  {
+   "id": "real-011",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "real:p4",
+   "q": "Prečo sa podľa textu zvolilo práve toto nárečie?",
+   "opts": [
+    "Hovorila ním veľká časť obyvateľov",
+    "Bolo najstaršie zo všetkých nárečí",
+    "Používali ho iba učitelia",
+    "Bolo najpodobnejšie češtine"
+   ],
+   "correct": "a",
+   "why": "Text: nárečím hovorila veľká časť obyvateľov."
+  },
+  {
+   "id": "real-012",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "real:p4",
+   "q": "Čo sa podľa textu používalo pred Štúrovou kodifikáciou?",
+   "opts": [
+    "Latinčina",
+    "Bernolákovčina",
+    "Staroslovienčina",
+    "Biblická čeština"
+   ],
+   "correct": "b",
+   "why": "Pred Štúrom sa používala bernolákovčina na západoslovenskom základe."
+  },
+  {
+   "id": "real-013",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "real:p5",
+   "q": "Ktorým dňom sa podľa textu fašiangy končili?",
+   "opts": [
+    "Troma kráľmi",
+    "Popolcovou stredou",
+    "Veľkou nocou",
+    "Štedrým dňom"
+   ],
+   "correct": "b",
+   "why": "Fašiangy trvali do Popolcovej stredy."
+  },
+  {
+   "id": "real-014",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "real:p5",
+   "q": "Čo nasledovalo podľa textu po fašiangoch?",
+   "opts": [
+    "Pôst",
+    "Žatva",
+    "Advent",
+    "Dožinky"
+   ],
+   "correct": "a",
+   "why": "Po fašiangoch nasledoval pôst."
+  },
+  {
+   "id": "real-015",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "real:p5",
+   "q": "Čo z textu vyplýva o hojných jedlách v posledných dňoch fašiangov?",
+   "opts": [
+    "Pripravovali sa pre sprievody maskovaných postáv",
+    "Pripravovali sa na prvý deň žatvy",
+    "Pripravovali sa iba pre svadobných hostí",
+    "Pripravovali sa pred pôstom, keď sa mäsité jedlá nejedli"
+   ],
+   "correct": "d",
+   "why": "Po fašiangoch nasledoval pôst bez mäsitých jedál, preto sa hojne jedlo vopred."
+  },
+  {
+   "id": "real-016",
+   "cat": "real",
+   "lang": "en",
+   "diff": 1,
+   "pid": "real:p6",
+   "q": "Which two countries are close to Bratislava, according to the text?",
+   "opts": [
+    "Austria and Germany",
+    "Hungary and Ukraine",
+    "Austria and Hungary",
+    "Poland and the Czech Republic"
+   ],
+   "correct": "c",
+   "why": "The text says Bratislava is close to the borders with Austria and Hungary."
+  },
+  {
+   "id": "real-017",
+   "cat": "real",
+   "lang": "en",
+   "diff": 2,
+   "pid": "real:p6",
+   "q": "What happened in St Martin's Cathedral in the past, according to the text?",
+   "opts": [
+    "The Slovak parliament met there",
+    "Hungarian kings were crowned there",
+    "Royal treasures were kept there",
+    "Kings were buried there"
+   ],
+   "correct": "b",
+   "why": "The text says Hungarian kings were crowned there."
+  },
+  {
+   "id": "real-018",
+   "cat": "real",
+   "lang": "en",
+   "diff": 1,
+   "pid": "real:p6",
+   "q": "Which statement about Bratislava Castle is true, according to the text?",
+   "opts": [
+    "It stands in the old town next to the cathedral",
+    "It stands above the Danube and is a symbol of the city",
+    "It is the oldest castle in Austria",
+    "It was built to protect tourists from Vienna"
+   ],
+   "correct": "b",
+   "why": "The text: the castle stands above the river and is one of the symbols of the city."
+  },
+  {
+   "id": "real-019",
+   "cat": "real",
+   "lang": "en",
+   "diff": 1,
+   "pid": "real:p7",
+   "q": "When does the main Slovak Christmas celebration take place, according to the text?",
+   "opts": [
+    "On 24 December",
+    "On 25 December",
+    "On 6 December",
+    "On 1 January"
+   ],
+   "correct": "a",
+   "why": "The text says the main celebration is on 24 December."
+  },
+  {
+   "id": "real-020",
+   "cat": "real",
+   "lang": "en",
+   "diff": 1,
+   "pid": "real:p7",
+   "q": "What is traditionally eaten with honey at the start of the Christmas supper?",
+   "opts": [
+    "A slice of cake",
+    "A piece of cabbage",
+    "A bowl of soup",
+    "A thin wafer"
+   ],
+   "correct": "d",
+   "why": "The supper begins with a thin wafer eaten with honey."
+  },
+  {
+   "id": "real-021",
+   "cat": "real",
+   "lang": "en",
+   "diff": 2,
+   "pid": "real:p7",
+   "q": "Why do many families not eat during the day before the supper, according to the text?",
+   "opts": [
+    "They are too busy cooking",
+    "The shops are closed that day",
+    "They believe a good fast will bring luck",
+    "They want to save food for the guests"
+   ],
+   "correct": "c",
+   "why": "The text says they believe that a good fast will bring them luck."
+  },
+  {
+   "id": "real-022",
+   "cat": "real",
+   "lang": "en",
+   "diff": 1,
+   "pid": "real:p8",
+   "q": "In which part of Slovakia does Spiš Castle stand, according to the text?",
+   "opts": [
+    "In the west",
+    "In the south",
+    "In the east",
+    "Near Bratislava"
+   ],
+   "correct": "c",
+   "why": "The text says it stands in eastern Slovakia."
+  },
+  {
+   "id": "real-023",
+   "cat": "real",
+   "lang": "en",
+   "diff": 2,
+   "pid": "real:p8",
+   "q": "What can visitors see at Spiš Castle today?",
+   "opts": [
+    "A fully furnished palace",
+    "A modern hotel",
+    "A hall where kings are crowned",
+    "A ruin with courtyards and towers"
+   ],
+   "correct": "d",
+   "why": "Today it is a ruin, but visitors can walk through courtyards and towers."
+  },
+  {
+   "id": "real-024",
+   "cat": "real",
+   "lang": "en",
+   "diff": 2,
+   "pid": "real:p8",
+   "q": "Which places are on the UNESCO list together with Spiš Castle?",
+   "opts": [
+    "Levoča and Spišská Kapitula",
+    "Bardejov and Košice",
+    "Nitra and Trnava",
+    "Žilina and Martin"
+   ],
+   "correct": "a",
+   "why": "The text names Levoča and Spišská Kapitula."
+  },
+  {
+   "id": "real-025",
+   "cat": "real",
+   "lang": "en",
+   "diff": 2,
+   "pid": "real:p9",
+   "q": "What is wireless telegraphy, according to the text?",
+   "opts": [
+    "Painting pictures with electricity",
+    "Building steam engines",
+    "Jumping with a parachute",
+    "Sending messages without wires"
+   ],
+   "correct": "d",
+   "why": "The text defines it as sending messages without wires."
+  },
+  {
+   "id": "real-026",
+   "cat": "real",
+   "lang": "en",
+   "diff": 1,
+   "pid": "real:p9",
+   "q": "What did Jozef Murgaš do besides inventing, according to the text?",
+   "opts": [
+    "He was a professor in Zurich",
+    "He was a pilot and a soldier",
+    "He was a priest and a painter",
+    "He was a doctor and a writer"
+   ],
+   "correct": "c",
+   "why": "The text says he was a priest and a painter."
+  },
+  {
+   "id": "real-027",
+   "cat": "real",
+   "lang": "en",
+   "diff": 2,
+   "pid": "real:p9",
+   "q": "Where did Aurel Stodola work as a professor?",
+   "opts": [
+    "In Washington",
+    "In Bratislava",
+    "In Zurich",
+    "In Vienna"
+   ],
+   "correct": "c",
+   "why": "The text says he was a professor in Zurich."
+  },
+  {
+   "id": "real-028",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorá rieka je najdlhšia na území Slovenska?",
+   "opts": [
+    "Hron",
+    "Hornád",
+    "Nitra",
+    "Váh"
+   ],
+   "correct": "d",
+   "why": "Váh meria okolo 400 km a je najdlhšou riekou na území Slovenska."
+  },
+  {
+   "id": "real-029",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Do ktorého mora odteká väčšina vody zo slovenských riek, keďže väčšina z nich ústi do Dunaja?",
+   "opts": [
+    "Do Čierneho mora",
+    "Do Baltského mora",
+    "Do Severného mora",
+    "Do Jadranského mora"
+   ],
+   "correct": "a",
+   "why": "Dunaj ústi do Čierneho mora."
+  },
+  {
+   "id": "real-030",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorý z uvedených štátov nehraničí so Slovenskom?",
+   "opts": [
+    "Poľsko",
+    "Slovinsko",
+    "Rakúsko",
+    "Ukrajina"
+   ],
+   "correct": "b",
+   "why": "Slovensko hraničí s Českom, Poľskom, Ukrajinou, Maďarskom a Rakúskom."
+  },
+  {
+   "id": "real-031",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktoré pohorie je najvyšším pohorím Slovenska?",
+   "opts": [
+    "Nízke Tatry",
+    "Vysoké Tatry",
+    "Malá Fatra",
+    "Slovenské rudohorie"
+   ],
+   "correct": "b",
+   "why": "Najvyššie hory Slovenska patria do Vysokých Tatier."
+  },
+  {
+   "id": "real-032",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý vrch je najvyšší v Nízkych Tatrách?",
+   "opts": [
+    "Ďumbier",
+    "Chopok",
+    "Kriváň",
+    "Kráľova hoľa"
+   ],
+   "correct": "a",
+   "why": "Ďumbier (2043 m) je najvyšším vrchom Nízkych Tatier."
+  },
+  {
+   "id": "real-033",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "q": "V ktorom pohorí leží Vrátna dolina neďaleko Terchovej, rodiska zbojníka Jánošíka?",
+   "opts": [
+    "Veľká Fatra",
+    "Slovenský raj",
+    "Strážovské vrchy",
+    "Malá Fatra"
+   ],
+   "correct": "d",
+   "why": "Vrátna dolina a Terchová patria do Malej Fatry."
+  },
+  {
+   "id": "real-034",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý národný park je známy roklinami, rebríkmi a vodopádmi, napríklad na Suchej Belej?",
+   "opts": [
+    "Slovenský raj",
+    "Muránska planina",
+    "Poloniny",
+    "Veľká Fatra"
+   ],
+   "correct": "a",
+   "why": "Rokliny s rebríkmi sú typické pre Slovenský raj."
+  },
+  {
+   "id": "real-035",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "q": "V ktorom národnom parku sa pltníci plavia na drevených pltiach po Dunajci?",
+   "opts": [
+    "Slovenský kras",
+    "Pieninský národný park",
+    "Nízke Tatry",
+    "Malá Fatra"
+   ],
+   "correct": "b",
+   "why": "Splavovanie Dunajca na pltiach je vizitkou Pienin."
+  },
+  {
+   "id": "real-036",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ako sa nazýva najväčšia nížina Slovenska na juhozápade krajiny?",
+   "opts": [
+    "Východoslovenská nížina",
+    "Podunajská nížina",
+    "Záhorská nížina",
+    "Podtatranská kotlina"
+   ],
+   "correct": "b",
+   "why": "Najväčšou nížinou Slovenska je Podunajská nížina."
+  },
+  {
+   "id": "real-037",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ako sa nazýva oblasť na západe Slovenska medzi Malými Karpatmi a riekou Morava?",
+   "opts": [
+    "Záhorie",
+    "Gemer",
+    "Zemplín",
+    "Orava"
+   ],
+   "correct": "a",
+   "why": "Záhorie leží medzi Malými Karpatmi a Moravou."
+  },
+  {
+   "id": "real-038",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 1,
+   "q": "V ktorom regióne Slovenska leží Oravský hrad?",
+   "opts": [
+    "Gemer",
+    "Zemplín",
+    "Spiš",
+    "Orava"
+   ],
+   "correct": "d",
+   "why": "Oravský hrad stojí na skale nad riekou Orava."
+  },
+  {
+   "id": "real-039",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "q": "V ktorom regióne Slovenska leží mesto Rožňava?",
+   "opts": [
+    "Liptov",
+    "Záhorie",
+    "Gemer",
+    "Orava"
+   ],
+   "correct": "c",
+   "why": "Rožňava je centrom historického regiónu Gemer."
+  },
+  {
+   "id": "real-040",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorá jaskyňa v Nízkych Tatrách patrí medzi najznámejšie sprístupnené jaskyne Slovenska?",
+   "opts": [
+    "Dobšinská ľadová jaskyňa",
+    "Belianska jaskyňa",
+    "Demänovská jaskyňa slobody",
+    "Domica"
+   ],
+   "correct": "c",
+   "why": "Demänovská jaskyňa slobody leží v Nízkych Tatrách."
+  },
+  {
+   "id": "real-041",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorá jaskyňa je známa ľadovou výzdobou a patrí do Jaskýň Slovenského krasu zapísaných na zozname UNESCO?",
+   "opts": [
+    "Demänovská jaskyňa slobody",
+    "Dobšinská ľadová jaskyňa",
+    "Bystrianska jaskyňa",
+    "Belianska jaskyňa"
+   ],
+   "correct": "b",
+   "why": "Dobšinská ľadová jaskyňa je zapísaná na zozname UNESCO."
+  },
+  {
+   "id": "real-042",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorá z uvedených pamiatok nie je zapísaná na Zozname svetového dedičstva UNESCO?",
+   "opts": [
+    "Bratislavský hrad",
+    "Spišský hrad",
+    "Vlkolínec",
+    "Bardejov"
+   ],
+   "correct": "a",
+   "why": "Bratislavský hrad na zozname UNESCO nie je."
+  },
+  {
+   "id": "real-043",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "q": "V ktorom meste stojí Dóm svätej Alžbety, najväčší kostol na Slovensku?",
+   "opts": [
+    "V Prešove",
+    "V Nitre",
+    "V Trnave",
+    "V Košiciach"
+   ],
+   "correct": "d",
+   "why": "Dóm sv. Alžbety je dominantou Košíc."
+  },
+  {
+   "id": "real-045",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré mesto sa pre množstvo kostolov nazývalo Malý Rím?",
+   "opts": [
+    "Nitra",
+    "Žilina",
+    "Trnava",
+    "Martin"
+   ],
+   "correct": "c",
+   "why": "Trnave sa pre množstvo kostolov hovorilo Malý Rím."
+  },
+  {
+   "id": "real-046",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "q": "V ktorom meste na Spiši stojí v Chráme svätého Jakuba najvyšší gotický drevený oltár sveta?",
+   "opts": [
+    "V Kežmarku",
+    "V Poprade",
+    "V Spišskej Novej Vsi",
+    "V Levoči"
+   ],
+   "correct": "d",
+   "why": "Oltár Majstra Pavla z Levoče je najvyšším gotickým drevenom oltárom na svete."
+  },
+  {
+   "id": "real-047",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré slovenské mesto je známe stredovekou mincovňou, v ktorej sa razia mince dodnes?",
+   "opts": [
+    "Kremnica",
+    "Nitra",
+    "Trenčín",
+    "Zvolen"
+   ],
+   "correct": "a",
+   "why": "Kremnická mincovňa pracuje od stredoveku."
+  },
+  {
+   "id": "real-048",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý vrch Vysokých Tatier je považovaný za symbol Slovenska a je na slovenských euromincách?",
+   "opts": [
+    "Lomnický štít",
+    "Kriváň",
+    "Rysy",
+    "Slavkovský štít"
+   ],
+   "correct": "b",
+   "why": "Kriváň sa zobrazuje na slovenských minciach s nízkou hodnotou."
+  },
+  {
+   "id": "real-049",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Aký bol pôvodne panovník Samo, ktorý stál na čele prvej známej slovanskej ríše?",
+   "opts": [
+    "Byzantský vojak",
+    "Avarský chán",
+    "Frankský kupec",
+    "Bulharský kňaz"
+   ],
+   "correct": "c",
+   "why": "Samo bol podľa kroník frankský kupec a v 7. storočí sa stal vládcom slovanského kmeňového zväzu."
+  },
+  {
+   "id": "real-050",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý panovník Veľkej Moravy, nástupca Rastislava, rozšíril ríšu do najväčšieho rozsahu?",
+   "opts": [
+    "Mojmír",
+    "Pribina",
+    "Svätopluk",
+    "Samo"
+   ],
+   "correct": "c",
+   "why": "Za Svätopluka dosiahla Veľká Morava najväčší rozsah."
+  },
+  {
+   "id": "real-051",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Čo chcel podľa povesti o Svätoplukových prútoch povedať synom panovník, keď im dal zlomiť zväzok prútov?",
+   "opts": [
+    "Že vojna prináša bohatstvo",
+    "Že dedičstvo sa má rozdeliť rovným dielom",
+    "Že panovník musí byť prísny",
+    "Že jednota dáva silu"
+   ],
+   "correct": "d",
+   "why": "Zväzok prútov sa nedá zlomiť, jednotlivé prúty áno: sila je v jednote."
+  },
+  {
+   "id": "real-052",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Z ktorého mesta pochádzali bratia Konštantín a Metod?",
+   "opts": [
+    "Zo Solúna",
+    "Z Ríma",
+    "Z Atén",
+    "Z Kyjeva"
+   ],
+   "correct": "a",
+   "why": "Bratia pochádzali zo Solúna (Thessaloniki)."
+  },
+  {
+   "id": "real-053",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Na ktorý deň pripadá štátny sviatok Sviatok svätého Cyrila a Metoda?",
+   "opts": [
+    "1. mája",
+    "5. júla",
+    "8. mája",
+    "17. novembra"
+   ],
+   "correct": "b",
+   "why": "Sviatok sv. Cyrila a Metoda sa na Slovensku slávi 5. júla."
+  },
+  {
+   "id": "real-054",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Kto vypracoval v roku 1787 prvú kodifikáciu spisovnej slovenčiny?",
+   "opts": [
+    "Ľudovít Štúr",
+    "Anton Bernolák",
+    "Michal Miloslav Hodža",
+    "Ján Kollár"
+   ],
+   "correct": "b",
+   "why": "Prvú kodifikáciu vypracoval Anton Bernolák."
+  },
+  {
+   "id": "real-055",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorá kultúrna a vedecká inštitúcia založená v roku 1863 v Martine sa starala o slovenskú literatúru a vzdelanosť?",
+   "opts": [
+    "Matica slovenská",
+    "Slovenská akadémia vied",
+    "Slovenské národné divadlo",
+    "Slovenská národná knižnica"
+   ],
+   "correct": "a",
+   "why": "Matica slovenská vznikla v roku 1863 v Martine."
+  },
+  {
+   "id": "real-056",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorý Slovák bol astronóm, generál francúzskej armády a spoluzakladateľom Československa?",
+   "opts": [
+    "Alexander Dubček",
+    "Ľudovít Štúr",
+    "Milan Hodža",
+    "Milan Rastislav Štefánik"
+   ],
+   "correct": "d",
+   "why": "Štefánik pracoval ako astronóm a vojak a s Masarykom a Benešom sa pričinil o vznik ČSR."
+  }
+ ]
+}

@@ -1,0 +1,282 @@
+{
+ "sj-skladba-041": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://sk.wikipedia.org/wiki/Súvetie",
+  "evidence": "Súvetie je zložená veta z dvoch alebo viacerých jednoduchých viet; b,c,d sú vecne nesprávne (priraďovacie súvetie nemá vedľajšiu vetu).",
+  "note": ""
+ },
+ "sj-skladba-042": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://www.zones.sk/materialy/gramatika/prozodicke-vlastnosti-jazyka-23983.pdf",
+  "evidence": "Stúpavá melódia: zisťovacie opytovacie vety (odpoveď áno/nie), napr. „Prídeš zajtra ku nám?“; „Kedy sa vrátiš?“ je doplňovacia – klesavá.",
+  "note": ""
+ },
+ "sj-skladba-043": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://www.zones.sk/materialy/gramatika/prozodicke-vlastnosti-jazyka-23983.pdf",
+  "evidence": "Klesavá melódia: oznamovacie, rozkazovacie a doplňovacie opytovacie vety (s opytovacím slovom); a,b,d sú zisťovacie – stúpavé.",
+  "note": ""
+ },
+ "sj-skladba-044": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Slovak_phonology",
+  "evidence": "the stress is always on the first syllable of a word",
+  "note": ""
+ },
+ "sj-skladba-045": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Slovak_phonology",
+  "evidence": "short personal pronouns ... are usually unstressed (príklonka mi).",
+  "note": ""
+ },
+ "sj-skladba-046": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://sk.wikipedia.org/wiki/Hláska",
+  "evidence": "ch-l-ie-b: ch je jedna hláska, ie dvojhláska = jedna hláska → 4 hlásky.",
+  "note": ""
+ },
+ "sj-skladba-047": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://sk.wikipedia.org/wiki/Slabika",
+  "evidence": "mlieč-ny: slabikotvorné jadrá ie, y → 2 slabiky.",
+  "note": ""
+ },
+ "sj-skladba-048": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Slovak_phonology",
+  "evidence": "/r, l/ can be syllabic – v slove krk je r slabikotvorné.",
+  "note": ""
+ },
+ "sj-skladba-049": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://sk.wikipedia.org/wiki/Spodobovanie",
+  "evidence": "Znelá spoluhláska na konci slova pred prestávkou sa vyslovuje ako neznelý pár: b → [p], hrob [hrop].",
+  "note": ""
+ },
+ "sj-skladba-050": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://sk.wikipedia.org/wiki/Spodobovanie",
+  "evidence": "Spodobovanie vo vnútri slova: neznelé s pred znelým b sa vyslovuje znelo [z] → [krezba].",
+  "note": ""
+ },
+ "sj-skladba-051": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Slovak_phonology",
+  "evidence": "/v/ is \"Voiceless fricative [f] in onsets before voiceless obstruents\" – š je neznelá, m/r/l sú zvučné.",
+  "note": ""
+ },
+ "sj-skladba-052": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://sk.wikipedia.org/wiki/Spoluhláska",
+  "evidence": "Párové znelé/neznelé: b-p, d-t, ď-ť, g-k, z-s, ž-š, v-f, h-ch…; j,l,r,m,n sú zvučné (nepárové).",
+  "note": ""
+ },
+ "sj-skladba-053": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://sk.wikipedia.org/wiki/Spoluhláska",
+  "evidence": "Mäkké spoluhlásky: ď, ť, ň, ľ, c, dz, č, dž, š, ž, j.",
+  "note": ""
+ },
+ "sj-skladba-054": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Slovak_phonology",
+  "evidence": "falling diphthongs /ɪe/, /ɪɐ/ as well as /ɪu/ ... ô corresponds to the diphthong /ʊɔ/",
+  "note": ""
+ },
+ "sj-skladba-055": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://pravidla.juls.savba.sk/",
+  "evidence": "Rytmický zákon: dve dlhé slabiky nemôžu nasledovať za sebou; po dvojhláske ie musí byť krátke y (biely), bielý je nesprávne.",
+  "note": ""
+ },
+ "sj-skladba-056": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://sk.wikipedia.org/wiki/Samohláska",
+  "evidence": "Dlhé samohlásky: á, é, í, ý, ó, ú; ia/ie/iu/ô sú dvojhlásky.",
+  "note": ""
+ },
+ "sj-skladba-057": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Epiteton",
+  "evidence": "Epiteton – básnický (umelecký) prívlastok zdôrazňujúci vlastnosť pomenovaného predmetu.",
+  "note": ""
+ },
+ "sj-skladba-058": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://sk.wikipedia.org/wiki/Metafora",
+  "evidence": "Metafora = prenesenie pomenovania na základe podobnosti bez porovnávacieho slova; a) s „ako“ je prirovnanie.",
+  "note": ""
+ },
+ "sj-skladba-059": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://sk.wikipedia.org/wiki/Personifikácia",
+  "evidence": "Personifikácia pripisuje neživým veciam ľudské vlastnosti – mesiac sa usmieval; b hyperbola, c prirovnanie.",
+  "note": ""
+ },
+ "sj-skladba-060": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://sk.wikipedia.org/wiki/Metonymia",
+  "evidence": "„Malý kufrík“ obsahuje zdrobneninu, nie prenesenie pomenovania na základe vecnej súvislosti; ostatné dvojice sú správne.",
+  "note": ""
+ },
+ "sj-skladba-061": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://slovnik.juls.savba.sk/?w=domček",
+  "evidence": "domček – zdrob. k dom (prípona -ček).",
+  "note": ""
+ },
+ "sj-skladba-062": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://sk.wikipedia.org/wiki/Metonymia",
+  "evidence": "Metonymia – prenesenie pomenovania na základe vecnej (vonkajšej/vnútornej) súvislosti; metafora na základe podobnosti.",
+  "note": ""
+ },
+ "sj-skladba-063": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://sk.wikipedia.org/wiki/Onomatopoja",
+  "evidence": "Onomatopoja – slová napodobňujúce zvuky; šuchotať napodobňuje zvuk šuchotu.",
+  "note": ""
+ },
+ "sj-skladba-064": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://sk.wikipedia.org/wiki/Životopis",
+  "evidence": "Životopis obsahuje osobné údaje, vzdelanie, jazykové znalosti a i.; obľúbený film sa neuvádza.",
+  "note": ""
+ },
+ "sj-skladba-065": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://sk.wikipedia.org/wiki/Opis",
+  "evidence": "Opis zachytáva znaky predmetu – prevládajú podstatné a prídavné mená; dejové slovesá patria rozprávaniu.",
+  "note": ""
+ },
+ "sj-skladba-066": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://sk.wikipedia.org/wiki/Kompozícia_(literatúra)",
+  "evidence": "Kompozícia: úvod, zápletka, vyvrcholenie (najvyššie napätie), obrat, rozuzlenie/záver.",
+  "note": ""
+ },
+ "sj-skladba-067": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://sk.wikipedia.org/wiki/Úvaha",
+  "evidence": "Úvaha – výkladový útvar, autor premýšľa o probléme, typické sú rečnícke otázky.",
+  "note": ""
+ },
+ "sj-skladba-068": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://sk.wikipedia.org/wiki/Publicistický_štýl",
+  "evidence": "Reportáž je žáner publicistického štýlu.",
+  "note": ""
+ },
+ "sj-skladba-069": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://sk.wikipedia.org/wiki/Pozvánka",
+  "evidence": "Text pozýva na podujatie s uvedením miesta a času – pozvánka.",
+  "note": ""
+ },
+ "sj-skladba-070": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://sk.wikipedia.org/wiki/Charakteristika",
+  "evidence": "Charakteristika – opis vonkajších a vnútorných vlastností osoby/postavy.",
+  "note": ""
+ },
+ "sj-skladba-071": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://sk.wikipedia.org/wiki/Opis",
+  "evidence": "Opis pracovného postupu – kroky v presnom časovom poradí (najprv, potom, nakoniec).",
+  "note": ""
+ },
+ "sj-skladba-072": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://sk.wikipedia.org/wiki/Administratívny_štýl",
+  "evidence": "Úradné dokumenty (vyhlášky, nariadenia) patria do administratívneho (úradného) štýlu.",
+  "note": ""
+ },
+ "sj-skladba-073": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Slovanské_jazyky",
+  "evidence": "Západoslovanské: slovenčina, čeština, poľština, lužická srbčina; ruština je východoslovanská.",
+  "note": ""
+ },
+ "sj-skladba-074": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Slovanské_jazyky",
+  "evidence": "Južnoslovanské: slovinčina, chorvátčina, srbčina, bulharčina, macedónčina; ukrajinčina východo-, poľština a čeština západoslovanské.",
+  "note": ""
+ },
+ "sj-skladba-075": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Maďarčina",
+  "evidence": "Úradný jazyk Maďarska je maďarčina – ugrofínsky (uralský) jazyk, nie slovanský.",
+  "note": ""
+ },
+ "sj-skladba-076": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Spisovný_jazyk",
+  "evidence": "Spisovný jazyk je kodifikovaná forma národného jazyka (pravidlá, slovníky).",
+  "note": ""
+ },
+ "sj-skladba-077": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Slovenské_nárečia",
+  "evidence": "Slovenské nárečia sa delia na tri základné skupiny: západoslovenské, stredoslovenské, východoslovenské.",
+  "note": ""
+ },
+ "sj-skladba-078": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Ľudovít_Štúr",
+  "evidence": "Štúr uzákonil (1843) spisovnú slovenčinu na základe stredoslovenského nárečia (kultúrnej stredoslovenčiny).",
+  "note": "Možnosť a) nie je nárečie, ale to nemení jednoznačnosť."
+ },
+ "sj-skladba-079": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Hlaholika",
+  "evidence": "Hlaholika – najstaršie slovanské písmo, zostavil ho Konštantín (Cyril) okolo 863 pred misiou na Veľkú Moravu.",
+  "note": ""
+ },
+ "sj-skladba-080": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Cyrilika",
+  "evidence": "Cyrilikou sa píše bulharčina, ruština, srbčina…; slovinčina, poľština, čeština používajú latinku.",
+  "note": ""
+ }
+}

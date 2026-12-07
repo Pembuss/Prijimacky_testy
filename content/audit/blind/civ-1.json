@@ -1,0 +1,364 @@
+{
+ "pack": "civ-1",
+ "cat": "civ",
+ "passages": {
+  "civ:p1": "Obec je základnou jednotkou územnej samosprávy. Obyvatelia obce si vo voľbách volia starostu a poslancov obecného zastupiteľstva. Zastupiteľstvo schvaľuje rozpočet obce a všeobecne záväzné nariadenia, napríklad o čistote ulíc. Starosta zastupuje obec navonok a dohliada na to, aby sa prijaté rozhodnutia vykonávali.",
+  "civ:p2": "Inflácia znamená dlhodobý rast všeobecnej cenovej hladiny. Ak ceny rastú, no mzdy ostávajú rovnaké, za rovnakú sumu si človek kúpi menej tovaru ako predtým. Preto sa hovorí, že inflácia znižuje kúpnu silu peňazí. Opačný jav, pri ktorom ceny dlhodobo klesajú, sa nazýva deflácia."
+ },
+ "questions": [
+  {
+   "id": "civ-001",
+   "q": "Koľko poslancov má Národná rada Slovenskej republiky?",
+   "opts": [
+    "100",
+    "120",
+    "200",
+    "150"
+   ]
+  },
+  {
+   "id": "civ-002",
+   "q": "Na aké dlhé volebné obdobie sa volí Národná rada SR?",
+   "opts": [
+    "3 roky",
+    "6 rokov",
+    "5 rokov",
+    "4 roky"
+   ]
+  },
+  {
+   "id": "civ-003",
+   "q": "Kto volí prezidenta Slovenskej republiky?",
+   "opts": [
+    "občania v priamych voľbách",
+    "poslanci Národnej rady SR",
+    "sudcovia Ústavného súdu SR",
+    "vláda Slovenskej republiky"
+   ]
+  },
+  {
+   "id": "civ-004",
+   "q": "Aký je minimálny vek občana, ktorý môže kandidovať na prezidenta SR?",
+   "opts": [
+    "40 rokov",
+    "30 rokov",
+    "35 rokov",
+    "21 rokov"
+   ]
+  },
+  {
+   "id": "civ-005",
+   "q": "Koľko samosprávnych krajov má Slovenská republika?",
+   "opts": [
+    "10",
+    "6",
+    "9",
+    "8"
+   ]
+  },
+  {
+   "id": "civ-006",
+   "q": "Ktoré mesto je sídlom Ústavného súdu SR?",
+   "opts": [
+    "Košice",
+    "Bratislava",
+    "Banská Bystrica",
+    "Žilina"
+   ]
+  },
+  {
+   "id": "civ-007",
+   "q": "Ktorý z uvedených orgánov patrí do výkonnej moci?",
+   "opts": [
+    "Ústavný súd SR",
+    "vláda",
+    "Najvyšší súd SR",
+    "Národná rada SR"
+   ]
+  },
+  {
+   "id": "civ-008",
+   "q": "Deň Ústavy Slovenskej republiky pripadá na:",
+   "opts": [
+    "1. január",
+    "29. august",
+    "1. september",
+    "5. júl"
+   ]
+  },
+  {
+   "id": "civ-009",
+   "q": "Aký štátny sviatok pripadá na 29. augusta?",
+   "opts": [
+    "výročie Slovenského národného povstania",
+    "Deň boja za slobodu a demokraciu",
+    "Deň vzniku Slovenskej republiky",
+    "Sviatok svätého Cyrila a Metoda"
+   ]
+  },
+  {
+   "id": "civ-010",
+   "q": "V ktorom roku vzniklo Československo?",
+   "opts": [
+    "1918",
+    "1920",
+    "1939",
+    "1914"
+   ]
+  },
+  {
+   "id": "civ-011",
+   "q": "Ktorý štát vznikol na území dnešného Slovenska v marci 1939?",
+   "opts": [
+    "Slovenský štát",
+    "Uhorské kráľovstvo",
+    "Veľká Morava",
+    "Československá federácia"
+   ]
+  },
+  {
+   "id": "civ-012",
+   "q": "V ktorom roku vypuklo Slovenské národné povstanie?",
+   "opts": [
+    "1942",
+    "1945",
+    "1939",
+    "1944"
+   ]
+  },
+  {
+   "id": "civ-013",
+   "q": "Čo sa stalo v auguste 1968 v Československu?",
+   "opts": [
+    "pád komunistického režimu",
+    "rozdelenie spoločného štátu",
+    "vstup vojsk Varšavskej zmluvy",
+    "vznik Československej federácie"
+   ]
+  },
+  {
+   "id": "civ-014",
+   "q": "V ktorom roku sa začala Nežná revolúcia?",
+   "opts": [
+    "1993",
+    "1977",
+    "1968",
+    "1989"
+   ]
+  },
+  {
+   "id": "civ-015",
+   "q": "Kto bol prvým prezidentom samostatnej Slovenskej republiky?",
+   "opts": [
+    "Gustáv Husák",
+    "Ivan Gašparovič",
+    "Rudolf Schuster",
+    "Michal Kováč"
+   ]
+  },
+  {
+   "id": "civ-016",
+   "q": "Ktorí vierozvestcovia prišli v roku 863 na územie Veľkej Moravy?",
+   "opts": [
+    "Bernolák a Štúr",
+    "Rastislav a Svätopluk",
+    "Pribina a Koceľ",
+    "Cyril a Metod"
+   ]
+  },
+  {
+   "id": "civ-017",
+   "q": "Ktorý opis zodpovedá štátnemu znaku Slovenskej republiky?",
+   "opts": [
+    "zlatý dvojitý kríž na troch zelených vrchoch v modrom štíte",
+    "strieborný dvojitý kríž na troch modrých vrchoch v červenom štíte",
+    "biely dvojitý kríž na štyroch červených vrchoch v modrom štíte",
+    "strieborný jednoduchý kríž na dvoch modrých vrchoch v červenom štíte"
+   ]
+  },
+  {
+   "id": "civ-018",
+   "q": "Aké je poradie farebných pruhov na vlajke Slovenskej republiky zhora nadol?",
+   "opts": [
+    "biela, modrá, červená",
+    "modrá, biela, červená",
+    "červená, modrá, biela",
+    "biela, červená, modrá"
+   ]
+  },
+  {
+   "id": "civ-019",
+   "q": "Kedy človek nadobúda právnu spôsobilosť, teda spôsobilosť mať práva a povinnosti?",
+   "opts": [
+    "dovŕšením 18 rokov",
+    "narodením",
+    "dovŕšením 15 rokov",
+    "začiatkom povinnej školskej dochádzky"
+   ]
+  },
+  {
+   "id": "civ-020",
+   "q": "Od akého veku nesie človek v Slovenskej republike trestnú zodpovednosť za trestný čin?",
+   "opts": [
+    "od 15 rokov",
+    "od 12 rokov",
+    "od 14 rokov",
+    "od 18 rokov"
+   ]
+  },
+  {
+   "id": "civ-021",
+   "q": "Daň z pridanej hodnoty (DPH) je:",
+   "opts": [
+    "daň z nehnuteľnosti vlastníka",
+    "poplatok za vybavenie na úrade",
+    "priama daň z platu zamestnanca",
+    "nepriama daň zahrnutá v cene tovarov a služieb"
+   ]
+  },
+  {
+   "id": "civ-022",
+   "q": "Od ktorého roku je na Slovensku platidlom euro?",
+   "opts": [
+    "2004",
+    "2007",
+    "2009",
+    "2002"
+   ]
+  },
+  {
+   "id": "civ-023",
+   "q": "Čo je hoax?",
+   "opts": [
+    "reklama na nový výrobok",
+    "oficiálne oznámenie úradu",
+    "názor čitateľa v diskusii",
+    "vymyslená správa šírená ako pravdivá"
+   ]
+  },
+  {
+   "id": "civ-024",
+   "q": "Ktoré z uvedených hesiel je najbezpečnejšie?",
+   "opts": [
+    "qwertyuiop",
+    "Jana2010",
+    "12345678",
+    "t9#Lw!4mQz&8"
+   ]
+  },
+  {
+   "id": "civ-025",
+   "q": "Čo je najlepšie urobiť, ak ti niekto na sociálnej sieti opakovane zasiela urážlivé správy?",
+   "opts": [
+    "uložiť dôkazy a povedať to dôveryhodnej dospelej osobe",
+    "zverejniť jeho správy na svojom profile",
+    "odpovedať rovnako urážlivými správami",
+    "správy vymazať a nikomu nič nepovedať"
+   ]
+  },
+  {
+   "id": "civ-026",
+   "q": "V ktorom roku sa Slovensko stalo členom NATO?",
+   "opts": [
+    "2004",
+    "1993",
+    "2009",
+    "1999"
+   ]
+  },
+  {
+   "id": "civ-027",
+   "q": "Ktorý Slovák si dal patentovať padák?",
+   "opts": [
+    "Štefan Banič",
+    "Ján Bahýľ",
+    "Jozef Murgaš",
+    "Aurel Stodola"
+   ]
+  },
+  {
+   "id": "civ-028",
+   "q": "Kto namaľoval obraz Mona Lisa?",
+   "opts": [
+    "Michelangelo Buonarroti",
+    "Rafael Santi",
+    "Leonardo da Vinci",
+    "Sandro Botticelli"
+   ]
+  },
+  {
+   "id": "civ-029",
+   "q": "V ktorom roku prijalo Valné zhromaždenie OSN Všeobecnú deklaráciu ľudských práv?",
+   "opts": [
+    "1945",
+    "1989",
+    "1918",
+    "1948"
+   ]
+  },
+  {
+   "id": "civ-030",
+   "q": "V ktorom roku bola založená Organizácia Spojených národov?",
+   "opts": [
+    "1957",
+    "1919",
+    "1939",
+    "1945"
+   ]
+  },
+  {
+   "id": "civ-031",
+   "q": "Kto je autorom skladby Štyri ročné obdobia?",
+   "opts": [
+    "Joseph Haydn",
+    "Johann Sebastian Bach",
+    "Wolfgang Amadeus Mozart",
+    "Antonio Vivaldi"
+   ]
+  },
+  {
+   "id": "civ-032",
+   "pid": "civ:p1",
+   "q": "Čo podľa textu schvaľuje obecné zastupiteľstvo?",
+   "opts": [
+    "zákony platné pre celé Slovensko",
+    "rozhodnutia súdov o sporoch obyvateľov",
+    "rozpočet obce a všeobecne záväzné nariadenia",
+    "rozpočet samosprávneho kraja"
+   ]
+  },
+  {
+   "id": "civ-033",
+   "pid": "civ:p1",
+   "q": "Kto podľa textu zastupuje obec navonok?",
+   "opts": [
+    "predseda vlády",
+    "prezident SR",
+    "poslanec NR SR",
+    "starosta"
+   ]
+  },
+  {
+   "id": "civ-034",
+   "pid": "civ:p1",
+   "q": "Ktoré tvrdenie vyplýva z textu?",
+   "opts": [
+    "Starosta rozhoduje o všetkom bez zastupiteľstva.",
+    "Obec nemôže prijímať vlastné nariadenia.",
+    "Obyvatelia môžu voľbou ovplyvniť, kto bude obec spravovať.",
+    "Poslancov obecného zastupiteľstva vymenúva vláda."
+   ]
+  },
+  {
+   "id": "civ-035",
+   "pid": "civ:p2",
+   "q": "Čo podľa textu znamená, že inflácia znižuje kúpnu silu peňazí?",
+   "opts": [
+    "ceny tovarov sa dlhodobo znižujú",
+    "za rovnakú sumu si kúpime viac tovaru",
+    "za rovnakú sumu si kúpime menej tovaru",
+    "mzdy sa automaticky zvyšujú"
+   ]
+  }
+ ]
+}

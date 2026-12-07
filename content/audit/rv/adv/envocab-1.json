@@ -1,0 +1,216 @@
+{
+ "pack": "envocab-1",
+ "passages": {},
+ "questions": [
+  {
+   "id": "en-vocab-011",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  She put the beautiful ...... in a vase on the table.",
+   "opts": [
+    "flow",
+    "flour",
+    "flower",
+    "follower"
+   ],
+   "correct": "c",
+   "why": "flower = kvet; flour = múka; flow = tok; follower = nasledovník."
+  },
+  {
+   "id": "en-vocab-019",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  Let's ...... a break and eat a snack.",
+   "opts": [
+    "make",
+    "do",
+    "take",
+    "get"
+   ],
+   "correct": "c",
+   "why": "take a break = dať si prestávku."
+  },
+  {
+   "id": "en-vocab-029",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  It was ...... to leave the door open at night. (wise)",
+   "opts": [
+    "unwise",
+    "wisely",
+    "wisdom",
+    "unwisely"
+   ],
+   "correct": "a",
+   "why": "Po it was treba prídavné meno a zmysel vety vyžaduje opak: unwise (nerozumný); wisely a unwisely sú príslovky, wisdom je podstatné meno."
+  },
+  {
+   "id": "en-vocab-043",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  Can you ...... me your pen, please? I forgot mine.",
+   "opts": [
+    "borrow",
+    "take",
+    "lend",
+    "keep"
+   ],
+   "correct": "c",
+   "why": "lend = požičať niekomu; borrow = požičať si od niekoho; take ani keep sa s me v tomto význame nespájajú."
+  },
+  {
+   "id": "en-vocab-045",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  My grandmother ...... us a funny story yesterday.",
+   "opts": [
+    "told",
+    "said",
+    "spoke",
+    "talked"
+   ],
+   "correct": "a",
+   "why": "tell somebody something (osoba bez predložky); say something (to somebody), speak/talk to somebody."
+  },
+  {
+   "id": "en-vocab-058",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  The dog wagged ...... tail happily.",
+   "opts": [
+    "it's",
+    "its",
+    "their",
+    "itself"
+   ],
+   "correct": "b",
+   "why": "its = jeho (o zvierati/veci); it's = it is."
+  },
+  {
+   "id": "en-vocab-076",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "What does 'It costs an arm and a leg' mean?",
+   "opts": [
+    "It is very cheap.",
+    "It is very dangerous.",
+    "It is very painful.",
+    "It is very expensive."
+   ],
+   "correct": "d",
+   "why": "Idióm znamená: stojí to majland (je to veľmi drahé)."
+  },
+  {
+   "id": "en-vocab-078",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "'Thanks a lot!' — ......",
+   "opts": [
+    "I'm very sorry.",
+    "You're welcome.",
+    "Nice to meet you.",
+    "Good luck to you."
+   ],
+   "correct": "b",
+   "why": "You're welcome = nie je začo (odpoveď na poďakovanie)."
+  },
+  {
+   "id": "en-vocab-080",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "'I'm sorry I'm late.' — ......",
+   "opts": [
+    "You're welcome.",
+    "The same to you.",
+    "Here you are.",
+    "That's all right."
+   ],
+   "correct": "d",
+   "why": "That's all right = to je v poriadku – prirodzená odpoveď na ospravedlnenie."
+  },
+  {
+   "id": "en-vocab-088",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "She is a reliable friend: she never breaks a promise. 'Reliable' means ......",
+   "opts": [
+    "someone you can laugh with",
+    "someone with a lot of money",
+    "someone who rarely speaks",
+    "someone you can trust"
+   ],
+   "correct": "d",
+   "why": "Reliable = spoľahlivý."
+  },
+  {
+   "id": "en-vocab-091",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which word is different?",
+   "opts": [
+    "sister",
+    "uncle",
+    "teacher",
+    "cousin"
+   ],
+   "correct": "c",
+   "why": "Ostatné sú členovia rodiny."
+  },
+  {
+   "id": "en-vocab-093",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which word does not belong with the others?",
+   "opts": [
+    "July",
+    "Monday",
+    "Friday",
+    "Sunday"
+   ],
+   "correct": "a",
+   "why": "July je mesiac, ostatné sú dni."
+  },
+  {
+   "id": "en-vocab-094",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which word is the odd one out?",
+   "opts": [
+    "fridge",
+    "sofa",
+    "cooker",
+    "microwave"
+   ],
+   "correct": "b",
+   "why": "Ostatné sú kuchynské spotrebiče."
+  },
+  {
+   "id": "en-vocab-096",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Choose the correct translation: 'Požičaj mi, prosím, ceruzku.'",
+   "opts": [
+    "Borrow me a pencil, please.",
+    "Bring me a pencil, please.",
+    "Take me a pencil, please.",
+    "Lend me a pencil, please."
+   ],
+   "correct": "d",
+   "why": "lend = požičať niekomu."
+  }
+ ]
+}

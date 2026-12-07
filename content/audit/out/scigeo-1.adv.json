@@ -1,0 +1,476 @@
+{
+ "sci-geo-001": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-002": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-003": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-004": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-005": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-006": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-007": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-008": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-009": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-010": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-011": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-012": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-013": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Text o južnej pologuli priamo nehovorí; 'why' odvodzuje jún z vety o decembri (ktorá sa týka severnej pologule), logika je nepresná.",
+  "fix": "why: \"In June the Northern Hemisphere leans towards the Sun and has summer, so the Southern Hemisphere leans away from it and has winter.\""
+ },
+ "sci-geo-014": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-015": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-016": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-017": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-018": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-019": {
+  "v": "hint",
+  "sev": 1,
+  "note": "Správna možnosť je výrazne najdlhšia a takmer doslova preberá formuláciu textu ('v ľudskom živote neobnovia').",
+  "fix": "Skrátiť a: \"Vznikajú milióny rokov.\" a predĺžiť dištraktory na podobnú dĺžku (napr. b: \"Nachádzajú sa iba v niekoľkých štátoch sveta.\")."
+ },
+ "sci-geo-020": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-021": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-022": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Text p7 vyznieva, akoby na Dunaji ležali len hlavné mestá Slovenska a Rakúska; v skutočnosti aj Budapešť a Belehrad. Otázka sama je jednoznačná.",
+  "fix": "V texte p7: \"Na jeho brehoch ležia viaceré hlavné mestá, napríklad Bratislava a Viedeň.\" (alebo: \"...ležia aj hlavné mestá Slovenska a Rakúska.\")"
+ },
+ "sci-geo-023": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-024": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-025": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-026": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-027": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-028": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-029": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-030": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-031": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Greenwich je londýnska štvrť (tak to uvádza aj 'why'), nie miesto 'pri Londýne'; navyše správna možnosť je jediná s doplňujúcim údajom (mierna indícia).",
+  "fix": "Možnosti: \"cez Paríž\", \"cez Rím\", \"cez Londýn (Greenwich)\", \"cez Berlín\" – alebo všetky bez doplnku: \"cez Londýn\"."
+ },
+ "sci-geo-032": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-033": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-034": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-035": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-036": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-037": {
+  "v": "hint",
+  "sev": 2,
+  "note": "Názov 'Pacifický ohnivý kruh' prezrádza odpoveď (Pacifický = Tichý oceán); 'why' to dokonca výslovne uvádza.",
+  "fix": "\"Okolo ktorého oceánu leží tzv. Ohnivý kruh s častými sopkami a zemetraseniami?\""
+ },
+ "sci-geo-038": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-039": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-040": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-041": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-042": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-043": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-044": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-045": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-046": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-047": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-048": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-049": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-050": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-051": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-052": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-053": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-054": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-055": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-056": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-057": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-058": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-059": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-060": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-061": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-062": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-063": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-064": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-066": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-067": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-068": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-069": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-070": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-071": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-072": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-073": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Duplicitná s sci-geo-010: rovnaké pravidlo (menšie číslo mierky = podrobnejšia mapa) aj takmer zhodné 'why'.",
+  "fix": "Nahradiť inou zručnosťou, napr. \"On a 1 : 25 000 map, how many kilometres does 4 cm represent?\" (a) 1 km (b) 0.1 km (c) 10 km (d) 100 km, correct a."
+ },
+ "sci-geo-074": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-075": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-076": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-077": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Dištraktor 'A metropolis village' je nezmyselné spojenie, ktoré v angličtine neexistuje – ľahko vylúčiteľný.",
+  "fix": "Nahradiť možnosťou \"A market town\" (alebo \"A village\")."
+ },
+ "sci-geo-078": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-079": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-080": {
+  "v": "bad_stem",
+  "sev": 2,
+  "note": "'srastajú' je chybný tvar (bohemizmus, čes. srůstat); spisovne zrásť sa / zrastať sa (porov. zrastené obočie).",
+  "fix": "\"Ako sa nazýva zoskupenie viacerých miest a obcí, ktoré sa spájajú s veľkým mestom do súvislého osídlenia?\""
+ }
+}

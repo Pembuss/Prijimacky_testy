@@ -1,0 +1,170 @@
+{
+ "sj-literatura-006": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-011": {
+  "v": "bad_stem",
+  "sev": 2,
+  "note": "Ukážka p4 obsahuje pravopisnú chybu „do zlata a červena“: príslovky typu dočervena, dozlata sa podľa PSP píšu spolu („do červena“ nemá základ v podstatnom mene). Týka sa aj otázok 012 a 013.",
+  "fix": "Ukážka p4, 2. verš: „maľuje listy dozlata a dočervena.“"
+ },
+ "sj-literatura-012": {
+  "v": "ambiguous",
+  "sev": 2,
+  "note": "Verš obsahuje okrem prirovnania aj zosobnenie („ráno sa vlečie“), ktoré sa v učebniciach uvádza ako druh metafory; pri znení „obsahuje“ je teda obhájiteľná aj možnosť a) metafora.",
+  "fix": "Možnosť a) nahradiť „onomatopoju“ (alebo „anaforu“); prípadne zadanie: „Aký básnický prostriedok vytvára vo verši spojka „ako“?“"
+ },
+ "sj-literatura-013": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-014": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-015": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Why: „z replík postáv a remarkov“ – termín je remarka (ž. r.), G pl. remariek; v 014 sa správne používa „remarky“. Tvar „remarkov“ je chybný.",
+  "fix": "why: „Dramatický text sa skladá z replík postáv a scénických poznámok (remariek), nie z rozprávania ani strof.“"
+ },
+ "sj-literatura-018": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-019": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-021": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-022": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-024": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-027": {
+  "v": "hint",
+  "sev": 2,
+  "note": "Zadanie obsahuje spojenie „lyrického subjektu“, ktoré priamo prezrádza odpoveď „lyrika“. Dištraktor „reportáž“ navyše nie je literárny druh, ale publicistický žáner (slabý dištraktor).",
+  "fix": "q: „Ktorý literárny druh vyjadruje najmä city, nálady a myšlienky a spravidla nerozpráva súvislý príbeh?“; c) „reportáž“ nahradiť pojmom „náučná literatúra“ alebo „publicistika“."
+ },
+ "sj-literatura-032": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-037": {
+  "v": "hint",
+  "sev": 1,
+  "note": "Správna možnosť b) opakuje slovo zo zadania („umelecká literatúra“ → „umeleckých prostriedkov“) a ako jediná má podmet „Autor“, ostatné hovoria o literatúre.",
+  "fix": "b) „Vytvára fiktívny svet a využíva obrazné pomenovania.“"
+ },
+ "sj-literatura-039": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Možnosť c) „Nepozná sa autor, šírila sa ústnym podaním.“ – štylisticky neobratné a s nesúladom časov (prítomný/minulý).",
+  "fix": "c) „Autor býva neznámy a dielo sa šíri ústnym podaním.“"
+ },
+ "sj-literatura-040": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-041": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-044": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-045": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Termín „dôrazných a nedôrazných slabík“ nie je školský termín (správne prízvučných a neprízvučných, pri časomiere dlhých a krátkych); why je neúplné („pravidelné striedanie“ – čoho). Správna možnosť je zároveň najdlhšia.",
+  "fix": "d) „pravidelné striedanie prízvučných a neprízvučných slabík“; why: „Rytmus je pravidelné striedanie prízvučných a neprízvučných (príp. dlhých a krátkych) slabík vo verši.“"
+ },
+ "sj-literatura-047": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-048": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-049": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-051": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-053": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-055": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-056": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-063": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Duplicita: kľúčová dvojica s Ťapákovcami a dvojica s Hájnikovou ženou sa opakujú z otázok 055 a 053 – riešenie 055 prezrádza odpoveď na 063.",
+  "fix": "a) „Andrej Sládkovič – Keď báčik z Chochoľova umrie“ (správne Kukučín); c) „Pavol Országh Hviezdoslav – Krvavé sonety“; why upraviť."
+ },
+ "sj-literatura-067": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

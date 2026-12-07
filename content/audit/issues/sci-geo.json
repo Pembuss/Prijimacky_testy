@@ -1,0 +1,238 @@
+[
+ {
+  "id": "sci-geo-013",
+  "current": {
+   "q": "What season is it in the Southern Hemisphere in June?",
+   "opts": [
+    "Summer",
+    "Winter",
+    "Spring",
+    "There are no seasons"
+   ],
+   "a": "b",
+   "why": "In December the situation is reversed, so in June the south has the opposite season to the north: winter.",
+   "passage": "The Earth rotates once around its axis in about 24 hours, which causes day and night. It also travels around the Sun, a journey that takes about 365 days. The Earth's axis is tilted, so in June the Northern Hemisphere leans towards the Sun and has long days and summer. In December the situation is reversed."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Text o južnej pologuli priamo nehovorí; 'why' odvodzuje jún z vety o decembri (ktorá sa týka severnej pologule), logika je nepresná.",
+    "fix": "why: \"In June the Northern Hemisphere leans towards the Sun and has summer, so the Southern Hemisphere leans away from it and has winter.\""
+   }
+  ]
+ },
+ {
+  "id": "sci-geo-014",
+  "current": {
+   "q": "What is the main idea of the text?",
+   "opts": [
+    "Rainforests cover most of the Earth's land",
+    "Farms are better than forests",
+    "Rainforests exist only in South America",
+    "Rainforests are rich in wildlife but under threat"
+   ],
+   "a": "d",
+   "why": "The text describes rainforest wildlife and then the danger from logging and farming.",
+   "passage": "Tropical rainforests grow close to the equator, where it is warm and wet all year round. They cover only a small part of the Earth's land, yet they are home to more than half of all plant and animal species. The largest rainforest in the world is in the Amazon basin in South America. Trees are cut down for timber and to make room for farms, which threatens many species."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "sci-geo-019",
+  "current": {
+   "q": "Prečo sa fosílne palivá nazývajú neobnoviteľné?",
+   "opts": [
+    "Vznikajú tak pomaly, že sa po vyčerpaní v ľudskom živote neobnovia.",
+    "Nachádzajú sa len v jednej časti sveta.",
+    "Po spálení sa znova vytvoria za niekoľko týždňov.",
+    "Vznikajú len z rastlín, ktoré už nerastú."
+   ],
+   "a": "a",
+   "why": "Vznikali miliónmi rokov, takže ich zásoby sa v ľudskom živote neobnovia.",
+   "passage": "Ropa, zemný plyn a uhlie sa nazývajú fosílne palivá. Vznikali počas miliónov rokov z odumretých organizmov, preto sa po vyčerpaní zásob v ľudskom živote neobnovia. Energia vetra, vody a Slnka sa naopak stále obnovuje. Slovensko má vlastné zásoby uhlia, no ropu a zemný plyn musí väčšinou dovážať."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "Správna možnosť je výrazne najdlhšia a takmer doslova preberá formuláciu textu ('v ľudskom živote neobnovia').",
+    "fix": "Skrátiť a: \"Vznikajú milióny rokov.\" a predĺžiť dištraktory na podobnú dĺžku (napr. b: \"Nachádzajú sa iba v niekoľkých štátoch sveta.\")."
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "sci-geo-022",
+  "current": {
+   "q": "Ktoré dve hlavné mestá ležia podľa textu na brehoch Dunaja?",
+   "opts": [
+    "Bratislava a Viedeň",
+    "Praha a Viedeň",
+    "Bratislava a Varšava",
+    "Praha a Varšava"
+   ],
+   "a": "a",
+   "why": "Text spomína hlavné mestá Slovenska a Rakúska: Bratislavu a Viedeň.",
+   "passage": "Dunaj je po Volge druhou najdlhšou riekou Európy. Pramení v Čiernom lese v Nemecku a ústi do Čierneho mora. Preteká desiatimi štátmi, medzi nimi aj Slovenskom, kde tvorí časť hranice s Rakúskom a Maďarskom. Na jeho brehoch ležia hlavné mestá Slovenska a Rakúska."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Text p7 vyznieva, akoby na Dunaji ležali len hlavné mestá Slovenska a Rakúska; v skutočnosti aj Budapešť a Belehrad. Otázka sama je jednoznačná.",
+    "fix": "V texte p7: \"Na jeho brehoch ležia viaceré hlavné mestá, napríklad Bratislava a Viedeň.\" (alebo: \"...ležia aj hlavné mestá Slovenska a Rakúska.\")"
+   }
+  ]
+ },
+ {
+  "id": "sci-geo-031",
+  "current": {
+   "q": "Cez ktoré miesto prechádza nultý (základný) poludník?",
+   "opts": [
+    "cez Paríž",
+    "cez Rím",
+    "cez Greenwich pri Londýne",
+    "cez Berlín"
+   ],
+   "a": "c",
+   "why": "Nultý poludník prechádza londýnskou štvrťou Greenwich."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Greenwich je londýnska štvrť (tak to uvádza aj 'why'), nie miesto 'pri Londýne'; navyše správna možnosť je jediná s doplňujúcim údajom (mierna indícia).",
+    "fix": "Možnosti: \"cez Paríž\", \"cez Rím\", \"cez Londýn (Greenwich)\", \"cez Berlín\" – alebo všetky bez doplnku: \"cez Londýn\"."
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "sci-geo-037",
+  "current": {
+   "q": "Okolo ktorého oceánu leží Pacifický ohnivý kruh s častými sopkami a zemetraseniami?",
+   "opts": [
+    "okolo Tichého oceánu",
+    "okolo Atlantického oceánu",
+    "okolo Indického oceánu",
+    "okolo Severného ľadového oceánu"
+   ],
+   "a": "a",
+   "why": "Ohnivý kruh obklopuje Tichý (Pacifický) oceán."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 2,
+    "note": "Názov 'Pacifický ohnivý kruh' prezrádza odpoveď (Pacifický = Tichý oceán); 'why' to dokonca výslovne uvádza.",
+    "fix": "\"Okolo ktorého oceánu leží tzv. Ohnivý kruh s častými sopkami a zemetraseniami?\""
+   }
+  ]
+ },
+ {
+  "id": "sci-geo-041",
+  "current": {
+   "q": "Ktorý národný park je najstarším národným parkom na Slovensku?",
+   "opts": [
+    "Slovenský raj",
+    "Malá Fatra",
+    "Tatranský národný park",
+    "Poloniny"
+   ],
+   "a": "c",
+   "why": "TANAP vznikol ako prvý národný park na Slovensku v roku 1949."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "sci-geo-073",
+  "current": {
+   "q": "Which map scale shows the MOST detail?",
+   "opts": [
+    "1 : 10 000",
+    "1 : 100 000",
+    "1 : 1 000 000",
+    "1 : 10 000 000"
+   ],
+   "a": "a",
+   "why": "The smaller the number after the colon, the more detailed the map."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Duplicitná s sci-geo-010: rovnaké pravidlo (menšie číslo mierky = podrobnejšia mapa) aj takmer zhodné 'why'.",
+    "fix": "Nahradiť inou zručnosťou, napr. \"On a 1 : 25 000 map, how many kilometres does 4 cm represent?\" (a) 1 km (b) 0.1 km (c) 10 km (d) 100 km, correct a."
+   }
+  ]
+ },
+ {
+  "id": "sci-geo-077",
+  "current": {
+   "q": "What is a city with more than 10 million inhabitants usually called?",
+   "opts": [
+    "A megacity",
+    "A metropolis village",
+    "A conurbation",
+    "A suburb"
+   ],
+   "a": "a",
+   "why": "Cities over 10 million people are called megacities."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Dištraktor 'A metropolis village' je nezmyselné spojenie, ktoré v angličtine neexistuje – ľahko vylúčiteľný.",
+    "fix": "Nahradiť možnosťou \"A market town\" (alebo \"A village\")."
+   }
+  ]
+ },
+ {
+  "id": "sci-geo-080",
+  "current": {
+   "q": "Ako sa nazýva zoskupenie viacerých miest a obcí, ktoré spolu srastajú okolo veľkého mesta?",
+   "opts": [
+    "periféria",
+    "regionalizmus",
+    "urbanizácia",
+    "aglomerácia"
+   ],
+   "a": "d",
+   "why": "Aglomerácia je územie so súvislým osídlením okolo veľkého mesta."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 2,
+    "note": "'srastajú' je chybný tvar (bohemizmus, čes. srůstat); spisovne zrásť sa / zrastať sa (porov. zrastené obočie).",
+    "fix": "\"Ako sa nazýva zoskupenie viacerých miest a obcí, ktoré sa spájajú s veľkým mestom do súvislého osídlenia?\""
+   }
+  ]
+ }
+]

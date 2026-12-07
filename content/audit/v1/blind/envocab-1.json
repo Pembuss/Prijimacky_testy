@@ -1,0 +1,337 @@
+{
+ "pack": "envocab-1",
+ "cat": "en",
+ "passages": {},
+ "questions": [
+  {
+   "id": "en-vocab-001",
+   "q": "Doplň.  Please ...... your shoes before you come into the house.",
+   "opts": [
+    "look after",
+    "put on",
+    "give up",
+    "take off"
+   ]
+  },
+  {
+   "id": "en-vocab-002",
+   "q": "Doplň.  It is very cold outside, so ...... your warm jacket.",
+   "opts": [
+    "take off",
+    "put on",
+    "look at",
+    "give up"
+   ]
+  },
+  {
+   "id": "en-vocab-003",
+   "q": "Doplň.  Could you ...... my cat while I am on holiday?",
+   "opts": [
+    "look at",
+    "look for",
+    "look up",
+    "look after"
+   ]
+  },
+  {
+   "id": "en-vocab-004",
+   "q": "Doplň.  My father decided to ...... smoking last year.",
+   "opts": [
+    "give in",
+    "give up",
+    "give out",
+    "give away"
+   ]
+  },
+  {
+   "id": "en-vocab-005",
+   "q": "Doplň.  It is dark in here. Please ...... the light.",
+   "opts": [
+    "turn over",
+    "turn round",
+    "turn into",
+    "turn on"
+   ]
+  },
+  {
+   "id": "en-vocab-006",
+   "q": "Doplň.  I do not know this word, so I will ...... it up in a dictionary.",
+   "opts": [
+    "take",
+    "look",
+    "put",
+    "give"
+   ]
+  },
+  {
+   "id": "en-vocab-007",
+   "q": "Doplň.  The bus ...... on the way to school, so we had to walk.",
+   "opts": [
+    "broke in",
+    "broke off",
+    "broke down",
+    "broke out"
+   ]
+  },
+  {
+   "id": "en-vocab-008",
+   "q": "Doplň.  The football match was ...... until Saturday because of heavy rain.",
+   "opts": [
+    "put off",
+    "put up",
+    "put on",
+    "put in"
+   ]
+  },
+  {
+   "id": "en-vocab-009",
+   "q": "Doplň.  Ann and Tom said ...... coming to the party tonight.",
+   "opts": [
+    "them",
+    "their",
+    "they're",
+    "there"
+   ]
+  },
+  {
+   "id": "en-vocab-010",
+   "q": "Doplň.  I need a cup of ...... to bake a cake.",
+   "opts": [
+    "flavour",
+    "flour",
+    "floor",
+    "flower"
+   ]
+  },
+  {
+   "id": "en-vocab-011",
+   "q": "Doplň.  She put the beautiful ...... in a vase on the table.",
+   "opts": [
+    "floor",
+    "flavour",
+    "flour",
+    "flower"
+   ]
+  },
+  {
+   "id": "en-vocab-012",
+   "q": "Doplň.  We swam in the ...... every day on our holiday.",
+   "opts": [
+    "seen",
+    "sea",
+    "said",
+    "see"
+   ]
+  },
+  {
+   "id": "en-vocab-013",
+   "q": "Doplň.  ...... is my pen? I cannot find it anywhere.",
+   "opts": [
+    "Ware",
+    "Were",
+    "Wear",
+    "Where"
+   ]
+  },
+  {
+   "id": "en-vocab-014",
+   "q": "Doplň.  After the long war, there was ...... in the country.",
+   "opts": [
+    "pace",
+    "place",
+    "piece",
+    "peace"
+   ]
+  },
+  {
+   "id": "en-vocab-015",
+   "q": "Doplň.  Walk ...... the bank and then turn left at the traffic lights.",
+   "opts": [
+    "passes",
+    "pass",
+    "past",
+    "passed"
+   ]
+  },
+  {
+   "id": "en-vocab-016",
+   "q": "Doplň.  The strong wind ...... the tree down during the storm last night.",
+   "opts": [
+    "blew",
+    "blue",
+    "blow",
+    "blown"
+   ]
+  },
+  {
+   "id": "en-vocab-017",
+   "q": "Doplň.  I have to ...... my homework before dinner.",
+   "opts": [
+    "take",
+    "do",
+    "make",
+    "put"
+   ]
+  },
+  {
+   "id": "en-vocab-018",
+   "q": "Doplň.  Please do not ...... so much noise in the library.",
+   "opts": [
+    "put",
+    "do",
+    "take",
+    "make"
+   ]
+  },
+  {
+   "id": "en-vocab-019",
+   "q": "Doplň.  Let us ...... a break and eat a snack.",
+   "opts": [
+    "take",
+    "do",
+    "make",
+    "get"
+   ]
+  },
+  {
+   "id": "en-vocab-020",
+   "q": "Doplň.  She wants to ...... a photo of the old castle.",
+   "opts": [
+    "make",
+    "do",
+    "take",
+    "keep"
+   ]
+  },
+  {
+   "id": "en-vocab-021",
+   "q": "Doplň.  My brother ...... a big mistake in the test.",
+   "opts": [
+    "did",
+    "made",
+    "took",
+    "got"
+   ]
+  },
+  {
+   "id": "en-vocab-022",
+   "q": "Doplň.  Can you ...... me a favour and open the window?",
+   "opts": [
+    "give",
+    "make",
+    "do",
+    "take"
+   ]
+  },
+  {
+   "id": "en-vocab-023",
+   "q": "Doplň.  They ...... a lot of fun at the school party.",
+   "opts": [
+    "had",
+    "did",
+    "made",
+    "took"
+   ]
+  },
+  {
+   "id": "en-vocab-024",
+   "q": "Doplň.  Please ...... attention to what the teacher is saying.",
+   "opts": [
+    "pay",
+    "do",
+    "make",
+    "take"
+   ]
+  },
+  {
+   "id": "en-vocab-025",
+   "q": "Doplň.  After a long talk with her parents, she ...... a decision.",
+   "opts": [
+    "did",
+    "made",
+    "got",
+    "had"
+   ]
+  },
+  {
+   "id": "en-vocab-026",
+   "q": "Doplň.  She jumped for joy and her ...... was clear to everybody. (happy)",
+   "opts": [
+    "happyness",
+    "happily",
+    "happiness",
+    "unhappy"
+   ]
+  },
+  {
+   "id": "en-vocab-027",
+   "q": "Doplň.  He is a very ...... boy and always has new ideas. (create)",
+   "opts": [
+    "creative",
+    "creatively",
+    "creation",
+    "creator"
+   ]
+  },
+  {
+   "id": "en-vocab-028",
+   "q": "Doplň.  She drives very ......, so she never has accidents. (care)",
+   "opts": [
+    "careful",
+    "carefully",
+    "careless",
+    "carelessly"
+   ]
+  },
+  {
+   "id": "en-vocab-029",
+   "q": "Doplň.  It was ...... to leave the door open at night. (wise)",
+   "opts": [
+    "inwise",
+    "unwise",
+    "miswise",
+    "nonwise"
+   ]
+  },
+  {
+   "id": "en-vocab-030",
+   "q": "Doplň.  The opposite of 'possible' is ......",
+   "opts": [
+    "unpossible",
+    "impossible",
+    "inpossible",
+    "dispossible"
+   ]
+  },
+  {
+   "id": "en-vocab-031",
+   "q": "Doplň.  The opposite of 'honest' is ......",
+   "opts": [
+    "mishonest",
+    "inhonest",
+    "dishonest",
+    "unhonest"
+   ]
+  },
+  {
+   "id": "en-vocab-032",
+   "q": "Doplň.  A person who plays the piano is a ......",
+   "opts": [
+    "pianist",
+    "pianor",
+    "pianoer",
+    "pianian"
+   ]
+  },
+  {
+   "id": "en-vocab-033",
+   "q": "Doplň.  The film was so ......, I nearly fell asleep. (bore)",
+   "opts": [
+    "boring",
+    "boringly",
+    "bored",
+    "bore"
+   ]
+  }
+ ]
+}

@@ -7,6 +7,8 @@ const rawDir = 'content/raw';
 const verdictFile = 'content/verdicts.json'; // { "<id>": "ok" | "drop" }  (výsledok nezávislej kontroly)
 const useAll = process.argv.includes('--all');
 const verdicts = fs.existsSync(verdictFile) ? JSON.parse(fs.readFileSync(verdictFile, 'utf8')) : {};
+// Stav overenia z auditu (content/audit/ver.json: id -> kód, napr. "c+a" = vypočítané + adverzárne OK)
+const audit = fs.existsSync('content/audit/ver.json') ? JSON.parse(fs.readFileSync('content/audit/ver.json', 'utf8')) : {};
 const passages = {};
 const questions = [];
 let dropped = 0;
@@ -14,8 +16,11 @@ for (const f of fs.readdirSync(rawDir).filter((x) => x.endsWith('.json')).sort()
   const d = JSON.parse(fs.readFileSync(path.join(rawDir, f), 'utf8'));
   const prefix = d.batch;
   for (const q of d.questions) {
+    if (q.drop) { dropped++; continue; } // vyradené pri audite
     if (!useAll && verdicts[q.id] !== 'ok') { dropped++; continue; }
     const o = { id: q.id, cat: q.cat, sub: q.sub, lang: q.lang, diff: q.diff, q: q.q, opts: q.opts, a: q.a, why: q.why };
+    if (audit[q.id]) o.ver = audit[q.id];
+    if (q.grp) o.grp = q.grp;
     if (q.pid) { const key = `${prefix}:${q.pid}`; o.pid = key; passages[key] = d.passages[q.pid]; }
     questions.push(o);
   }

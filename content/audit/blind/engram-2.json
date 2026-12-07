@@ -1,0 +1,337 @@
+{
+ "pack": "engram-2",
+ "cat": "en",
+ "passages": {},
+ "questions": [
+  {
+   "id": "en-gram-034",
+   "q": "He ...... his leg while he was skiing.",
+   "opts": [
+    "breaks",
+    "broke",
+    "was breaking",
+    "has broken"
+   ]
+  },
+  {
+   "id": "en-gram-035",
+   "q": "Wait a moment! I ...... you with those heavy bags.",
+   "opts": [
+    "will help",
+    "help",
+    "helped",
+    "am helping"
+   ]
+  },
+  {
+   "id": "en-gram-036",
+   "q": "Next summer I ...... visit my grandparents; we have already booked the tickets.",
+   "opts": [
+    "did",
+    "would",
+    "am going to",
+    "will"
+   ]
+  },
+  {
+   "id": "en-gram-037",
+   "q": "She will phone you as soon as she ...... home.",
+   "opts": [
+    "got",
+    "gets",
+    "will get",
+    "would get"
+   ]
+  },
+  {
+   "id": "en-gram-038",
+   "q": "I think the weather ...... better tomorrow.",
+   "opts": [
+    "is being",
+    "will be",
+    "is",
+    "was"
+   ]
+  },
+  {
+   "id": "en-gram-039",
+   "q": "English ...... in many countries around the world.",
+   "opts": [
+    "has speak",
+    "speaks",
+    "is spoken",
+    "is speaking"
+   ]
+  },
+  {
+   "id": "en-gram-040",
+   "q": "This bridge ...... in 1998.",
+   "opts": [
+    "is built",
+    "built",
+    "has built",
+    "was built"
+   ]
+  },
+  {
+   "id": "en-gram-041",
+   "q": "The new library ...... by the mayor next month.",
+   "opts": [
+    "will be opened",
+    "opened",
+    "will open",
+    "is opening"
+   ]
+  },
+  {
+   "id": "en-gram-042",
+   "q": "These photos ...... by my uncle last year.",
+   "opts": [
+    "are taken",
+    "have taken",
+    "took",
+    "were taken"
+   ]
+  },
+  {
+   "id": "en-gram-043",
+   "q": "A lot of money ...... on this project so far.",
+   "opts": [
+    "has been spent",
+    "was spent",
+    "has spent",
+    "have been spent"
+   ]
+  },
+  {
+   "id": "en-gram-044",
+   "q": "You ...... wear a seat belt in the car; it is the law.",
+   "opts": [
+    "can",
+    "needn't",
+    "must",
+    "might"
+   ]
+  },
+  {
+   "id": "en-gram-045",
+   "q": "You ...... pay for the museum today. It's free.",
+   "opts": [
+    "can't",
+    "shouldn't",
+    "mustn't",
+    "don't have to"
+   ]
+  },
+  {
+   "id": "en-gram-046",
+   "q": "It is forbidden! Students ...... use their phones during the exam.",
+   "opts": [
+    "don't have to",
+    "needn't",
+    "can",
+    "mustn't"
+   ]
+  },
+  {
+   "id": "en-gram-047",
+   "q": "When I was five, I ...... swim.",
+   "opts": [
+    "could",
+    "must",
+    "may",
+    "can"
+   ]
+  },
+  {
+   "id": "en-gram-048",
+   "q": "He ...... be at home. His car isn't outside.",
+   "opts": [
+    "can't",
+    "should",
+    "must",
+    "needn't"
+   ]
+  },
+  {
+   "id": "en-gram-049",
+   "q": "She has been working all night. She ...... be very tired.",
+   "opts": [
+    "must",
+    "can't",
+    "needn't",
+    "mustn't"
+   ]
+  },
+  {
+   "id": "en-gram-050",
+   "q": "Tom is ...... than his sister.",
+   "opts": [
+    "the taller",
+    "more tall",
+    "tallest",
+    "taller"
+   ]
+  },
+  {
+   "id": "en-gram-051",
+   "q": "This is the ...... film I have ever seen.",
+   "opts": [
+    "most boring",
+    "more boring",
+    "boringest",
+    "boringer"
+   ]
+  },
+  {
+   "id": "en-gram-052",
+   "q": "My English is ...... than it was last year.",
+   "opts": [
+    "gooder",
+    "better",
+    "more good",
+    "best"
+   ]
+  },
+  {
+   "id": "en-gram-053",
+   "q": "The more you practise, ...... you play.",
+   "opts": [
+    "the best",
+    "the good",
+    "the better",
+    "better"
+   ]
+  },
+  {
+   "id": "en-gram-054",
+   "q": "This exercise is ...... difficult than the last one.",
+   "opts": [
+    "less",
+    "least",
+    "fewer",
+    "lesser"
+   ]
+  },
+  {
+   "id": "en-gram-056",
+   "q": "If it rains tomorrow, we ...... at home.",
+   "opts": [
+    "would stay",
+    "had stayed",
+    "will stay",
+    "stayed"
+   ]
+  },
+  {
+   "id": "en-gram-057",
+   "q": "If I ...... a million euros, I would buy a big house.",
+   "opts": [
+    "had",
+    "have",
+    "will have",
+    "would have"
+   ]
+  },
+  {
+   "id": "en-gram-058",
+   "q": "If she had studied harder, she ...... the exam.",
+   "opts": [
+    "would pass",
+    "will pass",
+    "would have passed",
+    "had passed"
+   ]
+  },
+  {
+   "id": "en-gram-059",
+   "q": "What would you do if you ...... lost in a big city?",
+   "opts": [
+    "would be",
+    "will be",
+    "were",
+    "are"
+   ]
+  },
+  {
+   "id": "en-gram-060",
+   "q": "If they ...... the bus, they wouldn't have been late.",
+   "opts": [
+    "haven't missed",
+    "hadn't missed",
+    "didn't miss",
+    "wouldn't miss"
+   ]
+  },
+  {
+   "id": "en-gram-061",
+   "q": "There is ...... in the fridge. It is completely empty.",
+   "opts": [
+    "something",
+    "nothing",
+    "everything",
+    "anything"
+   ]
+  },
+  {
+   "id": "en-gram-062",
+   "q": "Nobody ...... how to open this door.",
+   "opts": [
+    "don't know",
+    "knows",
+    "know",
+    "doesn't know"
+   ]
+  },
+  {
+   "id": "en-gram-063",
+   "q": "Everybody ...... happy after the match yesterday.",
+   "opts": [
+    "have been",
+    "was",
+    "are",
+    "were"
+   ]
+  },
+  {
+   "id": "en-gram-064",
+   "q": "The film starts ...... 8 o'clock.",
+   "opts": [
+    "at",
+    "in",
+    "by",
+    "on"
+   ]
+  },
+  {
+   "id": "en-gram-065",
+   "q": "My birthday is ...... 14 March.",
+   "opts": [
+    "at",
+    "on",
+    "in",
+    "by"
+   ]
+  },
+  {
+   "id": "en-gram-066",
+   "q": "She was born ...... 2010.",
+   "opts": [
+    "on",
+    "in",
+    "at",
+    "since"
+   ]
+  },
+  {
+   "id": "en-gram-067",
+   "q": "He is afraid ...... spiders.",
+   "opts": [
+    "about",
+    "of",
+    "with",
+    "from"
+   ]
+  }
+ ]
+}

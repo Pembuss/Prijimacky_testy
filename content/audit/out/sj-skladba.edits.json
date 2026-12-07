@@ -1,0 +1,93 @@
+{
+ "sj-skladba-008": {
+  "changed": [
+   "q"
+  ],
+  "note": "Zadanie už neprezrádza súvetie a zodpovedá možnostiam."
+ },
+ "sj-skladba-009": {
+  "changed": [
+   "q"
+  ],
+  "note": "Odstránená neobratná formulácia „vzťah medzi vetami v druhej vete“."
+ },
+ "sj-skladba-010": {
+  "changed": [
+   "q",
+   "opts",
+   "a",
+   "why"
+  ],
+  "note": "Gramaticky upravené zadanie, možnosti zoradené (kľúč 2 → index 2)."
+ },
+ "sj-skladba-015": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Dištraktory predĺžené na dĺžku správnej odpovede."
+ },
+ "sj-skladba-025": {
+  "changed": [
+   "q",
+   "why"
+  ],
+  "note": "DIRECTIVE: veta s rôznymi podmetmi, aby bol počet viet jednoznačný; aktualizované why."
+ },
+ "sj-skladba-039": {
+  "changed": [
+   "q"
+  ],
+  "note": "„spojenie“ → „spojka“."
+ },
+ "sj-skladba-041": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Vyrovnané dĺžky možností."
+ },
+ "sj-skladba-044": {
+  "changed": [
+   "why"
+  ],
+  "note": "why: „vždy“ nahradené presnejším pravidlom s výnimkou predložky."
+ },
+ "sj-skladba-055": {
+  "changed": [
+   "opts",
+   "why"
+  ],
+  "note": "Možnosť biely (prezrádzala odpoveď) nahradená slovom múdry."
+ },
+ "sj-skladba-056": {
+  "changed": [
+   "opts",
+   "why"
+  ],
+  "note": "Nové možnosti (odlišné od 054); why opravené – ŕ, ĺ nie sú samohlásky."
+ },
+ "sj-skladba-059": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Neprirodzený dištraktor nahradený, dĺžky vyrovnané."
+ },
+ "sj-skladba-062": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Vyrovnané dĺžky možností."
+ },
+ "sj-skladba-071": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Správna možnosť skrátená (bez príkladov), dĺžky vyrovnané."
+ },
+ "sj-skladba-078": {
+  "changed": [
+   "q",
+   "why"
+  ],
+  "note": "Zadanie fakticky spresnené (1843 dohoda, kodifikácia 1846)."
+ }
+}

@@ -1,0 +1,384 @@
+{
+ "pack": "mat-1",
+ "cat": "mat",
+ "passages": {
+  "mat:p1": "The morning bus from Žilina to Martin leaves at 8:15 and arrives at 9:00. The distance between the two towns is 45 km. The return bus leaves Martin at 16:30 and the journey takes 5 minutes longer than in the morning.",
+  "mat:p2": "Recipe for pancakes (for 4 people): 200 g of flour, 3 eggs, 500 ml of milk and 40 g of sugar. Mix everything together and fry the pancakes in a hot pan.",
+  "mat:p3": "In a class of 24 students, one third walk to school and one quarter come by bus. The remaining students come either by bike or by car, and these two groups are equally large.",
+  "mat:p4": "Peter wrote four tests, each of them out of 25 points. He scored 14, 18, 16 and 20 points.",
+  "mat:p5": "Obdĺžniková záhrada má rozmery 18 m a 12 m a je dookola oplotená. Tretinu jej plochy zaberajú zemiaky, štvrtinu zelenina a zvyšok je trávnik.",
+  "mat:p6": "Mária vyšla z domu o 9:30 na bicykli a išla stálou rýchlosťou 18 km/h. K jazeru dorazila za 40 minút. Pri jazere oddychovala presne hodinu a potom sa vrátila rovnakou cestou pešo rýchlosťou 6 km/h.",
+  "mat:p7": "A swimming pool has the shape of a cuboid. It is 25 m long, 10 m wide and 2 m deep.",
+  "mat:p8": "In a school shop a notebook costs €2.40 and a pack of 5 notebooks costs €10. A pen costs €0.80, but if you buy 10 or more pens, you get a 20% discount on all of them.",
+  "mat:p9": "V škole je 150 žiakov, z toho 60 % tvoria chlapci. Futbal hrá polovica chlapcov a tretina dievčat."
+ },
+ "questions": [
+  {
+   "id": "mat-001",
+   "pid": "mat:p1",
+   "q": "At what time does the return bus arrive in Žilina?",
+   "opts": [
+    "17:25",
+    "17:30",
+    "17:20",
+    "17:15"
+   ]
+  },
+  {
+   "id": "mat-002",
+   "pid": "mat:p1",
+   "q": "What is the average speed of the morning bus?",
+   "opts": [
+    "60 km/h",
+    "75 km/h",
+    "50 km/h",
+    "45 km/h"
+   ]
+  },
+  {
+   "id": "mat-003",
+   "pid": "mat:p1",
+   "q": "Tom needs 18 minutes to walk to the bus station and wants to be there 12 minutes before the morning bus leaves. At what time must he leave home?",
+   "opts": [
+    "8:03",
+    "7:33",
+    "7:57",
+    "7:45"
+   ]
+  },
+  {
+   "id": "mat-004",
+   "pid": "mat:p2",
+   "q": "How much flour is needed for pancakes for 10 people?",
+   "opts": [
+    "500 g",
+    "450 g",
+    "800 g",
+    "400 g"
+   ]
+  },
+  {
+   "id": "mat-005",
+   "pid": "mat:p2",
+   "q": "How much milk is needed for pancakes for 6 people?",
+   "opts": [
+    "800 ml",
+    "750 ml",
+    "700 ml",
+    "1 000 ml"
+   ]
+  },
+  {
+   "id": "mat-006",
+   "pid": "mat:p2",
+   "q": "How many eggs are needed for pancakes for 12 people?",
+   "opts": [
+    "9",
+    "8",
+    "12",
+    "10"
+   ]
+  },
+  {
+   "id": "mat-007",
+   "pid": "mat:p3",
+   "q": "How many students walk to school?",
+   "opts": [
+    "6",
+    "12",
+    "8",
+    "10"
+   ]
+  },
+  {
+   "id": "mat-008",
+   "pid": "mat:p3",
+   "q": "How many students come by bike?",
+   "opts": [
+    "6",
+    "10",
+    "5",
+    "4"
+   ]
+  },
+  {
+   "id": "mat-009",
+   "pid": "mat:p3",
+   "q": "How many more students walk than come by bike?",
+   "opts": [
+    "3",
+    "2",
+    "4",
+    "8"
+   ]
+  },
+  {
+   "id": "mat-010",
+   "pid": "mat:p4",
+   "q": "What is the arithmetic mean of Peter's four test scores?",
+   "opts": [
+    "68",
+    "17",
+    "16",
+    "18"
+   ]
+  },
+  {
+   "id": "mat-011",
+   "pid": "mat:p4",
+   "q": "Peter writes a fifth test, also out of 25 points. How many points does he need to get so that the mean of all five tests is 18?",
+   "opts": [
+    "18",
+    "22",
+    "20",
+    "24"
+   ]
+  },
+  {
+   "id": "mat-012",
+   "pid": "mat:p4",
+   "q": "What percentage of the maximum points did Peter get in his best test?",
+   "opts": [
+    "80%",
+    "70%",
+    "85%",
+    "75%"
+   ]
+  },
+  {
+   "id": "mat-013",
+   "pid": "mat:p5",
+   "q": "Aký dlhý je plot okolo záhrady?",
+   "opts": [
+    "60 m",
+    "120 m",
+    "216 m",
+    "30 m"
+   ]
+  },
+  {
+   "id": "mat-014",
+   "pid": "mat:p5",
+   "q": "Na akej ploche záhrady rastú zemiaky?",
+   "opts": [
+    "54 m²",
+    "60 m²",
+    "90 m²",
+    "72 m²"
+   ]
+  },
+  {
+   "id": "mat-015",
+   "pid": "mat:p5",
+   "q": "Aká veľká je plocha trávnika?",
+   "opts": [
+    "126 m²",
+    "144 m²",
+    "72 m²",
+    "90 m²"
+   ]
+  },
+  {
+   "id": "mat-016",
+   "pid": "mat:p6",
+   "q": "Ako ďaleko je jazero od domu Márie?",
+   "opts": [
+    "9 km",
+    "24 km",
+    "6 km",
+    "12 km"
+   ]
+  },
+  {
+   "id": "mat-017",
+   "pid": "mat:p6",
+   "q": "O koľkej sa Mária vrátila domov?",
+   "opts": [
+    "11:10",
+    "12:10",
+    "12:50",
+    "13:10"
+   ]
+  },
+  {
+   "id": "mat-018",
+   "pid": "mat:p6",
+   "q": "Ako dlho bola Mária mimo domu?",
+   "opts": [
+    "3 h 40 min",
+    "4 h 40 min",
+    "3 h 30 min",
+    "3 h 10 min"
+   ]
+  },
+  {
+   "id": "mat-019",
+   "pid": "mat:p7",
+   "q": "How many litres of water does the pool hold when it is full?",
+   "opts": [
+    "5 000 000 L",
+    "50 000 L",
+    "250 000 L",
+    "500 000 L"
+   ]
+  },
+  {
+   "id": "mat-020",
+   "pid": "mat:p7",
+   "q": "A pump delivers 50 m³ of water per hour. How long does it take to fill the empty pool completely?",
+   "opts": [
+    "12.5 hours",
+    "25 hours",
+    "10 hours",
+    "5 hours"
+   ]
+  },
+  {
+   "id": "mat-021",
+   "pid": "mat:p7",
+   "q": "What is the total area of the four side walls of the pool (without the bottom)?",
+   "opts": [
+    "250 m²",
+    "190 m²",
+    "100 m²",
+    "140 m²"
+   ]
+  },
+  {
+   "id": "mat-022",
+   "pid": "mat:p8",
+   "q": "What is the lowest price for which you can buy 10 notebooks?",
+   "opts": [
+    "€20",
+    "€24",
+    "€22",
+    "€18"
+   ]
+  },
+  {
+   "id": "mat-023",
+   "pid": "mat:p8",
+   "q": "How much do 10 pens cost?",
+   "opts": [
+    "€8.00",
+    "€6.40",
+    "€7.20",
+    "€6.00"
+   ]
+  },
+  {
+   "id": "mat-024",
+   "pid": "mat:p8",
+   "q": "How much money do you save on each notebook when buying a pack of 5 instead of single notebooks?",
+   "opts": [
+    "€0.20",
+    "€0.40",
+    "€2.00",
+    "€0.50"
+   ]
+  },
+  {
+   "id": "mat-025",
+   "pid": "mat:p9",
+   "q": "Koľko dievčat je v škole?",
+   "opts": [
+    "90",
+    "60",
+    "40",
+    "50"
+   ]
+  },
+  {
+   "id": "mat-026",
+   "pid": "mat:p9",
+   "q": "Koľko žiakov školy hrá futbal?",
+   "opts": [
+    "65",
+    "50",
+    "55",
+    "75"
+   ]
+  },
+  {
+   "id": "mat-027",
+   "pid": "mat:p9",
+   "q": "Koľko žiakov školy nehrá futbal?",
+   "opts": [
+    "85",
+    "95",
+    "65",
+    "75"
+   ]
+  },
+  {
+   "id": "mat-028",
+   "q": "Five notebooks cost €6. How much do eight notebooks cost at the same price?",
+   "opts": [
+    "€10.40",
+    "€9.00",
+    "€7.50",
+    "€9.60"
+   ]
+  },
+  {
+   "id": "mat-029",
+   "q": "Auto spotrebuje 7 litrov benzínu na 100 km. Koľko litrov spotrebuje na 250 km?",
+   "opts": [
+    "14 l",
+    "17,5 l",
+    "15,5 l",
+    "21 l"
+   ]
+  },
+  {
+   "id": "mat-030",
+   "q": "Six workers build a wall in 12 days. How many days would nine workers need if they all work at the same speed?",
+   "opts": [
+    "18 days",
+    "8 days",
+    "10 days",
+    "6 days"
+   ]
+  },
+  {
+   "id": "mat-031",
+   "q": "Four pipes fill a tank in 15 hours. How long will it take six identical pipes?",
+   "opts": [
+    "8 hours",
+    "10 hours",
+    "12 hours",
+    "22.5 hours"
+   ]
+  },
+  {
+   "id": "mat-032",
+   "q": "Stroj vyrobí 45 fliaš za 9 minút. Koľko fliaš vyrobí za jednu hodinu?",
+   "opts": [
+    "405",
+    "270",
+    "600",
+    "300"
+   ]
+  },
+  {
+   "id": "mat-033",
+   "q": "A cyclist riding at 20 km/h needs 3 hours for a journey. How long will the same journey take at 15 km/h?",
+   "opts": [
+    "4 hours",
+    "3 hours 45 minutes",
+    "5 hours",
+    "2 hours 15 minutes"
+   ]
+  },
+  {
+   "id": "mat-034",
+   "q": "A wheel has a diameter of 70 cm. Using π = 22/7, how far does it travel in 10 full rotations?",
+   "opts": [
+    "44 m",
+    "22 m",
+    "11 m",
+    "15.4 m"
+   ]
+  }
+ ]
+}

@@ -152,3 +152,35 @@ export const adminCreateUser = (username: string, password: string, display_name
   adminCall({ action: 'create', username: username.trim().toLowerCase(), password, display_name, email: toEmail(username) });
 export const adminResetPassword = (id: string, password: string) => adminCall({ action: 'reset', id, password });
 export const adminDeleteUser = (id: string) => adminCall({ action: 'delete', id });
+
+// ---------- nahlasovanie chýb v otázkach ----------
+export interface Report { id: string; question_id: string; user_id: string; attempt_id: string | null; note: string | null; status: 'new' | 'fixed' | 'dismissed'; created_at: string }
+const LS_REPORTS = 'pm_reports_local';
+
+export async function reportQuestion(question_id: string, note: string, attempt_id?: string): Promise<void> {
+  if (!sb) {
+    const all = readJson<Report[]>(LS_REPORTS, []);
+    all.push({ id: crypto.randomUUID(), question_id, user_id: 'local', attempt_id: attempt_id ?? null, note, status: 'new', created_at: new Date().toISOString() });
+    localStorage.setItem(LS_REPORTS, JSON.stringify(all));
+    return;
+  }
+  const { data: u } = await sb.auth.getUser();
+  const { error } = await sb.from('question_reports').insert({ question_id, user_id: u.user?.id, attempt_id: attempt_id ?? null, note: note.trim() || null });
+  if (error) throw error;
+}
+
+export async function adminListReports(): Promise<Report[]> {
+  const { data, error } = await sb!.from('question_reports').select('*').order('created_at', { ascending: false }).limit(1000);
+  if (error) throw error;
+  return data as Report[];
+}
+export async function adminSetReportStatus(id: string, status: Report['status']) {
+  const { error } = await sb!.from('question_reports').update({ status }).eq('id', id);
+  if (error) throw error;
+}
+export interface QStat { qid: string; shown: number; skipped: number; c0: number; c1: number; c2: number; c3: number }
+export async function adminQuestionStats(): Promise<QStat[]> {
+  const { data, error } = await sb!.rpc('question_stats');
+  if (error) throw error;
+  return data as QStat[];
+}

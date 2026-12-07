@@ -1,0 +1,261 @@
+{
+ "real-001": {
+  "ans": "b",
+  "how": "source",
+  "src": "text (passage)",
+  "evidence": "Knieža Rastislav požiadal byzantského cisára o učiteľov",
+  "note": ""
+ },
+ "real-002": {
+  "ans": "a",
+  "how": "source",
+  "src": "text (passage)",
+  "evidence": "Pre Slovanov vytvorili písmo hlaholiku",
+  "note": ""
+ },
+ "real-003": {
+  "ans": "b",
+  "how": "source",
+  "src": "text (passage)",
+  "evidence": "ktorí by ľudu hovorili v zrozumiteľnej reči",
+  "note": ""
+ },
+ "real-004": {
+  "ans": "c",
+  "how": "source",
+  "src": "text (passage)",
+  "evidence": "Ornamenty maľovali ženy vápnom",
+  "note": ""
+ },
+ "real-005": {
+  "ans": "a",
+  "how": "source",
+  "src": "text (passage)",
+  "evidence": "Čičmany sú dnes pamiatkovou rezerváciou ľudovej architektúry. Takou rezerváciou je aj Vlkolínec",
+  "note": ""
+ },
+ "real-006": {
+  "ans": "a",
+  "how": "source",
+  "src": "text (passage)",
+  "evidence": "lebo to bol dostupný stavebný materiál",
+  "note": ""
+ },
+ "real-007": {
+  "ans": "d",
+  "how": "source",
+  "src": "text (passage)",
+  "evidence": "Ťažilo sa tu striebro a zlato.",
+  "note": ""
+ },
+ "real-008": {
+  "ans": "b",
+  "how": "source",
+  "src": "text (passage)",
+  "evidence": "tajchov, ktoré zásobovali čerpadlá a stroje vodou",
+  "note": ""
+ },
+ "real-009": {
+  "ans": "a",
+  "how": "source",
+  "src": "text (passage)",
+  "evidence": "V roku 1762 tu vznikla Banícka akadémia, jedna z prvých technických škôl na svete.",
+  "note": ""
+ },
+ "real-010": {
+  "ans": "a",
+  "how": "source",
+  "src": "text (passage)",
+  "evidence": "Základom sa stalo stredoslovenské nárečie",
+  "note": ""
+ },
+ "real-011": {
+  "ans": "d",
+  "how": "source",
+  "src": "text (passage)",
+  "evidence": "ktorým hovorila veľká časť obyvateľov",
+  "note": ""
+ },
+ "real-012": {
+  "ans": "d",
+  "how": "source",
+  "src": "text (passage)",
+  "evidence": "Pred tým sa používala bernolákovčina",
+  "note": ""
+ },
+ "real-013": {
+  "ans": "b",
+  "how": "source",
+  "src": "text (passage)",
+  "evidence": "trvalo do Popolcovej stredy",
+  "note": ""
+ },
+ "real-014": {
+  "ans": "a",
+  "how": "source",
+  "src": "text (passage)",
+  "evidence": "Po fašiangoch nasledoval pôst",
+  "note": ""
+ },
+ "real-015": {
+  "ans": "b",
+  "how": "source",
+  "src": "text (passage)",
+  "evidence": "Posledné dni ... hojné jedlá ... Po fašiangoch nasledoval pôst, počas ktorého sa ľudia zdržiavali ... mäsitých jedál.",
+  "note": ""
+ },
+ "real-016": {
+  "ans": "c",
+  "how": "source",
+  "src": "text (passage)",
+  "evidence": "close to the borders with Austria and Hungary",
+  "note": ""
+ },
+ "real-017": {
+  "ans": "b",
+  "how": "source",
+  "src": "text (passage)",
+  "evidence": "Hungarian kings were crowned in St Martin's Cathedral",
+  "note": ""
+ },
+ "real-018": {
+  "ans": "b",
+  "how": "source",
+  "src": "text (passage)",
+  "evidence": "Above the river stands Bratislava Castle, which is one of the symbols of the city.",
+  "note": ""
+ },
+ "real-019": {
+  "ans": "c",
+  "how": "source",
+  "src": "text (passage)",
+  "evidence": "takes place on 24 December, on Christmas Eve",
+  "note": ""
+ },
+ "real-020": {
+  "ans": "d",
+  "how": "source",
+  "src": "text (passage)",
+  "evidence": "begins with a thin wafer eaten with honey",
+  "note": ""
+ },
+ "real-021": {
+  "ans": "a",
+  "how": "source",
+  "src": "text (passage)",
+  "evidence": "they believe that a good fast will bring them luck",
+  "note": ""
+ },
+ "real-022": {
+  "ans": "b",
+  "how": "source",
+  "src": "text (passage)",
+  "evidence": "Spišské Podhradie in eastern Slovakia",
+  "note": ""
+ },
+ "real-023": {
+  "ans": "d",
+  "how": "source",
+  "src": "text (passage)",
+  "evidence": "Today it is a ruin, but visitors can walk through its courtyards and towers.",
+  "note": ""
+ },
+ "real-024": {
+  "ans": "b",
+  "how": "source",
+  "src": "text (passage)",
+  "evidence": "Together with Levoča and Spišská Kapitula, it is on the UNESCO World Heritage List.",
+  "note": ""
+ },
+ "real-025": {
+  "ans": "d",
+  "how": "source",
+  "src": "text (passage)",
+  "evidence": "wireless telegraphy, which means sending messages without wires",
+  "note": ""
+ },
+ "real-026": {
+  "ans": "c",
+  "how": "source",
+  "src": "text (passage)",
+  "evidence": "Jozef Murgaš, who was a priest and a painter",
+  "note": ""
+ },
+ "real-027": {
+  "ans": "c",
+  "how": "source",
+  "src": "text (passage)",
+  "evidence": "Aurel Stodola, a professor in Zurich",
+  "note": ""
+ },
+ "real-028": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Váh",
+  "evidence": "Váh je najdlhšia slovenská rieka. (infobox: 403 km)",
+  "note": ""
+ },
+ "real-029": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Danube",
+  "evidence": "through the Danube Delta in Romania into the Black Sea",
+  "note": ""
+ },
+ "real-030": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Slovensko",
+  "evidence": "Susedí s Českom, Poľskom, Ukrajinou, Maďarskom a Rakúskom (zhrnutie článku).",
+  "note": "Slovinsko nie je susedom."
+ },
+ "real-031": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Geography_of_Slovakia",
+  "evidence": "Tatras are the highest mountain range in the Carpathian Mountains; Gerlachovský štít 2,655 m",
+  "note": ""
+ },
+ "real-032": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Ďumbier_(vrch)",
+  "evidence": "Ďumbier (2 045,9 m n. m.) je najvyšší vrch Nízkych Tatier.",
+  "note": ""
+ },
+ "real-033": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Vrátna_dolina",
+  "evidence": "Vrátna dolina alebo skrátene Vrátna je dolina v Krivánskej Malej Fatre.",
+  "note": ""
+ },
+ "real-034": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Suchá_Belá",
+  "evidence": "zrušené k 1. 6. 2016, dôvod: stalo sa súčasťou zón NP Slovenský raj.",
+  "note": ""
+ },
+ "real-035": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Pieninský_národný_park",
+  "evidence": "Je známy predovšetkým vďaka prielomu rieky Dunajec ... Pltníci na Dunajci",
+  "note": ""
+ },
+ "real-036": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Podunajská_nížina",
+  "evidence": "na juhozápadnom Slovensku; en.wiki: plain of approximately 8,000 km² ... south-western Slovakia",
+  "note": "Výrok 'najväčšia' som doslovne v zdroji nenašiel; jediná juhozápadná nížina z možností, Záhorská je menšia a na západe."
+ },
+ "real-037": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Záhorie",
+  "evidence": "Na východe Malými Karpatami. Zo severozápadu Záhorie ohraničuje rieka Morava",
+  "note": ""
+ }
+}

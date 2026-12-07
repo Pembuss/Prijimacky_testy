@@ -1,0 +1,756 @@
+{
+ "pack": "engram-1",
+ "passages": {},
+ "questions": [
+  {
+   "id": "en-gram-001",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "My brother wants to be ...... engineer when he grows up.",
+   "opts": [
+    "an",
+    "a",
+    "the",
+    "no article"
+   ],
+   "correct": "a",
+   "why": "Engineer začína samohláskovým zvukom, preto an."
+  },
+  {
+   "id": "en-gram-002",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "My sister plays ...... piano every evening.",
+   "opts": [
+    "a",
+    "the",
+    "an",
+    "no article"
+   ],
+   "correct": "b",
+   "why": "S názvami hudobných nástrojov pri hraní sa používa the."
+  },
+  {
+   "id": "en-gram-003",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "She goes to ...... school by bus every morning.",
+   "opts": [
+    "the",
+    "a",
+    "no article",
+    "an"
+   ],
+   "correct": "c",
+   "why": "Go to school (ako žiak) je ustálené spojenie bez člena."
+  },
+  {
+   "id": "en-gram-004",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Is there ...... university in your town?",
+   "opts": [
+    "an",
+    "the",
+    "no article",
+    "a"
+   ],
+   "correct": "d",
+   "why": "University sa začína zvukom /j/ (spoluhláska), preto a."
+  },
+  {
+   "id": "en-gram-005",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "I bought a jacket and a scarf yesterday. ...... jacket was expensive.",
+   "opts": [
+    "A",
+    "The",
+    "An",
+    "no article"
+   ],
+   "correct": "b",
+   "why": "Už spomenutá vec dostáva určitý člen the."
+  },
+  {
+   "id": "en-gram-006",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "She spoke so ...... that nobody could hear her.",
+   "opts": [
+    "quiet",
+    "quieter",
+    "quietly",
+    "quietest"
+   ],
+   "correct": "c",
+   "why": "Sloveso spoke určujeme príslovkou, quiet+ly."
+  },
+  {
+   "id": "en-gram-007",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Anna studied ...... for the exam, so she passed.",
+   "opts": [
+    "hardly",
+    "harder",
+    "hardness",
+    "hard"
+   ],
+   "correct": "d",
+   "why": "Hard je aj príslovka (usilovne); hardly znamená sotva."
+  },
+  {
+   "id": "en-gram-008",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "It was ...... a cold day that we stayed at home.",
+   "opts": [
+    "such",
+    "so",
+    "too",
+    "very"
+   ],
+   "correct": "a",
+   "why": "Pred a + prídavné meno + podstatné meno sa používa such."
+  },
+  {
+   "id": "en-gram-009",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "The water is ...... cold to swim in.",
+   "opts": [
+    "enough",
+    "so",
+    "too",
+    "very"
+   ],
+   "correct": "c",
+   "why": "Too + adj + to + sloveso vyjadruje „príliš ... na to, aby“."
+  },
+  {
+   "id": "en-gram-010",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "We arrived ...... at the station, so we missed the train.",
+   "opts": [
+    "lately",
+    "latest",
+    "lateness",
+    "late"
+   ],
+   "correct": "d",
+   "why": "Late je príslovka aj prídavné meno (neskoro); lately znamená v poslednom čase."
+  },
+  {
+   "id": "en-gram-011",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "The film was so ...... that I almost fell asleep.",
+   "opts": [
+    "boring",
+    "bored",
+    "bore",
+    "boringly"
+   ],
+   "correct": "a",
+   "why": "Tvar -ing opisuje, čo vyvoláva pocit (film), -ed opisuje, kto ho cíti."
+  },
+  {
+   "id": "en-gram-012",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "The children were ...... when they saw the huge snowman.",
+   "opts": [
+    "amazing",
+    "amazed",
+    "amaze",
+    "amazingly"
+   ],
+   "correct": "b",
+   "why": "Deti pociťujú údiv, preto -ed."
+  },
+  {
+   "id": "en-gram-013",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Are you ...... in modern art?",
+   "opts": [
+    "interesting",
+    "interest",
+    "interestingly",
+    "interested"
+   ],
+   "correct": "d",
+   "why": "Be interested in; osoba pociťuje záujem, preto -ed."
+  },
+  {
+   "id": "en-gram-014",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "The ...... of the new bridge took three years.",
+   "opts": [
+    "construction",
+    "construct",
+    "constructive",
+    "constructively"
+   ],
+   "correct": "a",
+   "why": "Za členom the je potrebné podstatné meno: construction."
+  },
+  {
+   "id": "en-gram-015",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "It is ...... to cross the road without looking.",
+   "opts": [
+    "danger",
+    "dangerous",
+    "dangerously",
+    "endanger"
+   ],
+   "correct": "b",
+   "why": "Po it is nasleduje prídavné meno: dangerous."
+  },
+  {
+   "id": "en-gram-016",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Look! The children ...... in the garden.",
+   "opts": [
+    "play",
+    "plays",
+    "are playing",
+    "played"
+   ],
+   "correct": "c",
+   "why": "Look! signalizuje dej prebiehajúci práve teraz - prítomný priebehový."
+  },
+  {
+   "id": "en-gram-017",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "My mother usually ...... coffee in the morning.",
+   "opts": [
+    "drinks",
+    "drink",
+    "is drinking",
+    "drank"
+   ],
+   "correct": "a",
+   "why": "Usually vyjadruje zvyk - prítomný jednoduchý, 3. osoba má -s."
+  },
+  {
+   "id": "en-gram-018",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Water ...... at 100 degrees Celsius.",
+   "opts": [
+    "is boiling",
+    "boils",
+    "boil",
+    "boiled"
+   ],
+   "correct": "b",
+   "why": "Všeobecne platný fakt - prítomný jednoduchý."
+  },
+  {
+   "id": "en-gram-019",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Where ...... your cousin live?",
+   "opts": [
+    "do",
+    "is",
+    "does",
+    "has"
+   ],
+   "correct": "c",
+   "why": "Otázka v prítomnom jednoduchom pre 3. osobu: does + základný tvar."
+  },
+  {
+   "id": "en-gram-020",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "I can't talk now. I ...... dinner at the moment.",
+   "opts": [
+    "cook",
+    "cooks",
+    "cooked",
+    "am cooking"
+   ],
+   "correct": "d",
+   "why": "At the moment signalizuje prítomný priebehový čas."
+  },
+  {
+   "id": "en-gram-021",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Yesterday I ...... my keys, so I couldn't open the door.",
+   "opts": [
+    "lose",
+    "lost",
+    "have lost",
+    "was losing"
+   ],
+   "correct": "b",
+   "why": "Yesterday vyžaduje minulý jednoduchý."
+  },
+  {
+   "id": "en-gram-022",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "I ...... TV last night because I was tired.",
+   "opts": [
+    "don't watch",
+    "didn't watched",
+    "didn't watch",
+    "haven't watched"
+   ],
+   "correct": "c",
+   "why": "Zápor v minulom čase: didn't + základný tvar."
+  },
+  {
+   "id": "en-gram-023",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "...... you see the match on Sunday?",
+   "opts": [
+    "Do",
+    "Have",
+    "Were",
+    "Did"
+   ],
+   "correct": "d",
+   "why": "Otázka v minulom jednoduchom (on Sunday - ukončená minulosť): Did."
+  },
+  {
+   "id": "en-gram-024",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Shakespeare ...... many famous plays.",
+   "opts": [
+    "wrote",
+    "has written",
+    "writes",
+    "was written"
+   ],
+   "correct": "a",
+   "why": "Autor, ktorý už nežije, a ukončená minulosť: wrote."
+  },
+  {
+   "id": "en-gram-025",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "I have known him ...... five years.",
+   "opts": [
+    "since",
+    "during",
+    "for",
+    "ago"
+   ],
+   "correct": "c",
+   "why": "For + dĺžka obdobia, since + začiatok obdobia."
+  },
+  {
+   "id": "en-gram-026",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "She has lived in Žilina ...... 2015.",
+   "opts": [
+    "for",
+    "from",
+    "in",
+    "since"
+   ],
+   "correct": "d",
+   "why": "Since + časový bod v minulosti."
+  },
+  {
+   "id": "en-gram-027",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "...... you ever been to Scotland?",
+   "opts": [
+    "Have",
+    "Did",
+    "Are",
+    "Do"
+   ],
+   "correct": "a",
+   "why": "Have you ever been ... je prítomný perfektum."
+  },
+  {
+   "id": "en-gram-028",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "It has been raining ...... three hours.",
+   "opts": [
+    "since",
+    "for",
+    "ago",
+    "during"
+   ],
+   "correct": "b",
+   "why": "For + dĺžka trvania; since by vyžadovalo časový bod."
+  },
+  {
+   "id": "en-gram-029",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "How long ...... you been waiting for the bus?",
+   "opts": [
+    "did",
+    "are",
+    "do",
+    "have"
+   ],
+   "correct": "d",
+   "why": "Prítomný perfektum priebehový: have/has been + -ing."
+  },
+  {
+   "id": "en-gram-030",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "She is out of breath. She ...... for the last twenty minutes.",
+   "opts": [
+    "has been running",
+    "ran",
+    "runs",
+    "is running"
+   ],
+   "correct": "a",
+   "why": "For the last twenty minutes + výsledok teraz: perfektum priebehové."
+  },
+  {
+   "id": "en-gram-031",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Have you finished your homework ......?",
+   "opts": [
+    "ago",
+    "yet",
+    "just now",
+    "yesterday"
+   ],
+   "correct": "b",
+   "why": "V otázke s prítomným perfektom sa používa yet."
+  },
+  {
+   "id": "en-gram-032",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "I ...... TV when the phone rang.",
+   "opts": [
+    "watched",
+    "am watching",
+    "was watching",
+    "have watched"
+   ],
+   "correct": "c",
+   "why": "Dlhší dej prerušený krátkym dejom - minulý priebehový."
+  },
+  {
+   "id": "en-gram-033",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "What ...... you doing at 8 o'clock last night?",
+   "opts": [
+    "were",
+    "did",
+    "have",
+    "are"
+   ],
+   "correct": "a",
+   "why": "Minulý priebehový: were + -ing."
+  },
+  {
+   "id": "en-gram-034",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "He ...... his leg while he was skiing.",
+   "opts": [
+    "was breaking",
+    "broke",
+    "has broken",
+    "breaks"
+   ],
+   "correct": "b",
+   "why": "Krátky prerušujúci dej je v minulom jednoduchom, dlhý v priebehovom."
+  },
+  {
+   "id": "en-gram-035",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Wait a moment! I ...... you with those heavy bags.",
+   "opts": [
+    "am helping",
+    "help",
+    "will help",
+    "helped"
+   ],
+   "correct": "c",
+   "why": "Spontánne rozhodnutie v okamihu hovorenia - will."
+  },
+  {
+   "id": "en-gram-036",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Next summer I ...... visit my grandparents; we have already booked the tickets.",
+   "opts": [
+    "will",
+    "would",
+    "did",
+    "am going to"
+   ],
+   "correct": "d",
+   "why": "Vopred pripravený plán - going to."
+  },
+  {
+   "id": "en-gram-037",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "She will phone you as soon as she ...... home.",
+   "opts": [
+    "will get",
+    "gets",
+    "got",
+    "would get"
+   ],
+   "correct": "b",
+   "why": "Po as soon as sa budúcnosť vyjadruje prítomným časom."
+  },
+  {
+   "id": "en-gram-038",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "I think the weather ...... better tomorrow.",
+   "opts": [
+    "is",
+    "was",
+    "will be",
+    "is being"
+   ],
+   "correct": "c",
+   "why": "Predpoveď/názor (I think) + tomorrow: will."
+  },
+  {
+   "id": "en-gram-039",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "English ...... in many countries around the world.",
+   "opts": [
+    "speaks",
+    "is speaking",
+    "has speak",
+    "is spoken"
+   ],
+   "correct": "d",
+   "why": "Podmet sa nevykonáva dej - prítomné pasívum: is + 3. tvar."
+  },
+  {
+   "id": "en-gram-040",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "This bridge ...... in 1998.",
+   "opts": [
+    "was built",
+    "built",
+    "is built",
+    "has built"
+   ],
+   "correct": "a",
+   "why": "Minulé pasívum: was/were + 3. tvar."
+  },
+  {
+   "id": "en-gram-041",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "The new library ...... by the mayor next month.",
+   "opts": [
+    "will open",
+    "is opening",
+    "will be opened",
+    "opened"
+   ],
+   "correct": "c",
+   "why": "Budúce pasívum: will be + 3. tvar; „by the mayor“ určuje pôvodcu."
+  },
+  {
+   "id": "en-gram-042",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "These photos ...... by my uncle last year.",
+   "opts": [
+    "took",
+    "are taken",
+    "have taken",
+    "were taken"
+   ],
+   "correct": "d",
+   "why": "Minulé pasívum v množnom čísle: were taken."
+  },
+  {
+   "id": "en-gram-043",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "A lot of money ...... on this project so far.",
+   "opts": [
+    "has been spent",
+    "have been spent",
+    "has spent",
+    "was spent"
+   ],
+   "correct": "a",
+   "why": "So far - perfektum; money je nepočítateľné, preto has."
+  },
+  {
+   "id": "en-gram-044",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "You ...... wear a seat belt in the car; it is the law.",
+   "opts": [
+    "can",
+    "must",
+    "might",
+    "needn't"
+   ],
+   "correct": "b",
+   "why": "Povinnosť daná zákonom - must."
+  },
+  {
+   "id": "en-gram-045",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "You ...... pay for the museum today. It's free.",
+   "opts": [
+    "mustn't",
+    "can't",
+    "shouldn't",
+    "don't have to"
+   ],
+   "correct": "d",
+   "why": "Don't have to = nemusíš (nie je nutné)."
+  },
+  {
+   "id": "en-gram-046",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "It is forbidden! Students ...... use their phones during the exam.",
+   "opts": [
+    "mustn't",
+    "needn't",
+    "don't have to",
+    "can"
+   ],
+   "correct": "a",
+   "why": "Mustn't vyjadruje zákaz."
+  },
+  {
+   "id": "en-gram-047",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "When I was five, I ...... swim.",
+   "opts": [
+    "can",
+    "could",
+    "must",
+    "may"
+   ],
+   "correct": "b",
+   "why": "Schopnosť v minulosti - could."
+  },
+  {
+   "id": "en-gram-048",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "He ...... be at home. His car isn't outside.",
+   "opts": [
+    "must",
+    "needn't",
+    "can't",
+    "should"
+   ],
+   "correct": "c",
+   "why": "Can't vyjadruje istý záver, že niečo nie je možné."
+  },
+  {
+   "id": "en-gram-049",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "She has been working all night. She ...... be very tired.",
+   "opts": [
+    "must",
+    "can't",
+    "needn't",
+    "mustn't"
+   ],
+   "correct": "a",
+   "why": "Must vyjadruje silný logický záver."
+  },
+  {
+   "id": "en-gram-050",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Tom is ...... than his sister.",
+   "opts": [
+    "more tall",
+    "taller",
+    "tallest",
+    "the taller"
+   ],
+   "correct": "b",
+   "why": "Krátke prídavné meno: -er + than."
+  }
+ ]
+}

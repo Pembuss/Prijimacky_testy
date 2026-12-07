@@ -1,0 +1,342 @@
+[
+ {
+  "id": "sj-pravopis-005",
+  "current": {
+   "q": "Koľko predložiek je v texte?",
+   "opts": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ],
+   "a": "a",
+   "why": "Predložky sú pred, ku a do.",
+   "passage": "Ach, aký krásny deň! Rýchlo som obliekol novú bundu a vybehol som von. Pred domom už čakali kamaráti, ale nikto nechcel ísť k rieke. Napokon sme sa dohodli, že pôjdeme do lesa."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Kľúč 3 je správny (Pred, k, do), ale why uvádza 'ku', hoci v texte je 'k rieke'.",
+    "fix": "why: Predložky sú pred, k a do."
+   }
+  ]
+ },
+ {
+  "id": "sj-pravopis-006",
+  "current": {
+   "q": "Aký tvar má sloveso pôjdeme?",
+   "opts": [
+    "prítomný čas, 1. osoba množného čísla",
+    "budúci čas, 1. osoba množného čísla",
+    "budúci čas, 3. osoba množného čísla",
+    "minulý čas, 1. osoba množného čísla"
+   ],
+   "a": "b",
+   "why": "Pôjdeme je dokonavé sloveso v budúcom čase s koncovkou -me.",
+   "passage": "Ach, aký krásny deň! Rýchlo som obliekol novú bundu a vybehol som von. Pred domom už čakali kamaráti, ale nikto nechcel ísť k rieke. Napokon sme sa dohodli, že pôjdeme do lesa."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 2,
+    "note": "Kľúč je správny, ale why je vecne nesprávne: pôjdeme je syntetický budúci tvar NEdokonavého slovesa ísť (pohybové slovesá s pô-), nie dokonavé sloveso.",
+    "fix": "why: Pôjdeme je budúci tvar slovesa ísť (pohybové slovesá tvoria budúci čas predponou pô-), 1. osoba množného čísla (koncovka -me)."
+   }
+  ]
+ },
+ {
+  "id": "sj-pravopis-007",
+  "current": {
+   "q": "V ktorom páde je v texte tvar dedkom?",
+   "opts": [
+    "lokál (6. pád)",
+    "datív (3. pád)",
+    "inštrumentál (7. pád)",
+    "akuzatív (4. pád)"
+   ],
+   "a": "c",
+   "why": "S dedkom odpovedá na otázku s kým, teda inštrumentál.",
+   "passage": "Janko a Marienka sa vybrali s dedkom na trh. Kúpili si jablká, hrušky a veľký koláč s makom. Dedko zaplatil päťeurovou bankovkou a predavačke poďakoval."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "sj-pravopis-018",
+  "current": {
+   "q": "Prečo sa v druhej vete pred spojkou a nepíše čiarka?",
+   "opts": [
+    "Je to vedľajšia veta bez spojky.",
+    "Spája zlučovacím vzťahom a čiarka pred ňou nie je potrebná.",
+    "Čiarka sa pred a nikdy nepíše.",
+    "Veta je jednočlenná."
+   ],
+   "a": "b",
+   "why": "Spojka a je zlučovacia a v súvetí pred ňou čiarku nepíšeme.",
+   "passage": "Do mesta prišiel cirkus ktorý sme dlho očakávali. Sedeli sme v prvom rade a pozerali sme na šikovných artistov. Najviac sa nám páčili klauni ale aj kúzelník bol výborný."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Why príliš zovšeobecňuje ('v súvetí pred ňou čiarku nepíšeme') – pred a v odporovacom/stupňovacom význame či v spojeniach a preto, a to sa čiarka píše. Správna možnosť je zároveň výrazne dlhšia a jediná vecne formulovaná (mierna indícia).",
+    "fix": "why: Spojka a tu spája vety v zlučovacom vzťahu, preto sa pred ňou čiarka nepíše. Možnosti zarovnať dĺžkou, napr. a) 'Druhá veta je vedľajšia a čiarka sa pred ňou vynecháva.'"
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "sj-pravopis-024",
+  "current": {
+   "q": "Označ slovo, ktoré je napísané nesprávne.",
+   "opts": [
+    "pekný",
+    "hlúpy",
+    "cudzí",
+    "krásný"
+   ],
+   "a": "d",
+   "why": "Po dlhej slabike nasleduje krátka, preto krásny (nie krásný); koncovka sa píše s y po s."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 2,
+    "note": "Kľúč je správny, ale druhá časť why je nezmyselná: 'koncovka sa píše s y po s' – v slove krásny nasleduje y po n, s s koncovkou nesúvisí.",
+    "fix": "why: Podľa rytmického zákona po dlhej slabike (krá-) nasleduje krátka, preto krásny (nie krásný)."
+   }
+  ]
+ },
+ {
+  "id": "sj-pravopis-025",
+  "current": {
+   "q": "Ktorá veta je správna z hľadiska i/y v koncovkách?",
+   "opts": [
+    "Stromy v záhrade už odkvitli.",
+    "Stromi v záhrade už odkvitli.",
+    "Kamaráty prišli včera na návštevu.",
+    "Susedy sa dohadovali pred domom."
+   ],
+   "a": "a",
+   "why": "Neživotné mužské podstatné mená majú v nominatíve množného čísla -y (stromy), životné -i (kamaráti, susedia)."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Kľúč je správny; why uvádza 'susedia' ako príklad koncovky -i, hoci ide o koncovku -ia.",
+    "fix": "why: ... životné majú -i alebo -ia (kamaráti, susedia)."
+   }
+  ]
+ },
+ {
+  "id": "sj-pravopis-029",
+  "current": {
+   "q": "Doplň v/vo: ... Zvolene máme príbuzných.",
+   "opts": [
+    "Vo",
+    "V",
+    "Z",
+    "Zo"
+   ],
+   "a": "a",
+   "why": "Pred slovami začínajúcimi sa na v, f, z píšeme vo (vo Zvolene)."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 2,
+    "note": "Zadanie hovorí 'Doplň v/vo', ale možnosti obsahujú aj Z/Zo. Why tvrdí, že vo sa píše pred slovami na z – to neplatí všeobecne (v záhrade, v zime; v balíku sám v otázke 025 'v záhrade'); vo Zvolene je ustálený tvar, nie všeobecné pravidlo.",
+    "fix": "Zadanie: 'Doplň správnu predložku: ... Zvolene máme príbuzných.' why: Pred slovami na v, f píšeme vo; vo Zvolene je ustálený (zaužívaný) tvar, napr. Technická univerzita vo Zvolene."
+   }
+  ]
+ },
+ {
+  "id": "sj-pravopis-032",
+  "current": {
+   "q": "Pred ktorou spojkou sa v súvetí spravidla čiarka nepíše?",
+   "opts": [
+    "ale",
+    "lebo",
+    "no",
+    "a"
+   ],
+   "a": "d",
+   "why": "Spojky ale, lebo a no uvádzajú vetu čiarkou; pred spájacou spojkou a sa čiarka nepíše."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Why: 'spájacou spojkou a' je nepresné (správne zlučovacou) a formulácia 'uvádzajú vetu čiarkou' je štylisticky neobratná.",
+    "fix": "why: Pred spojkami ale, lebo, no píšeme v súvetí čiarku; pred zlučovacou spojkou a sa čiarka spravidla nepíše."
+   }
+  ]
+ },
+ {
+  "id": "sj-pravopis-036",
+  "current": {
+   "q": "V ktorom názve pohoria je pravopisná chyba?",
+   "opts": [
+    "Vysoké Tatry",
+    "Malá Fatra",
+    "Biele Karpaty",
+    "Nízke tatry"
+   ],
+   "a": "d",
+   "why": "Vo viacslovnom zemepisnom názve píšeme veľké písmeno v oboch slovách (Nízke Tatry)."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 2,
+    "note": "Kľúč je správny, ale pravidlo vo why je nepravdivé: vo viacslovných zemepisných názvoch sa veľké písmeno nepíše vždy vo všetkých slovách (Slovenské rudohorie, Slovenský raj, Štiavnické vrchy); Tatry má veľké, lebo je samo vlastným menom.",
+    "fix": "why: Prvé slovo názvu píšeme s veľkým písmenom a ďalšie slovo s veľkým vtedy, ak je samo vlastným menom (Tatry), preto Nízke Tatry."
+   }
+  ]
+ },
+ {
+  "id": "sj-pravopis-044",
+  "current": {
+   "q": "Ktoré slovo je zložené z dvoch slov?",
+   "opts": [
+    "pekáreň",
+    "učiteľ",
+    "záhradník",
+    "vodopád"
+   ],
+   "a": "d",
+   "why": "Vodopád = voda + padať (skladanie)."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Duplicita: rovnaké slovo vodopád ako správna odpoveď na zložené slovo už v otázke 010.",
+    "fix": "Nahradiť správnu možnosť iným zloženým slovom, napr. 'zemeguľa' (vodovod nepoužiť – je už v otázke 048)."
+   }
+  ]
+ },
+ {
+  "id": "sj-pravopis-053",
+  "current": {
+   "q": "Ktorá dvojica je utvorená predponou ne-?",
+   "opts": [
+    "šťastný – nešťastný",
+    "dobrý – zlý",
+    "ďaleko – blízko",
+    "vysoký – nízky"
+   ],
+   "a": "a",
+   "why": "Antonymum nešťastný vzniklo od šťastný predponou ne-."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "sj-pravopis-064",
+  "current": {
+   "q": "Ktoré slovo je vo vete Vari si zabudol kľúče? častica?",
+   "opts": [
+    "si",
+    "zabudol",
+    "kľúče",
+    "Vari"
+   ],
+   "a": "d",
+   "why": "Vari je opytovacia častica."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Interpunkcia zadania je mätúca: citovaná veta s otáznikom je vložená bez úvodzoviek a za ňou nasleduje 'častica?'.",
+    "fix": "Ktoré slovo je vo vete „Vari si zabudol kľúče?“ časticou?"
+   }
+  ]
+ },
+ {
+  "id": "sj-pravopis-069",
+  "current": {
+   "q": "Aký je rod podstatného mena dievča?",
+   "opts": [
+    "stredný",
+    "mužský",
+    "ženský",
+    "nemá rod"
+   ],
+   "a": "a",
+   "why": "Dievča sa skloňuje podľa vzoru mesto, je stredného rodu."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 2,
+    "note": "Kľúč je správny, ale why je nepravdivé: dievča sa skloňuje podľa vlastného vzoru dievča, nie podľa vzoru mesto.",
+    "fix": "why: Dievča je podstatné meno stredného rodu, je samo vzorom (vzor dievča)."
+   }
+  ]
+ },
+ {
+  "id": "sj-pravopis-072",
+  "current": {
+   "q": "Doplň správny tvar: Mama kúpila dve ... (kniha).",
+   "opts": [
+    "kníh",
+    "knihe",
+    "knihám",
+    "knihy"
+   ],
+   "a": "d",
+   "why": "Po číslovke dve stojí nominatív množného čísla: knihy."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Why je nepresné: vo vete 'Mama kúpila dve knihy' je knihy predmet v akuzatíve množného čísla (tvarovo zhodný s nominatívom).",
+    "fix": "why: Po číslovke dve stojí podstatné meno v množnom čísle; tu ako predmet v akuzatíve: (kúpila) dve knihy."
+   }
+  ]
+ },
+ {
+  "id": "sj-pravopis-078",
+  "current": {
+   "q": "Ktoré prídavné meno sa skloňuje podľa vzoru pekný?",
+   "opts": [
+    "cudzí",
+    "nový",
+    "otcov",
+    "páví"
+   ],
+   "a": "b",
+   "why": "Nový sa skloňuje podľa vzoru pekný; cudzí, páví podľa vzoru cudzí, otcov podľa vzoru otcov."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 2,
+    "note": "Kľúč je správny, ale why je nepravdivé: páví má v slovenčine vlastný vzor páví (vzory prídavných mien: pekný, cudzí, páví, otcov, matkin).",
+    "fix": "why: Nový sa skloňuje podľa vzoru pekný; cudzí podľa vzoru cudzí, páví podľa vzoru páví, otcov podľa vzoru otcov."
+   }
+  ]
+ }
+]

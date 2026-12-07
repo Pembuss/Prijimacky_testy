@@ -1,0 +1,337 @@
+{
+ "pack": "envocab-3",
+ "cat": "en",
+ "passages": {},
+ "questions": [
+  {
+   "id": "en-vocab-068",
+   "q": "Doplň.  You cannot enter the cinema ...... you have a ticket.",
+   "opts": [
+    "although",
+    "unless",
+    "if",
+    "because"
+   ]
+  },
+  {
+   "id": "en-vocab-069",
+   "q": "Doplň.  It was cold, ...... we put on our coats.",
+   "opts": [
+    "so",
+    "but",
+    "because",
+    "although"
+   ]
+  },
+  {
+   "id": "en-vocab-070",
+   "q": "Doplň.  I do not know ...... he is at home or not.",
+   "opts": [
+    "which",
+    "that",
+    "whether",
+    "what"
+   ]
+  },
+  {
+   "id": "en-vocab-071",
+   "q": "Doplň.  It was raining ...... and dogs, so we stayed inside.",
+   "opts": [
+    "mice",
+    "cats",
+    "cows",
+    "birds"
+   ]
+  },
+  {
+   "id": "en-vocab-072",
+   "q": "What does the idiom 'a piece of cake' mean?",
+   "opts": [
+    "something very sweet",
+    "a small present",
+    "a reward for work",
+    "something very easy"
+   ]
+  },
+  {
+   "id": "en-vocab-073",
+   "q": "What do we say to wish an actor good luck before a show?",
+   "opts": [
+    "Cut it out!",
+    "Break a leg!",
+    "Hit the books!",
+    "Break the ice!"
+   ]
+  },
+  {
+   "id": "en-vocab-074",
+   "q": "What does 'once in a blue moon' mean?",
+   "opts": [
+    "very rarely",
+    "every month",
+    "only at night",
+    "never ever"
+   ]
+  },
+  {
+   "id": "en-vocab-075",
+   "q": "What does the idiom 'let the cat out of the bag' mean?",
+   "opts": [
+    "to make a mistake",
+    "to reveal a secret",
+    "to lose a pet",
+    "to clean a room"
+   ]
+  },
+  {
+   "id": "en-vocab-076",
+   "q": "What does 'It costs an arm and a leg' mean?",
+   "opts": [
+    "It is heavy.",
+    "It is dangerous.",
+    "It is very expensive.",
+    "It is very cheap."
+   ]
+  },
+  {
+   "id": "en-vocab-077",
+   "q": "'How is it going?' — ......",
+   "opts": [
+    "Yes, I am.",
+    "It is going to school.",
+    "By bus.",
+    "Not bad, thanks."
+   ]
+  },
+  {
+   "id": "en-vocab-078",
+   "q": "'Thanks a lot!' — ......",
+   "opts": [
+    "Good luck.",
+    "Excuse me.",
+    "I am sorry.",
+    "You are welcome."
+   ]
+  },
+  {
+   "id": "en-vocab-079",
+   "q": "Doplň.  Excuse me, ...... the way to the station?",
+   "opts": [
+    "can you say me",
+    "could you tell me",
+    "do you tell me",
+    "you can tell me"
+   ]
+  },
+  {
+   "id": "en-vocab-080",
+   "q": "'I am sorry I am late.' — ......",
+   "opts": [
+    "Do not worry about it.",
+    "You are welcome.",
+    "The same to you.",
+    "Here you are."
+   ]
+  },
+  {
+   "id": "en-vocab-081",
+   "q": "Which word means the same as 'huge'?",
+   "opts": [
+    "tiny",
+    "enormous",
+    "narrow",
+    "quiet"
+   ]
+  },
+  {
+   "id": "en-vocab-082",
+   "q": "Which word means the opposite of 'ancient'?",
+   "opts": [
+    "historic",
+    "old",
+    "famous",
+    "modern"
+   ]
+  },
+  {
+   "id": "en-vocab-083",
+   "q": "Which word means the opposite of 'generous'?",
+   "opts": [
+    "shy",
+    "mean",
+    "kind",
+    "rich"
+   ]
+  },
+  {
+   "id": "en-vocab-084",
+   "q": "Which word means the same as 'rubbish'?",
+   "opts": [
+    "treasure",
+    "trade",
+    "trash",
+    "trouble"
+   ]
+  },
+  {
+   "id": "en-vocab-085",
+   "q": "Which word means the opposite of 'brave'?",
+   "opts": [
+    "cowardly",
+    "strong",
+    "clever",
+    "silent"
+   ]
+  },
+  {
+   "id": "en-vocab-086",
+   "q": "Which word means 'to say sorry'?",
+   "opts": [
+    "refuse",
+    "complain",
+    "thank",
+    "apologise"
+   ]
+  },
+  {
+   "id": "en-vocab-087",
+   "q": "The room was so tiny that we could hardly turn around. 'Tiny' means ......",
+   "opts": [
+    "very dark",
+    "very cold",
+    "very small",
+    "very old"
+   ]
+  },
+  {
+   "id": "en-vocab-088",
+   "q": "She is a reliable friend: she never breaks a promise. 'Reliable' means ......",
+   "opts": [
+    "someone very funny",
+    "someone very rich",
+    "someone you can trust",
+    "someone very quiet"
+   ]
+  },
+  {
+   "id": "en-vocab-089",
+   "q": "He was famished after the long hike, so he ate three sandwiches. 'Famished' means ......",
+   "opts": [
+    "very hungry",
+    "very tired",
+    "very happy",
+    "very thirsty"
+   ]
+  },
+  {
+   "id": "en-vocab-090",
+   "q": "The old man was too frail to climb the stairs. 'Frail' means ......",
+   "opts": [
+    "weak",
+    "angry",
+    "rich",
+    "lazy"
+   ]
+  },
+  {
+   "id": "en-vocab-091",
+   "q": "Which word is different? (sister, uncle, cousin, teacher)",
+   "opts": [
+    "cousin",
+    "uncle",
+    "teacher",
+    "sister"
+   ]
+  },
+  {
+   "id": "en-vocab-092",
+   "q": "Which word is different? (run, swim, jump, table)",
+   "opts": [
+    "table",
+    "swim",
+    "run",
+    "jump"
+   ]
+  },
+  {
+   "id": "en-vocab-093",
+   "q": "Which word is different? (Monday, July, Friday, Sunday)",
+   "opts": [
+    "Friday",
+    "July",
+    "Sunday",
+    "Monday"
+   ]
+  },
+  {
+   "id": "en-vocab-094",
+   "q": "Which word is different? (fridge, cooker, sofa, microwave)",
+   "opts": [
+    "fridge",
+    "sofa",
+    "cooker",
+    "microwave"
+   ]
+  },
+  {
+   "id": "en-vocab-095",
+   "q": "Which word is different? (write, read, happy, listen)",
+   "opts": [
+    "write",
+    "read",
+    "listen",
+    "happy"
+   ]
+  },
+  {
+   "id": "en-vocab-096",
+   "q": "Choose the correct translation: 'Požičaj mi, prosím, ceruzku.'",
+   "opts": [
+    "Borrow me a pencil, please.",
+    "Take me a pencil, please.",
+    "Bring me a pencil, thank.",
+    "Lend me a pencil, please."
+   ]
+  },
+  {
+   "id": "en-vocab-097",
+   "q": "Vyber správny preklad vety 'Teším sa na prázdniny.'",
+   "opts": [
+    "I look forward the holidays.",
+    "I am looking after the holidays.",
+    "I am looking for the holidays.",
+    "I am looking forward to the holidays."
+   ]
+  },
+  {
+   "id": "en-vocab-098",
+   "q": "Choose the correct translation: 'Nemám žiadne peniaze.'",
+   "opts": [
+    "I have not got some money.",
+    "I do not have no money.",
+    "I have no any money.",
+    "I have not got any money."
+   ]
+  },
+  {
+   "id": "en-vocab-099",
+   "q": "Choose the correct Slovak translation of 'I am fed up with this weather.'",
+   "opts": [
+    "Na toto počasie som zvedavý.",
+    "Páči sa mi toto počasie.",
+    "Mám už dosť tohto počasia.",
+    "Som spokojný s týmto počasím."
+   ]
+  },
+  {
+   "id": "en-vocab-100",
+   "q": "Choose the correct translation: 'Stratil som kľúče.'",
+   "opts": [
+    "I have missed my keys.",
+    "I have wasted my keys.",
+    "I have failed my keys.",
+    "I have lost my keys."
+   ]
+  }
+ ]
+}

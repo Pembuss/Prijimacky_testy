@@ -1,0 +1,239 @@
+{
+ "pack": "sjprav-1",
+ "passages": {
+  "sj-pravopis:p2": "Ach, aký krásny deň! Rýchlo som obliekol novú bundu a vybehol som von. Pred domom už čakali kamaráti, ale nikto nechcel ísť k rieke. Napokon sme sa dohodli, že pôjdeme do lesa.",
+  "sj-pravopis:p3": "Janko a Marienka sa vybrali s dedkom na trh. Kúpili si jablká, hrušky a veľký koláč s makom. Dedko zaplatil päťeurovou bankovkou a predavačke poďakoval.",
+  "sj-pravopis:p6": "Do mesta prišiel cirkus ktorý sme dlho očakávali. Sedeli sme v prvom rade a pozerali sme na šikovných artistov. Najviac sa nám páčili klauni ale aj kúzelník bol výborný."
+ },
+ "questions": [
+  {
+   "id": "sj-pravopis-005",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "sj-pravopis:p2",
+   "q": "Koľko predložiek je v texte?",
+   "opts": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ],
+   "correct": "a",
+   "why": "Predložky sú tri: pred (pred domom), k (k rieke) a do (do lesa)."
+  },
+  {
+   "id": "sj-pravopis-006",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "sj-pravopis:p2",
+   "q": "Aký tvar má sloveso pôjdeme?",
+   "opts": [
+    "prítomný čas, 1. osoba množného čísla",
+    "budúci čas, 1. osoba množného čísla",
+    "budúci čas, 3. osoba množného čísla",
+    "minulý čas, 1. osoba množného čísla"
+   ],
+   "correct": "b",
+   "why": "Pôjdeme je budúci čas nedokonavého slovesa ísť – pohybové slovesá tvoria budúci čas predponou pô- (pôjdem, pôjdeš…); koncovka -me označuje 1. osobu množného čísla."
+  },
+  {
+   "id": "sj-pravopis-007",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "sj-pravopis:p3",
+   "q": "V ktorom páde je v texte tvar dedkom?",
+   "opts": [
+    "6. pád",
+    "3. pád",
+    "7. pád",
+    "4. pád"
+   ],
+   "correct": "c",
+   "why": "S dedkom odpovedá na otázku s kým? – ide o inštrumentál (7. pád)."
+  },
+  {
+   "id": "sj-pravopis-018",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "sj-pravopis:p6",
+   "q": "Prečo sa v druhej vete pred spojkou a nepíše čiarka?",
+   "opts": [
+    "Druhá veta je vedľajšia, preto čiarku nemá.",
+    "Spojka a tu spája deje v zlučovacom vzťahu.",
+    "Pred spojkou a sa čiarka nepíše v žiadnej vete.",
+    "Veta je jednočlenná, preto čiarky nepotrebuje."
+   ],
+   "correct": "b",
+   "why": "Spojka a tu spája deje v zlučovacom vzťahu (sedeli sme – pozerali sme), preto sa pred ňou čiarka nepíše. Ak by mala a odporovací alebo dôsledkový význam (a predsa, a preto), čiarka by sa písala."
+  },
+  {
+   "id": "sj-pravopis-024",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Označ slovo, ktoré je napísané nesprávne.",
+   "opts": [
+    "pekný",
+    "hlúpy",
+    "cudzí",
+    "krásný"
+   ],
+   "correct": "d",
+   "why": "Podľa rytmického zákona po dlhej slabike (krá-) nasleduje krátka, preto krásny (nie krásný)."
+  },
+  {
+   "id": "sj-pravopis-025",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá veta je správna z hľadiska i/y v koncovkách?",
+   "opts": [
+    "Stromy v záhrade už odkvitli.",
+    "Stromi v záhrade už odkvitli.",
+    "Kamaráty prišli včera na návštevu.",
+    "Susedy sa dohadovali pred domom."
+   ],
+   "correct": "a",
+   "why": "Neživotné podstatné mená mužského rodu majú v nominatíve množného čísla koncovku -y (stromy), životné -i alebo -ia (kamaráti, susedia)."
+  },
+  {
+   "id": "sj-pravopis-029",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Doplň správnu predložku: ... Zvolene máme príbuzných.",
+   "opts": [
+    "Vo",
+    "V",
+    "Z",
+    "Zo"
+   ],
+   "correct": "a",
+   "why": "Predložka v má tvar vo pred slovami na v a f a aj pred niektorými slovami so skupinou spoluhlások na začiatku, napr. vo Zvolene, vo štvrtok, vo mne. Predložka z/zo sa s 6. pádom (Zvolene) nespája."
+  },
+  {
+   "id": "sj-pravopis-032",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Pred ktorou spojkou sa v súvetí spravidla čiarka nepíše?",
+   "opts": [
+    "ale",
+    "lebo",
+    "no",
+    "a"
+   ],
+   "correct": "d",
+   "why": "Pred spojkami ale, lebo, no píšeme v súvetí čiarku; pred zlučovacou spojkou a sa čiarka spravidla nepíše."
+  },
+  {
+   "id": "sj-pravopis-036",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "V ktorom názve pohoria je pravopisná chyba?",
+   "opts": [
+    "Vysoké Tatry",
+    "Malá Fatra",
+    "Biele Karpaty",
+    "Nízke tatry"
+   ],
+   "correct": "d",
+   "why": "V názvoch pohorí píšeme prvé slovo s veľkým písmenom a ďalšie slovo s veľkým len vtedy, ak je samo vlastným menom (Tatry), preto Nízke Tatry (porov. Slovenské rudohorie)."
+  },
+  {
+   "id": "sj-pravopis-044",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktoré slovo je zložené z dvoch slov?",
+   "opts": [
+    "pekáreň",
+    "učiteľ",
+    "záhradník",
+    "zemeguľa"
+   ],
+   "correct": "d",
+   "why": "Zemeguľa vzniklo spojením dvoch slov zem a guľa (skladanie); ostatné slová sú odvodené príponou."
+  },
+  {
+   "id": "sj-pravopis-053",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorá dvojica je utvorená predponou ne-?",
+   "opts": [
+    "známy – neznámy",
+    "veselý – smutný",
+    "ďaleko – blízko",
+    "vysoký – nízky"
+   ],
+   "correct": "a",
+   "why": "Antonymum neznámy vzniklo od slova známy pridaním predpony ne-; ostatné dvojice tvoria slová s rôznym základom."
+  },
+  {
+   "id": "sj-pravopis-064",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré slovo je vo vete „Vari si zabudol kľúče?“ časticou?",
+   "opts": [
+    "si",
+    "zabudol",
+    "kľúče",
+    "Vari"
+   ],
+   "correct": "d",
+   "why": "Vari je častica – vyjadruje postoj hovoriaceho (pochybnosť, prekvapenie) a uvádza otázku; si je tu pomocné sloveso (zabudol si)."
+  },
+  {
+   "id": "sj-pravopis-069",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Aký je rod podstatného mena dievča?",
+   "opts": [
+    "stredný",
+    "mužský",
+    "ženský",
+    "nemá rod"
+   ],
+   "correct": "a",
+   "why": "Dievča je podstatné meno stredného rodu a samo je vzorom skloňovania (vzor dievča)."
+  },
+  {
+   "id": "sj-pravopis-072",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Doplň správny tvar: Mama kúpila dve ... (kniha).",
+   "opts": [
+    "kníh",
+    "knihe",
+    "knihám",
+    "knihy"
+   ],
+   "correct": "d",
+   "why": "Po číslovke dve stojí podstatné meno v množnom čísle; tu je predmetom v akuzatíve (kúpila koho? čo?) – dve knihy."
+  },
+  {
+   "id": "sj-pravopis-078",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré prídavné meno sa skloňuje podľa vzoru pekný?",
+   "opts": [
+    "cudzí",
+    "nový",
+    "otcov",
+    "páví"
+   ],
+   "correct": "b",
+   "why": "Nový sa skloňuje podľa vzoru pekný; cudzí podľa vzoru cudzí, páví podľa vzoru páví, otcov podľa vzoru otcov."
+  }
+ ]
+}

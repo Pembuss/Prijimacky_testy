@@ -1,0 +1,421 @@
+{
+ "pack": "sjprav-1",
+ "cat": "sj",
+ "passages": {
+  "sj-pravopis:p1": "Včera sme boli s bratom v mestkej knižnici. Požičali sme si zaujímavé knihi o živočíchoch a rastlinách. Brat chcel nájsť knihu o vesmíre ale nemali ju. Knihovníčka nám poradila aby sme sa pozreli do katalógu.",
+  "sj-pravopis:p2": "Ach, aký krásny deň! Rýchlo som obliekol novú bundu a vybehol som von. Pred domom už čakali kamaráti, ale nikto nechcel ísť k rieke. Napokon sme sa dohodli, že pôjdeme do lesa.",
+  "sj-pravopis:p3": "Janko a Marienka sa vybrali s dedkom na trh. Kúpili si jablká, hrušky a veľký koláč s makom. Dedko zaplatil päťeurovou bankovkou a predavačke poďakoval.",
+  "sj-pravopis:p4": "Včera sme na výlete videli vodopád, ktorý padal z vysokej skaly. Cestou domov sme stretli horského záchranára, ktorý nám rozprával o nebezpečenstve v lese.",
+  "sj-pravopis:p5": "Zajtra ráno vstanem skoro, lebo pôjdeme na huby. Oco už pripravil košíky. Včera lialo, takže lesy budú plné húb.",
+  "sj-pravopis:p6": "Do mesta prišiel cirkus ktorý sme dlho očakávali. Sedeli sme v prvom rade a pozerali sme na šikovných artistov. Najviac sa nám páčili klauni ale aj kúzelník bol výborný."
+ },
+ "questions": [
+  {
+   "id": "sj-pravopis-001",
+   "pid": "sj-pravopis:p1",
+   "q": "Koľko pravopisných chýb (vrátane chýbajúcich čiarok) je v texte?",
+   "opts": [
+    "3",
+    "2",
+    "5",
+    "4"
+   ]
+  },
+  {
+   "id": "sj-pravopis-002",
+   "pid": "sj-pravopis:p1",
+   "q": "Ktoré dve slová sú v texte napísané nesprávne?",
+   "opts": [
+    "požičali, poradila",
+    "katalógu, vesmíre",
+    "knižnici, živočíchoch",
+    "mestkej, knihi"
+   ]
+  },
+  {
+   "id": "sj-pravopis-003",
+   "pid": "sj-pravopis:p1",
+   "q": "Pred ktorými slovami chýba v texte čiarka?",
+   "opts": [
+    "ale, aby",
+    "o, nájsť",
+    "si, knihi",
+    "sme, nám"
+   ]
+  },
+  {
+   "id": "sj-pravopis-004",
+   "pid": "sj-pravopis:p2",
+   "q": "Aký slovný druh je slovo Ach v texte?",
+   "opts": [
+    "príslovka",
+    "spojka",
+    "citoslovce",
+    "častica"
+   ]
+  },
+  {
+   "id": "sj-pravopis-005",
+   "pid": "sj-pravopis:p2",
+   "q": "Koľko predložiek je v texte?",
+   "opts": [
+    "5",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "id": "sj-pravopis-006",
+   "pid": "sj-pravopis:p2",
+   "q": "Aký tvar má sloveso pôjdeme?",
+   "opts": [
+    "budúci čas, 3. osoba množného čísla",
+    "minulý čas, 1. osoba množného čísla",
+    "prítomný čas, 1. osoba množného čísla",
+    "budúci čas, 1. osoba množného čísla"
+   ]
+  },
+  {
+   "id": "sj-pravopis-007",
+   "pid": "sj-pravopis:p3",
+   "q": "V ktorom páde je v texte tvar dedkom?",
+   "opts": [
+    "inštrumentál (7. pád)",
+    "akuzatív (4. pád)",
+    "lokál (6. pád)",
+    "datív (3. pád)"
+   ]
+  },
+  {
+   "id": "sj-pravopis-008",
+   "pid": "sj-pravopis:p3",
+   "q": "V ktorom páde je v texte tvar predavačke?",
+   "opts": [
+    "datív (3. pád)",
+    "genitív (2. pád)",
+    "inštrumentál (7. pád)",
+    "lokál (6. pád)"
+   ]
+  },
+  {
+   "id": "sj-pravopis-009",
+   "pid": "sj-pravopis:p3",
+   "q": "Podľa ktorého vzoru sa skloňuje slovo koláč?",
+   "opts": [
+    "dub",
+    "chlap",
+    "stroj",
+    "hrdina"
+   ]
+  },
+  {
+   "id": "sj-pravopis-010",
+   "pid": "sj-pravopis:p4",
+   "q": "Ktoré slovo v texte je zložené?",
+   "opts": [
+    "vodopád",
+    "lese",
+    "záchranára",
+    "skaly"
+   ]
+  },
+  {
+   "id": "sj-pravopis-011",
+   "pid": "sj-pravopis:p4",
+   "q": "Aká je prípona v slove záchranára?",
+   "opts": [
+    "-ár",
+    "-a",
+    "-ára",
+    "-nár"
+   ]
+  },
+  {
+   "id": "sj-pravopis-012",
+   "pid": "sj-pravopis:p4",
+   "q": "Od ktorého slova je odvodené slovo horského?",
+   "opts": [
+    "horký",
+    "horec",
+    "hora",
+    "horieť"
+   ]
+  },
+  {
+   "id": "sj-pravopis-013",
+   "pid": "sj-pravopis:p5",
+   "q": "Aký čas má sloveso vstanem?",
+   "opts": [
+    "budúci",
+    "prítomný",
+    "minulý",
+    "predprítomný"
+   ]
+  },
+  {
+   "id": "sj-pravopis-015",
+   "pid": "sj-pravopis:p5",
+   "q": "Určte tvar slovesa pripravil.",
+   "opts": [
+    "1. osoba jednotného čísla, minulý čas",
+    "3. osoba množného čísla, minulý čas",
+    "3. osoba jednotného čísla, minulý čas",
+    "3. osoba jednotného čísla, prítomný čas"
+   ]
+  },
+  {
+   "id": "sj-pravopis-016",
+   "pid": "sj-pravopis:p6",
+   "q": "Koľko čiarok chýba v texte?",
+   "opts": [
+    "4",
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "id": "sj-pravopis-017",
+   "pid": "sj-pravopis:p6",
+   "q": "Pred ktorým slovom v prvej vete treba doplniť čiarku?",
+   "opts": [
+    "dlho",
+    "prišiel",
+    "ktorý",
+    "sme"
+   ]
+  },
+  {
+   "id": "sj-pravopis-018",
+   "pid": "sj-pravopis:p6",
+   "q": "Prečo sa v druhej vete pred spojkou a nepíše čiarka?",
+   "opts": [
+    "Spája zlučovacím vzťahom a čiarka pred ňou nie je potrebná.",
+    "Čiarka sa pred a nikdy nepíše.",
+    "Je to vedľajšia veta bez spojky.",
+    "Veta je jednočlenná."
+   ]
+  },
+  {
+   "id": "sj-pravopis-019",
+   "q": "Doplň správne i/y: Z komína vychádzal hustý d..m.",
+   "opts": [
+    "i",
+    "y",
+    "ý",
+    "í"
+   ]
+  },
+  {
+   "id": "sj-pravopis-020",
+   "q": "Označ riadok, v ktorom sú všetky slová napísané správne.",
+   "opts": [
+    "bystrý, mydlo, hmyz, vysoký",
+    "bystrý, midlo, hmyz, vysoký",
+    "bystrý, mydlo, hmiz, vysoký",
+    "bistrý, mydlo, hmyz, vysoký"
+   ]
+  },
+  {
+   "id": "sj-pravopis-021",
+   "q": "V ktorom slove sa po spoluhláske t píše y?",
+   "opts": [
+    "tichý",
+    "titul",
+    "typ",
+    "tiket"
+   ]
+  },
+  {
+   "id": "sj-pravopis-022",
+   "q": "V ktorom slove je pravopisná chyba?",
+   "opts": [
+    "svätý",
+    "väzeň",
+    "mäso",
+    "sväzok"
+   ]
+  },
+  {
+   "id": "sj-pravopis-023",
+   "q": "Doplň správne: Dedko nám v..bec nezavolal.",
+   "opts": [
+    "ó",
+    "o",
+    "uo",
+    "ô"
+   ]
+  },
+  {
+   "id": "sj-pravopis-024",
+   "q": "Označ slovo, ktoré je napísané nesprávne.",
+   "opts": [
+    "krásný",
+    "hlúpy",
+    "pekný",
+    "cudzí"
+   ]
+  },
+  {
+   "id": "sj-pravopis-025",
+   "q": "Ktorá veta je správna z hľadiska i/y v koncovkách?",
+   "opts": [
+    "Susedy sa dohadovali pred domom.",
+    "Stromi v záhrade už odkvitli.",
+    "Kamaráty prišli včera na návštevu.",
+    "Stromy v záhrade už odkvitli."
+   ]
+  },
+  {
+   "id": "sj-pravopis-026",
+   "q": "Ktoré slovo je napísané nesprávne?",
+   "opts": [
+    "prosba",
+    "krezba",
+    "hodnotný",
+    "vrabec"
+   ]
+  },
+  {
+   "id": "sj-pravopis-027",
+   "q": "Doplň správnu predložku: Mama sa vrátila ... práce o piatej.",
+   "opts": [
+    "so",
+    "z",
+    "s",
+    "zo"
+   ]
+  },
+  {
+   "id": "sj-pravopis-028",
+   "q": "Doplň: Vrátil sa ... Bratislavy a priniesol ... sebou darček.",
+   "opts": [
+    "z – so",
+    "z – zo",
+    "zo – s",
+    "s – so"
+   ]
+  },
+  {
+   "id": "sj-pravopis-029",
+   "q": "Doplň v/vo: ... Zvolene máme príbuzných.",
+   "opts": [
+    "V",
+    "Vo",
+    "Z",
+    "Zo"
+   ]
+  },
+  {
+   "id": "sj-pravopis-030",
+   "q": "Označ vetu so správne umiestnenou čiarkou.",
+   "opts": [
+    "Mama, povedala že príde neskôr.",
+    "Mama povedala že, príde neskôr.",
+    "Mama povedala že príde, neskôr.",
+    "Mama povedala, že príde neskôr."
+   ]
+  },
+  {
+   "id": "sj-pravopis-031",
+   "q": "Označ vetu, v ktorej sú čiarky pri vymenúvaní správne.",
+   "opts": [
+    "Na stole ležali jablká, hrušky, a slivky.",
+    "Na stole ležali jablká hrušky, a slivky.",
+    "Na stole ležali, jablká, hrušky a slivky.",
+    "Na stole ležali jablká, hrušky a slivky."
+   ]
+  },
+  {
+   "id": "sj-pravopis-032",
+   "q": "Pred ktorou spojkou sa v súvetí spravidla čiarka nepíše?",
+   "opts": [
+    "ale",
+    "no",
+    "a",
+    "lebo"
+   ]
+  },
+  {
+   "id": "sj-pravopis-033",
+   "q": "Označ vetu so správne napísaným oslovením.",
+   "opts": [
+    "Peter, poď, sem!",
+    "Peter, poď sem!",
+    "Peter poď sem!",
+    "Peter poď, sem!"
+   ]
+  },
+  {
+   "id": "sj-pravopis-034",
+   "q": "Označ vetu s vloženou vedľajšou vetou, ktorá je interpunkčne správna.",
+   "opts": [
+    "Brat ktorý, býva v Prahe nám zavolal.",
+    "Brat ktorý býva v Prahe, nám zavolal.",
+    "Brat, ktorý býva v Prahe nám zavolal.",
+    "Brat, ktorý býva v Prahe, nám zavolal."
+   ]
+  },
+  {
+   "id": "sj-pravopis-035",
+   "q": "Označ vlastné meno z uvedených slov.",
+   "opts": [
+    "more",
+    "Hron",
+    "potok",
+    "rieka"
+   ]
+  },
+  {
+   "id": "sj-pravopis-036",
+   "q": "V ktorom názve pohoria je pravopisná chyba?",
+   "opts": [
+    "Biele Karpaty",
+    "Malá Fatra",
+    "Nízke tatry",
+    "Vysoké Tatry"
+   ]
+  },
+  {
+   "id": "sj-pravopis-037",
+   "q": "Ktoré slovo píšeme uprostred vety s veľkým začiatočným písmenom?",
+   "opts": [
+    "slovenský",
+    "slovenčina",
+    "Slovák",
+    "slovensky"
+   ]
+  },
+  {
+   "id": "sj-pravopis-038",
+   "q": "Ktorý zápis sviatku alebo dňa je napísaný nesprávne?",
+   "opts": [
+    "Nový rok",
+    "Štedrý Večer",
+    "Vianoce",
+    "Veľká noc"
+   ]
+  },
+  {
+   "id": "sj-pravopis-039",
+   "q": "Ktorý zápis je správny?",
+   "opts": [
+    "naozaj",
+    "naozaj-",
+    "na ozaj",
+    "na-ozaj"
+   ]
+  },
+  {
+   "id": "sj-pravopis-040",
+   "q": "Označ správnu väzbu.",
+   "opts": [
+    "napriek zlého počasia",
+    "napriek zlým počasím",
+    "napriek zlé počasie",
+    "napriek zlému počasiu"
+   ]
+  }
+ ]
+}

@@ -15,10 +15,10 @@
    "diff": 1,
    "q": "Ktorá z uvedených látok je homogénna zmes?",
    "opts": [
-    "Slaná voda (roztok soli vo vode)",
+    "Slaná voda",
     "Voda s pieskom",
-    "Zmes oleja a vody",
-    "Zmes múky a cukru v miske"
+    "Olej s vodou",
+    "Múka s cukrom"
    ],
    "a": 0,
    "why": "V roztoku soli sa zložky nedajú rozlíšiť ani pod lupou, preto ide o homogénnu zmes."
@@ -79,13 +79,13 @@
    "diff": 2,
    "q": "Ktorý z roztokov má pH väčšie ako 7?",
    "opts": [
-    "citrónová šťava",
-    "potravinársky ocot",
-    "destilovaná voda",
+    "roztok kyseliny citrónovej",
+    "roztok kyseliny octovej",
+    "čistá destilovaná voda",
     "roztok hydroxidu sodného"
    ],
    "a": 3,
-   "why": "Hydroxid sodný je zásada, jeho roztok má pH väčšie ako 7."
+   "why": "Hydroxid sodný je zásada, jeho roztok má pH väčšie ako 7; roztoky kyselín majú pH menšie ako 7 a destilovaná voda má pH 7."
   },
   {
    "id": "sci-chemfyz-006",
@@ -108,16 +108,16 @@
    "cat": "sci",
    "sub": "značky prvkov",
    "lang": "sk",
-   "diff": 3,
+   "diff": 1,
    "q": "Značka ortuti je:",
    "opts": [
     "Hg",
     "Mg",
-    "Hr",
-    "Hm"
+    "Mn",
+    "Ag"
    ],
    "a": 0,
-   "why": "Hg (hydrargyrum) je ortuť; Mg je horčík."
+   "why": "Hg (hydrargyrum) je ortuť; Mg je horčík, Mn mangán a Ag striebro."
   },
   {
    "id": "sci-chemfyz-008",
@@ -156,8 +156,8 @@
    "cat": "sci",
    "sub": "horenie",
    "lang": "sk",
-   "diff": 3,
-   "q": "Ktorá látka je z plynov vzduchu nevyhnutná na horenie?",
+   "diff": 1,
+   "q": "Ktorý z plynov obsiahnutých vo vzduchu je nevyhnutný na horenie?",
    "opts": [
     "dusík",
     "kyslík",
@@ -239,8 +239,8 @@
    "diff": 3,
    "q": "Kto v roku 1869 zostavil periodickú tabuľku prvkov?",
    "opts": [
-    "Isaac Newton",
-    "John Dalton",
+    "Antoine Lavoisier",
+    "Ernest Rutherford",
     "Albert Einstein",
     "Dmitrij Mendelejev"
    ],
@@ -368,12 +368,12 @@
    "sub": "hmotnosť a váha",
    "lang": "sk",
    "diff": 3,
-   "q": "Astronaut prejde zo Zeme na Mesiac. Čo platí?",
+   "q": "Astronaut preletí zo Zeme na Mesiac. Čo platí?",
    "opts": [
-    "Jeho hmotnosť aj tiažová sila budú menšie.",
-    "Jeho hmotnosť bude menšia, tiažová sila rovnaká.",
-    "Jeho hmotnosť aj tiažová sila sa nezmenia.",
-    "Jeho hmotnosť sa nezmení, tiažová sila naň pôsobiaca bude menšia."
+    "Hmotnosť aj tiažová sila budú menšie.",
+    "Hmotnosť bude menšia, tiažová sila rovnaká.",
+    "Hmotnosť aj tiažová sila sa nezmenia.",
+    "Hmotnosť sa nezmení, tiažová sila bude menšia."
    ],
    "a": 3,
    "why": "Hmotnosť telesa je stála; tiažová sila závisí od gravitácie, ktorá je na Mesiaci približne šesťkrát menšia."
@@ -951,10 +951,10 @@
    "pid": "p4",
    "q": "Why did the candle burn longer under the larger jar?",
    "opts": [
-    "The larger jar let fresh air in from outside.",
-    "The glass of the larger jar stayed cooler.",
+    "The larger jar let fresh air in under its rim.",
+    "The glass of the larger jar kept the flame cooler.",
     "The larger jar held less of the gas that stops flames.",
-    "The larger jar held more air, so more of the gas needed for burning."
+    "The larger jar held more of the gas needed for burning."
    ],
    "a": 3,
    "why": "The text says the gas needed for burning runs out inside the jar; a larger jar contains more of it."
@@ -979,18 +979,18 @@
   {
    "id": "sci-chemfyz-061",
    "cat": "sci",
-   "sub": "force",
+   "sub": "power",
    "lang": "en",
    "diff": 1,
-   "q": "What is the SI unit of force?",
+   "q": "What is the SI unit of power?",
    "opts": [
     "joule",
-    "newton",
+    "watt",
     "pascal",
-    "watt"
+    "newton"
    ],
    "a": 1,
-   "why": "Force is measured in newtons (N)."
+   "why": "Power is measured in watts (W); 1 W = 1 J/s."
   },
   {
    "id": "sci-chemfyz-062",
@@ -1062,7 +1062,7 @@
    "sub": "weight",
    "lang": "en",
    "diff": 2,
-   "q": "A mass of 5 kg on Earth (g = 10 N/kg) has a weight of:",
+   "q": "An object with a mass of 5 kg on Earth (g = 10 N/kg) has a weight of:",
    "opts": [
     "5 N",
     "0.5 N",

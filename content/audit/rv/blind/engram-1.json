@@ -1,0 +1,107 @@
+{
+ "pack": "engram-1",
+ "cat": "en",
+ "passages": {},
+ "questions": [
+  {
+   "id": "en-gram-002",
+   "q": "My sister plays ...... piano every evening.",
+   "opts": [
+    "an",
+    "these",
+    "the",
+    "a"
+   ]
+  },
+  {
+   "id": "en-gram-007",
+   "q": "Anna studied very ...... for the exam, so she passed.",
+   "opts": [
+    "hardness",
+    "hard",
+    "harder",
+    "hardly"
+   ]
+  },
+  {
+   "id": "en-gram-015",
+   "q": "It is ...... to cross the road without looking.",
+   "opts": [
+    "endanger",
+    "dangerously",
+    "dangerous",
+    "danger"
+   ]
+  },
+  {
+   "id": "en-gram-036",
+   "q": "Next summer I ...... visit my grandparents; we have already booked the tickets.",
+   "opts": [
+    "did",
+    "would",
+    "am going to",
+    "am used to"
+   ]
+  },
+  {
+   "id": "en-gram-039",
+   "q": "English ...... in many countries around the world.",
+   "opts": [
+    "has speak",
+    "speaks",
+    "is spoken",
+    "is speaking"
+   ]
+  },
+  {
+   "id": "en-gram-082",
+   "q": "I'd like two ...... of water, please.",
+   "opts": [
+    "glass",
+    "glassful",
+    "glasses",
+    "glassy"
+   ]
+  },
+  {
+   "id": "en-gram-087",
+   "q": "Yesterday Tom said, \"I am tired.\" -> Tom said that he ...... tired.",
+   "opts": [
+    "was",
+    "were",
+    "is",
+    "has been"
+   ]
+  },
+  {
+   "id": "en-gram-088",
+   "q": "Last week Anna said, \"I will call you tomorrow.\" -> Anna said she ...... call me the next day.",
+   "opts": [
+    "would",
+    "will",
+    "did",
+    "can"
+   ]
+  },
+  {
+   "id": "en-gram-089",
+   "q": "Yesterday Tom said, \"I have finished my homework.\" -> Tom said that he ...... finished his homework.",
+   "opts": [
+    "had",
+    "has",
+    "have",
+    "was"
+   ]
+  },
+  {
+   "id": "en-gram-099",
+   "q": "I'm waiting ...... the bus.",
+   "opts": [
+    "to",
+    "from",
+    "for",
+    "at"
+   ]
+  }
+ ]
+}

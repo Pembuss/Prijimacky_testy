@@ -1,0 +1,93 @@
+{
+  "en-vocab-011": {
+    "changed": [
+      "opts",
+      "why"
+    ],
+    "note": "Zmenená sada možností, aby nebola zhodná s en-vocab-010."
+  },
+  "en-vocab-019": {
+    "changed": [
+      "q"
+    ],
+    "note": "'Let us' nahradené prirodzeným 'Let's'."
+  },
+  "en-vocab-029": {
+    "changed": [
+      "opts",
+      "why"
+    ],
+    "note": "Neexistujúce dištraktory nahradené reálnymi slovami z tej istej rodiny."
+  },
+  "en-vocab-043": {
+    "changed": [
+      "opts",
+      "why"
+    ],
+    "note": "Obhájiteľný dištraktor 'bring' nahradený 'keep'."
+  },
+  "en-vocab-045": {
+    "changed": [
+      "why"
+    ],
+    "note": "Opravené nepresné vysvetlenie o say."
+  },
+  "en-vocab-058": {
+    "changed": [
+      "q"
+    ],
+    "note": "Neprirodzené 'A dog' nahradené 'The dog'."
+  },
+  "en-vocab-076": {
+    "changed": [
+      "opts",
+      "why"
+    ],
+    "note": "Dištraktory zjednotené na štruktúru 'It is very + adj.' a vyrovnaná dĺžka."
+  },
+  "en-vocab-078": {
+    "changed": [
+      "opts",
+      "why"
+    ],
+    "note": "Kontrahované tvary v dialógu a vyrovnané dĺžky možností."
+  },
+  "en-vocab-080": {
+    "changed": [
+      "q",
+      "opts",
+      "why"
+    ],
+    "note": "Kontrakcie v dialógu; dlhá správna odpoveď nahradená rovnako dlhou 'That's all right.'"
+  },
+  "en-vocab-088": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Zjednotená forma možností, aby sa správna nedala uhádnuť podľa štruktúry."
+  },
+  "en-vocab-091": {
+    "changed": [
+      "q"
+    ],
+    "note": "Odstránený zoznam v zátvorke, ktorý nezodpovedal poradiu možností."
+  },
+  "en-vocab-093": {
+    "changed": [
+      "q"
+    ],
+    "note": "Odstránený zoznam v zátvorke, ktorý nezodpovedal poradiu možností."
+  },
+  "en-vocab-094": {
+    "changed": [
+      "q"
+    ],
+    "note": "Odstránený zoznam v zátvorke, ktorý nezodpovedal poradiu možností."
+  },
+  "en-vocab-096": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Odstránená zjavná chyba 'thank' v dištraktore b."
+  }
+}

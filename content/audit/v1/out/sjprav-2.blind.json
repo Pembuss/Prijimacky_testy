@@ -1,0 +1,268 @@
+{
+ "sj-pravopis-042": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://www.teraz.sk/slovencina/slovencina-nie-je-spravne-prosit-boh/372371-clanok.html",
+  "evidence": "Správne: pýtať sa/opýtať sa na cestu (napr. „Môžem sa opýtať na cestu?“); väzba so za je nesprávna.",
+  "note": "Explicitný zdroj označujúci „za cestu“ ako chybu sa nenašiel; KSSJ nedostupný. pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-043": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://www.teraz.sk/magazin/slovencina-kedy-vokalizujeme-predlozky/333370-clanok.html",
+  "evidence": "Neslabičné predložky s, z, v, k vokalizujeme, keď sa nasledujúce slovo začína na rovnakú či podobnú spoluhlásku → so sestrou, s bratom.",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-044": {
+  "ans": "a",
+  "how": "rule",
+  "src": "slovenská školská gramatika (morfológia/slovotvorba, ŠVP ISCED 2)",
+  "evidence": "vodopád = voda + padať (skladanie, spájacia samohláska -o-); ostatné odvodené príponou (-ník, -áreň, -teľ).",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-045": {
+  "ans": "a",
+  "how": "rule",
+  "src": "slovenská školská gramatika (morfológia/slovotvorba, ŠVP ISCED 2)",
+  "evidence": "rybár ← ryba + prípona -ár; ostatné slová sú paralelne/ďalej odvodené.",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-046": {
+  "ans": "b",
+  "how": "rule",
+  "src": "slovenská školská gramatika (morfológia/slovotvorba, ŠVP ISCED 2)",
+  "evidence": "pre-chod: predpona pre- + základ chod; chodník (-ník), chodba (-ba) príponou, chodiť je sloveso/základ.",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-048": {
+  "ans": "a",
+  "how": "rule",
+  "src": "slovenská školská gramatika (morfológia/slovotvorba, ŠVP ISCED 2)",
+  "evidence": "hlavolam (hlava+lámať) aj vodovod (voda+viesť) sú zložené slová (skladanie); hlavička, domček, rýchlik odvodené príponou.",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-049": {
+  "ans": "b",
+  "how": "rule",
+  "src": "slovenská školská gramatika (morfológia/slovotvorba, ŠVP ISCED 2)",
+  "evidence": "pred-mest-ský: predpona pred- + prípona -ský; zelenina, kvetinár, učiteľ iba prípona.",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-050": {
+  "ans": "b",
+  "how": "rule",
+  "src": "slovenská školská gramatika (morfológia/slovotvorba, ŠVP ISCED 2)",
+  "evidence": "vodič ← viesť/vodiť (vodiť auto), nie od voda; vodník, vodný, podvodný sú od voda.",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-051": {
+  "ans": "b",
+  "how": "rule",
+  "src": "slovenská školská gramatika (morfológia/slovotvorba, ŠVP ISCED 2)",
+  "evidence": "domček = dom + zdrobňujúca prípona -ček.",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-052": {
+  "ans": "a",
+  "how": "rule",
+  "src": "slovenská školská gramatika (morfológia/slovotvorba, ŠVP ISCED 2)",
+  "evidence": "dom je neodvodené (základné) slovo; domovina, domáci, domček odvodené od neho.",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-053": {
+  "ans": "b",
+  "how": "rule",
+  "src": "slovenská školská gramatika (morfológia/slovotvorba, ŠVP ISCED 2)",
+  "evidence": "nešťastný = ne- + šťastný (zápor predponou ne-); ostatné dvojice sú antonymá s rôznymi koreňmi.",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-054": {
+  "ans": "b",
+  "how": "rule",
+  "src": "slovenská školská gramatika (morfológia/slovotvorba, ŠVP ISCED 2)",
+  "evidence": "prechádzka ← prechádzať: základ prechádz- + prípona -ka.",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-055": {
+  "ans": "b",
+  "how": "rule",
+  "src": "slovenská školská gramatika (morfológia/slovotvorba, ŠVP ISCED 2)",
+  "evidence": "chod-iť, chod-ník, pre-chod, v-chod – spoločný koreň chod-; predpony/prípony aj slovné druhy sa líšia.",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-056": {
+  "ans": "c",
+  "how": "rule",
+  "src": "slovenská školská gramatika (morfológia/slovotvorba, ŠVP ISCED 2)",
+  "evidence": "beh – podstatné meno (kto? čo?); rýchly príd. meno, pekne príslovka, bežať sloveso.",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-057": {
+  "ans": "c",
+  "how": "rule",
+  "src": "slovenská školská gramatika (morfológia/slovotvorba, ŠVP ISCED 2)",
+  "evidence": "dobre – príslovka (ako?); dobrý príd. meno, dobrota a dobro podst. mená.",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-058": {
+  "ans": "b",
+  "how": "rule",
+  "src": "slovenská školská gramatika (morfológia/slovotvorba, ŠVP ISCED 2)",
+  "evidence": "bude pracovať = zložený budúci čas nedokonavého slovesa; pracoval minulý, pracoval by podmieňovací spôsob, pracuje prítomný.",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-059": {
+  "ans": "b",
+  "how": "rule",
+  "src": "slovenská školská gramatika (morfológia/slovotvorba, ŠVP ISCED 2)",
+  "evidence": "napísať – dokonavé (predpona na-, ohraničený dej); píše, písať, písal nedokonavé.",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-060": {
+  "ans": "d",
+  "how": "rule",
+  "src": "slovenská školská gramatika (morfológia/slovotvorba, ŠVP ISCED 2)",
+  "evidence": "Podmieňovací spôsob = l-ový tvar + by: prišiel by.",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-061": {
+  "ans": "a",
+  "how": "rule",
+  "src": "slovenská školská gramatika (morfológia/slovotvorba, ŠVP ISCED 2)",
+  "evidence": "napíš – rozkazovací spôsob 2. os. j. č.; napísať neurčitok, napíše oznamovací, napísal minulý čas.",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-062": {
+  "ans": "b",
+  "how": "rule",
+  "src": "slovenská školská gramatika (morfológia/slovotvorba, ŠVP ISCED 2)",
+  "evidence": "čítame – koncovka -me = 1. osoba množného čísla (my čítame).",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-063": {
+  "ans": "a",
+  "how": "rule",
+  "src": "slovenská školská gramatika (morfológia/slovotvorba, ŠVP ISCED 2)",
+  "evidence": "pretože – podraďovacia spojka; hurá citoslovce, veľmi príslovka, okolo predložka/príslovka.",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-064": {
+  "ans": "b",
+  "how": "rule",
+  "src": "slovenská školská gramatika (morfológia/slovotvorba, ŠVP ISCED 2)",
+  "evidence": "Vari – častica (vyjadruje pochybnosť/prekvapenie v otázke); si pomocné sloveso, zabudol sloveso, kľúče podst. meno.",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-065": {
+  "ans": "b",
+  "how": "rule",
+  "src": "slovenská školská gramatika (morfológia/slovotvorba, ŠVP ISCED 2)",
+  "evidence": "hurá – citoslovce (vyjadruje radosť); hore príslovka, hora podst. meno, horí sloveso.",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-066": {
+  "ans": "c",
+  "how": "rule",
+  "src": "slovenská školská gramatika (morfológia/slovotvorba, ŠVP ISCED 2)",
+  "evidence": "Predložky: Pred (domom), s (dlhým chvostom), na (majiteľa) = 3.",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-067": {
+  "ans": "a",
+  "how": "rule",
+  "src": "slovenská školská gramatika (morfológia/slovotvorba, ŠVP ISCED 2)",
+  "evidence": "ona – osobné zámeno; niekto neurčité, ten ukazovacie, môj privlastňovacie.",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-068": {
+  "ans": "b",
+  "how": "rule",
+  "src": "slovenská školská gramatika (morfológia/slovotvorba, ŠVP ISCED 2)",
+  "evidence": "piaty – radová číslovka; päť základná, päťkrát násobná, piatok podst. meno.",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-069": {
+  "ans": "a",
+  "how": "rule",
+  "src": "slovenská školská gramatika (morfológia/slovotvorba, ŠVP ISCED 2)",
+  "evidence": "dievča – stredný rod, vzor dievča.",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-070": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://zssambra.sk/blog/vzory-podstatnych-mien-pomocka/",
+  "evidence": "Podľa vzoru chlap sa skloňujú životné podstatné mená mužského rodu zakončené na spoluhlásku (napr. lekár, syn, sused).",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-071": {
+  "ans": "b",
+  "how": "rule",
+  "src": "slovenská školská gramatika (morfológia/slovotvorba, ŠVP ISCED 2)",
+  "evidence": "Lokál (o kom? o čom?): o kamarátovi; ostatné A, N, I.",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-072": {
+  "ans": "b",
+  "how": "rule",
+  "src": "slovenská školská gramatika (morfológia/slovotvorba, ŠVP ISCED 2)",
+  "evidence": "Po číslovke dve/tri/štyri nominatív plurálu: dve knihy.",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-073": {
+  "ans": "c",
+  "how": "rule",
+  "src": "slovenská školská gramatika (morfológia/slovotvorba, ŠVP ISCED 2)",
+  "evidence": "Vzor žena, G pl.: (bez) žien (s vkladnou dvojhláskou ie).",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-074": {
+  "ans": "b",
+  "how": "rule",
+  "src": "slovenská školská gramatika (morfológia/slovotvorba, ŠVP ISCED 2)",
+  "evidence": "Inštrumentál sg. vzoru chlap: s priateľom; priateľem je čechizmus.",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-075": {
+  "ans": "b",
+  "how": "rule",
+  "src": "slovenská školská gramatika (morfológia/slovotvorba, ŠVP ISCED 2)",
+  "evidence": "Vzor dievča, N pl.: dievčatá (aj dievčence); ostatné tvary neexistujú v N pl.",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-076": {
+  "ans": "a",
+  "how": "rule",
+  "src": "slovenská školská gramatika (morfológia/slovotvorba, ŠVP ISCED 2)",
+  "evidence": "nožnice – pomnožné podst. meno (iba tvary mn. č. pre jeden predmet).",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-077": {
+  "ans": "a",
+  "how": "rule",
+  "src": "slovenská školská gramatika (morfológia/slovotvorba, ŠVP ISCED 2)",
+  "evidence": "dobrý – lepší – najlepší (nepravidelné stupňovanie); najlepšie je príslovka.",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-078": {
+  "ans": "d",
+  "how": "rule",
+  "src": "slovenská školská gramatika (morfológia/slovotvorba, ŠVP ISCED 2)",
+  "evidence": "nový – tvrdé zakončenie, vzor pekný; cudzí vzor cudzí, páví vzor páví, otcov vzor otcov.",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-079": {
+  "ans": "a",
+  "how": "rule",
+  "src": "slovenská školská gramatika (morfológia/slovotvorba, ŠVP ISCED 2)",
+  "evidence": "Akuzatív: (vidím) koho? čo?; kom, čom = L, koho, čoho = G, komu, čomu = D.",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ },
+ "sj-pravopis-080": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://zssambra.sk/blog/vzory-podstatnych-mien-pomocka/",
+  "evidence": "Vzor kosť: podstatné mená zakončené na -sť (napr. kosť, mladosť) → radosť; dlaň je sám vzor dlaň.",
+  "note": "pravidla.juls.savba.sk nedostupné (DNS ENOTFOUND), slovnik.juls.savba.sk blokuje automatický prístup (overenie človeka) – nepoužité."
+ }
+}

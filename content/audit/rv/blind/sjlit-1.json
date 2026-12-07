@@ -1,0 +1,305 @@
+{
+ "pack": "sjlit-1",
+ "cat": "sj",
+ "passages": {
+  "sj-literatura:p2": "Marek stál pri okne a pozeral, ako sused už po tretí raz zametá dvor, hoci na ňom nebolo ani lístka. „Zasa sa nudí,“ pomyslel si. Potom si všimol, že pod lavičkou leží zabudnutý dáždnik jeho babky, a bez slova vybehol von, aby jej ho doniesol skôr, ako sa spustí dážď.",
+  "sj-literatura:p4": "Jeseň je maliar s mokrým štetcom,\nmaľuje listy do zlata a červena.\nRáno sa vlečie ako unavený starec,\nvečer sa skrýva v tmavom plášti.",
+  "sj-literatura:p5": "RICHARD: (nahnevane) Kto mi zasa zjedol koláč?\nANNA: (nevinne) Ja určite nie.\nRICHARD: A čo to máš na brade?\nANNA: (zahanbene si utrie bradu) Nič... len trocha lekváru.",
+  "sj-literatura:p6": "Hovorí sa, že na kopci nad dedinou kedysi stál hrad zlého pána. Keď ľuďom odopieral chlieb, zem sa zachvela a hrad sa prepadol do hlbiny. Dodnes tam podľa starých ľudí v noci znie zvonček.",
+  "sj-literatura:p7": "Babka Zuzana nikdy nič nevyhodila. V komore mala škatuľky od zápaliek, gombíky, kúsky vlny aj pokrivené klince. Vnúčatá sa jej smiali, kým jedného dňa nepotrebovali zachrániť rozbitú hračku – a všetko, čo treba, našli práve u nej.",
+  "sj-literatura:p8": "Ešte som tu, ešte dýcham,\nešte vidím, ešte viem,\nže za každou horou, riekou\nčaká na mňa nový deň."
+ },
+ "questions": [
+  {
+   "id": "sj-literatura-006",
+   "pid": "sj-literatura:p2",
+   "q": "Čo vyjadrujú v ukážke slová „Zasa sa nudí“?",
+   "opts": [
+    "nahlas vyslovenú odpoveď susedovi",
+    "komentár autora k priebehu deja",
+    "opis prostredia, v ktorom stojí Marek",
+    "nevyslovenú myšlienku hlavnej postavy"
+   ]
+  },
+  {
+   "id": "sj-literatura-011",
+   "pid": "sj-literatura:p4",
+   "q": "Ktorý básnický prostriedok je vo verši „Jeseň je maliar s mokrým štetcom“?",
+   "opts": [
+    "prirovnanie",
+    "hyperbola",
+    "onomatopoja",
+    "metafora"
+   ]
+  },
+  {
+   "id": "sj-literatura-012",
+   "pid": "sj-literatura:p4",
+   "q": "Verš „Ráno sa vlečie ako unavený starec“ obsahuje",
+   "opts": [
+    "prirovnanie",
+    "kontrast",
+    "epiteton constans",
+    "metaforu"
+   ]
+  },
+  {
+   "id": "sj-literatura-013",
+   "pid": "sj-literatura:p4",
+   "q": "Ktoré tvrdenie o stavbe básne je správne?",
+   "opts": [
+    "Verše sú spojené obkročným rýmom.",
+    "Verše sú spojené združeným rýmom.",
+    "Verše sa na konci vôbec nerýmujú.",
+    "Verše sú spojené striedavým rýmom."
+   ]
+  },
+  {
+   "id": "sj-literatura-014",
+   "pid": "sj-literatura:p5",
+   "q": "Ako sa nazývajú pokyny v zátvorkách, napríklad „(nahnevane)“?",
+   "opts": [
+    "repliky postáv",
+    "divadelné výstupy",
+    "scénické poznámky",
+    "vnútorné monológy"
+   ]
+  },
+  {
+   "id": "sj-literatura-015",
+   "pid": "sj-literatura:p5",
+   "q": "Podľa čoho možno poznať, že ukážka je z drámy?",
+   "opts": [
+    "Text tvoria repliky postáv a scénické poznámky.",
+    "Rozprávač opisuje dej postáv v minulom čase.",
+    "Text vyjadruje city a nálady lyrického subjektu.",
+    "Text je písaný veršom a rozdelený na strofy."
+   ]
+  },
+  {
+   "id": "sj-literatura-018",
+   "pid": "sj-literatura:p6",
+   "q": "Aká myšlienka vystihuje osud pána z hradu?",
+   "opts": [
+    "Bohatstvo a moc prinášajú človeku šťastie.",
+    "Neprávosť voči ľuďom nezostane bez trestu.",
+    "Kto má moc, môže si s ľuďmi robiť, čo chce.",
+    "Starým hradom sa treba v noci vyhýbať."
+   ]
+  },
+  {
+   "id": "sj-literatura-019",
+   "pid": "sj-literatura:p6",
+   "q": "Čo naznačuje výraz „podľa starých ľudí“?",
+   "opts": [
+    "Príbeh potvrdil vedecký výskum historikov.",
+    "Príbeh sa šíri ústnym podaním a nedá sa overiť.",
+    "Príbeh si vymyslel autor a napísal ho veršom.",
+    "Príbeh je presným záznamom z dedinskej kroniky."
+   ]
+  },
+  {
+   "id": "sj-literatura-021",
+   "pid": "sj-literatura:p7",
+   "q": "Ktorá myšlienka vystihuje ukážku?",
+   "opts": [
+    "Schovávanie vecí sa môže vyplatiť.",
+    "Pokazené hračky sa nemajú opravovať.",
+    "Z cudzích ľudí si netreba robiť žarty.",
+    "Staré veci treba čo najskôr vyhodiť."
+   ]
+  },
+  {
+   "id": "sj-literatura-022",
+   "pid": "sj-literatura:p7",
+   "q": "Z ktorého pohľadu je ukážka rozprávaná?",
+   "opts": [
+    "z pohľadu čitateľa v 2. osobe",
+    "z pohľadu vnúčaťa v 1. osobe",
+    "z pohľadu rozprávača v 3. osobe",
+    "z pohľadu babky Zuzany v 1. osobe"
+   ]
+  },
+  {
+   "id": "sj-literatura-024",
+   "pid": "sj-literatura:p8",
+   "q": "Aká nálada prevláda v básni?",
+   "opts": [
+    "zúfalstvo a úplná beznádej",
+    "ľahostajnosť a nuda zo života",
+    "nenávisť a hnev na svet",
+    "nádej a viera v budúcnosť"
+   ]
+  },
+  {
+   "id": "sj-literatura-027",
+   "q": "Ktorý literárny druh vyjadruje najmä city, nálady a myšlienky lyrického subjektu?",
+   "opts": [
+    "reportáž",
+    "epika",
+    "dráma",
+    "lyrika"
+   ]
+  },
+  {
+   "id": "sj-literatura-032",
+   "q": "Ktorý útvar je krátky, výstižný a často vtipný výrok vyjadrujúci všeobecnú pravdu?",
+   "opts": [
+    "povesť",
+    "balada",
+    "novela",
+    "aforizmus"
+   ]
+  },
+  {
+   "id": "sj-literatura-037",
+   "q": "Čo je typické pre umeleckú literatúru?",
+   "opts": [
+    "Opiera sa o odborné termíny, presné definície a vzorce.",
+    "Jej hlavným cieľom je podať čitateľovi návod na činnosť.",
+    "Podáva overené fakty a vyhýba sa obrazným pomenovaniam.",
+    "Autor vytvára fiktívny svet pomocou umeleckých prostriedkov."
+   ]
+  },
+  {
+   "id": "sj-literatura-039",
+   "q": "Čím sa ľudová slovesnosť líši od autorskej (písanej) literatúry?",
+   "opts": [
+    "Nepozná sa autor, šírila sa ústnym podaním.",
+    "Je vždy písaná veršom a má pravidelný rým.",
+    "Má vždy jedného známeho autora a vydavateľa.",
+    "Vznikla až v 20. storočí v mestskom prostredí."
+   ]
+  },
+  {
+   "id": "sj-literatura-040",
+   "q": "Čo je rým?",
+   "opts": [
+    "opakovanie slova na začiatku verša",
+    "spojenie dvoch veršov do jednej vety",
+    "zhoda hlások na konci veršov",
+    "počet slabík v jednom verši"
+   ]
+  },
+  {
+   "id": "sj-literatura-041",
+   "q": "Ktorá dvojica slov tvorí rým?",
+   "opts": [
+    "noc – deň",
+    "lúka – múka",
+    "voda – kameň",
+    "more – lesy"
+   ]
+  },
+  {
+   "id": "sj-literatura-044",
+   "q": "Ako sa nazýva skupina veršov, ktorá tvorí ucelenú časť básne?",
+   "opts": [
+    "dejstvo",
+    "odsek",
+    "strofa",
+    "kapitola"
+   ]
+  },
+  {
+   "id": "sj-literatura-045",
+   "q": "Čo je rytmus vo verši?",
+   "opts": [
+    "zvuková zhoda hlások na konci dvoch veršov",
+    "pravidelné striedanie dôrazných a nedôrazných slabík",
+    "skupina veršov tvoriaca ucelenú časť básne",
+    "opakovanie rovnakého slova na začiatku veršov"
+   ]
+  },
+  {
+   "id": "sj-literatura-047",
+   "q": "Čo je úlohou dramaturga v divadle?",
+   "opts": [
+    "vyberať hry a upravovať ich text",
+    "predávať vstupenky na predstavenia",
+    "navrhovať kostýmy a kulisy k hre",
+    "hrať hlavné postavy v inscenáciách"
+   ]
+  },
+  {
+   "id": "sj-literatura-048",
+   "q": "Čo je scenár?",
+   "opts": [
+    "videozáznam zo zákulisia počas nakrúcania",
+    "báseň opisujúca osudy filmového hrdinu",
+    "písomná predloha filmu s dialógmi a opisom scén",
+    "písomná recenzia hotového filmu od kritika"
+   ]
+  },
+  {
+   "id": "sj-literatura-049",
+   "q": "Čo sú kulisy?",
+   "opts": [
+    "naučené texty hercov",
+    "javiskové dekorácie",
+    "opona a reflektory",
+    "hudobný sprievod hry"
+   ]
+  },
+  {
+   "id": "sj-literatura-051",
+   "q": "Čo je premiéra?",
+   "opts": [
+    "prestávka medzi dvoma dejstvami",
+    "prvé verejné uvedenie inscenácie",
+    "generálna skúška bez divákov",
+    "posledné uvedenie hry v sezóne"
+   ]
+  },
+  {
+   "id": "sj-literatura-053",
+   "q": "Kto je autorom básnického diela Hájnikova žena?",
+   "opts": [
+    "Svetozár Hurban Vajanský",
+    "Pavol Országh Hviezdoslav",
+    "Andrej Sládkovič",
+    "Jozef Gregor Tajovský"
+   ]
+  },
+  {
+   "id": "sj-literatura-055",
+   "q": "Ktorá spisovateľka je autorkou diela Ťapákovci?",
+   "opts": [
+    "Mária Rázusová-Martáková",
+    "Božena Slančíková-Timrava",
+    "Ľudmila Podjavorinská",
+    "Elena Maróthy-Šoltésová"
+   ]
+  },
+  {
+   "id": "sj-literatura-056",
+   "q": "Kto je autorom básnickej skladby Marína?",
+   "opts": [
+    "Samo Chalupka",
+    "Ján Hollý",
+    "Andrej Sládkovič",
+    "Ján Botto"
+   ]
+  },
+  {
+   "id": "sj-literatura-063",
+   "q": "Ktorá dvojica autor – dielo je nesprávna?",
+   "opts": [
+    "Pavol Országh Hviezdoslav – Hájnikova žena",
+    "Andrej Sládkovič – Ťapákovci",
+    "Martin Kukučín – Dom v stráni",
+    "Ján Botto – Smrť Jánošíkova"
+   ]
+  },
+  {
+   "id": "sj-literatura-067",
+   "q": "Kto je autorom knihy Malý princ?",
+   "opts": [
+    "Astrid Lindgrenová",
+    "Jean de La Fontaine",
+    "Antoine de Saint-Exupéry",
+    "Hans Christian Andersen"
+   ]
+  }
+ ]
+}

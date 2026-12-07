@@ -37,6 +37,9 @@ export function buildTest(bank: Bank, mode: number, seen: Set<string>, weights?:
   const n = forceCount ?? questionCount(mode);
   const q = quotas(n, weights ?? CAT_WEIGHTS);
   const items: TestItem[] = [];
+  const usedGrp = new Map<string, string>(); // skupina -> pid (otázky k rovnakému textu môžu ísť spolu)
+  const grpOk = (x: Q) => !x.grp || !usedGrp.has(x.grp) || (!!x.pid && usedGrp.get(x.grp) === x.pid);
+  const markGrp = (x: Q) => { if (x.grp && !usedGrp.has(x.grp)) usedGrp.set(x.grp, x.pid ?? ''); };
   for (const cat of CAT_ORDER) {
     const need = q[cat];
     if (!need) continue;
@@ -47,17 +50,20 @@ export function buildTest(bank: Bank, mode: number, seen: Set<string>, weights?:
     const used = new Set<string>();
     for (const cand of [...unseen, ...old]) {
       if (chosen.length >= need) break;
-      if (used.has(cand.id)) continue;
+      if (used.has(cand.id) || !grpOk(cand)) continue;
       chosen.push(cand);
       used.add(cand.id);
+      markGrp(cand);
       if (cand.pid) {
         // priťahujeme spolutextové otázky, aby text nebol len pre jednu otázku
         const mates = shuffle(pool.filter((x) => x.pid === cand.pid && !used.has(x.id)));
         for (const m of mates) {
           if (chosen.length >= need) break;
+          if (!grpOk(m)) continue;
           if (Math.random() < 0.8) {
             chosen.push(m);
             used.add(m.id);
+            markGrp(m);
           }
         }
       }

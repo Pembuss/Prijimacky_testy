@@ -1,0 +1,793 @@
+{
+ "pack": "mat-1",
+ "passages": {
+  "mat:p1": "The morning bus from Žilina to Martin leaves at 8:15 and arrives at 9:00. The distance between the two towns is 45 km. The return bus leaves Martin at 16:30 and the journey takes 5 minutes longer than in the morning.",
+  "mat:p2": "Recipe for pancakes (for 4 people): 200 g of flour, 3 eggs, 500 ml of milk and 40 g of sugar. Mix everything together and fry the pancakes in a hot pan.",
+  "mat:p3": "In a class of 24 students, one third walk to school and one quarter come by bus. The remaining students come either by bike or by car, and these two groups are equally large.",
+  "mat:p4": "Peter wrote four tests, each of them out of 25 points. He scored 14, 18, 16 and 20 points.",
+  "mat:p5": "Obdĺžniková záhrada má rozmery 18 m a 12 m a je dookola oplotená. Tretinu jej plochy zaberajú zemiaky, štvrtinu zelenina a zvyšok je trávnik.",
+  "mat:p6": "Mária vyšla z domu o 9:30 na bicykli a išla stálou rýchlosťou 18 km/h. K jazeru dorazila za 40 minút. Pri jazere oddychovala presne hodinu a potom sa vrátila rovnakou cestou pešo rýchlosťou 6 km/h.",
+  "mat:p7": "A swimming pool has the shape of a cuboid. It is 25 m long, 10 m wide and 2 m deep.",
+  "mat:p8": "In a school shop a notebook costs €2.40 and a pack of 5 notebooks costs €10. A pen costs €0.80, but if you buy 10 or more pens, you get a 20% discount on all of them.",
+  "mat:p9": "V škole je 150 žiakov, z toho 60 % tvoria chlapci. Futbal hrá polovica chlapcov a tretina dievčat."
+ },
+ "questions": [
+  {
+   "id": "mat-001",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 2,
+   "pid": "mat:p1",
+   "q": "At what time does the return bus arrive in Žilina?",
+   "opts": [
+    "17:15",
+    "17:25",
+    "17:30",
+    "17:20"
+   ],
+   "correct": "d",
+   "why": "The return journey takes 45 + 5 = 50 minutes, so 16:30 + 50 min = 17:20."
+  },
+  {
+   "id": "mat-002",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 1,
+   "pid": "mat:p1",
+   "q": "What is the average speed of the morning bus?",
+   "opts": [
+    "45 km/h",
+    "60 km/h",
+    "50 km/h",
+    "75 km/h"
+   ],
+   "correct": "b",
+   "why": "45 km in 45 minutes (0.75 h): 45 : 0.75 = 60 km/h."
+  },
+  {
+   "id": "mat-003",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 3,
+   "pid": "mat:p1",
+   "q": "Tom needs 18 minutes to walk to the bus station and wants to be there 12 minutes before the morning bus leaves. At what time must he leave home?",
+   "opts": [
+    "7:45",
+    "7:57",
+    "7:33",
+    "8:03"
+   ],
+   "correct": "a",
+   "why": "He must be at the station at 8:15 - 0:12 = 8:03 and leave 18 minutes earlier: 7:45."
+  },
+  {
+   "id": "mat-004",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 1,
+   "pid": "mat:p2",
+   "q": "How much flour is needed for pancakes for 10 people?",
+   "opts": [
+    "400 g",
+    "450 g",
+    "500 g",
+    "800 g"
+   ],
+   "correct": "c",
+   "why": "200 g : 4 = 50 g per person, 50 g x 10 = 500 g."
+  },
+  {
+   "id": "mat-005",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 2,
+   "pid": "mat:p2",
+   "q": "How much milk is needed for pancakes for 6 people?",
+   "opts": [
+    "750 ml",
+    "700 ml",
+    "800 ml",
+    "1 000 ml"
+   ],
+   "correct": "a",
+   "why": "500 ml : 4 = 125 ml per person, 125 ml x 6 = 750 ml."
+  },
+  {
+   "id": "mat-006",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 2,
+   "pid": "mat:p2",
+   "q": "How many eggs are needed for pancakes for 12 people?",
+   "opts": [
+    "8",
+    "9",
+    "10",
+    "12"
+   ],
+   "correct": "b",
+   "why": "12 people is three times 4 people, so 3 x 3 = 9 eggs."
+  },
+  {
+   "id": "mat-007",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 1,
+   "pid": "mat:p3",
+   "q": "How many students walk to school?",
+   "opts": [
+    "6",
+    "10",
+    "8",
+    "12"
+   ],
+   "correct": "c",
+   "why": "One third of 24 is 24 : 3 = 8."
+  },
+  {
+   "id": "mat-008",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 2,
+   "pid": "mat:p3",
+   "q": "How many students come by bike?",
+   "opts": [
+    "4",
+    "6",
+    "10",
+    "5"
+   ],
+   "correct": "d",
+   "why": "Walk 8, bus 6, so 24 - 8 - 6 = 10 come by bike or car; the groups are equal, so 10 : 2 = 5."
+  },
+  {
+   "id": "mat-009",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 3,
+   "pid": "mat:p3",
+   "q": "How many more students walk than come by bike?",
+   "opts": [
+    "2",
+    "4",
+    "8",
+    "3"
+   ],
+   "correct": "d",
+   "why": "8 students walk and 5 come by bike, 8 - 5 = 3."
+  },
+  {
+   "id": "mat-010",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 1,
+   "pid": "mat:p4",
+   "q": "What is the arithmetic mean of Peter's four test scores?",
+   "opts": [
+    "16",
+    "17",
+    "18",
+    "68"
+   ],
+   "correct": "b",
+   "why": "(14 + 18 + 16 + 20) : 4 = 68 : 4 = 17."
+  },
+  {
+   "id": "mat-011",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 3,
+   "pid": "mat:p4",
+   "q": "Peter writes a fifth test, also out of 25 points. How many points does he need to get so that the mean of all five tests is 18?",
+   "opts": [
+    "20",
+    "18",
+    "22",
+    "24"
+   ],
+   "correct": "c",
+   "why": "Five tests with mean 18 give 90 points; he has 68, so he needs 90 - 68 = 22."
+  },
+  {
+   "id": "mat-012",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 2,
+   "pid": "mat:p4",
+   "q": "What percentage of the maximum points did Peter get in his best test?",
+   "opts": [
+    "80%",
+    "75%",
+    "70%",
+    "85%"
+   ],
+   "correct": "a",
+   "why": "His best test was 20 points out of 25: 20 : 25 = 0.8 = 80%."
+  },
+  {
+   "id": "mat-013",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "mat:p5",
+   "q": "Aký dlhý je plot okolo záhrady?",
+   "opts": [
+    "30 m",
+    "60 m",
+    "120 m",
+    "216 m"
+   ],
+   "correct": "b",
+   "why": "Obvod: 2 · (18 + 12) = 60 m."
+  },
+  {
+   "id": "mat-014",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "mat:p5",
+   "q": "Na akej ploche záhrady rastú zemiaky?",
+   "opts": [
+    "72 m²",
+    "54 m²",
+    "60 m²",
+    "90 m²"
+   ],
+   "correct": "a",
+   "why": "Plocha záhrady je 18 · 12 = 216 m², tretina je 72 m²."
+  },
+  {
+   "id": "mat-015",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "mat:p5",
+   "q": "Aká veľká je plocha trávnika?",
+   "opts": [
+    "72 m²",
+    "126 m²",
+    "90 m²",
+    "144 m²"
+   ],
+   "correct": "c",
+   "why": "Zemiaky 72 m², zelenina 216 : 4 = 54 m², trávnik 216 - 72 - 54 = 90 m²."
+  },
+  {
+   "id": "mat-016",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "mat:p6",
+   "q": "Ako ďaleko je jazero od domu Márie?",
+   "opts": [
+    "6 km",
+    "9 km",
+    "24 km",
+    "12 km"
+   ],
+   "correct": "d",
+   "why": "40 minút je 2/3 hodiny, 18 · 2/3 = 12 km."
+  },
+  {
+   "id": "mat-017",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "mat:p6",
+   "q": "O koľkej sa Mária vrátila domov?",
+   "opts": [
+    "11:10",
+    "12:10",
+    "13:10",
+    "12:50"
+   ],
+   "correct": "c",
+   "why": "Pri jazere bola o 10:10, odišla o 11:10, pešo išla 12 : 6 = 2 h, domov prišla o 13:10."
+  },
+  {
+   "id": "mat-018",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "mat:p6",
+   "q": "Ako dlho bola Mária mimo domu?",
+   "opts": [
+    "3 h 10 min",
+    "3 h 40 min",
+    "3 h 30 min",
+    "4 h 40 min"
+   ],
+   "correct": "b",
+   "why": "Od 9:30 do 13:10 je to 3 hodiny a 40 minút (40 min + 60 min + 120 min = 220 min)."
+  },
+  {
+   "id": "mat-019",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 2,
+   "pid": "mat:p7",
+   "q": "How many litres of water does the pool hold when it is full?",
+   "opts": [
+    "500 000 L",
+    "50 000 L",
+    "250 000 L",
+    "5 000 000 L"
+   ],
+   "correct": "a",
+   "why": "Volume 25 · 10 · 2 = 500 m³ and 1 m³ = 1 000 L, so 500 000 L."
+  },
+  {
+   "id": "mat-020",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 2,
+   "pid": "mat:p7",
+   "q": "A pump delivers 50 m³ of water per hour. How long does it take to fill the empty pool completely?",
+   "opts": [
+    "5 hours",
+    "12.5 hours",
+    "25 hours",
+    "10 hours"
+   ],
+   "correct": "d",
+   "why": "500 m³ : 50 m³/h = 10 hours."
+  },
+  {
+   "id": "mat-021",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 3,
+   "pid": "mat:p7",
+   "q": "What is the total area of the four side walls of the pool (without the bottom)?",
+   "opts": [
+    "100 m²",
+    "250 m²",
+    "140 m²",
+    "190 m²"
+   ],
+   "correct": "c",
+   "why": "2 · (25 · 2) + 2 · (10 · 2) = 100 + 40 = 140 m²."
+  },
+  {
+   "id": "mat-022",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 2,
+   "pid": "mat:p8",
+   "q": "What is the lowest price for which you can buy 10 notebooks?",
+   "opts": [
+    "€22",
+    "€20",
+    "€24",
+    "€18"
+   ],
+   "correct": "b",
+   "why": "Two packs of 5 cost 2 · 10 = €20, single notebooks would cost 10 · 2.40 = €24."
+  },
+  {
+   "id": "mat-023",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 2,
+   "pid": "mat:p8",
+   "q": "How much do 10 pens cost?",
+   "opts": [
+    "€6.00",
+    "€7.20",
+    "€8.00",
+    "€6.40"
+   ],
+   "correct": "d",
+   "why": "10 · 0.80 = €8.00 and 20% off is €1.60, so €6.40."
+  },
+  {
+   "id": "mat-024",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 3,
+   "pid": "mat:p8",
+   "q": "How much money do you save on each notebook when buying a pack of 5 instead of single notebooks?",
+   "opts": [
+    "€0.40",
+    "€0.20",
+    "€0.50",
+    "€2.00"
+   ],
+   "correct": "a",
+   "why": "5 notebooks cost 5 · 2.40 = €12 separately, the pack costs €10, saving €2; €2 : 5 = €0.40."
+  },
+  {
+   "id": "mat-025",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "mat:p9",
+   "q": "Koľko dievčat je v škole?",
+   "opts": [
+    "40",
+    "60",
+    "50",
+    "90"
+   ],
+   "correct": "b",
+   "why": "Chlapcov je 60 % zo 150, teda 90; dievčat je 150 - 90 = 60."
+  },
+  {
+   "id": "mat-026",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "mat:p9",
+   "q": "Koľko žiakov školy hrá futbal?",
+   "opts": [
+    "65",
+    "50",
+    "55",
+    "75"
+   ],
+   "correct": "a",
+   "why": "Chlapcov 90 : 2 = 45 hrá futbal a dievčat 60 : 3 = 20; spolu 65."
+  },
+  {
+   "id": "mat-027",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "mat:p9",
+   "q": "Koľko žiakov školy nehrá futbal?",
+   "opts": [
+    "65",
+    "75",
+    "85",
+    "95"
+   ],
+   "correct": "c",
+   "why": "150 - 65 = 85."
+  },
+  {
+   "id": "mat-028",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 2,
+   "q": "Five notebooks cost €6. How much do eight notebooks cost at the same price?",
+   "opts": [
+    "€9.00",
+    "€10.40",
+    "€7.50",
+    "€9.60"
+   ],
+   "correct": "d",
+   "why": "One notebook costs 6 : 5 = €1.20, eight cost 8 · 1.20 = €9.60."
+  },
+  {
+   "id": "mat-029",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Auto spotrebuje 7 litrov benzínu na 100 km. Koľko litrov spotrebuje na 250 km?",
+   "opts": [
+    "14 l",
+    "21 l",
+    "15,5 l",
+    "17,5 l"
+   ],
+   "correct": "d",
+   "why": "Na 1 km spotrebuje 0,07 l, na 250 km 250 · 0,07 = 17,5 l."
+  },
+  {
+   "id": "mat-030",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 2,
+   "q": "Six workers build a wall in 12 days. How many days would nine workers need if they all work at the same speed?",
+   "opts": [
+    "8 days",
+    "18 days",
+    "6 days",
+    "10 days"
+   ],
+   "correct": "a",
+   "why": "Inverse proportion: 6 · 12 = 72 worker-days, 72 : 9 = 8 days."
+  },
+  {
+   "id": "mat-031",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 2,
+   "q": "Four pipes fill a tank in 15 hours. How long will it take six identical pipes?",
+   "opts": [
+    "22.5 hours",
+    "12 hours",
+    "10 hours",
+    "8 hours"
+   ],
+   "correct": "c",
+   "why": "4 · 15 = 60 pipe-hours, 60 : 6 = 10 hours."
+  },
+  {
+   "id": "mat-032",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Stroj vyrobí 45 fliaš za 9 minút. Koľko fliaš vyrobí za jednu hodinu?",
+   "opts": [
+    "270",
+    "300",
+    "405",
+    "600"
+   ],
+   "correct": "b",
+   "why": "Za minútu vyrobí 5 fliaš, za 60 minút 300 fliaš."
+  },
+  {
+   "id": "mat-033",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 2,
+   "q": "A cyclist riding at 20 km/h needs 3 hours for a journey. How long will the same journey take at 15 km/h?",
+   "opts": [
+    "4 hours",
+    "2 hours 15 minutes",
+    "3 hours 45 minutes",
+    "5 hours"
+   ],
+   "correct": "a",
+   "why": "Distance 20 · 3 = 60 km, 60 : 15 = 4 hours."
+  },
+  {
+   "id": "mat-034",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 2,
+   "q": "A wheel has a diameter of 70 cm. Using π = 22/7, how far does it travel in 10 full rotations?",
+   "opts": [
+    "44 m",
+    "11 m",
+    "22 m",
+    "15.4 m"
+   ],
+   "correct": "c",
+   "why": "Circumference = 22/7 · 70 = 220 cm; 10 rotations = 2 200 cm = 22 m."
+  },
+  {
+   "id": "mat-035",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Koleso má obvod 2 m. Koľko úplných otáčok urobí na dráhe 1,5 km?",
+   "opts": [
+    "1 500",
+    "300",
+    "480",
+    "750"
+   ],
+   "correct": "d",
+   "why": "1,5 km = 1 500 m, 1 500 : 2 = 750 otáčok."
+  },
+  {
+   "id": "mat-036",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 2,
+   "q": "What is the area of a right-angled triangle with legs 9 cm and 12 cm?",
+   "opts": [
+    "108 cm²",
+    "54 cm²",
+    "63 cm²",
+    "21 cm²"
+   ],
+   "correct": "b",
+   "why": "Area = (9 · 12) : 2 = 54 cm²."
+  },
+  {
+   "id": "mat-037",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 2,
+   "q": "What is the perimeter of a right-angled triangle with legs 5 cm and 12 cm?",
+   "opts": [
+    "17 cm",
+    "34 cm",
+    "30 cm",
+    "60 cm"
+   ],
+   "correct": "c",
+   "why": "Hypotenuse = √(25 + 144) = 13 cm, perimeter 5 + 12 + 13 = 30 cm."
+  },
+  {
+   "id": "mat-038",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Pravouhlý trojuholník má preponu 10 cm a jednu odvesnu 6 cm. Aký je jeho obsah?",
+   "opts": [
+    "24 cm²",
+    "30 cm²",
+    "48 cm²",
+    "60 cm²"
+   ],
+   "correct": "a",
+   "why": "Druhá odvesna: √(100 - 36) = 8 cm, obsah = 6 · 8 : 2 = 24 cm²."
+  },
+  {
+   "id": "mat-039",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 2,
+   "q": "In a triangle ABC, the sides are 14 cm, 10 cm and 16 cm. How long is the midsegment parallel to the side of length 16 cm?",
+   "opts": [
+    "16 cm",
+    "8 cm",
+    "5 cm",
+    "7 cm"
+   ],
+   "correct": "b",
+   "why": "A midsegment is parallel to a side and half as long: 16 : 2 = 8 cm."
+  },
+  {
+   "id": "mat-040",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 3,
+   "q": "A midsegment of a triangle is 7.5 cm long. How long is the side of the triangle parallel to it?",
+   "opts": [
+    "3.75 cm",
+    "7.5 cm",
+    "22.5 cm",
+    "15 cm"
+   ],
+   "correct": "d",
+   "why": "The midsegment is half of the parallel side, so the side is 2 · 7.5 = 15 cm."
+  },
+  {
+   "id": "mat-041",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Koľko rôznych obdĺžnikov s celočíselnými rozmermi strán v cm má obsah 24 cm²? (Obdĺžnik so stranami 2 cm a 12 cm je rovnaký ako obdĺžnik s 12 cm a 2 cm.)",
+   "opts": [
+    "3",
+    "4",
+    "6",
+    "8"
+   ],
+   "correct": "b",
+   "why": "Dvojice: 1 a 24, 2 a 12, 3 a 8, 4 a 6, teda 4 obdĺžniky."
+  },
+  {
+   "id": "mat-042",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 3,
+   "q": "How many different rectangles with whole-number side lengths (in cm) have an area of 36 cm²? A square counts as a rectangle and a 3 x 12 rectangle is the same as a 12 x 3 rectangle.",
+   "opts": [
+    "4",
+    "6",
+    "5",
+    "9"
+   ],
+   "correct": "c",
+   "why": "Pairs: 1 x 36, 2 x 18, 3 x 12, 4 x 9, 6 x 6, which is 5 rectangles."
+  },
+  {
+   "id": "mat-043",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 2,
+   "q": "Among all rectangles with whole-number sides (in cm) and area 24 cm², what is the smallest possible perimeter?",
+   "opts": [
+    "20 cm",
+    "22 cm",
+    "28 cm",
+    "50 cm"
+   ],
+   "correct": "a",
+   "why": "Possible perimeters: 1x24 gives 50, 2x12 gives 28, 3x8 gives 22, 4x6 gives 20; the smallest is 20 cm."
+  },
+  {
+   "id": "mat-044",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 1,
+   "q": "What is 15% of 240?",
+   "opts": [
+    "24",
+    "32",
+    "360",
+    "36"
+   ],
+   "correct": "d",
+   "why": "10% of 240 is 24 and 5% is 12, so 15% is 36."
+  },
+  {
+   "id": "mat-045",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 3,
+   "q": "A jacket costs €80. The price is raised by 25% and later lowered by 25%. What is the final price?",
+   "opts": [
+    "€75",
+    "€80",
+    "€100",
+    "€60"
+   ],
+   "correct": "a",
+   "why": "80 · 1.25 = 100, then 100 · 0.75 = €75."
+  },
+  {
+   "id": "mat-046",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 1,
+   "q": "18 is what percentage of 72?",
+   "opts": [
+    "4%",
+    "40%",
+    "25%",
+    "18%"
+   ],
+   "correct": "c",
+   "why": "18 : 72 = 0.25 = 25%."
+  },
+  {
+   "id": "mat-047",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 2,
+   "q": "30 % z neznámeho čísla je 45. Aké je to číslo?",
+   "opts": [
+    "135",
+    "13,5",
+    "75",
+    "150"
+   ],
+   "correct": "d",
+   "why": "10 % je 15, takže 100 % je 150."
+  },
+  {
+   "id": "mat-048",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 3,
+   "q": "A coat costs €120. It is first reduced by 20% and then the reduced price is lowered by a further 10%. What is the final price?",
+   "opts": [
+    "€84.00",
+    "€86.40",
+    "€90.00",
+    "€88.00"
+   ],
+   "correct": "b",
+   "why": "120 · 0.8 = 96, then 96 · 0.9 = €86.40."
+  },
+  {
+   "id": "mat-049",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 2,
+   "q": "Calculate: 3/4 + 2/3 =",
+   "opts": [
+    "1 5/12",
+    "5/7",
+    "5/12",
+    "1 1/12"
+   ],
+   "correct": "a",
+   "why": "3/4 + 2/3 = 9/12 + 8/12 = 17/12 = 1 5/12."
+  },
+  {
+   "id": "mat-050",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Nádrž je naplnená z 1/5. Po dolití 24 litrov je naplnená z 3/5. Aký je objem celej nádrže?",
+   "opts": [
+    "40 l",
+    "80 l",
+    "60 l",
+    "120 l"
+   ],
+   "correct": "c",
+   "why": "Doliatych bolo 3/5 - 1/5 = 2/5 objemu, čo je 24 l; 1/5 je 12 l, celá nádrž 60 l."
+  }
+ ]
+}

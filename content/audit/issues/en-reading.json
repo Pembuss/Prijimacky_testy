@@ -1,0 +1,919 @@
+[
+ {
+  "id": "en-reading-002",
+  "current": {
+   "q": "What did Jack do on Sunday?",
+   "opts": [
+    "He stayed in the hotel and played cards",
+    "He spent the afternoon on the beach",
+    "He visited the old pier",
+    "He travelled home by train"
+   ],
+   "a": "a",
+   "why": "'It rained all day on Sunday, so we stayed in the hotel and played cards.'",
+   "passage": "Hi Tom, Greetings from Brighton! We arrived on Saturday, and the weather has been terrible so far. It rained all day on Sunday, so we stayed in the hotel and played cards. Yesterday the sun finally came out and we spent the whole afternoon on the beach. Tomorrow we are going to visit the old pier, and on Friday we are taking the train home. I'll show you my photos next week. Best wishes, Jack"
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-006",
+  "current": {
+   "q": "Why do city bees often produce more honey than country bees?",
+   "opts": [
+    "Parks and gardens have flowers for most of the year",
+    "City people give them special sugar food",
+    "There are fewer neighbours to disturb them",
+    "Hotels look after them every day"
+   ],
+   "a": "a",
+   "why": "'parks and gardens offer flowers all year round, while farm fields have flowers only for a short time'.",
+   "passage": "In recent years, more and more people in big cities have started keeping bees on the roofs of their buildings. At first, many neighbours were worried that the insects would be dangerous. However, honey bees rarely sting unless they feel threatened. City bees often produce more honey than country bees because parks and gardens offer flowers all year round, while farm fields have flowers only for a short time. Some hotels even use the honey in their restaurants."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Možnosť 'flowers for most of the year' oslabuje znenie textu 'flowers all year round'; stále správna, ale nepresná parafráza.",
+    "fix": "Parks and gardens have flowers all year round"
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-011",
+  "current": {
+   "q": "What happened after Lucy began to play?",
+   "opts": [
+    "She forgot the music and stopped",
+    "Her fear disappeared",
+    "She started looking for her teacher",
+    "She left the stage"
+   ],
+   "a": "b",
+   "why": "'After a few seconds, her fear disappeared'.",
+   "passage": "Lucy had been practising the piano for months, but she still felt sick when she thought about the school concert. On the evening of the concert, her hands were shaking as she walked onto the stage. The hall was full. She looked for her mum in the crowd and saw her smiling in the third row. Lucy took a deep breath and began to play. After a few seconds, her fear disappeared, and the music seemed to carry her along. When she finished, everyone clapped loudly, and her teacher gave her a thumbs-up."
+  },
+  "issues": [
+   {
+    "type": "level",
+    "sev": 1,
+    "note": "Doslovné vyhľadanie jednej vety ('After a few seconds, her fear disappeared'), bez dištraktora-pasce; diff 3 je nadhodnotené.",
+    "fix": "Zmeniť diff na 1."
+   }
+  ]
+ },
+ {
+  "id": "en-reading-012",
+  "current": {
+   "q": "What can we conclude about the concert?",
+   "opts": [
+    "Lucy made many mistakes",
+    "Lucy's mum could not come",
+    "Lucy played well and the audience liked it",
+    "The hall was almost empty"
+   ],
+   "a": "c",
+   "why": "'everyone clapped loudly, and her teacher gave her a thumbs-up'; the hall was full and mum was there.",
+   "passage": "Lucy had been practising the piano for months, but she still felt sick when she thought about the school concert. On the evening of the concert, her hands were shaking as she walked onto the stage. The hall was full. She looked for her mum in the crowd and saw her smiling in the third row. Lucy took a deep breath and began to play. After a few seconds, her fear disappeared, and the music seemed to carry her along. When she finished, everyone clapped loudly, and her teacher gave her a thumbs-up."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-013",
+  "current": {
+   "q": "Why is Ben unsure about going to the party?",
+   "opts": [
+    "He does not like Sam",
+    "He has to study on Saturday",
+    "He has no money for a present",
+    "He will be tired after a football match"
+   ],
+   "a": "d",
+   "why": "'I have a football match in the morning, and I'll probably be very tired.'",
+   "passage": "Anna: Are you coming to Sam's party on Saturday?\nBen: I'd love to, but I have a football match in the morning, and I'll probably be very tired.\nAnna: The party doesn't start until seven. You can sleep in the afternoon!\nBen: That's true. What time should I arrive?\nAnna: Come at half past six, so you can help me with the decorations. And don't forget the present.\nBen: Oh no, I haven't bought anything yet. Could you come shopping with me on Friday?\nAnna: Sure. Let's meet outside the cinema after school."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-018",
+  "current": {
+   "q": "Why is the village very quiet in winter?",
+   "opts": [
+    "Many families move to the town near the schools",
+    "The river freezes and the shop closes",
+    "The forests are too cold to walk in",
+    "The orchards are closed to visitors"
+   ],
+   "a": "a",
+   "why": "'many families move to the nearby town where the schools are'.",
+   "passage": "The village of Orchard Hill lies in a green valley between two forests. There is only one shop, which also works as the post office, and a small cafe opposite the church. In summer, tourists come to walk along the river and pick apples in the old orchards that give the village its name. In winter, however, the village is very quiet, because many families move to the nearby town where the schools are. The villagers say that this is the best time to enjoy the peace."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-019",
+  "current": {
+   "q": "What is the writer's attitude to becoming a vegetarian?",
+   "opts": [
+    "Positive, although the beginning was a little difficult",
+    "Disappointed and ready to give up",
+    "Angry that the family does not help",
+    "Uninterested and not sure about it"
+   ],
+   "a": "a",
+   "why": "Hungry on Monday, but 'overall I feel healthier and more energetic'.",
+   "passage": "My first week as a vegetarian. I decided to stop eating meat after watching a documentary about farms. On Monday I felt hungry all the time because I only ate salad. My sister laughed and told me to try beans and nuts instead. That helped a lot! On Wednesday I found a recipe for vegetable curry, and the whole family loved it, even my dad, who usually says he can't live without sausages. I miss pizza with ham a little, but overall I feel healthier and more energetic. I'll write again next week."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "Správna možnosť (55 znakov, s nuansou 'although...') je výrazne dlhšia a jemnejšia ako jednoduché dištraktory (~30 znakov).",
+    "fix": "a) Positive, despite a hard start; alebo predĺžiť dištraktory, napr. b) Disappointed, although the curry was a success"
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-020",
+  "current": {
+   "q": "What does 'That' refer to in 'That helped a lot!'?",
+   "opts": [
+    "Watching a documentary",
+    "Eating only salad",
+    "Eating beans and nuts instead",
+    "Cooking vegetable curry"
+   ],
+   "a": "c",
+   "why": "The sister told the writer 'to try beans and nuts instead. That helped a lot!'",
+   "passage": "My first week as a vegetarian. I decided to stop eating meat after watching a documentary about farms. On Monday I felt hungry all the time because I only ate salad. My sister laughed and told me to try beans and nuts instead. That helped a lot! On Wednesday I found a recipe for vegetable curry, and the whole family loved it, even my dad, who usually says he can't live without sausages. I miss pizza with ham a little, but overall I feel healthier and more energetic. I'll write again next week."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-023",
+  "current": {
+   "q": "The word 'gently' in the instructions means",
+   "opts": [
+    "very quickly",
+    "softly and carefully",
+    "with great force",
+    "very slowly"
+   ],
+   "a": "b",
+   "why": "To 'pull the sides apart gently' means to do it softly and carefully so the paper does not tear.",
+   "passage": "How to make a paper boat. First, take a rectangular sheet of paper and fold it in half from top to bottom. Next, fold it in half again from left to right, then open it so that you can see the line in the middle. Fold the top corners down to the middle line. You will now have a triangle at the top and a strip of paper at the bottom. Fold the strip up on both sides, and turn the paper over to do the same on the other side. Finally, pull the sides apart gently and press the bottom flat. Your boat is ready!"
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-024",
+  "current": {
+   "q": "What can you see after you fold the top corners down?",
+   "opts": [
+    "Two small boats",
+    "A square and a circle",
+    "A triangle and a strip of paper",
+    "Only a line in the middle"
+   ],
+   "a": "c",
+   "why": "'You will now have a triangle at the top and a strip of paper at the bottom.'",
+   "passage": "How to make a paper boat. First, take a rectangular sheet of paper and fold it in half from top to bottom. Next, fold it in half again from left to right, then open it so that you can see the line in the middle. Fold the top corners down to the middle line. You will now have a triangle at the top and a strip of paper at the bottom. Fold the strip up on both sides, and turn the paper over to do the same on the other side. Finally, pull the sides apart gently and press the bottom flat. Your boat is ready!"
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-025",
+  "current": {
+   "q": "How did Harry save the dog?",
+   "opts": [
+    "He jumped into the pond",
+    "He called the dog's owner",
+    "He pushed a long branch towards it",
+    "He threw a ball to it"
+   ],
+   "a": "c",
+   "why": "'Harry lay on the ground and pushed a long branch towards the animal'.",
+   "passage": "A 12-year-old boy from Leeds has been praised for rescuing a neighbour's dog from a frozen pond. Harry Collins was walking home from school on Tuesday when he heard the dog barking. It had fallen through the ice and could not climb out. Instead of walking onto the ice himself, Harry lay on the ground and pushed a long branch towards the animal. The dog grabbed it, and Harry slowly pulled it to safety. 'I was scared,' he said, 'but I remembered that you should never go on thin ice.' The dog's owner, Mrs Parker, thanked him with a box of chocolates."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-026",
+  "current": {
+   "q": "What does Harry's comment 'I was scared' show?",
+   "opts": [
+    "He knew how to behave safely, even when afraid",
+    "He was not afraid of anything",
+    "He had rescued many animals before",
+    "He did not like the neighbour's dog"
+   ],
+   "a": "a",
+   "why": "He was scared but 'remembered that you should never go on thin ice', so he acted safely.",
+   "passage": "A 12-year-old boy from Leeds has been praised for rescuing a neighbour's dog from a frozen pond. Harry Collins was walking home from school on Tuesday when he heard the dog barking. It had fallen through the ice and could not climb out. Instead of walking onto the ice himself, Harry lay on the ground and pushed a long branch towards the animal. The dog grabbed it, and Harry slowly pulled it to safety. 'I was scared,' he said, 'but I remembered that you should never go on thin ice.' The dog's owner, Mrs Parker, thanked him with a box of chocolates."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Samotné 'I was scared' ukazuje len strach; odpoveď a) vyplýva až z pokračovania citátu ('but I remembered...'). Správna možnosť je navyše najdlhšia.",
+    "fix": "What does Harry's comment 'I was scared, but I remembered that you should never go on thin ice' show?"
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-027",
+  "current": {
+   "q": "How did Mrs Parker thank Harry?",
+   "opts": [
+    "With some money",
+    "With a new pet",
+    "With a birthday party",
+    "With a box of chocolates"
+   ],
+   "a": "d",
+   "why": "'Mrs Parker, thanked him with a box of chocolates.'",
+   "passage": "A 12-year-old boy from Leeds has been praised for rescuing a neighbour's dog from a frozen pond. Harry Collins was walking home from school on Tuesday when he heard the dog barking. It had fallen through the ice and could not climb out. Instead of walking onto the ice himself, Harry lay on the ground and pushed a long branch towards the animal. The dog grabbed it, and Harry slowly pulled it to safety. 'I was scared,' he said, 'but I remembered that you should never go on thin ice.' The dog's owner, Mrs Parker, thanked him with a box of chocolates."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Vo 'why' je vytrhnutý citát so zvyšnou čiarkou: 'Mrs Parker, thanked him...'.",
+    "fix": "why: \"'The dog's owner, Mrs Parker, thanked him with a box of chocolates.'\""
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-029",
+  "current": {
+   "q": "The word 'remote' in the text means",
+   "opts": [
+    "very big",
+    "very old",
+    "very rich",
+    "far from other places"
+   ],
+   "a": "d",
+   "why": "An island where there is only a lighthouse keeper's home is 'remote', i.e. far away from other places.",
+   "passage": "I read 'The Last Lighthouse' in just two days, and I couldn't put it down. The story follows a girl called Mia who moves to a remote island with her father, the keeper of an old lighthouse. When strange lights begin to appear at night, Mia decides to find out the truth, even though everyone warns her to stay at home. The characters are interesting, and the ending is a real surprise. The only problem is that the first chapter is rather slow, so be patient. I would recommend this book to anyone who likes mystery."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "'why' tvrdí, že na ostrove je len domov strážcu majáka – text to neuvádza (hovorí len 'a remote island').",
+    "fix": "why: \"Mia moves to 'a remote island' with a lighthouse keeper - a place far away from other places.\""
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-031",
+  "current": {
+   "q": "Why can't Kate visit Emma at the beginning of August?",
+   "opts": [
+    "Her family will be on holiday in Italy",
+    "Emma's new house is not ready",
+    "Kate has to work in a shop",
+    "Emma's cat is ill"
+   ],
+   "a": "a",
+   "why": "'My parents have already booked a trip to Italy for the first two weeks of the month'.",
+   "passage": "Dear Emma, Thank you for your invitation to stay with you in August! I'd love to come, but there is a small problem. My parents have already booked a trip to Italy for the first two weeks of the month, so I can only visit you in the last week. Would that be OK? I could arrive on Sunday, 24th, and stay until Saturday. I can't wait to see your new house, and I hope your cat doesn't scratch me this time! Write soon. Love, Kate"
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-033",
+  "current": {
+   "q": "What does 'this time' in the last sentences suggest?",
+   "opts": [
+    "Kate is meeting the cat for the first time",
+    "The cat has scratched Kate on an earlier visit",
+    "Emma has just bought the cat",
+    "The cat is afraid of Kate"
+   ],
+   "a": "b",
+   "why": "'I hope your cat doesn't scratch me this time' means it did so before.",
+   "passage": "Dear Emma, Thank you for your invitation to stay with you in August! I'd love to come, but there is a small problem. My parents have already booked a trip to Italy for the first two weeks of the month, so I can only visit you in the last week. Would that be OK? I could arrive on Sunday, 24th, and stay until Saturday. I can't wait to see your new house, and I hope your cat doesn't scratch me this time! Write soon. Love, Kate"
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "'this time' je v jednej vete; 'in the last sentences' je nepresné/neprirodzené.",
+    "fix": "What does 'this time' in Kate's last sentence suggest?"
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-034",
+  "current": {
+   "q": "Why did the author write the text?",
+   "opts": [
+    "To persuade readers to visit a desert",
+    "To tell a story about a lost camel",
+    "To compare camels with other animals",
+    "To correct a popular belief and explain how camels survive"
+   ],
+   "a": "d",
+   "why": "It starts with 'Many people think... but this is not true' and then explains the fat in humps.",
+   "passage": "Many people think that camels store water in their humps, but this is not true. The humps are actually full of fat. When a camel cannot find food, its body uses this fat as energy, and the hump becomes smaller and softer. Camels can survive for a long time without drinking, but when they find water, they can drink up to 100 litres in just a few minutes. Their thick eyelashes and narrow nostrils also protect them from the sand during storms."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "Správna možnosť d) má 59 znakov a dve časti, dištraktory ~35 znakov; uhádnuteľné z dĺžky.",
+    "fix": "d) To correct a common mistake about camels"
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-036",
+  "current": {
+   "q": "Which statement is true according to the text?",
+   "opts": [
+    "Camels carry water in their humps",
+    "Camels must drink every day",
+    "Camels can drink a lot of water very quickly",
+    "Camels use their eyelashes to find food"
+   ],
+   "a": "c",
+   "why": "'they can drink up to 100 litres in just a few minutes'.",
+   "passage": "Many people think that camels store water in their humps, but this is not true. The humps are actually full of fat. When a camel cannot find food, its body uses this fat as energy, and the hump becomes smaller and softer. Camels can survive for a long time without drinking, but when they find water, they can drink up to 100 litres in just a few minutes. Their thick eyelashes and narrow nostrils also protect them from the sand during storms."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-037",
+  "current": {
+   "q": "Who is the camp for?",
+   "opts": [
+    "Adults who want to learn English",
+    "Children under ten",
+    "Teenagers who want to practise English",
+    "Only people who live in Cornwall"
+   ],
+   "a": "c",
+   "why": "'Are you between 12 and 16?' and 'practise your English all day'.",
+   "passage": "SUMMER ENGLISH CAMP in Cornwall! Are you between 12 and 16? Come and spend two weeks by the sea! In the mornings you will have English lessons with experienced teachers, and in the afternoons you can choose between surfing, sailing or drama workshops. All students stay with local host families, so you can practise your English all day. The price includes meals, lessons and activities, but not the flight. Places are limited, so apply before 1 May. Students who apply before 1 April get a 10% discount."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-043",
+  "current": {
+   "q": "What does the writer say about his grandfather's age?",
+   "opts": [
+    "He is old but still very active",
+    "He is too old to do any work",
+    "He feels much older than he is",
+    "He is often ill"
+   ],
+   "a": "a",
+   "why": "'seventy-eight years old, but he behaves like a much younger man'.",
+   "passage": "My grandfather is seventy-eight years old, but he behaves like a much younger man. Every morning he gets up at six and walks his dog for an hour, whatever the weather. He used to be a carpenter, and even now he makes wooden toys for children in the village. He is not very talkative, but when he tells a story, everybody listens, because he has a wonderful sense of humour. The only thing he doesn't enjoy is technology. He still refuses to use a mobile phone and says that letters are much more personal."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Zadanie predpokladá mužského pisateľa ('his grandfather'), text pohlavie neuvádza.",
+    "fix": "What does the writer say about the grandfather's age?"
+   }
+  ]
+ },
+ {
+  "id": "en-reading-045",
+  "current": {
+   "q": "What is the grandfather's attitude to technology?",
+   "opts": [
+    "He is keen to try every new device",
+    "He does not like it and prefers traditional ways",
+    "He is afraid of electricity",
+    "He is learning to use a mobile phone"
+   ],
+   "a": "b",
+   "why": "'The only thing he doesn't enjoy is technology. He still refuses to use a mobile phone'.",
+   "passage": "My grandfather is seventy-eight years old, but he behaves like a much younger man. Every morning he gets up at six and walks his dog for an hour, whatever the weather. He used to be a carpenter, and even now he makes wooden toys for children in the village. He is not very talkative, but when he tells a story, everybody listens, because he has a wonderful sense of humour. The only thing he doesn't enjoy is technology. He still refuses to use a mobile phone and says that letters are much more personal."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-050",
+  "current": {
+   "q": "What was wrong with the trainers?",
+   "opts": [
+    "The two shoes were different colours",
+    "They were too small",
+    "They were damaged by water",
+    "They were the wrong size"
+   ],
+   "a": "a",
+   "why": "'the left shoe was a different colour from the right one'.",
+   "passage": "Dear Sir or Madam, I am writing to complain about the pair of trainers I bought from your website on 3 March. They arrived a week later than promised, and when I opened the box, I found that the left shoe was a different colour from the right one. I contacted your customer service twice, but I did not receive any answer. I would like you to send me the correct pair or return my money. I look forward to hearing from you soon. Yours faithfully, Peter Hale"
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Dištraktory b) 'too small' a d) 'the wrong size' sú takmer synonymá – vzájomne sa vylučujú, čím sa zúži výber.",
+    "fix": "d) One shoe was broken"
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-051",
+  "current": {
+   "q": "What does Peter want the company to do?",
+   "opts": [
+    "Phone him tomorrow",
+    "Give him a discount on the next order",
+    "Let him keep the shoes for free",
+    "Send the correct pair or give his money back"
+   ],
+   "a": "d",
+   "why": "'I would like you to send me the correct pair or return my money.'",
+   "passage": "Dear Sir or Madam, I am writing to complain about the pair of trainers I bought from your website on 3 March. They arrived a week later than promised, and when I opened the box, I found that the left shoe was a different colour from the right one. I contacted your customer service twice, but I did not receive any answer. I would like you to send me the correct pair or return my money. I look forward to hearing from you soon. Yours faithfully, Peter Hale"
+  },
+  "issues": [
+   {
+    "type": "level",
+    "sev": 1,
+    "note": "Doslovná odpoveď z jednej vety, diff 3 nadhodnotené; obsahovo sa prekrýva s 049 ('complain and ask for a solution').",
+    "fix": "Zmeniť diff na 1, prípadne nahradiť otázkou napr. 'How many times did Peter contact customer service?' (twice)."
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-055",
+  "current": {
+   "q": "Why was the writer too tired at the castle?",
+   "opts": [
+    "Because of the climb in the morning",
+    "Because they had not had any lunch",
+    "Because the haggis made the writer ill",
+    "Because it started to rain"
+   ],
+   "a": "a",
+   "why": "After climbing the volcano ('my legs are killing me') the writer 'was too tired to enjoy it'.",
+   "passage": "Day three of our trip to Edinburgh, and my legs are killing me! This morning we climbed Arthur's Seat, an old volcano in the middle of the city. It took us nearly an hour to reach the top, but the view was worth it. After that we were so hungry that we had a huge lunch in a small pub. Dad tried haggis, a traditional Scottish dish, and said it was better than he expected. In the afternoon we visited the castle, but I was too tired to enjoy it. Tomorrow we're taking it easy."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Príčina únavy nie je v texte explicitne uvedená (výstup ráno aj veľký obed); ide o inferenciu, zadanie znie ako faktická otázka.",
+    "fix": "Why was the writer probably too tired to enjoy the castle?"
+   }
+  ]
+ },
+ {
+  "id": "en-reading-057",
+  "current": {
+   "q": "What did Dad think about haggis?",
+   "opts": [
+    "He refused to try it",
+    "It was better than he expected",
+    "He did not like it at all",
+    "It was too expensive"
+   ],
+   "a": "b",
+   "why": "Dad 'said it was better than he expected'.",
+   "passage": "Day three of our trip to Edinburgh, and my legs are killing me! This morning we climbed Arthur's Seat, an old volcano in the middle of the city. It took us nearly an hour to reach the top, but the view was worth it. After that we were so hungry that we had a huge lunch in a small pub. Dad tried haggis, a traditional Scottish dish, and said it was better than he expected. In the afternoon we visited the castle, but I was too tired to enjoy it. Tomorrow we're taking it easy."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-058",
+  "current": {
+   "q": "What is the writer's main point?",
+   "opts": [
+    "Fish eat too many plastic bottles",
+    "Shops sell too many drinks",
+    "Recycling is too expensive for most countries",
+    "A deposit system can help to reduce plastic waste"
+   ],
+   "a": "d",
+   "why": "Countries with the deposit system recycle up to 90% of bottles; experts think it could work elsewhere.",
+   "passage": "Every year, millions of plastic bottles end up in the oceans. Scientists say that a bottle can take hundreds of years to break down, and the small pieces are often eaten by fish and sea birds. In response, several countries have introduced a deposit system: when you buy a drink, you pay a few extra cents, and you get them back when you return the empty bottle to a shop. In countries with this system, up to 90% of bottles are recycled. Experts believe that the idea could work in many other places too."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "Správna d) je najdlhšia a jediná pozitívne formulovaná, dištraktory sú krátke a všetky s 'too'; uhádnuteľné zo štýlu.",
+    "fix": "c) Plastic bottles are impossible to recycle (zmeniť štýl dištraktorov, aby nie všetky obsahovali 'too')"
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-059",
+  "current": {
+   "q": "When do customers get their extra cents back?",
+   "opts": [
+    "When they buy another drink",
+    "When they return the empty bottle to a shop",
+    "When they recycle bottles at home",
+    "When they buy many drinks"
+   ],
+   "a": "b",
+   "why": "'you get them back when you return the empty bottle to a shop'.",
+   "passage": "Every year, millions of plastic bottles end up in the oceans. Scientists say that a bottle can take hundreds of years to break down, and the small pieces are often eaten by fish and sea birds. In response, several countries have introduced a deposit system: when you buy a drink, you pay a few extra cents, and you get them back when you return the empty bottle to a shop. In countries with this system, up to 90% of bottles are recycled. Experts believe that the idea could work in many other places too."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-061",
+  "current": {
+   "q": "Why does the customer come to the shop?",
+   "opts": [
+    "To buy a new jacket",
+    "To pay for an order",
+    "To change a jacket that is too small",
+    "To complain about the price"
+   ],
+   "a": "c",
+   "why": "'I bought this jacket here last Saturday, but it's too small.'",
+   "passage": "Assistant: Good morning. Can I help you?\nCustomer: Yes, please. I bought this jacket here last Saturday, but it's too small. Can I change it for a bigger size?\nAssistant: Of course. Do you have the receipt?\nCustomer: Yes, here it is.\nAssistant: Thank you. I'm afraid we don't have this jacket in a larger size at the moment. We can order it for you, and it will arrive on Thursday. Or you can choose something different.\nCustomer: I'd rather have my money back, if that's possible.\nAssistant: No problem. I'll just need you to sign here."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-066",
+  "current": {
+   "q": "What did the pupils do to say goodbye?",
+   "opts": [
+    "They read out thank-you letters",
+    "They sang a song",
+    "They gave him new glasses",
+    "They took him on a school trip"
+   ],
+   "a": "a",
+   "why": "'each pupil read out a short thank-you letter'.",
+   "passage": "Mr Evans had taught history at the same school for thirty years. On his last day, the students surprised him in the classroom. They had decorated the board with photos from every school trip, and each pupil read out a short thank-you letter. Mr Evans, who was famous for never showing his feelings, took off his glasses and wiped his eyes. 'I thought I would be glad to leave,' he said quietly, 'but now I'm not so sure.'"
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-070",
+  "current": {
+   "q": "Why will Tom be late tonight?",
+   "opts": [
+    "He is visiting a friend",
+    "He missed the bus",
+    "He must repeat a test",
+    "He has extra football training"
+   ],
+   "a": "d",
+   "why": "'Mr Clarke has asked the football team to stay after school for extra training'.",
+   "passage": "Hi Mum, Just a quick message to say that I'll be late tonight. Mr Clarke has asked the football team to stay after school for extra training because we have an important match on Saturday. I should be home by about seven. Could you please keep some dinner warm for me? Also, don't forget that I need my blue shirt for the match. It's still in the washing machine, I think. Thanks! Tom"
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-072",
+  "current": {
+   "q": "Where does Tom think his blue shirt is?",
+   "opts": [
+    "In his school bag",
+    "On his bed",
+    "Probably still in the washing machine",
+    "At the football club"
+   ],
+   "a": "c",
+   "why": "'It's still in the washing machine, I think.'",
+   "passage": "Hi Mum, Just a quick message to say that I'll be late tonight. Mr Clarke has asked the football team to stay after school for extra training because we have an important match on Saturday. I should be home by about seven. Could you please keep some dinner warm for me? Also, don't forget that I need my blue shirt for the match. It's still in the washing machine, I think. Thanks! Tom"
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "Správna c) je jediná s výrazom neistoty 'Probably still' a výrazne najdlhšia (36 vs 10–20 znakov).",
+    "fix": "c) In the washing machine"
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-077",
+  "current": {
+   "q": "What do doctors advise teenagers to do?",
+   "opts": [
+    "Sleep for more than ten hours",
+    "Use tablets only at school",
+    "Go to school later",
+    "Switch off devices an hour before bed"
+   ],
+   "a": "d",
+   "why": "'Doctors advise switching off devices an hour before bed.'",
+   "passage": "Teenagers need between eight and ten hours of sleep each night, but many get far less. One reason is that during adolescence the body clock changes, so young people feel sleepy later in the evening than children or adults. Another reason is that phones and tablets keep their brains active, because the light from screens tells the brain it is still daytime. Doctors advise switching off devices an hour before bed. As a result of too little sleep, teenagers may find it harder to concentrate at school and are more likely to feel unhappy."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-078",
+  "current": {
+   "q": "What may be a result of too little sleep?",
+   "opts": [
+    "Difficulty concentrating at school",
+    "Better results in exams",
+    "Feeling more energetic",
+    "A faster body clock"
+   ],
+   "a": "a",
+   "why": "'teenagers may find it harder to concentrate at school and are more likely to feel unhappy'.",
+   "passage": "Teenagers need between eight and ten hours of sleep each night, but many get far less. One reason is that during adolescence the body clock changes, so young people feel sleepy later in the evening than children or adults. Another reason is that phones and tablets keep their brains active, because the light from screens tells the brain it is still daytime. Doctors advise switching off devices an hour before bed. As a result of too little sleep, teenagers may find it harder to concentrate at school and are more likely to feel unhappy."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-081",
+  "current": {
+   "q": "When should people phone Daniel?",
+   "opts": [
+    "Before school starts",
+    "After five o'clock in the afternoon",
+    "On Tuesday afternoon",
+    "When he is on bus 14"
+   ],
+   "a": "b",
+   "why": "'Please call Daniel... after 5 p.m., because I am at school until then.'",
+   "passage": "LOST: a small brown backpack. I lost it on Tuesday afternoon on bus 14 between the sports centre and the main square. It contains a blue notebook, a pencil case and a pair of glasses. The backpack has a yellow keyring in the shape of a fish. The glasses are very important to me, so I'll give a reward of twenty euros to anyone who finds them. Please call Daniel on 0905 123 456 after 5 p.m., because I am at school until then."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-083",
+  "current": {
+   "q": "Why did Mrs Hill start to feed the fox?",
+   "opts": [
+    "She wanted to catch it",
+    "She felt sorry for the injured animal",
+    "She was afraid it would attack her",
+    "She wanted to sell it"
+   ],
+   "a": "b",
+   "why": "'she noticed that the fox was limping. She felt sorry for it and left a bowl of food'.",
+   "passage": "Every evening, a fox visited the garden of an old woman called Mrs Hill. At first she was frightened and chased it away with a broom. But one cold night in January, she noticed that the fox was limping. She felt sorry for it and left a bowl of food by the back door. The next evening, the fox was waiting. Over the following weeks, it came closer and closer, and by spring it was sitting at her feet while she drank her tea. Mrs Hill, who had lived alone for years, said she had never had such a faithful friend."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-084",
+  "current": {
+   "q": "How did Mrs Hill feel about the fox by spring?",
+   "opts": [
+    "Afraid of it",
+    "Annoyed by it",
+    "Glad to have its company",
+    "Lonelier than before"
+   ],
+   "a": "c",
+   "why": "She 'had never had such a faithful friend' and the fox sat at her feet while she drank tea.",
+   "passage": "Every evening, a fox visited the garden of an old woman called Mrs Hill. At first she was frightened and chased it away with a broom. But one cold night in January, she noticed that the fox was limping. She felt sorry for it and left a bowl of food by the back door. The next evening, the fox was waiting. Over the following weeks, it came closer and closer, and by spring it was sitting at her feet while she drank her tea. Mrs Hill, who had lived alone for years, said she had never had such a faithful friend."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-089",
+  "current": {
+   "q": "According to educators, what do children learn from the cleaning?",
+   "opts": [
+    "How to clean faster than adults",
+    "To respect their surroundings and work as a team",
+    "How to finish lessons quickly",
+    "To compete with other schools"
+   ],
+   "a": "b",
+   "why": "'teaches children to respect their surroundings and to work as a team'.",
+   "passage": "In Japan, many schools do not have cleaners. Instead, pupils clean their classrooms, corridors and even toilets together every day. The cleaning lasts about fifteen minutes, and teachers join in as well. Educators say that this tradition teaches children to respect their surroundings and to work as a team. Visitors from other countries are often surprised by how tidy Japanese schools are. Some foreign schools have started to try the same idea, although not everyone is convinced that it is a good one."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ }
+]

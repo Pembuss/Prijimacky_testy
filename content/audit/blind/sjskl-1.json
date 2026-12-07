@@ -1,0 +1,435 @@
+{
+ "pack": "sjskl-1",
+ "cat": "sj",
+ "passages": {
+  "sj-skladba:p1": "Večerný les sa ticho ukladal na spánok. Zlatý lúč slnka sa kĺzal po mokrých listoch. Nad potokom sa vznášala hmla ako biely závoj. Z hĺbky lesa sa ozývalo len tiché šumenie vody.",
+  "sj-skladba:p2": "Starý rybár včera pomaly zahadzoval sieť do jazera.",
+  "sj-skladba:p3": "Ak zajtra neprší, pôjdeme na výlet. Mama pripravila obed a otec zbalil batohy. Je to dobrý nápad.",
+  "sj-skladba:p4": "Vietor si pospevoval v korunách stromov. Na stanici som čakal na vlak celú večnosť. Jej hlas znel ako strieborný zvonček.",
+  "sj-skladba:p5": "Vážená pani riaditeľka,\nžiadam Vás o uvoľnenie môjho syna Petra Nováka z vyučovania dňa 12. marca z dôvodu návštevy lekára. Za pochopenie Vám vopred ďakujem.\nS pozdravom\nJana Nováková",
+  "sj-skladba:p6": "Včera ráno som zaspal. Vybehol som z domu bez raňajok a dobehol na zastávku v poslednej chvíli. Autobus však práve odišiel. Nakoniec som do školy došiel pešo a prišiel o päť minút neskôr.",
+  "sj-skladba:p7": "Celé námestie tlieskalo. Večer sme si potom doma pustili Mozarta a dlho sme mlčky počúvali."
+ },
+ "questions": [
+  {
+   "id": "sj-skladba-001",
+   "pid": "sj-skladba:p1",
+   "q": "O aký slohový útvar ide v ukážke?",
+   "opts": [
+    "žiadosť",
+    "rozprávanie",
+    "opis",
+    "úvaha"
+   ]
+  },
+  {
+   "id": "sj-skladba-002",
+   "pid": "sj-skladba:p1",
+   "q": "V ktorom dennom čase sa podľa textu odohráva opis?",
+   "opts": [
+    "v noci",
+    "večer",
+    "ráno",
+    "na poludnie"
+   ]
+  },
+  {
+   "id": "sj-skladba-003",
+   "pid": "sj-skladba:p1",
+   "q": "S čím sa v texte prirovnáva hmla nad potokom?",
+   "opts": [
+    "s tichým šumením",
+    "so zlatým lúčom",
+    "s mokrým listom",
+    "s bielym závojom"
+   ]
+  },
+  {
+   "id": "sj-skladba-004",
+   "pid": "sj-skladba:p2",
+   "q": "Ktoré slová tvoria základnú skladobnú dvojicu vety „Starý rybár včera pomaly zahadzoval sieť do jazera.“?",
+   "opts": [
+    "starý – zahadzoval",
+    "rybár – sieť",
+    "rybár – zahadzoval",
+    "rybár – pomaly"
+   ]
+  },
+  {
+   "id": "sj-skladba-005",
+   "pid": "sj-skladba:p2",
+   "q": "Slovo včera je vo vete „Starý rybár včera pomaly zahadzoval sieť do jazera.“:",
+   "opts": [
+    "príslovkové určenie príčiny",
+    "príslovkové určenie miesta",
+    "príslovkové určenie času",
+    "príslovkové určenie spôsobu"
+   ]
+  },
+  {
+   "id": "sj-skladba-006",
+   "pid": "sj-skladba:p2",
+   "q": "Ktoré slovo je vo vete „Starý rybár včera pomaly zahadzoval sieť do jazera.“ prívlastok?",
+   "opts": [
+    "včera",
+    "pomaly",
+    "starý",
+    "sieť"
+   ]
+  },
+  {
+   "id": "sj-skladba-007",
+   "pid": "sj-skladba:p2",
+   "q": "Slovo sieť je vo vete „Starý rybár včera pomaly zahadzoval sieť do jazera.“:",
+   "opts": [
+    "prívlastok",
+    "prísudok",
+    "podmet",
+    "predmet"
+   ]
+  },
+  {
+   "id": "sj-skladba-008",
+   "pid": "sj-skladba:p3",
+   "q": "Aký druh súvetia je prvá veta textu „Ak zajtra neprší, pôjdeme na výlet.“?",
+   "opts": [
+    "jednoduchá veta",
+    "priraďovacie súvetie",
+    "podraďovacie súvetie",
+    "jednočlenná veta"
+   ]
+  },
+  {
+   "id": "sj-skladba-009",
+   "pid": "sj-skladba:p3",
+   "q": "Aký vzťah je medzi vetami v druhej vete textu „Mama pripravila obed a otec zbalil batohy.“?",
+   "opts": [
+    "zlučovací",
+    "odporovací",
+    "vylučovací",
+    "dôsledkový"
+   ]
+  },
+  {
+   "id": "sj-skladba-010",
+   "pid": "sj-skladba:p3",
+   "q": "Koľko viet v texte je súvetí?",
+   "opts": [
+    "1",
+    "3",
+    "0",
+    "2"
+   ]
+  },
+  {
+   "id": "sj-skladba-011",
+   "pid": "sj-skladba:p4",
+   "q": "Ktorý umelecký prostriedok je vo vete „Vietor si pospevoval v korunách stromov.“?",
+   "opts": [
+    "zdrobnenina",
+    "personifikácia",
+    "hyperbola",
+    "prirovnanie"
+   ]
+  },
+  {
+   "id": "sj-skladba-012",
+   "pid": "sj-skladba:p4",
+   "q": "Ktorý umelecký prostriedok je vo vete „Na stanici som čakal na vlak celú večnosť.“?",
+   "opts": [
+    "metonymia",
+    "personifikácia",
+    "hyperbola",
+    "epiteton"
+   ]
+  },
+  {
+   "id": "sj-skladba-013",
+   "pid": "sj-skladba:p4",
+   "q": "Ktorý umelecký prostriedok je vo vete „Jej hlas znel ako strieborný zvonček.“?",
+   "opts": [
+    "hyperbola",
+    "prirovnanie",
+    "personifikácia",
+    "metafora"
+   ]
+  },
+  {
+   "id": "sj-skladba-014",
+   "pid": "sj-skladba:p5",
+   "q": "Aký slohový útvar predstavuje ukážka?",
+   "opts": [
+    "ospravedlnenie",
+    "pozvánka",
+    "oznam",
+    "žiadosť"
+   ]
+  },
+  {
+   "id": "sj-skladba-015",
+   "pid": "sj-skladba:p5",
+   "q": "Aká je funkcia vety „Za pochopenie Vám vopred ďakujem.“ v texte?",
+   "opts": [
+    "Je to oslovenie adresáta.",
+    "Je to uvedenie dátumu.",
+    "Je to opis udalosti.",
+    "Je to zdvorilostná záverečná formula."
+   ]
+  },
+  {
+   "id": "sj-skladba-016",
+   "pid": "sj-skladba:p5",
+   "q": "Do ktorého štýlu patrí text?",
+   "opts": [
+    "publicistický",
+    "administratívny",
+    "umelecký",
+    "hovorový"
+   ]
+  },
+  {
+   "id": "sj-skladba-017",
+   "pid": "sj-skladba:p6",
+   "q": "Ktorému slohovému útvaru zodpovedá ukážka?",
+   "opts": [
+    "opis",
+    "životopis",
+    "rozprávanie",
+    "úvaha"
+   ]
+  },
+  {
+   "id": "sj-skladba-018",
+   "pid": "sj-skladba:p6",
+   "q": "Prečo prišiel rozprávač do školy neskôr?",
+   "opts": [
+    "Zabudol si doma raňajky.",
+    "Zaspal a ušiel mu autobus.",
+    "Cestou stretol kamaráta.",
+    "Ušiel mu vlak a musel ísť pešo."
+   ]
+  },
+  {
+   "id": "sj-skladba-019",
+   "pid": "sj-skladba:p7",
+   "q": "Čo znamená výraz „pustili Mozarta“ v texte?",
+   "opts": [
+    "pustili si dokument o Mozartovi",
+    "pustili si skladbu od Mozarta",
+    "kúpili si Mozartovu sochu",
+    "pozvali Mozarta na návštevu"
+   ]
+  },
+  {
+   "id": "sj-skladba-020",
+   "pid": "sj-skladba:p7",
+   "q": "Ktorý umelecký prostriedok je vo vete „Celé námestie tlieskalo.“?",
+   "opts": [
+    "metonymia",
+    "personifikácia",
+    "prirovnanie",
+    "hyperbola"
+   ]
+  },
+  {
+   "id": "sj-skladba-021",
+   "q": "Vo vete „Do triedy vošiel nový žiak.“ je podmetom slovo:",
+   "opts": [
+    "nový",
+    "žiak",
+    "vošiel",
+    "triedy"
+   ]
+  },
+  {
+   "id": "sj-skladba-022",
+   "q": "Ktorá z uvedených viet je jednočlenná?",
+   "opts": [
+    "Dážď padá.",
+    "Ivan číta.",
+    "Mrzne.",
+    "Žiaci píšu."
+   ]
+  },
+  {
+   "id": "sj-skladba-023",
+   "q": "V ktorej z viet je podmet nevyjadrený?",
+   "opts": [
+    "Marek prišiel neskoro.",
+    "Ona sa usmiala.",
+    "Prišli sme neskoro.",
+    "Auto stálo pred domom."
+   ]
+  },
+  {
+   "id": "sj-skladba-024",
+   "q": "Ktorá z uvedených viet je súvetie?",
+   "opts": [
+    "Tom hral futbal a Eva čítala knihu.",
+    "Po obede sme išli do parku.",
+    "Zajtra príde babka z Nitry.",
+    "Vonku fúkal studený vietor."
+   ]
+  },
+  {
+   "id": "sj-skladba-025",
+   "q": "Z koľkých jednoduchých viet sa skladá súvetie „Keď prídem domov, umyjem sa a sadnem si k počítaču.“?",
+   "opts": [
+    "z jednej",
+    "z troch",
+    "z dvoch",
+    "zo štyroch"
+   ]
+  },
+  {
+   "id": "sj-skladba-026",
+   "q": "Ktoré z uvedených súvetí je podraďovacie?",
+   "opts": [
+    "Ak mi pomôžeš, skončím skôr.",
+    "Slnko zapadlo a ochladilo sa.",
+    "Bol unavený, ale pracoval ďalej.",
+    "Buď zavolám, alebo napíšem."
+   ]
+  },
+  {
+   "id": "sj-skladba-027",
+   "q": "Aký vzťah je medzi vetami v súvetí „Pršalo, ale na výlet sme išli.“?",
+   "opts": [
+    "zlučovací",
+    "odporovací",
+    "vylučovací",
+    "stupňovací"
+   ]
+  },
+  {
+   "id": "sj-skladba-028",
+   "q": "Ktorá z uvedených spojok vyjadruje vylučovací vzťah medzi vetami?",
+   "opts": [
+    "alebo",
+    "preto",
+    "ale",
+    "a"
+   ]
+  },
+  {
+   "id": "sj-skladba-029",
+   "q": "Aký druh vedľajšej vety je vo vete „Zostal doma, pretože bol chorý.“?",
+   "opts": [
+    "účelová",
+    "časová",
+    "podmienková",
+    "príčinná"
+   ]
+  },
+  {
+   "id": "sj-skladba-030",
+   "q": "Aký druh vedľajšej vety je vo vete „Muž, ktorý stál pri okne, sa usmial.“?",
+   "opts": [
+    "predmetová",
+    "podmetová",
+    "príslovková miesta",
+    "prívlastková"
+   ]
+  },
+  {
+   "id": "sj-skladba-031",
+   "q": "Ktorá z viet je želacia?",
+   "opts": [
+    "Kiež by už bolo leto!",
+    "Kde bývaš?",
+    "Povedz mi, kde bývaš.",
+    "Bývam v Žiline."
+   ]
+  },
+  {
+   "id": "sj-skladba-032",
+   "q": "V ktorej vete je nezhodný prívlastok?",
+   "opts": [
+    "Kúpila som ho v obchode.",
+    "Kúpila som náramok zo zlata.",
+    "Kúpila som zlatý náramok.",
+    "Kúpila som náramok včera."
+   ]
+  },
+  {
+   "id": "sj-skladba-033",
+   "q": "Ktoré slová tvoria základnú skladobnú dvojicu vo vete „Môj brat je lekár.“?",
+   "opts": [
+    "brat – je",
+    "brat – je lekár",
+    "lekár – je",
+    "môj – je lekár"
+   ]
+  },
+  {
+   "id": "sj-skladba-034",
+   "q": "V ktorej vete je príslovkové určenie spôsobu?",
+   "opts": [
+    "Učiteľka hovorila včera.",
+    "Učiteľka hovorila pre chorobu.",
+    "Učiteľka hovorila v triede.",
+    "Učiteľka hovorila pomaly."
+   ]
+  },
+  {
+   "id": "sj-skladba-035",
+   "q": "Vo vete „Od strachu sa celý triasol.“ je výraz od strachu príslovkovým určením:",
+   "opts": [
+    "času",
+    "spôsobu",
+    "príčiny",
+    "miesta"
+   ]
+  },
+  {
+   "id": "sj-skladba-036",
+   "q": "Ktorá z uvedených viet je jednočlenná neslovesná?",
+   "opts": [
+    "Noc.",
+    "Noc je tmavá.",
+    "Prišla noc.",
+    "Svitá."
+   ]
+  },
+  {
+   "id": "sj-skladba-037",
+   "q": "Ktorá z viet je holá (obsahuje len základnú skladobnú dvojicu)?",
+   "opts": [
+    "Deti spievajú pieseň.",
+    "Deti spievajú nahlas.",
+    "Deti spievajú.",
+    "Malé deti spievajú."
+   ]
+  },
+  {
+   "id": "sj-skladba-038",
+   "q": "Ktorá veta má správne napísané čiarky?",
+   "opts": [
+    "Povedala nám, že zajtra prídu.",
+    "Prišiel domov a, sadol si.",
+    "Mama varila obed, a otec čítal noviny.",
+    "Pozri sa, na tú starú mapu."
+   ]
+  },
+  {
+   "id": "sj-skladba-039",
+   "q": "Aký vzťah vyjadruje spojenie preto v súvetí „Pršalo, preto sme zostali doma.“?",
+   "opts": [
+    "dôsledkový",
+    "odporovací",
+    "vylučovací",
+    "zlučovací"
+   ]
+  },
+  {
+   "id": "sj-skladba-040",
+   "q": "Vo vete „V košíku ležali jablká, hrušky a slivky.“ slová jablká, hrušky a slivky tvoria:",
+   "opts": [
+    "viacnásobný podmet",
+    "viacnásobné príslovkové určenie",
+    "viacnásobný predmet",
+    "viacnásobný prívlastok"
+   ]
+  }
+ ]
+}

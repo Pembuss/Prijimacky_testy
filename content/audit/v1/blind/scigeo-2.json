@@ -1,0 +1,397 @@
+{
+ "pack": "scigeo-2",
+ "cat": "sci",
+ "passages": {},
+ "questions": [
+  {
+   "id": "sci-geo-041",
+   "q": "Ktorý národný park je najstarším národným parkom na Slovensku?",
+   "opts": [
+    "Tatranský národný park",
+    "Slovenský raj",
+    "Malá Fatra",
+    "Poloniny"
+   ]
+  },
+  {
+   "id": "sci-geo-042",
+   "q": "Aký je pôvod Štrbského plesa vo Vysokých Tatrách?",
+   "opts": [
+    "ľadovcový",
+    "umelý priehradný",
+    "sopečný",
+    "riečny (mŕtve rameno)"
+   ]
+  },
+  {
+   "id": "sci-geo-043",
+   "q": "Ktorá inštitúcia EÚ sa skladá z poslancov volených priamo občanmi členských štátov?",
+   "opts": [
+    "Rada Európskej únie",
+    "Európska komisia",
+    "Súdny dvor EÚ",
+    "Európsky parlament"
+   ]
+  },
+  {
+   "id": "sci-geo-044",
+   "q": "Ktorý z uvedených štátov nie je členom Európskej únie?",
+   "opts": [
+    "Nórsko",
+    "Fínsko",
+    "Švédsko",
+    "Dánsko"
+   ]
+  },
+  {
+   "id": "sci-geo-045",
+   "q": "V ktorom roku vstúpilo Slovensko do Európskej únie?",
+   "opts": [
+    "2004",
+    "2009",
+    "2007",
+    "1993"
+   ]
+  },
+  {
+   "id": "sci-geo-046",
+   "q": "Ako sa nazýva biom s rozsiahlymi ihličnatými lesmi v severnej Eurázii a Kanade?",
+   "opts": [
+    "tajga",
+    "tundra",
+    "savana",
+    "step"
+   ]
+  },
+  {
+   "id": "sci-geo-047",
+   "q": "Pre ktorý biom je typická krajina so striedaním obdobia sucha a dažďov, trávou a roztrúsenými stromami?",
+   "opts": [
+    "tropický dažďový prales",
+    "tundra",
+    "savana",
+    "tajga"
+   ]
+  },
+  {
+   "id": "sci-geo-048",
+   "q": "Ktorá plodina je hlavnou potravinou obyvateľov východnej a juhovýchodnej Ázie a pestuje sa na zaplavených poliach?",
+   "opts": [
+    "zemiaky",
+    "pšenica",
+    "kukurica",
+    "ryža"
+   ]
+  },
+  {
+   "id": "sci-geo-049",
+   "q": "Z ktorej rudy sa získava hliník?",
+   "opts": [
+    "z galenitu",
+    "z bauxitu",
+    "z hematitu",
+    "z magnetitu"
+   ]
+  },
+  {
+   "id": "sci-geo-050",
+   "q": "Ako sa nazýva čiara na mape, ktorá spája miesta s rovnakou nadmorskou výškou?",
+   "opts": [
+    "rovnobežka",
+    "izobara",
+    "vrstevnica",
+    "poludník"
+   ]
+  },
+  {
+   "id": "sci-geo-051",
+   "q": "Which continent has no permanent population?",
+   "opts": [
+    "Europe",
+    "South America",
+    "Australia",
+    "Antarctica"
+   ]
+  },
+  {
+   "id": "sci-geo-052",
+   "q": "What is the capital city of Australia?",
+   "opts": [
+    "Sydney",
+    "Canberra",
+    "Perth",
+    "Melbourne"
+   ]
+  },
+  {
+   "id": "sci-geo-053",
+   "q": "What is the capital city of Canada?",
+   "opts": [
+    "Montreal",
+    "Ottawa",
+    "Vancouver",
+    "Toronto"
+   ]
+  },
+  {
+   "id": "sci-geo-054",
+   "q": "What is the capital city of Brazil?",
+   "opts": [
+    "Rio de Janeiro",
+    "Brasília",
+    "Salvador",
+    "São Paulo"
+   ]
+  },
+  {
+   "id": "sci-geo-055",
+   "q": "Nairobi is the capital city of which country?",
+   "opts": [
+    "Ethiopia",
+    "Tanzania",
+    "Nigeria",
+    "Kenya"
+   ]
+  },
+  {
+   "id": "sci-geo-056",
+   "q": "Which river flows through the French capital, Paris?",
+   "opts": [
+    "The Danube",
+    "The Rhine",
+    "The Loire",
+    "The Seine"
+   ]
+  },
+  {
+   "id": "sci-geo-057",
+   "q": "Which mountain range runs along the west coast of South America?",
+   "opts": [
+    "The Alps",
+    "The Andes",
+    "The Himalayas",
+    "The Rocky Mountains"
+   ]
+  },
+  {
+   "id": "sci-geo-058",
+   "q": "Which of these countries is NOT crossed by the Alps?",
+   "opts": [
+    "Spain",
+    "Switzerland",
+    "Italy",
+    "Austria"
+   ]
+  },
+  {
+   "id": "sci-geo-059",
+   "q": "Which of these countries is crossed by the Equator?",
+   "opts": [
+    "Egypt",
+    "Mexico",
+    "India",
+    "Kenya"
+   ]
+  },
+  {
+   "id": "sci-geo-060",
+   "q": "At about which latitude does the Arctic Circle lie?",
+   "opts": [
+    "90° N",
+    "23.5° N",
+    "45° N",
+    "66.5° N"
+   ]
+  },
+  {
+   "id": "sci-geo-061",
+   "q": "Which is the smallest of the world's oceans?",
+   "opts": [
+    "The Pacific Ocean",
+    "The Indian Ocean",
+    "The Atlantic Ocean",
+    "The Arctic Ocean"
+   ]
+  },
+  {
+   "id": "sci-geo-062",
+   "q": "In which continent is the Gobi Desert?",
+   "opts": [
+    "Asia",
+    "Africa",
+    "South America",
+    "Australia"
+   ]
+  },
+  {
+   "id": "sci-geo-063",
+   "q": "In which country does most of the Amazon River flow?",
+   "opts": [
+    "Argentina",
+    "Colombia",
+    "Chile",
+    "Brazil"
+   ]
+  },
+  {
+   "id": "sci-geo-064",
+   "q": "Which crop is used to make chocolate?",
+   "opts": [
+    "Cocoa",
+    "Coffee",
+    "Tea",
+    "Sugar beet"
+   ]
+  },
+  {
+   "id": "sci-geo-066",
+   "q": "What instrument records the movements of the ground during an earthquake?",
+   "opts": [
+    "A seismograph",
+    "An anemometer",
+    "A thermometer",
+    "A barometer"
+   ]
+  },
+  {
+   "id": "sci-geo-067",
+   "q": "Which volcano erupted in 79 AD and buried the Roman town of Pompeii?",
+   "opts": [
+    "Etna",
+    "Krakatoa",
+    "Stromboli",
+    "Vesuvius"
+   ]
+  },
+  {
+   "id": "sci-geo-068",
+   "q": "What is the name of the supercontinent that existed about 250 million years ago?",
+   "opts": [
+    "Laurasia",
+    "Pangaea",
+    "Gondwana",
+    "Atlantis"
+   ]
+  },
+  {
+   "id": "sci-geo-069",
+   "q": "Which layer of the Earth lies between the crust and the core?",
+   "opts": [
+    "The magma chamber",
+    "The mantle",
+    "The atmosphere",
+    "The hydrosphere"
+   ]
+  },
+  {
+   "id": "sci-geo-070",
+   "q": "What is the highest mountain in Africa?",
+   "opts": [
+    "Mount Etna",
+    "Kilimanjaro",
+    "Mont Blanc",
+    "Mount Kenya"
+   ]
+  },
+  {
+   "id": "sci-geo-071",
+   "q": "Which pair of country and capital city is NOT correct?",
+   "opts": [
+    "Greece – Athens",
+    "Austria – Vienna",
+    "Sweden – Oslo",
+    "Portugal – Lisbon"
+   ]
+  },
+  {
+   "id": "sci-geo-072",
+   "q": "In which city is the headquarters of the European Commission?",
+   "opts": [
+    "Luxembourg",
+    "Paris",
+    "Strasbourg",
+    "Brussels"
+   ]
+  },
+  {
+   "id": "sci-geo-073",
+   "q": "Which map scale shows the MOST detail?",
+   "opts": [
+    "1 : 100 000",
+    "1 : 10 000",
+    "1 : 10 000 000",
+    "1 : 1 000 000"
+   ]
+  },
+  {
+   "id": "sci-geo-074",
+   "q": "Into how many standard time zones, each about 15° of longitude wide, is the Earth divided?",
+   "opts": [
+    "12",
+    "24",
+    "15",
+    "36"
+   ]
+  },
+  {
+   "id": "sci-geo-075",
+   "q": "It is noon at the prime meridian. Ignoring summer time, what is the local time at a place 15° east of it?",
+   "opts": [
+    "12 noon",
+    "3 p.m.",
+    "1 p.m.",
+    "11 a.m."
+   ]
+  },
+  {
+   "id": "sci-geo-076",
+   "q": "When it is summer in the United Kingdom, what season is it in most of Australia?",
+   "opts": [
+    "Summer",
+    "Spring",
+    "Winter",
+    "Autumn"
+   ]
+  },
+  {
+   "id": "sci-geo-077",
+   "q": "What is a city with more than 10 million inhabitants usually called?",
+   "opts": [
+    "A conurbation",
+    "A megacity",
+    "A suburb",
+    "A metropolis village"
+   ]
+  },
+  {
+   "id": "sci-geo-078",
+   "q": "Which treeless biome with permanently frozen ground is found in the Arctic?",
+   "opts": [
+    "Savanna",
+    "Tundra",
+    "Steppe",
+    "Taiga"
+   ]
+  },
+  {
+   "id": "sci-geo-079",
+   "q": "Which continent has the largest number of countries?",
+   "opts": [
+    "Europe",
+    "Africa",
+    "South America",
+    "Asia"
+   ]
+  },
+  {
+   "id": "sci-geo-080",
+   "q": "Ako sa nazýva zoskupenie viacerých miest a obcí, ktoré spolu srastajú okolo veľkého mesta?",
+   "opts": [
+    "urbanizácia",
+    "regionalizmus",
+    "aglomerácia",
+    "periféria"
+   ]
+  }
+ ]
+}

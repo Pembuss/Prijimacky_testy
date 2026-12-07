@@ -1,0 +1,337 @@
+{
+ "pack": "envocab-2",
+ "cat": "en",
+ "passages": {},
+ "questions": [
+  {
+   "id": "en-vocab-034",
+   "q": "Doplň.  She is very good ...... maths.",
+   "opts": [
+    "in",
+    "for",
+    "on",
+    "at"
+   ]
+  },
+  {
+   "id": "en-vocab-035",
+   "q": "Doplň.  I am interested ...... history and old castles.",
+   "opts": [
+    "on",
+    "in",
+    "about",
+    "at"
+   ]
+  },
+  {
+   "id": "en-vocab-036",
+   "q": "Doplň.  My little sister is afraid ...... spiders.",
+   "opts": [
+    "of",
+    "for",
+    "with",
+    "from"
+   ]
+  },
+  {
+   "id": "en-vocab-037",
+   "q": "Doplň.  Her aunt is married ...... a famous doctor.",
+   "opts": [
+    "for",
+    "by",
+    "to",
+    "with"
+   ]
+  },
+  {
+   "id": "en-vocab-039",
+   "q": "Doplň.  She is very fond ...... ice cream.",
+   "opts": [
+    "of",
+    "about",
+    "for",
+    "at"
+   ]
+  },
+  {
+   "id": "en-vocab-040",
+   "q": "Doplň.  Tom is quite different ...... his brother.",
+   "opts": [
+    "with",
+    "from",
+    "of",
+    "for"
+   ]
+  },
+  {
+   "id": "en-vocab-041",
+   "q": "Doplň.  I am looking forward ...... seeing you again.",
+   "opts": [
+    "to",
+    "on",
+    "at",
+    "for"
+   ]
+  },
+  {
+   "id": "en-vocab-042",
+   "q": "Doplň.  He apologised ...... being late for the lesson.",
+   "opts": [
+    "about",
+    "to",
+    "of",
+    "for"
+   ]
+  },
+  {
+   "id": "en-vocab-043",
+   "q": "Doplň.  Can you ...... me your pen, please? I forgot mine.",
+   "opts": [
+    "borrow",
+    "take",
+    "bring",
+    "lend"
+   ]
+  },
+  {
+   "id": "en-vocab-044",
+   "q": "Doplň.  May I ...... your dictionary? Mine is at home.",
+   "opts": [
+    "lend",
+    "rent",
+    "bring",
+    "borrow"
+   ]
+  },
+  {
+   "id": "en-vocab-045",
+   "q": "Doplň.  My grandmother ...... us a funny story yesterday.",
+   "opts": [
+    "told",
+    "spoke",
+    "said",
+    "talked"
+   ]
+  },
+  {
+   "id": "en-vocab-046",
+   "q": "Doplň.  Can you ...... English?",
+   "opts": [
+    "speak",
+    "tell",
+    "say",
+    "talk"
+   ]
+  },
+  {
+   "id": "en-vocab-047",
+   "q": "Doplň.  Please ...... at the picture on the wall.",
+   "opts": [
+    "see",
+    "look",
+    "hear",
+    "watch"
+   ]
+  },
+  {
+   "id": "en-vocab-048",
+   "q": "Doplň.  We ...... TV all evening.",
+   "opts": [
+    "saw",
+    "listened",
+    "looked",
+    "watched"
+   ]
+  },
+  {
+   "id": "en-vocab-049",
+   "q": "Doplň.  Come to my party and ...... a friend with you.",
+   "opts": [
+    "carry",
+    "take",
+    "bring",
+    "fetch"
+   ]
+  },
+  {
+   "id": "en-vocab-050",
+   "q": "Doplň.  Please ...... this parcel to the post office on your way.",
+   "opts": [
+    "come",
+    "take",
+    "go",
+    "bring"
+   ]
+  },
+  {
+   "id": "en-vocab-051",
+   "q": "Doplň.  He ...... his keys and could not open the door.",
+   "opts": [
+    "lost",
+    "failed",
+    "missed",
+    "wasted"
+   ]
+  },
+  {
+   "id": "en-vocab-052",
+   "q": "Doplň.  I like your jacket. It ...... great on you.",
+   "opts": [
+    "sees",
+    "shows",
+    "looks",
+    "watches"
+   ]
+  },
+  {
+   "id": "en-vocab-053",
+   "q": "Doplň.  This is Mary's bag. It is ......",
+   "opts": [
+    "she's",
+    "herself",
+    "her",
+    "hers"
+   ]
+  },
+  {
+   "id": "en-vocab-054",
+   "q": "Doplň.  My sister and I love ...... new flat.",
+   "opts": [
+    "our",
+    "ours",
+    "we",
+    "us"
+   ]
+  },
+  {
+   "id": "en-vocab-055",
+   "q": "Doplň.  That house is not ours. It is ......",
+   "opts": [
+    "theirs",
+    "their",
+    "there's",
+    "them"
+   ]
+  },
+  {
+   "id": "en-vocab-056",
+   "q": "Doplň.  He hurt ...... when he fell off his bike.",
+   "opts": [
+    "his",
+    "him",
+    "herself",
+    "himself"
+   ]
+  },
+  {
+   "id": "en-vocab-057",
+   "q": "Doplň.  This is not my pencil. Is it ......?",
+   "opts": [
+    "yours'",
+    "your",
+    "you",
+    "yours"
+   ]
+  },
+  {
+   "id": "en-vocab-058",
+   "q": "Doplň.  A dog wagged ...... tail happily.",
+   "opts": [
+    "itself",
+    "its",
+    "it's",
+    "their"
+   ]
+  },
+  {
+   "id": "en-vocab-059",
+   "q": "Doplň.  How ...... milk do we need for the cake?",
+   "opts": [
+    "much",
+    "a few",
+    "few",
+    "many"
+   ]
+  },
+  {
+   "id": "en-vocab-060",
+   "q": "Doplň.  There are not ...... eggs in the fridge.",
+   "opts": [
+    "many",
+    "little",
+    "much",
+    "a little"
+   ]
+  },
+  {
+   "id": "en-vocab-061",
+   "q": "Doplň.  I have ...... free time on Mondays, so I cannot meet you.",
+   "opts": [
+    "little",
+    "many",
+    "few",
+    "a few"
+   ]
+  },
+  {
+   "id": "en-vocab-062",
+   "q": "Doplň.  There are only ...... students in the classroom; most of them are on a trip.",
+   "opts": [
+    "a few",
+    "much",
+    "a little",
+    "any"
+   ]
+  },
+  {
+   "id": "en-vocab-063",
+   "q": "Doplň.  She ate ...... sweets and felt sick.",
+   "opts": [
+    "very much",
+    "too many",
+    "too much",
+    "enough"
+   ]
+  },
+  {
+   "id": "en-vocab-064",
+   "q": "Doplň.  I do not like ...... of these two films. They are both boring.",
+   "opts": [
+    "both",
+    "either",
+    "none",
+    "neither"
+   ]
+  },
+  {
+   "id": "en-vocab-065",
+   "q": "Doplň.  ...... it was raining, we went for a walk.",
+   "opts": [
+    "So",
+    "Because",
+    "Although",
+    "However"
+   ]
+  },
+  {
+   "id": "en-vocab-066",
+   "q": "Doplň.  We stayed at home ...... it was raining.",
+   "opts": [
+    "although",
+    "however",
+    "because",
+    "but"
+   ]
+  },
+  {
+   "id": "en-vocab-067",
+   "q": "Doplň.  He studied hard. ......, he failed the exam.",
+   "opts": [
+    "Unless",
+    "Because",
+    "However",
+    "Although"
+   ]
+  }
+ ]
+}

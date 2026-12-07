@@ -1,0 +1,226 @@
+{
+ "mat-069": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "d+(d+26)=50 => d=(50-26)/2=12",
+  "note": ""
+ },
+ "mat-070": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "gcd(48,36)=12",
+  "note": ""
+ },
+ "mat-071": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "lcm(12,18)=12*18/gcd=36",
+  "note": ""
+ },
+ "mat-072": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "isPrime -> 53:true 57:false 51:false 91:false",
+  "note": ""
+ },
+ "mat-073": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "lcm(12,20)=60",
+  "note": ""
+ },
+ "mat-074": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "5+2+x ≡0 mod 9 for x in {0,2,7,4}: 2",
+  "note": ""
+ },
+ "mat-075": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "180*4/(2+3+4)=80",
+  "note": ""
+ },
+ "mat-076": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "exterior = 35+80 = 115 (=180-(180-115))",
+  "note": ""
+ },
+ "mat-077": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "(180-40)/2=70",
+  "note": ""
+ },
+ "mat-078": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "22/7*7^2=154",
+  "note": ""
+ },
+ "mat-079": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "r=sqrt(25)=5, d=2r=10",
+  "note": ""
+ },
+ "mat-080": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "a=cbrt(64)=4, S=6a^2=96",
+  "note": ""
+ },
+ "mat-081": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "2(20+15+12)=94",
+  "note": ""
+ },
+ "mat-082": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "60*30*40=72000 cm3 /1000 = 72 L",
+  "note": ""
+ },
+ "mat-083": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "90/3.6=25",
+  "note": ""
+ },
+ "mat-084": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "0.35*10000=3500 cm2",
+  "note": ""
+ },
+ "mat-085": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "3*1000+50=3050",
+  "note": ""
+ },
+ "mat-086": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "regular n-gon has n axes; n=6 (3 through opposite vertices + 3 through midpoints of opposite sides = 6)",
+  "note": ""
+ },
+ "mat-087": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "axes: general parallelogram 0, isosceles trapezoid 1, square 4, rhombus 2 -> only parallelogram has 0",
+  "note": ""
+ },
+ "mat-088": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "(10+6)/2*5=40",
+  "note": ""
+ },
+ "mat-089": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "side=sqrt(5^2+12^2)=13, P=4*13=52",
+  "note": ""
+ },
+ "mat-090": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "(6-2)*180=720",
+  "note": ""
+ },
+ "mat-091": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "3*4*2=24",
+  "note": ""
+ },
+ "mat-092": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "permutations: 123,132,213,231,312,321 -> 6",
+  "note": ""
+ },
+ "mat-093": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "C(5,2)=5*4/2=10",
+  "note": ""
+ },
+ "mat-094": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "not red = (5+2)/10 = 0.7",
+  "note": ""
+ },
+ "mat-095": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "favourable 1,5,6 -> 3/6 = 0.5",
+  "note": ""
+ },
+ "mat-096": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "a10=3+(10-1)*4=39",
+  "note": ""
+ },
+ "mat-097": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "ratio 3: 54*3=162",
+  "note": ""
+ },
+ "mat-098": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "(4+7+9+12)/4=8",
+  "note": ""
+ },
+ "mat-099": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "5*14-(10+12+13+15)=20",
+  "note": ""
+ },
+ "mat-100": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "valid orders: DABC -> 2nd=A",
+  "note": ""
+ }
+}

@@ -1,0 +1,282 @@
+{
+ "sci-chemfyz-001": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Homogeneous_and_heterogeneous_mixtures",
+  "evidence": "salt and sugar \"dissolve in water to form homogeneous mixtures or 'solutions'\"",
+  "note": "sand/oil in water heterogénne; múka+cukor heterogénna"
+ },
+ "sci-chemfyz-002": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Melting",
+  "evidence": "Melting, or fusion, is a physical process that results in the phase transition of a substance from a solid to a liquid.",
+  "note": ""
+ },
+ "sci-chemfyz-003": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Atmosphere_of_Earth",
+  "evidence": "dry air contains 78.08% nitrogen, 20.95% oxygen, 0.93% argon",
+  "note": ""
+ },
+ "sci-chemfyz-004": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/PH",
+  "evidence": "aqueous solutions of which the pH is less than 7 are acidic",
+  "note": ""
+ },
+ "sci-chemfyz-005": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/PH",
+  "evidence": "pH > 7 = basic; pure water pH 7 neutral; NaOH is a strong base; ocot a citrón kyslé",
+  "note": ""
+ },
+ "sci-chemfyz-006": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Gold",
+  "evidence": "Gold is a chemical element; its chemical symbol is Au (from Latin aurum)",
+  "note": ""
+ },
+ "sci-chemfyz-007": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Mercury_(element)",
+  "evidence": "Mercury is a chemical element; it has symbol Hg (from Latin hydrargyrum)",
+  "note": ""
+ },
+ "sci-chemfyz-008": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Lead",
+  "evidence": "a chemical element with the symbol Pb (from Latin plumbum)",
+  "note": "zlato=Au, draslík=K, sodík=Na"
+ },
+ "sci-chemfyz-009": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Rust",
+  "evidence": "Rusting is an oxidation reaction specifically occurring with iron.",
+  "note": "ostatné sú fyzikálne deje"
+ },
+ "sci-chemfyz-010": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Combustion",
+  "evidence": "a fuel and \"an oxidant, usually atmospheric oxygen\"",
+  "note": ""
+ },
+ "sci-chemfyz-011": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Water",
+  "evidence": "water H2O – compound of hydrogen and oxygen; O2, H2, Au are elements",
+  "note": "citát nenačítaný, všeobecne známy fakt (H₂O)"
+ },
+ "sci-chemfyz-012": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Sodium_chloride",
+  "evidence": "an ionic compound with the chemical formula NaCl",
+  "note": ""
+ },
+ "sci-chemfyz-013": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Sulfur",
+  "evidence": "It is abundant, multivalent and nonmetallic.",
+  "note": ""
+ },
+ "sci-chemfyz-014": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Carbon_dioxide",
+  "evidence": "chemical formula CO2",
+  "note": ""
+ },
+ "sci-chemfyz-015": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+  "evidence": "On 6 March 1869, he made a formal presentation to the Russian Chemical Society.",
+  "note": ""
+ },
+ "sci-chemfyz-016": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Homogeneous_and_heterogeneous_mixtures",
+  "evidence": "\"such as sand in water, it is called heterogeneous.\"",
+  "note": "soľ, cukor, jedlá sóda sú rozpustné"
+ },
+ "sci-chemfyz-017": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Bronze",
+  "evidence": "Bronze is an alloy consisting primarily of copper, commonly with about 12–12.5% tin.",
+  "note": ""
+ },
+ "sci-chemfyz-018": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Carbon_monoxide",
+  "evidence": "CO \"forms when there is too little oxygen to produce carbon dioxide (CO2)\"",
+  "note": ""
+ },
+ "sci-chemfyz-019": {
+  "ans": "d",
+  "how": "rule",
+  "src": "passage sci-chemfyz:p1",
+  "evidence": "magnet \"vytiahol všetky železné piliny\"; feromagnetické je iba železo",
+  "note": "vysvetlenie z fyziky: železo je feromagnetické"
+ },
+ "sci-chemfyz-020": {
+  "ans": "c",
+  "how": "source",
+  "src": "passage sci-chemfyz:p1",
+  "evidence": "Na papieri ostal piesok",
+  "note": ""
+ },
+ "sci-chemfyz-021": {
+  "ans": "b",
+  "how": "source",
+  "src": "passage sci-chemfyz:p1",
+  "evidence": "číry slaný roztok ... nechal pomaly odparovať → zostane soľ",
+  "note": ""
+ },
+ "sci-chemfyz-022": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Newton_(unit)",
+  "evidence": "The newton (symbol: N) is the unit of force in the International System of Units (SI).",
+  "note": ""
+ },
+ "sci-chemfyz-023": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Mass_versus_weight",
+  "evidence": "The weight of the bowling ball on the Moon would be one-sixth of that on the Earth, although its mass remains unchanged.",
+  "note": ""
+ },
+ "sci-chemfyz-024": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "200/50 = 4 g/cm³",
+  "note": ""
+ },
+ "sci-chemfyz-025": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "8*25 = 200 g",
+  "note": ""
+ },
+ "sci-chemfyz-026": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "36/2 = 18 km/h",
+  "note": ""
+ },
+ "sci-chemfyz-027": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "90*40/60 = 60 km",
+  "note": ""
+ },
+ "sci-chemfyz-028": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "I=U/R=10/20 = 0.5 A",
+  "note": ""
+ },
+ "sci-chemfyz-029": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "U=R*I=5*3 = 15 V",
+  "note": ""
+ },
+ "sci-chemfyz-030": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "W=F*s=50*4 = 200 J",
+  "note": ""
+ },
+ "sci-chemfyz-031": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "P=W/t=6000/20 = 300 W",
+  "note": ""
+ },
+ "sci-chemfyz-032": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "p=F/S=100/0.5 = 200 Pa",
+  "note": ""
+ },
+ "sci-chemfyz-033": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://en.wikipedia.org/wiki/Specular_reflection",
+  "evidence": "zákon odrazu: uhol odrazu = uhol dopadu = 30°",
+  "note": ""
+ },
+ "sci-chemfyz-034": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Sound",
+  "evidence": "sound cannot propagate through a vacuum because there is no medium",
+  "note": ""
+ },
+ "sci-chemfyz-035": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://en.wikipedia.org/wiki/Magnet",
+  "evidence": "rovnomenné póly sa odpudzujú, nesúhlasné priťahujú",
+  "note": "štandardný fakt, citát nenačítaný"
+ },
+ "sci-chemfyz-036": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Joule",
+  "evidence": "the unit of energy in the International System of Units (SI); \"preferred as the unit of heat\"",
+  "note": ""
+ },
+ "sci-chemfyz-037": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Combustion",
+  "evidence": "\"the liberation of heat and light characteristic of combustion\"",
+  "note": ""
+ },
+ "sci-chemfyz-038": {
+  "ans": "a",
+  "how": "source",
+  "src": "passage sci-chemfyz:p3",
+  "evidence": "obvod tvoril jediný uzavretý okruh; vyskrutkovaním sa okruh preruší",
+  "note": ""
+ },
+ "sci-chemfyz-039": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage sci-chemfyz:p3",
+  "evidence": "zapojil za prvú žiarovku druhú ... jediný uzavretý okruh → sériovo",
+  "note": ""
+ },
+ "sci-chemfyz-040": {
+  "ans": "c",
+  "how": "source",
+  "src": "passage sci-chemfyz:p3",
+  "evidence": "Po zapnutí spínača žiarovka svietila.",
+  "note": ""
+ }
+}

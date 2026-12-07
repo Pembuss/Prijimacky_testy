@@ -1,0 +1,271 @@
+{
+ "pack": "civ-1",
+ "passages": {
+  "civ:p1": "Obec je základnou jednotkou územnej samosprávy. Obyvatelia obce si vo voľbách volia starostu a poslancov obecného zastupiteľstva. Zastupiteľstvo schvaľuje rozpočet obce a všeobecne záväzné nariadenia, napríklad o čistote ulíc. Starosta zastupuje obec navonok a dohliada na to, aby sa prijaté rozhodnutia vykonávali.",
+  "civ:p4": "In a democracy, power is shared among three branches of government. The legislature makes laws, the executive carries them out, and the courts decide whether the laws have been broken. This separation of powers prevents any one person or group from becoming too strong. Citizens also take part by voting in free elections.",
+  "civ:p5": "The Olympic Games began in ancient Greece more than two thousand years ago, in a place called Olympia. They were held every four years in honour of the god Zeus. The modern Games were revived in 1896 in Athens, thanks to a Frenchman, Pierre de Coubertin. Today, the Summer and Winter Games take place in different cities around the world.",
+  "civ:p6": "Not everything you read online is true. Some websites publish shocking headlines just to get more clicks, even when the story inside is weak. Before sharing a news story, a careful reader checks who wrote it, looks for the same news on other trustworthy sites, and reads beyond the headline. Sharing without checking can spread false information quickly."
+ },
+ "questions": [
+  {
+   "id": "civ-003",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Kto volí prezidenta Slovenskej republiky?",
+   "opts": [
+    "poslanci Národnej rady SR",
+    "vláda Slovenskej republiky",
+    "občania v priamych voľbách",
+    "sudcovia Ústavného súdu SR"
+   ],
+   "correct": "c",
+   "why": "Od roku 1999 volia prezidenta SR občania v priamych voľbách."
+  },
+  {
+   "id": "civ-012",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 1,
+   "q": "V ktorom roku vypuklo Slovenské národné povstanie?",
+   "opts": [
+    "1939",
+    "1942",
+    "1945",
+    "1944"
+   ],
+   "correct": "d",
+   "why": "SNP vypuklo 29. augusta 1944, jeho centrom bola Banská Bystrica."
+  },
+  {
+   "id": "civ-013",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Čo sa stalo v auguste 1968 v Československu?",
+   "opts": [
+    "vstup vojsk Varšavskej zmluvy",
+    "vznik Československej federácie",
+    "pád komunistického režimu",
+    "rozdelenie spoločného štátu"
+   ],
+   "correct": "a",
+   "why": "V noci z 20. na 21. augusta 1968 vstúpili do ČSSR vojská Varšavskej zmluvy vedené Sovietskym zväzom."
+  },
+  {
+   "id": "civ-021",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Daň z pridanej hodnoty (DPH) je:",
+   "opts": [
+    "nepriama daň zahrnutá v cene tovaru",
+    "priama daň zrážaná zo mzdy zamestnanca",
+    "správny poplatok za vybavenie na úrade",
+    "miestna daň platená z nehnuteľnosti"
+   ],
+   "correct": "a",
+   "why": "DPH je nepriama daň, platí ju spotrebiteľ v cene tovaru či služby."
+  },
+  {
+   "id": "civ-023",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Čo je hoax?",
+   "opts": [
+    "oficiálne oznámenie vydané úradom obce",
+    "reklama propagujúca nový výrobok",
+    "vymyslená správa šírená ako pravdivá",
+    "osobný názor čitateľa v diskusii"
+   ],
+   "correct": "c",
+   "why": "Hoax je poplašná alebo vymyslená správa, ktorá sa tvári ako pravdivá."
+  },
+  {
+   "id": "civ-025",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Čo je najlepšie urobiť, ak ti niekto na sociálnej sieti opakovane zasiela urážlivé správy?",
+   "opts": [
+    "uložiť dôkazy a povedať to dôveryhodnej dospelej osobe",
+    "odpovedať rovnako urážlivo a vyhrážať sa mu odvetou",
+    "správy vymazať a o ničom nikomu radšej nehovoriť",
+    "zverejniť jeho správy a jeho meno na svojom profile"
+   ],
+   "correct": "a",
+   "why": "Pri kyberšikane treba uchovať dôkazy a vyhľadať pomoc u dôveryhodného dospelého."
+  },
+  {
+   "id": "civ-027",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý Slovák si dal patentovať padák?",
+   "opts": [
+    "Ján Bahýľ",
+    "Jozef Murgaš",
+    "Štefan Banič",
+    "Aurel Stodola"
+   ],
+   "correct": "c",
+   "why": "Štefan Banič zostrojil padák a v roku 1914 naň získal patent v USA."
+  },
+  {
+   "id": "civ-032",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "civ:p1",
+   "q": "Čo podľa textu schvaľuje obecné zastupiteľstvo?",
+   "opts": [
+    "zákony a nariadenia platné pre celé Slovensko",
+    "rozpočet a územný plán samosprávneho kraja",
+    "rozsudky a rozhodnutia súdov v sporoch obyvateľov",
+    "rozpočet obce a všeobecne záväzné nariadenia"
+   ],
+   "correct": "d",
+   "why": "Text hovorí, že zastupiteľstvo schvaľuje rozpočet obce a všeobecne záväzné nariadenia."
+  },
+  {
+   "id": "civ-046",
+   "cat": "civ",
+   "lang": "en",
+   "diff": 1,
+   "q": "What are taxes?",
+   "opts": [
+    "money given to charities to help people in need",
+    "money paid to the state to fund public services",
+    "prices that shops charge for goods and services",
+    "money that banks lend to people and companies"
+   ],
+   "correct": "b",
+   "why": "Taxes pay for public services such as schools, roads and hospitals."
+  },
+  {
+   "id": "civ-048",
+   "cat": "civ",
+   "lang": "en",
+   "diff": 2,
+   "q": "Who painted The Starry Night?",
+   "opts": [
+    "Claude Monet",
+    "Pablo Picasso",
+    "Salvador Dalí",
+    "Vincent van Gogh"
+   ],
+   "correct": "d",
+   "why": "The Starry Night (1889) was painted by Vincent van Gogh."
+  },
+  {
+   "id": "civ-057",
+   "cat": "civ",
+   "lang": "en",
+   "diff": 2,
+   "q": "What is two-factor authentication?",
+   "opts": [
+    "logging in with a password and a second proof of identity",
+    "using the same password to log in on two different websites",
+    "having two separate email accounts in case one gets hacked",
+    "logging in from two different devices at the same time"
+   ],
+   "correct": "a",
+   "why": "It combines two different proofs, for example a password and a code sent to your phone."
+  },
+  {
+   "id": "civ-058",
+   "cat": "civ",
+   "lang": "en",
+   "diff": 2,
+   "q": "What is malware?",
+   "opts": [
+    "a program designed to make a computer run faster",
+    "software designed to damage a device or steal data",
+    "a website designed for sharing photos with friends",
+    "a cable used to connect a computer to a printer"
+   ],
+   "correct": "b",
+   "why": "Malware is malicious software such as viruses, spyware or ransomware."
+  },
+  {
+   "id": "civ-059",
+   "cat": "civ",
+   "lang": "en",
+   "diff": 1,
+   "q": "What is cyberbullying?",
+   "opts": [
+    "using social media to regularly send greetings to friends",
+    "using the internet to watch educational videos every day",
+    "using digital devices to repeatedly hurt or harass someone",
+    "using online games to compete with players you do not know"
+   ],
+   "correct": "c",
+   "why": "Cyberbullying is repeated harassment of a person online or via phone."
+  },
+  {
+   "id": "civ-062",
+   "cat": "civ",
+   "lang": "en",
+   "diff": 2,
+   "pid": "civ:p4",
+   "q": "What is the main idea of the text?",
+   "opts": [
+    "Citizens should leave all important decisions to elected leaders.",
+    "Sharing power among branches stops any one group from becoming too strong.",
+    "Courts are more important than the legislature and the executive.",
+    "Laws should be made and carried out only by the executive branch."
+   ],
+   "correct": "b",
+   "why": "The text explains the three branches and says separation prevents any one group from becoming too strong."
+  },
+  {
+   "id": "civ-065",
+   "cat": "civ",
+   "lang": "en",
+   "diff": 1,
+   "pid": "civ:p5",
+   "q": "Where did the Olympic Games begin, according to the text?",
+   "opts": [
+    "in Olympia, in ancient Greece",
+    "in Athens, in the year 1896",
+    "in Paris, in northern France",
+    "in Rome, in ancient Italy"
+   ],
+   "correct": "a",
+   "why": "The text says they began in a place called Olympia in ancient Greece."
+  },
+  {
+   "id": "civ-066",
+   "cat": "civ",
+   "lang": "en",
+   "diff": 2,
+   "pid": "civ:p5",
+   "q": "Who is described in the text as the person who revived the Games?",
+   "opts": [
+    "a Greek athlete named Spyridon Louis",
+    "a Frenchman named Pierre de Coubertin",
+    "the Greek god Zeus, king of the gods",
+    "a Roman emperor named Theodosius"
+   ],
+   "correct": "b",
+   "why": "The text credits the Frenchman Pierre de Coubertin."
+  },
+  {
+   "id": "civ-068",
+   "cat": "civ",
+   "lang": "en",
+   "diff": 2,
+   "pid": "civ:p6",
+   "q": "What is the main message of this text?",
+   "opts": [
+    "Online news is always false and should be ignored.",
+    "Headlines are more important than the story itself.",
+    "Shocking stories should be shared as fast as possible.",
+    "Readers should check news before they share it."
+   ],
+   "correct": "d",
+   "why": "The text advises careful reading and checking before sharing."
+  }
+ ]
+}

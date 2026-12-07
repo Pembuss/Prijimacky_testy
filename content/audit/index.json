@@ -1,0 +1,227 @@
+[
+ {
+  "kind": "blind",
+  "pack": "bio-1",
+  "n": 38
+ },
+ {
+  "kind": "blind",
+  "pack": "bio-2",
+  "n": 37
+ },
+ {
+  "kind": "blind",
+  "pack": "civ-1",
+  "n": 35
+ },
+ {
+  "kind": "blind",
+  "pack": "civ-2",
+  "n": 35
+ },
+ {
+  "kind": "blind",
+  "pack": "engram-1",
+  "n": 33
+ },
+ {
+  "kind": "blind",
+  "pack": "engram-2",
+  "n": 33
+ },
+ {
+  "kind": "blind",
+  "pack": "engram-3",
+  "n": 33
+ },
+ {
+  "kind": "blind",
+  "pack": "envocab-1",
+  "n": 33
+ },
+ {
+  "kind": "blind",
+  "pack": "envocab-2",
+  "n": 33
+ },
+ {
+  "kind": "blind",
+  "pack": "envocab-3",
+  "n": 33
+ },
+ {
+  "kind": "blind",
+  "pack": "mat-1",
+  "n": 34
+ },
+ {
+  "kind": "blind",
+  "pack": "mat-2",
+  "n": 34
+ },
+ {
+  "kind": "blind",
+  "pack": "mat-3",
+  "n": 32
+ },
+ {
+  "kind": "blind",
+  "pack": "real-1",
+  "n": 37
+ },
+ {
+  "kind": "blind",
+  "pack": "real-2",
+  "n": 37
+ },
+ {
+  "kind": "blind",
+  "pack": "real-3",
+  "n": 35
+ },
+ {
+  "kind": "blind",
+  "pack": "chem-1",
+  "n": 40
+ },
+ {
+  "kind": "blind",
+  "pack": "chem-2",
+  "n": 40
+ },
+ {
+  "kind": "blind",
+  "pack": "scigeo-1",
+  "n": 40
+ },
+ {
+  "kind": "blind",
+  "pack": "scigeo-2",
+  "n": 39
+ },
+ {
+  "kind": "blind",
+  "pack": "sjlex-1",
+  "n": 40
+ },
+ {
+  "kind": "blind",
+  "pack": "sjlex-2",
+  "n": 40
+ },
+ {
+  "kind": "blind",
+  "pack": "sjlit-1",
+  "n": 35
+ },
+ {
+  "kind": "blind",
+  "pack": "sjlit-2",
+  "n": 35
+ },
+ {
+  "kind": "blind",
+  "pack": "sjprav-1",
+  "n": 39
+ },
+ {
+  "kind": "blind",
+  "pack": "sjprav-2",
+  "n": 38
+ },
+ {
+  "kind": "blind",
+  "pack": "sjskl-1",
+  "n": 40
+ },
+ {
+  "kind": "blind",
+  "pack": "sjskl-2",
+  "n": 40
+ },
+ {
+  "kind": "adv",
+  "pack": "bio-1",
+  "n": 75
+ },
+ {
+  "kind": "adv",
+  "pack": "civ-1",
+  "n": 70
+ },
+ {
+  "kind": "adv",
+  "pack": "engram-1",
+  "n": 50
+ },
+ {
+  "kind": "adv",
+  "pack": "engram-2",
+  "n": 49
+ },
+ {
+  "kind": "adv",
+  "pack": "en-reading-1",
+  "n": 90
+ },
+ {
+  "kind": "adv",
+  "pack": "envocab-1",
+  "n": 50
+ },
+ {
+  "kind": "adv",
+  "pack": "envocab-2",
+  "n": 49
+ },
+ {
+  "kind": "adv",
+  "pack": "mat-1",
+  "n": 50
+ },
+ {
+  "kind": "adv",
+  "pack": "mat-2",
+  "n": 50
+ },
+ {
+  "kind": "adv",
+  "pack": "real-1",
+  "n": 55
+ },
+ {
+  "kind": "adv",
+  "pack": "real-2",
+  "n": 54
+ },
+ {
+  "kind": "adv",
+  "pack": "chem-1",
+  "n": 80
+ },
+ {
+  "kind": "adv",
+  "pack": "scigeo-1",
+  "n": 79
+ },
+ {
+  "kind": "adv",
+  "pack": "sjlex-1",
+  "n": 80
+ },
+ {
+  "kind": "adv",
+  "pack": "sjlit-1",
+  "n": 70
+ },
+ {
+  "kind": "adv",
+  "pack": "sjprav-1",
+  "n": 77
+ },
+ {
+  "kind": "adv",
+  "pack": "sjskl-1",
+  "n": 80
+ }
+]

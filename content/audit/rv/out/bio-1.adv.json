@@ -1,0 +1,170 @@
+{
+ "bio-001": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "„Tvorba energie“ je fyzikálne nepresné (energia sa nevytvára, ale uvoľňuje); vysvetlenie samo hovorí „uvoľňuje“.",
+  "fix": "Ktorá bunková organela je hlavným miestom uvoľňovania energie zo živín (bunkového dýchania)?"
+ },
+ "bio-002": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-004": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-006": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-010": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-012": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-016": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-027": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-032": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-034": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-036": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-040": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-041": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-043": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-047": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-048": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-049": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-050": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Formulácia „Čo z textu najlepšie vystihuje hlavnú myšlienku?“ je štylisticky neobratná (nevystihuje „niečo z textu“, ale výrok vystihuje hlavnú myšlienku textu).",
+  "fix": "Ktoré tvrdenie najlepšie vystihuje hlavnú myšlienku textu?"
+ },
+ "bio-053": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-054": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-055": {
+  "v": "level",
+  "sev": 1,
+  "note": "Kľúč podľa textu sedí, ale text modeluje poradie „najprv 112, potom tlak“; pri život ohrozujúcom krvácaní sa podľa zásad prvej pomoci tlačí na ranu okamžite (volanie súbežne/iná osoba). Žiak si môže odniesť nesprávny postup.",
+  "fix": "V texte bio:p5: „Pri silnom krvácaní z rany na ruke zachránca najprv zavolal na číslo 112 (hovoril cez reproduktor) a hneď potom...“ alebo nechať zavolať okoloidúceho; prípadne otázku bio-055 vyradiť."
+ },
+ "bio-058": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-059": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-060": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-061": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-063": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-069": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-071": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

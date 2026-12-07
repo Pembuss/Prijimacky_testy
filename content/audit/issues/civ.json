@@ -1,0 +1,399 @@
+[
+ {
+  "id": "civ-003",
+  "current": {
+   "q": "Kto volí prezidenta Slovenskej republiky?",
+   "opts": [
+    "poslanci Národnej rady SR",
+    "vláda Slovenskej republiky",
+    "občania v priamych voľbách",
+    "sudcovia Ústavného súdu SR"
+   ],
+   "a": "c",
+   "why": "Prezidenta SR volia občania priamo, v priamych voľbách."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Vysvetlenie je pleonastické: „volia občania priamo, v priamych voľbách“.",
+    "fix": "why: „Od roku 1999 volia prezidenta SR občania v priamych voľbách.“"
+   }
+  ]
+ },
+ {
+  "id": "civ-012",
+  "current": {
+   "q": "V ktorom roku vypuklo Slovenské národné povstanie?",
+   "opts": [
+    "1939",
+    "1942",
+    "1945",
+    "1944"
+   ],
+   "a": "d",
+   "why": "SNP vypuklo 29. augusta 1944 v Banskej Bystrici."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Why tvrdí, že SNP vypuklo „v Banskej Bystrici“; Banská Bystrica bola centrom povstania, prvé ozbrojené akcie prebehli aj inde (napr. Ružomberok). Navyše obsah sa prekrýva s civ-009 (29. 8. 1944).",
+    "fix": "why: „SNP vypuklo 29. augusta 1944, jeho centrom bola Banská Bystrica.“"
+   }
+  ]
+ },
+ {
+  "id": "civ-013",
+  "current": {
+   "q": "Čo sa stalo v auguste 1968 v Československu?",
+   "opts": [
+    "vstup vojsk Varšavskej zmluvy",
+    "vznik Československej federácie",
+    "pád komunistického režimu",
+    "rozdelenie spoločného štátu"
+   ],
+   "a": "a",
+   "why": "V noci z 20. na 21. augusta 1968 do ČSSR vstúpili vojská piatich štátov Varšavskej zmluvy."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Why uvádza vojská „piatich štátov“; jednotky NDR sa na vstupe do ČSSR napokon priamo nezúčastnili (vstúpili vojská ZSSR, Poľska, Maďarska a Bulharska).",
+    "fix": "why: „V noci z 20. na 21. augusta 1968 vstúpili do ČSSR vojská Varšavskej zmluvy vedené Sovietskym zväzom.“"
+   }
+  ]
+ },
+ {
+  "id": "civ-021",
+  "current": {
+   "q": "Daň z pridanej hodnoty (DPH) je:",
+   "opts": [
+    "nepriama daň zahrnutá v cene tovarov a služieb",
+    "priama daň z platu zamestnanca",
+    "poplatok za vybavenie na úrade",
+    "daň z nehnuteľnosti vlastníka"
+   ],
+   "a": "a",
+   "why": "DPH je nepriama daň, platí ju spotrebiteľ v cene tovaru či služby."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "civ-023",
+  "current": {
+   "q": "Čo je hoax?",
+   "opts": [
+    "oficiálne oznámenie úradu",
+    "reklama na nový výrobok",
+    "vymyslená správa šírená ako pravdivá",
+    "názor čitateľa v diskusii"
+   ],
+   "a": "c",
+   "why": "Hoax je poplašná alebo vymyslená správa, ktorá sa tvári ako pravdivá."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "civ-025",
+  "current": {
+   "q": "Čo je najlepšie urobiť, ak ti niekto na sociálnej sieti opakovane zasiela urážlivé správy?",
+   "opts": [
+    "uložiť dôkazy a povedať to dôveryhodnej dospelej osobe",
+    "odpovedať rovnako urážlivými správami",
+    "správy vymazať a nikomu nič nepovedať",
+    "zverejniť jeho správy na svojom profile"
+   ],
+   "a": "a",
+   "why": "Pri kyberšikane treba uchovať dôkazy a vyhľadať pomoc u dôveryhodného dospelého."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "civ-027",
+  "current": {
+   "q": "Ktorý Slovák si dal patentovať padák?",
+   "opts": [
+    "Ján Bahýľ",
+    "Jozef Murgaš",
+    "Štefan Banič",
+    "Aurel Stodola"
+   ],
+   "a": "c",
+   "why": "Štefan Banič vynašiel padák a v roku 1914 získal patent."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Why tvrdí, že Banič „vynašiel padák“ – padáky existovali už skôr (napr. Kotelnikov 1911); Banič získal na svoju konštrukciu americký patent v roku 1914.",
+    "fix": "why: „Štefan Banič zostrojil padák a v roku 1914 naň získal patent v USA.“"
+   }
+  ]
+ },
+ {
+  "id": "civ-032",
+  "current": {
+   "q": "Čo podľa textu schvaľuje obecné zastupiteľstvo?",
+   "opts": [
+    "zákony platné pre celé Slovensko",
+    "rozpočet samosprávneho kraja",
+    "rozhodnutia súdov o sporoch obyvateľov",
+    "rozpočet obce a všeobecne záväzné nariadenia"
+   ],
+   "a": "d",
+   "why": "Text hovorí, že zastupiteľstvo schvaľuje rozpočet obce a všeobecne záväzné nariadenia.",
+   "passage": "Obec je základnou jednotkou územnej samosprávy. Obyvatelia obce si vo voľbách volia starostu a poslancov obecného zastupiteľstva. Zastupiteľstvo schvaľuje rozpočet obce a všeobecne záväzné nariadenia, napríklad o čistote ulíc. Starosta zastupuje obec navonok a dohliada na to, aby sa prijaté rozhodnutia vykonávali."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "civ-046",
+  "current": {
+   "q": "What are taxes?",
+   "opts": [
+    "gifts given to charities",
+    "money paid to the state to fund public services",
+    "prices of goods in shops",
+    "money lent by banks"
+   ],
+   "a": "b",
+   "why": "Taxes pay for public services such as schools, roads and hospitals."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "Správna možnosť je výrazne dlhšia a konkrétnejšia (47 znakov) ako dištraktory (~20–25 znakov).",
+    "fix": "Predĺžiť dištraktory, napr. „money given to charities to help poor people“, „prices that shops charge for goods and services“, „money that banks lend to people and companies“."
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "civ-048",
+  "current": {
+   "q": "Who painted The Starry Night?",
+   "opts": [
+    "Claude Monet",
+    "Pablo Picasso",
+    "Salvador Dali",
+    "Vincent van Gogh"
+   ],
+   "a": "d",
+   "why": "The Starry Night (1889) was painted by Vincent van Gogh."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Pravopis mena: správne „Salvador Dalí“ (s dĺžňom).",
+    "fix": "Možnosť c: „Salvador Dalí“."
+   }
+  ]
+ },
+ {
+  "id": "civ-057",
+  "current": {
+   "q": "What is two-factor authentication?",
+   "opts": [
+    "logging in with a password and a second proof of identity",
+    "using the same password on two websites",
+    "having two email accounts",
+    "logging in from two devices at once"
+   ],
+   "a": "a",
+   "why": "It combines two different proofs, for example a password and a code sent to your phone."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "Správna možnosť je najdlhšia a ako jediná obsahuje slovo „identity“; dištraktory sú kratšie.",
+    "fix": "Vyrovnať dĺžky, napr. „using one password for two different websites“, „having two separate email accounts for safety“, „logging in from two different devices at once“."
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "civ-058",
+  "current": {
+   "q": "What is malware?",
+   "opts": [
+    "a program that makes a computer faster",
+    "software designed to damage a device or steal data",
+    "a website for sharing photos",
+    "a cable connecting a computer to a printer"
+   ],
+   "a": "b",
+   "why": "Malware is malicious software such as viruses, spyware or ransomware."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "civ-059",
+  "current": {
+   "q": "What is cyberbullying?",
+   "opts": [
+    "playing online games with strangers",
+    "sending a birthday message to a friend",
+    "using digital devices to repeatedly hurt or harass someone",
+    "learning from videos on the internet"
+   ],
+   "a": "c",
+   "why": "Cyberbullying is repeated harassment of a person online or via phone."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "Správna možnosť (58 znakov) je výrazne dlhšia ako dištraktory (~36 znakov) a ako jediná má definičný štýl.",
+    "fix": "Predĺžiť dištraktory, napr. „playing online games with people you do not know“, „sending friendly messages to classmates every day“."
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "civ-062",
+  "current": {
+   "q": "What is the main idea of the text?",
+   "opts": [
+    "Citizens should not be allowed to vote in elections.",
+    "Sharing power among branches stops any one group from becoming too strong.",
+    "Courts are more important than the other branches.",
+    "Laws should be made only by the executive branch."
+   ],
+   "a": "b",
+   "why": "The text explains the three branches and says separation prevents any one group from becoming too strong.",
+   "passage": "In a democracy, power is shared among three branches of government. The legislature makes laws, the executive carries them out, and the courts decide whether the laws have been broken. This separation of powers prevents any one person or group from becoming too strong. Citizens also take part by voting in free elections."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "civ-065",
+  "current": {
+   "q": "Where did the Olympic Games begin, according to the text?",
+   "opts": [
+    "in Olympia, in ancient Greece",
+    "in Athens, in 1896",
+    "in Paris, in France",
+    "in Rome, in Italy"
+   ],
+   "a": "a",
+   "why": "The text says they began in a place called Olympia in ancient Greece.",
+   "passage": "The Olympic Games began in ancient Greece more than two thousand years ago, in a place called Olympia. They were held every four years in honour of the god Zeus. The modern Games were revived in 1896 in Athens, thanks to a Frenchman, Pierre de Coubertin. Today, the Summer and Winter Games take place in different cities around the world."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "civ-066",
+  "current": {
+   "q": "Who is described in the text as the person who revived the Games?",
+   "opts": [
+    "a Greek priest from Olympia",
+    "a Frenchman named Pierre de Coubertin",
+    "the god Zeus",
+    "an Athenian athlete"
+   ],
+   "a": "b",
+   "why": "The text credits the Frenchman Pierre de Coubertin.",
+   "passage": "The Olympic Games began in ancient Greece more than two thousand years ago, in a place called Olympia. They were held every four years in honour of the god Zeus. The modern Games were revived in 1896 in Athens, thanks to a Frenchman, Pierre de Coubertin. Today, the Summer and Winter Games take place in different cities around the world."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "civ-068",
+  "current": {
+   "q": "What is the main message of this text?",
+   "opts": [
+    "Online news is always false.",
+    "Headlines are never important.",
+    "Weak stories should be shared more often.",
+    "Readers should check news before they share it."
+   ],
+   "a": "d",
+   "why": "The text advises careful reading and checking before sharing.",
+   "passage": "Not everything you read online is true. Some websites publish shocking headlines just to get more clicks, even when the story inside is weak. Before sharing a news story, a careful reader checks who wrote it, looks for the same news on other trustworthy sites, and reads beyond the headline. Sharing without checking can spread false information quickly."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ }
+]

@@ -1,0 +1,1223 @@
+{
+ "pack": "chem-1",
+ "passages": {
+  "sci-chemfyz:p1": "Žiak mal v miske zmes železných pilín, piesku a kuchynskej soli. Najprv k zmesi priblížil magnet, ktorý z nej vytiahol všetky železné piliny. Zvyšok zmesi nasypal do pohára s vodou a miešal. Soľ sa rozpustila, piesok klesol na dno. Obsah pohára preliala cez filtračný papier. Na papieri ostal piesok a do kadičky pretiekol číry slaný roztok. Ten žiak nechal pomaly odparovať na tanieri.",
+  "sci-chemfyz:p3": "Žiak zostavil jednoduchý elektrický obvod z batérie, spínača a žiarovky. Po zapnutí spínača žiarovka svietila. Potom zapojil za prvú žiarovku druhú, rovnakú, tak, že obvod tvoril jediný uzavretý okruh. Obe žiarovky svietili slabšie ako predtým. Keď jednu z nich vyskrutkoval z objímky, druhá okamžite zhasla.",
+  "sci-chemfyz:p4": "Maya placed a lit candle on a plate and covered it with a glass jar. After a few seconds the flame went out. She repeated the test with a much larger jar and this time the candle burned for longer. Maya wrote in her notebook that a flame needs a certain gas from the air to keep burning, and that this gas runs out inside the jar.",
+  "sci-chemfyz:p2": "Tom has two blocks, one made of wood and one of iron. Each block has a volume of 100 cm³. The wooden block has a mass of 70 g and the iron block has a mass of 790 g. When Tom puts both blocks into a large container of water, the wooden block floats and the iron block sinks. The density of water is 1 g/cm³."
+ },
+ "questions": [
+  {
+   "id": "sci-chemfyz-001",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorá z uvedených látok je homogénna zmes?",
+   "opts": [
+    "Slaná voda (roztok soli vo vode)",
+    "Voda s pieskom",
+    "Zmes oleja a vody",
+    "Zmes múky a cukru v miske"
+   ],
+   "correct": "a",
+   "why": "V roztoku soli sa zložky nedajú rozlíšiť ani pod lupou, preto ide o homogénnu zmes."
+  },
+  {
+   "id": "sci-chemfyz-002",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Premena pevnej látky na kvapalinu sa nazýva:",
+   "opts": [
+    "tuhnutie",
+    "vyparovanie",
+    "topenie",
+    "kondenzácia"
+   ],
+   "correct": "c",
+   "why": "Topenie je premena pevnej látky na kvapalinu (napr. ľad na vodu)."
+  },
+  {
+   "id": "sci-chemfyz-003",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Najväčšiu časť vzduchu (asi 78 %) tvorí:",
+   "opts": [
+    "dusík",
+    "kyslík",
+    "oxid uhličitý",
+    "argón"
+   ],
+   "correct": "a",
+   "why": "Vzduch tvorí asi 78 % dusíka, 21 % kyslíka a zvyšok iné plyny."
+  },
+  {
+   "id": "sci-chemfyz-004",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Roztok s pH 3 je:",
+   "opts": [
+    "neutrálny",
+    "kyslý",
+    "zásaditý",
+    "slabo zásaditý"
+   ],
+   "correct": "b",
+   "why": "Hodnoty pH menšie ako 7 označujú kyslý roztok."
+  },
+  {
+   "id": "sci-chemfyz-005",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý z roztokov má pH väčšie ako 7?",
+   "opts": [
+    "citrónová šťava",
+    "potravinársky ocot",
+    "destilovaná voda",
+    "roztok hydroxidu sodného"
+   ],
+   "correct": "d",
+   "why": "Hydroxid sodný je zásada, jeho roztok má pH väčšie ako 7."
+  },
+  {
+   "id": "sci-chemfyz-006",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Značka zlata je:",
+   "opts": [
+    "Au",
+    "Ag",
+    "Zn",
+    "Fe"
+   ],
+   "correct": "a",
+   "why": "Au (z latinského aurum) je zlato; Ag je striebro."
+  },
+  {
+   "id": "sci-chemfyz-007",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Značka ortuti je:",
+   "opts": [
+    "Hg",
+    "Mg",
+    "Hr",
+    "Hm"
+   ],
+   "correct": "a",
+   "why": "Hg (hydrargyrum) je ortuť; Mg je horčík."
+  },
+  {
+   "id": "sci-chemfyz-008",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorá dvojica správne priraďuje názov prvku a jeho značku?",
+   "opts": [
+    "draslík – Na",
+    "zlato – Ag",
+    "sodík – S",
+    "olovo – Pb"
+   ],
+   "correct": "d",
+   "why": "Pb je olovo; draslík je K, zlato Au a sodík Na."
+  },
+  {
+   "id": "sci-chemfyz-009",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý z uvedených dejov je chemická reakcia?",
+   "opts": [
+    "topenie ľadu",
+    "rozpúšťanie cukru vo vode",
+    "vyparovanie vody",
+    "hrdzavenie železa"
+   ],
+   "correct": "d",
+   "why": "Pri hrdzavení vzniká nová látka (oxid železa), ide teda o chemickú reakciu."
+  },
+  {
+   "id": "sci-chemfyz-010",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorá látka je z plynov vzduchu nevyhnutná na horenie?",
+   "opts": [
+    "dusík",
+    "kyslík",
+    "argón",
+    "vodná para"
+   ],
+   "correct": "b",
+   "why": "Horenie je reakcia látky s kyslíkom."
+  },
+  {
+   "id": "sci-chemfyz-011",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá z uvedených látok je zlúčenina?",
+   "opts": [
+    "kyslík",
+    "zlato",
+    "vodík",
+    "voda"
+   ],
+   "correct": "d",
+   "why": "Voda (H₂O) vzniká spojením vodíka a kyslíka; ostatné sú prvky."
+  },
+  {
+   "id": "sci-chemfyz-012",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Chemický vzorec kuchynskej soli je:",
+   "opts": [
+    "NaCl",
+    "KCl",
+    "NaOH",
+    "CaCO₃"
+   ],
+   "correct": "a",
+   "why": "Kuchynská soľ je chlorid sodný, NaCl."
+  },
+  {
+   "id": "sci-chemfyz-013",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý z uvedených prvkov je nekov?",
+   "opts": [
+    "hliník",
+    "síra",
+    "meď",
+    "železo"
+   ],
+   "correct": "b",
+   "why": "Síra je nekov; ostatné sú kovy."
+  },
+  {
+   "id": "sci-chemfyz-014",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Chemický vzorec oxidu uhličitého je:",
+   "opts": [
+    "CO",
+    "CH₄",
+    "CO₂",
+    "O₂"
+   ],
+   "correct": "c",
+   "why": "Oxid uhličitý má v molekule jeden atóm uhlíka a dva atómy kyslíka."
+  },
+  {
+   "id": "sci-chemfyz-015",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Kto v roku 1869 zostavil periodickú tabuľku prvkov?",
+   "opts": [
+    "Isaac Newton",
+    "John Dalton",
+    "Albert Einstein",
+    "Dmitrij Mendelejev"
+   ],
+   "correct": "d",
+   "why": "Periodickú sústavu prvkov publikoval Dmitrij Ivanovič Mendelejev."
+  },
+  {
+   "id": "sci-chemfyz-016",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá z uvedených látok sa vo vode nerozpúšťa?",
+   "opts": [
+    "piesok",
+    "cukor",
+    "kuchynská soľ",
+    "jedlá sóda"
+   ],
+   "correct": "a",
+   "why": "Piesok je vo vode nerozpustný, ostatné látky sa rozpúšťajú."
+  },
+  {
+   "id": "sci-chemfyz-017",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Bronz je zliatina medi a:",
+   "opts": [
+    "zinku",
+    "cínu",
+    "olova",
+    "hliníka"
+   ],
+   "correct": "b",
+   "why": "Bronz = meď + cín; mosadz = meď + zinok."
+  },
+  {
+   "id": "sci-chemfyz-018",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Pri horení uhlíka v dostatku kyslíka vzniká:",
+   "opts": [
+    "oxid uhoľnatý",
+    "vodná para",
+    "oxid uhličitý",
+    "oxid siričitý"
+   ],
+   "correct": "c",
+   "why": "Úplné spálenie uhlíka: C + O₂ → CO₂."
+  },
+  {
+   "id": "sci-chemfyz-019",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "sci-chemfyz:p1",
+   "q": "Prečo magnet z misky vytiahol iba železné piliny?",
+   "opts": [
+    "Piliny sú najťažšou zložkou zmesi.",
+    "Soľ sa na magnet rozpustila.",
+    "Železo magnet priťahuje, piesok a soľ nie.",
+    "Piesok je ľahší než železné piliny."
+   ],
+   "correct": "c",
+   "why": "Magnet priťahuje železo; piesok ani soľ nie sú magnetické."
+  },
+  {
+   "id": "sci-chemfyz-020",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "sci-chemfyz:p1",
+   "q": "Čo ostalo na filtračnom papieri?",
+   "opts": [
+    "kuchynská soľ",
+    "piesok",
+    "železné piliny",
+    "slaný roztok"
+   ],
+   "correct": "b",
+   "why": "Soľ sa rozpustila a prešla filtrom, piesok ostal na papieri."
+  },
+  {
+   "id": "sci-chemfyz-021",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "sci-chemfyz:p1",
+   "q": "Čo ostane na tanieri, keď sa všetka voda odparí?",
+   "opts": [
+    "kuchynská soľ",
+    "piesok",
+    "železné piliny",
+    "čistá voda"
+   ],
+   "correct": "a",
+   "why": "Roztok, ktorý pretiekol cez filter, obsahoval rozpustenú soľ; po odparení vody ostane na tanieri."
+  },
+  {
+   "id": "sci-chemfyz-022",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Jednotkou sily v sústave SI je:",
+   "opts": [
+    "joule",
+    "newton",
+    "pascal",
+    "watt"
+   ],
+   "correct": "b",
+   "why": "Sila sa meria v newtonoch (N)."
+  },
+  {
+   "id": "sci-chemfyz-023",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Astronaut prejde zo Zeme na Mesiac. Čo platí?",
+   "opts": [
+    "Jeho hmotnosť aj tiažová sila budú menšie.",
+    "Jeho hmotnosť bude menšia, tiažová sila rovnaká.",
+    "Jeho hmotnosť aj tiažová sila sa nezmenia.",
+    "Jeho hmotnosť sa nezmení, tiažová sila naň pôsobiaca bude menšia."
+   ],
+   "correct": "d",
+   "why": "Hmotnosť telesa je stála; tiažová sila závisí od gravitácie, ktorá je na Mesiaci približne šesťkrát menšia."
+  },
+  {
+   "id": "sci-chemfyz-024",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Teleso má hmotnosť 200 g a objem 50 cm³. Aká je jeho hustota?",
+   "opts": [
+    "0,25 g/cm³",
+    "40 g/cm³",
+    "4 g/cm³",
+    "150 g/cm³"
+   ],
+   "correct": "c",
+   "why": "ρ = m/V = 200 : 50 = 4 g/cm³."
+  },
+  {
+   "id": "sci-chemfyz-025",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Kus kovu s hustotou 8 g/cm³ má objem 25 cm³. Aká je jeho hmotnosť?",
+   "opts": [
+    "3,2 g",
+    "33 g",
+    "200 g",
+    "17 g"
+   ],
+   "correct": "c",
+   "why": "m = ρ·V = 8 · 25 = 200 g."
+  },
+  {
+   "id": "sci-chemfyz-026",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Cyklista prešiel 36 km za 2 hodiny. Aká bola jeho priemerná rýchlosť?",
+   "opts": [
+    "72 km/h",
+    "9 km/h",
+    "34 km/h",
+    "18 km/h"
+   ],
+   "correct": "d",
+   "why": "v = s/t = 36 : 2 = 18 km/h."
+  },
+  {
+   "id": "sci-chemfyz-027",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Auto ide stálou rýchlosťou 90 km/h. Akú dráhu prejde za 40 minút?",
+   "opts": [
+    "45 km",
+    "75 km",
+    "120 km",
+    "60 km"
+   ],
+   "correct": "d",
+   "why": "40 min = 2/3 h; s = 90 · 2/3 = 60 km."
+  },
+  {
+   "id": "sci-chemfyz-028",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Na rezistore s odporom 20 Ω je napätie 10 V. Aký prúd ním prechádza?",
+   "opts": [
+    "2 A",
+    "5 A",
+    "200 A",
+    "0,5 A"
+   ],
+   "correct": "d",
+   "why": "I = U/R = 10 : 20 = 0,5 A."
+  },
+  {
+   "id": "sci-chemfyz-029",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Rezistorom s odporom 5 Ω prechádza prúd 3 A. Aké je na ňom napätie?",
+   "opts": [
+    "15 V",
+    "8 V",
+    "2 V",
+    "0,6 V"
+   ],
+   "correct": "a",
+   "why": "U = R·I = 5 · 3 = 15 V."
+  },
+  {
+   "id": "sci-chemfyz-030",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Sila 50 N posunie teleso v smere sily o 4 m. Akú prácu vykoná?",
+   "opts": [
+    "12,5 J",
+    "54 J",
+    "46 J",
+    "200 J"
+   ],
+   "correct": "d",
+   "why": "W = F·s = 50 · 4 = 200 J."
+  },
+  {
+   "id": "sci-chemfyz-031",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Motor vykonal prácu 6 000 J za 20 s. Aký je jeho výkon?",
+   "opts": [
+    "120 000 W",
+    "30 W",
+    "300 W",
+    "3 000 W"
+   ],
+   "correct": "c",
+   "why": "P = W/t = 6 000 : 20 = 300 W."
+  },
+  {
+   "id": "sci-chemfyz-032",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Sila 100 N pôsobí kolmo na plochu 0,5 m². Aký je tlak?",
+   "opts": [
+    "50 Pa",
+    "20 Pa",
+    "200 Pa",
+    "0,005 Pa"
+   ],
+   "correct": "c",
+   "why": "p = F/S = 100 : 0,5 = 200 Pa."
+  },
+  {
+   "id": "sci-chemfyz-033",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Lúč svetla dopadne na rovinné zrkadlo pod uhlom dopadu 30°. Aký je uhol odrazu?",
+   "opts": [
+    "60°",
+    "90°",
+    "0°",
+    "30°"
+   ],
+   "correct": "d",
+   "why": "Podľa zákona odrazu sa uhol odrazu rovná uhlu dopadu."
+  },
+  {
+   "id": "sci-chemfyz-034",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Kde sa zvuk nemôže šíriť?",
+   "opts": [
+    "vo vákuu",
+    "vo vode",
+    "vo vzduchu",
+    "v oceli"
+   ],
+   "correct": "a",
+   "why": "Zvuk potrebuje látkové prostredie; vo vákuu sa nešíri."
+  },
+  {
+   "id": "sci-chemfyz-035",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Dva rovnomenné póly magnetov sa navzájom:",
+   "opts": [
+    "priťahujú",
+    "odpudzujú",
+    "neovplyvňujú",
+    "spájajú"
+   ],
+   "correct": "b",
+   "why": "Rovnomenné póly sa odpudzujú, rôznomenné priťahujú."
+  },
+  {
+   "id": "sci-chemfyz-036",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Jednotkou energie a tepla v sústave SI je:",
+   "opts": [
+    "watt",
+    "newton",
+    "kelvin",
+    "joule"
+   ],
+   "correct": "d",
+   "why": "Energia aj teplo sa merajú v jouloch (J)."
+  },
+  {
+   "id": "sci-chemfyz-037",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Pri horení dreva sa chemická energia mení najmä na:",
+   "opts": [
+    "mechanickú a zvukovú",
+    "elektrickú a jadrovú",
+    "pohybovú a magnetickú",
+    "tepelnú a svetelnú"
+   ],
+   "correct": "d",
+   "why": "Horením sa uvoľňuje teplo a svetlo."
+  },
+  {
+   "id": "sci-chemfyz-038",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "sci-chemfyz:p3",
+   "q": "Prečo druhá žiarovka zhasla po vyskrutkovaní prvej?",
+   "opts": [
+    "Batéria sa okamžite vybila.",
+    "Obvod sa prerušil.",
+    "Napätie v obvode sa zvýšilo.",
+    "Spínač sa sám vypol."
+   ],
+   "correct": "b",
+   "why": "Obvod tvoril jediný okruh, vyskrutkovaním žiarovky sa prerušil a prúd prestal tiecť."
+  },
+  {
+   "id": "sci-chemfyz-039",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "sci-chemfyz:p3",
+   "q": "Ako boli žiarovky v obvode zapojené?",
+   "opts": [
+    "vedľa seba (paralelne)",
+    "každá k vlastnej batérii",
+    "za sebou (sériovo)",
+    "iba jedna bola v obvode"
+   ],
+   "correct": "c",
+   "why": "Obvod tvoril jediný uzavretý okruh, teda ide o sériové zapojenie."
+  },
+  {
+   "id": "sci-chemfyz-040",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "sci-chemfyz:p3",
+   "q": "Ktorá súčasť obvodu umožnila žiakovi obvod zapnúť a vypnúť?",
+   "opts": [
+    "batéria",
+    "spínač",
+    "žiarovka",
+    "objímka"
+   ],
+   "correct": "b",
+   "why": "V texte je spínač uvedený ako súčasť obvodu, ktorou sa obvod zapína."
+  },
+  {
+   "id": "sci-chemfyz-041",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which of these is a mixture?",
+   "opts": [
+    "oxygen",
+    "air",
+    "iron",
+    "gold"
+   ],
+   "correct": "b",
+   "why": "Air is a mixture of gases (nitrogen, oxygen and others); the rest are pure substances."
+  },
+  {
+   "id": "sci-chemfyz-042",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "q": "What is the chemical symbol for sodium?",
+   "opts": [
+    "N",
+    "S",
+    "Ni",
+    "Na"
+   ],
+   "correct": "d",
+   "why": "Na (from Latin natrium) is sodium."
+  },
+  {
+   "id": "sci-chemfyz-043",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "q": "What is the chemical symbol for iron?",
+   "opts": [
+    "Ir",
+    "Fe",
+    "F",
+    "Fr"
+   ],
+   "correct": "b",
+   "why": "Fe (from Latin ferrum) is iron."
+  },
+  {
+   "id": "sci-chemfyz-044",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 3,
+   "q": "The symbol K in the periodic table stands for:",
+   "opts": [
+    "krypton",
+    "potassium",
+    "calcium",
+    "carbon"
+   ],
+   "correct": "b",
+   "why": "K (from Latin kalium) is potassium; krypton is Kr."
+  },
+  {
+   "id": "sci-chemfyz-045",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which gas do green plants take in from the air for photosynthesis?",
+   "opts": [
+    "oxygen",
+    "nitrogen",
+    "carbon dioxide",
+    "hydrogen"
+   ],
+   "correct": "c",
+   "why": "Plants use carbon dioxide and water to make glucose and release oxygen."
+  },
+  {
+   "id": "sci-chemfyz-046",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which of these metals is liquid at room temperature?",
+   "opts": [
+    "lead",
+    "mercury",
+    "silver",
+    "copper"
+   ],
+   "correct": "b",
+   "why": "Mercury melts at about -39 °C."
+  },
+  {
+   "id": "sci-chemfyz-047",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 3,
+   "q": "Which statement describes the particles in a gas?",
+   "opts": [
+    "They are tightly packed in a fixed pattern.",
+    "They are close together but slide past each other.",
+    "They are far apart and move quickly in all directions.",
+    "They only vibrate around fixed positions."
+   ],
+   "correct": "c",
+   "why": "Gas particles are far apart and move freely."
+  },
+  {
+   "id": "sci-chemfyz-048",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "q": "A solution with a pH of 7 is:",
+   "opts": [
+    "acidic",
+    "alkaline",
+    "salty",
+    "neutral"
+   ],
+   "correct": "d",
+   "why": "pH 7 is neutral, below 7 is acidic and above 7 is alkaline."
+  },
+  {
+   "id": "sci-chemfyz-049",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which of these substances is acidic?",
+   "opts": [
+    "lemon juice",
+    "soap solution",
+    "baking soda solution",
+    "bleach"
+   ],
+   "correct": "a",
+   "why": "Lemon juice contains citric acid and has a pH below 7."
+  },
+  {
+   "id": "sci-chemfyz-050",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 1,
+   "q": "What is condensation?",
+   "opts": [
+    "gas changing into liquid",
+    "liquid changing into gas",
+    "solid changing into liquid",
+    "liquid changing into solid"
+   ],
+   "correct": "a",
+   "why": "Condensation is the change from gas to liquid, e.g. steam on a cold window."
+  },
+  {
+   "id": "sci-chemfyz-051",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 3,
+   "q": "Which two things must be present for iron to rust?",
+   "opts": [
+    "oxygen and water",
+    "nitrogen and water",
+    "oxygen and carbon dioxide",
+    "carbon dioxide and light"
+   ],
+   "correct": "a",
+   "why": "Rusting needs both oxygen and water."
+  },
+  {
+   "id": "sci-chemfyz-052",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which of these substances is an element?",
+   "opts": [
+    "water",
+    "copper",
+    "sodium chloride",
+    "carbon dioxide"
+   ],
+   "correct": "b",
+   "why": "Copper (Cu) consists of one kind of atom; the others are compounds."
+  },
+  {
+   "id": "sci-chemfyz-053",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 3,
+   "q": "Which method would you use to obtain pure water from salt water?",
+   "opts": [
+    "filtration",
+    "using a magnet",
+    "distillation",
+    "sieving"
+   ],
+   "correct": "c",
+   "why": "In distillation the water evaporates and is condensed, leaving the salt behind."
+  },
+  {
+   "id": "sci-chemfyz-054",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 3,
+   "q": "Steel is an alloy of iron and a small amount of which non-metal?",
+   "opts": [
+    "helium",
+    "chlorine",
+    "carbon",
+    "iodine"
+   ],
+   "correct": "c",
+   "why": "Steel is iron with a small percentage of carbon."
+  },
+  {
+   "id": "sci-chemfyz-055",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "q": "Approximately what percentage of air is oxygen?",
+   "opts": [
+    "21 %",
+    "78 %",
+    "50 %",
+    "0.04 %"
+   ],
+   "correct": "a",
+   "why": "Air contains about 78 % nitrogen and 21 % oxygen."
+  },
+  {
+   "id": "sci-chemfyz-056",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 1,
+   "q": "What is the chemical formula of water?",
+   "opts": [
+    "H₂O",
+    "H₂O₂",
+    "CO₂",
+    "HO₂"
+   ],
+   "correct": "a",
+   "why": "A water molecule has two hydrogen atoms and one oxygen atom."
+  },
+  {
+   "id": "sci-chemfyz-057",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which of these is a noble gas?",
+   "opts": [
+    "helium",
+    "hydrogen",
+    "nitrogen",
+    "oxygen"
+   ],
+   "correct": "a",
+   "why": "Helium is in group 18 (noble gases) and is unreactive."
+  },
+  {
+   "id": "sci-chemfyz-058",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "pid": "sci-chemfyz:p4",
+   "q": "Which gas was most probably used up under the jar?",
+   "opts": [
+    "nitrogen",
+    "argon",
+    "oxygen",
+    "helium"
+   ],
+   "correct": "c",
+   "why": "A flame needs oxygen from the air; when it ran out, the flame went out."
+  },
+  {
+   "id": "sci-chemfyz-059",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "pid": "sci-chemfyz:p4",
+   "q": "Why did the candle burn longer under the larger jar?",
+   "opts": [
+    "The larger jar let fresh air in from outside.",
+    "The glass of the larger jar stayed cooler.",
+    "The larger jar held less of the gas that stops flames.",
+    "The larger jar held more air, so more of the gas needed for burning."
+   ],
+   "correct": "d",
+   "why": "The text says the gas needed for burning runs out inside the jar; a larger jar contains more of it."
+  },
+  {
+   "id": "sci-chemfyz-060",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "pid": "sci-chemfyz:p4",
+   "q": "What did Maya change between her first and second test?",
+   "opts": [
+    "the type of candle",
+    "the plate under the candle",
+    "the size of the jar",
+    "the colour of the flame"
+   ],
+   "correct": "c",
+   "why": "The text says she repeated the test with a much larger jar."
+  },
+  {
+   "id": "sci-chemfyz-061",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 1,
+   "q": "What is the SI unit of force?",
+   "opts": [
+    "joule",
+    "newton",
+    "pascal",
+    "watt"
+   ],
+   "correct": "b",
+   "why": "Force is measured in newtons (N)."
+  },
+  {
+   "id": "sci-chemfyz-062",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 1,
+   "q": "A car travels 150 km in 3 hours at a constant speed. What is its speed?",
+   "opts": [
+    "450 km/h",
+    "153 km/h",
+    "50 km/h",
+    "30 km/h"
+   ],
+   "correct": "c",
+   "why": "v = s/t = 150 : 3 = 50 km/h."
+  },
+  {
+   "id": "sci-chemfyz-063",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "q": "A current of 2 A flows through a resistor of 12 Ω. What is the voltage across it?",
+   "opts": [
+    "6 V",
+    "24 V",
+    "14 V",
+    "0.17 V"
+   ],
+   "correct": "b",
+   "why": "U = R·I = 12 · 2 = 24 V."
+  },
+  {
+   "id": "sci-chemfyz-064",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "q": "A 12 V battery drives a current of 3 A through a resistor. What is its resistance?",
+   "opts": [
+    "36 Ω",
+    "4 Ω",
+    "9 Ω",
+    "0.25 Ω"
+   ],
+   "correct": "b",
+   "why": "R = U/I = 12 : 3 = 4 Ω."
+  },
+  {
+   "id": "sci-chemfyz-065",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "q": "A pump does 5 000 J of work in 10 s. What is its power?",
+   "opts": [
+    "50 W",
+    "5 000 W",
+    "50 000 W",
+    "500 W"
+   ],
+   "correct": "d",
+   "why": "P = W/t = 5 000 : 10 = 500 W."
+  },
+  {
+   "id": "sci-chemfyz-066",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "q": "A mass of 5 kg on Earth (g = 10 N/kg) has a weight of:",
+   "opts": [
+    "5 N",
+    "0.5 N",
+    "50 N",
+    "500 N"
+   ],
+   "correct": "c",
+   "why": "F = m·g = 5 · 10 = 50 N."
+  },
+  {
+   "id": "sci-chemfyz-067",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "q": "Through which of these does light travel fastest?",
+   "opts": [
+    "air",
+    "a vacuum",
+    "water",
+    "glass"
+   ],
+   "correct": "b",
+   "why": "Light travels fastest in a vacuum (about 300 000 km/s)."
+  },
+  {
+   "id": "sci-chemfyz-068",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which term describes the bending of light as it passes from air into water?",
+   "opts": [
+    "reflection",
+    "refraction",
+    "absorption",
+    "conduction"
+   ],
+   "correct": "b",
+   "why": "Refraction is the change of direction of light at the boundary of two materials."
+  },
+  {
+   "id": "sci-chemfyz-069",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 1,
+   "q": "Sound is produced by:",
+   "opts": [
+    "moving light",
+    "magnetic fields",
+    "electric charge at rest",
+    "vibrating objects"
+   ],
+   "correct": "d",
+   "why": "Every sound source vibrates."
+  },
+  {
+   "id": "sci-chemfyz-070",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which of these materials is a good electrical conductor?",
+   "opts": [
+    "rubber",
+    "glass",
+    "dry wood",
+    "copper"
+   ],
+   "correct": "d",
+   "why": "Metals such as copper conduct electricity well."
+  },
+  {
+   "id": "sci-chemfyz-071",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "q": "What energy change takes place in a solar panel?",
+   "opts": [
+    "chemical energy to light energy",
+    "electrical energy to heat energy",
+    "light energy to electrical energy",
+    "kinetic energy to sound energy"
+   ],
+   "correct": "c",
+   "why": "A solar panel converts light into electricity."
+  },
+  {
+   "id": "sci-chemfyz-072",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "q": "A force of 60 N acts evenly on an area of 3 m². What is the pressure?",
+   "opts": [
+    "180 Pa",
+    "57 Pa",
+    "20 Pa",
+    "0.05 Pa"
+   ],
+   "correct": "c",
+   "why": "p = F/S = 60 : 3 = 20 Pa."
+  },
+  {
+   "id": "sci-chemfyz-073",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which of these metals is attracted by a magnet?",
+   "opts": [
+    "iron",
+    "copper",
+    "aluminium",
+    "gold"
+   ],
+   "correct": "a",
+   "why": "Iron is magnetic; copper, aluminium and gold are not."
+  },
+  {
+   "id": "sci-chemfyz-074",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 3,
+   "q": "What is the SI base unit of temperature?",
+   "opts": [
+    "kelvin",
+    "degree Celsius",
+    "degree Fahrenheit",
+    "joule"
+   ],
+   "correct": "a",
+   "why": "The SI base unit of thermodynamic temperature is the kelvin (K)."
+  },
+  {
+   "id": "sci-chemfyz-075",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "q": "A block has a mass of 600 g and a volume of 200 cm³. What is its density?",
+   "opts": [
+    "0.33 g/cm³",
+    "30 g/cm³",
+    "3 g/cm³",
+    "400 g/cm³"
+   ],
+   "correct": "c",
+   "why": "ρ = m/V = 600 : 200 = 3 g/cm³."
+  },
+  {
+   "id": "sci-chemfyz-076",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which of these is a renewable source of energy?",
+   "opts": [
+    "coal",
+    "oil",
+    "natural gas",
+    "wind"
+   ],
+   "correct": "d",
+   "why": "Wind is renewable; coal, oil and gas are fossil fuels."
+  },
+  {
+   "id": "sci-chemfyz-077",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 3,
+   "q": "In a parallel circuit, one bulb is removed. What happens to the other bulbs?",
+   "opts": [
+    "They stay lit.",
+    "They all go out.",
+    "They get dimmer.",
+    "They become brighter and blow."
+   ],
+   "correct": "a",
+   "why": "Each branch of a parallel circuit is separate, so the others keep working."
+  },
+  {
+   "id": "sci-chemfyz-078",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "pid": "sci-chemfyz:p2",
+   "q": "What is the density of the wooden block?",
+   "opts": [
+    "7 g/cm³",
+    "0.7 g/cm³",
+    "1.7 g/cm³",
+    "0.07 g/cm³"
+   ],
+   "correct": "b",
+   "why": "ρ = m/V = 70 : 100 = 0.7 g/cm³."
+  },
+  {
+   "id": "sci-chemfyz-079",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "pid": "sci-chemfyz:p2",
+   "q": "Why does the iron block sink?",
+   "opts": [
+    "Its density is greater than the density of water.",
+    "Its volume is greater than that of water.",
+    "It has a smaller mass than the wooden block.",
+    "Its volume is greater than that of the wood."
+   ],
+   "correct": "a",
+   "why": "Iron has density 7.9 g/cm³, more than 1 g/cm³ of water."
+  },
+  {
+   "id": "sci-chemfyz-080",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 3,
+   "pid": "sci-chemfyz:p2",
+   "q": "What would be the mass of an iron block of volume 200 cm³, made of the same iron?",
+   "opts": [
+    "1 580 g",
+    "790 g",
+    "158 g",
+    "1 400 g"
+   ],
+   "correct": "a",
+   "why": "Density of iron = 790 : 100 = 7.9 g/cm³; m = 7.9 · 200 = 1 580 g."
+  }
+ ]
+}

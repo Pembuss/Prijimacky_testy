@@ -1,0 +1,377 @@
+{
+ "pack": "civ-2",
+ "cat": "civ",
+ "passages": {
+  "civ:p2": "Inflácia znamená dlhodobý rast všeobecnej cenovej hladiny. Ak ceny rastú, no mzdy ostávajú rovnaké, za rovnakú sumu si človek kúpi menej tovaru ako predtým. Preto sa hovorí, že inflácia znižuje kúpnu silu peňazí. Opačný jav, pri ktorom ceny dlhodobo klesajú, sa nazýva deflácia.",
+  "civ:p3": "Phishing je podvod, pri ktorom sa útočník tvári ako dôveryhodná firma alebo banka. Pošle správu s odkazom na falošnú stránku, kde obeť zadá svoje prihlasovacie údaje. Takáto správa často vyvoláva strach alebo naliehavosť, napríklad hrozí zablokovaním účtu do hodiny. Skutočná banka heslo e-mailom nikdy nežiada.",
+  "civ:p4": "In a democracy, power is shared among three branches of government. The legislature makes laws, the executive carries them out, and the courts decide whether the laws have been broken. This separation of powers prevents any one person or group from becoming too strong. Citizens also take part by voting in free elections.",
+  "civ:p5": "The Olympic Games began in ancient Greece more than two thousand years ago, in a place called Olympia. They were held every four years in honour of the god Zeus. The modern Games were revived in 1896 in Athens, thanks to a Frenchman, Pierre de Coubertin. Today, the Summer and Winter Games take place in different cities around the world.",
+  "civ:p6": "Not everything you read online is true. Some websites publish shocking headlines just to get more clicks, even when the story inside is weak. Before sharing a news story, a careful reader checks who wrote it, looks for the same news on other trustworthy sites, and reads beyond the headline. Sharing without checking can spread false information quickly."
+ },
+ "questions": [
+  {
+   "id": "civ-036",
+   "pid": "civ:p2",
+   "q": "Ako sa podľa textu nazýva dlhodobý pokles cien?",
+   "opts": [
+    "kríza",
+    "inflácia",
+    "stagnácia",
+    "deflácia"
+   ]
+  },
+  {
+   "id": "civ-037",
+   "pid": "civ:p2",
+   "q": "Rodina má stále rovnaký príjem, no ceny potravín dlhodobo rastú. Čo z toho podľa textu vyplýva?",
+   "opts": [
+    "ceny potravín sa čoskoro vrátia na pôvodnú úroveň",
+    "rodina si kúpi viac potravín",
+    "rodina si za svoj príjem kúpi menej potravín",
+    "v štáte nastala deflácia"
+   ]
+  },
+  {
+   "id": "civ-038",
+   "pid": "civ:p3",
+   "q": "Aký je podľa textu cieľ phishingu?",
+   "opts": [
+    "ponúknuť obeti zľavu v obchode",
+    "získať prihlasovacie údaje obete",
+    "zrýchliť pripojenie na internet",
+    "opraviť poškodený počítač obete"
+   ]
+  },
+  {
+   "id": "civ-039",
+   "pid": "civ:p3",
+   "q": "Ktorý znak správy podľa textu naznačuje podvod?",
+   "opts": [
+    "správa prišla v pracovnom čase",
+    "správa obsahuje meno adresáta",
+    "správa je napísaná správnou slovenčinou",
+    "hrozba zablokovania účtu v krátkom čase"
+   ]
+  },
+  {
+   "id": "civ-040",
+   "pid": "civ:p3",
+   "q": "Čo v texte znamená slovo obeť?",
+   "opts": [
+    "človek, ktorý pomáha banke",
+    "zamestnanec bezpečnostnej firmy",
+    "človek, ktorý hľadá chybu v programe",
+    "človek, ktorý je cieľom podvodného útoku"
+   ]
+  },
+  {
+   "id": "civ-041",
+   "q": "In which city is the headquarters of the United Nations?",
+   "opts": [
+    "Paris",
+    "Geneva",
+    "Brussels",
+    "New York"
+   ]
+  },
+  {
+   "id": "civ-042",
+   "q": "In which city is the main seat of the European Commission?",
+   "opts": [
+    "Strasbourg",
+    "Vienna",
+    "Berlin",
+    "Brussels"
+   ]
+  },
+  {
+   "id": "civ-043",
+   "q": "How many yellow stars are there on the flag of the European Union?",
+   "opts": [
+    "twenty-eight",
+    "fifteen",
+    "twenty-seven",
+    "twelve"
+   ]
+  },
+  {
+   "id": "civ-044",
+   "q": "What is inflation?",
+   "opts": [
+    "a general rise in prices over time",
+    "a rise in the number of jobs",
+    "money borrowed from a bank",
+    "a fall in the number of people in a country"
+   ]
+  },
+  {
+   "id": "civ-045",
+   "q": "What is a government budget?",
+   "opts": [
+    "a law that sets the speed limits",
+    "a bank account of one family",
+    "a plan of expected income and spending",
+    "a list of all citizens of a country"
+   ]
+  },
+  {
+   "id": "civ-046",
+   "q": "What are taxes?",
+   "opts": [
+    "money paid to the state to fund public services",
+    "prices of goods in shops",
+    "money lent by banks",
+    "gifts given to charities"
+   ]
+  },
+  {
+   "id": "civ-047",
+   "q": "What does GDP stand for?",
+   "opts": [
+    "Great Domestic Profit",
+    "Gross Domestic Product",
+    "General Dollar Payment",
+    "Gross Digital Production"
+   ]
+  },
+  {
+   "id": "civ-048",
+   "q": "Who painted The Starry Night?",
+   "opts": [
+    "Salvador Dali",
+    "Claude Monet",
+    "Vincent van Gogh",
+    "Pablo Picasso"
+   ]
+  },
+  {
+   "id": "civ-049",
+   "q": "Who composed the Ninth Symphony, which includes the Ode to Joy?",
+   "opts": [
+    "Frédéric Chopin",
+    "Pyotr Tchaikovsky",
+    "Wolfgang Amadeus Mozart",
+    "Ludwig van Beethoven"
+   ]
+  },
+  {
+   "id": "civ-050",
+   "q": "Who introduced the printing press with movable metal type in Europe in the 15th century?",
+   "opts": [
+    "Galileo Galilei",
+    "Isaac Newton",
+    "Guglielmo Marconi",
+    "Johannes Gutenberg"
+   ]
+  },
+  {
+   "id": "civ-051",
+   "q": "In which year did Christopher Columbus first reach the Americas?",
+   "opts": [
+    "1453",
+    "1519",
+    "1492",
+    "1607"
+   ]
+  },
+  {
+   "id": "civ-052",
+   "q": "How many rings are there on the Olympic flag?",
+   "opts": [
+    "three",
+    "four",
+    "six",
+    "five"
+   ]
+  },
+  {
+   "id": "civ-053",
+   "q": "Who invented the World Wide Web?",
+   "opts": [
+    "Tim Berners-Lee",
+    "Steve Jobs",
+    "Mark Zuckerberg",
+    "Bill Gates"
+   ]
+  },
+  {
+   "id": "civ-054",
+   "q": "Who was the first person to walk on the Moon?",
+   "opts": [
+    "Alan Shepard",
+    "Neil Armstrong",
+    "Yuri Gagarin",
+    "John Glenn"
+   ]
+  },
+  {
+   "id": "civ-055",
+   "q": "In which year did the Berlin Wall fall?",
+   "opts": [
+    "1961",
+    "1989",
+    "1975",
+    "1991"
+   ]
+  },
+  {
+   "id": "civ-056",
+   "q": "The Nobel Prizes are named after Alfred Nobel. What did he invent?",
+   "opts": [
+    "dynamite",
+    "the telephone",
+    "penicillin",
+    "the radio"
+   ]
+  },
+  {
+   "id": "civ-057",
+   "q": "What is two-factor authentication?",
+   "opts": [
+    "logging in with a password and a second proof of identity",
+    "having two email accounts",
+    "logging in from two devices at once",
+    "using the same password on two websites"
+   ]
+  },
+  {
+   "id": "civ-058",
+   "q": "What is malware?",
+   "opts": [
+    "a cable connecting a computer to a printer",
+    "a program that makes a computer faster",
+    "software designed to damage a device or steal data",
+    "a website for sharing photos"
+   ]
+  },
+  {
+   "id": "civ-059",
+   "q": "What is cyberbullying?",
+   "opts": [
+    "sending a birthday message to a friend",
+    "using digital devices to repeatedly hurt or harass someone",
+    "playing online games with strangers",
+    "learning from videos on the internet"
+   ]
+  },
+  {
+   "id": "civ-060",
+   "q": "Which UN agency is mainly responsible for international public health?",
+   "opts": [
+    "the Food and Agriculture Organization (FAO)",
+    "the World Trade Organization (WTO)",
+    "the United Nations Children’s Fund (UNICEF)",
+    "the World Health Organization (WHO)"
+   ]
+  },
+  {
+   "id": "civ-061",
+   "q": "Which scientist won Nobel Prizes in two different sciences, physics and chemistry?",
+   "opts": [
+    "Louis Pasteur",
+    "Marie Curie",
+    "Albert Einstein",
+    "Isaac Newton"
+   ]
+  },
+  {
+   "id": "civ-062",
+   "pid": "civ:p4",
+   "q": "What is the main idea of the text?",
+   "opts": [
+    "Citizens should not be allowed to vote in elections.",
+    "Laws should be made only by the executive branch.",
+    "Sharing power among branches stops any one group from becoming too strong.",
+    "Courts are more important than the other branches."
+   ]
+  },
+  {
+   "id": "civ-063",
+   "pid": "civ:p4",
+   "q": "According to the text, which branch carries out the laws?",
+   "opts": [
+    "the executive",
+    "the citizens",
+    "the courts",
+    "the legislature"
+   ]
+  },
+  {
+   "id": "civ-064",
+   "pid": "civ:p4",
+   "q": "The word prevents in the text is closest in meaning to:",
+   "opts": [
+    "stops",
+    "helps",
+    "allows",
+    "plans"
+   ]
+  },
+  {
+   "id": "civ-065",
+   "pid": "civ:p5",
+   "q": "Where did the Olympic Games begin, according to the text?",
+   "opts": [
+    "in Olympia, in ancient Greece",
+    "in Athens, in 1896",
+    "in Paris, in France",
+    "in Rome, in Italy"
+   ]
+  },
+  {
+   "id": "civ-066",
+   "pid": "civ:p5",
+   "q": "Who is described in the text as the person who revived the Games?",
+   "opts": [
+    "the god Zeus",
+    "a Greek priest from Olympia",
+    "an Athenian athlete",
+    "a Frenchman named Pierre de Coubertin"
+   ]
+  },
+  {
+   "id": "civ-067",
+   "pid": "civ:p5",
+   "q": "Why are the Games from 1896 called the modern Games?",
+   "opts": [
+    "They started again after the ancient Games had ended.",
+    "They included winter sports for the first time.",
+    "They were the first to use modern technology.",
+    "They were held in a big modern city."
+   ]
+  },
+  {
+   "id": "civ-068",
+   "pid": "civ:p6",
+   "q": "What is the main message of this text?",
+   "opts": [
+    "Weak stories should be shared more often.",
+    "Headlines are never important.",
+    "Online news is always false.",
+    "Readers should check news before they share it."
+   ]
+  },
+  {
+   "id": "civ-069",
+   "pid": "civ:p6",
+   "q": "Why do some websites publish shocking headlines, according to the text?",
+   "opts": [
+    "to get more clicks",
+    "to make stories shorter",
+    "to warn people about danger",
+    "to teach readers new words"
+   ]
+  },
+  {
+   "id": "civ-070",
+   "pid": "civ:p6",
+   "q": "Which of the following does the text NOT suggest doing before sharing a news story?",
+   "opts": [
+    "reading beyond the headline",
+    "asking friends whether they like the story",
+    "looking for the same news on other trustworthy sites",
+    "checking who wrote the story"
+   ]
+  }
+ ]
+}

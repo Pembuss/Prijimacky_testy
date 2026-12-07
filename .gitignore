@@ -3,3 +3,6 @@ dist
 content/blind
 .claude
 .secrets
+content/audit/out/tmp-*
+content/audit/rv/out/tmp-*
+content/audit/v1/out/tmp-*

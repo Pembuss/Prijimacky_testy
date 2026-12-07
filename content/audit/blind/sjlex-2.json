@@ -1,0 +1,416 @@
+{
+ "pack": "sjlex-2",
+ "cat": "sj",
+ "passages": {
+  "sj-lex:p1": "Starý Jozef býval celý život stolárom. Keď mu pred rokom ochoreli ruky, predal dielňu a väčšinu času trávi na lavičke pred domom. Susedia ho často vidia, ako sleduje dvor, kde sa hrajú jeho vnuci. Vtedy sa mu v očiach mihne spokojný, no zároveň trochu smutný úsmev.",
+  "sj-lex:p7": "V stredoveku si remeselníci v mestách zakladali cechy. Cech určoval, kto môže vykonávať dané remeslo, aké pravidlá musí dodržiavať a koľko učňov smie majster prijať. Hoci cechy chránili kvalitu výrobkov, zároveň sťažovali vstup novým konkurentom. Niektorí historici preto tvrdia, že spomaľovali rozvoj remesiel."
+ },
+ "questions": [
+  {
+   "id": "sj-lex-041",
+   "q": "Ktorý frazeologizmus vyjadruje myšlienku, že niekto prehnane zveličuje maličkosť?",
+   "opts": [
+    "ísť s kožou na trh",
+    "robiť z komára somára",
+    "biť na poplach",
+    "hádzať hrach na stenu"
+   ]
+  },
+  {
+   "id": "sj-lex-042",
+   "q": "Označ nesprávnu dvojicu, ktorá NIE JE synonymná.",
+   "opts": [
+    "nadaný – talentovaný",
+    "skúpy – lakomý",
+    "pestrý – farebný",
+    "smelý – bojazlivý"
+   ]
+  },
+  {
+   "id": "sj-lex-043",
+   "q": "Ktorý frazeologizmus vyjadruje stav veľkého šťastia?",
+   "opts": [
+    "mať hlavu v oblakoch",
+    "byť na dne",
+    "byť v siedmom nebi",
+    "stáť na hrane"
+   ]
+  },
+  {
+   "id": "sj-lex-044",
+   "q": "Ktorý frazeologizmus vyjadruje myšlienku, že niekto zbytočne hovorí k niekomu, kto ho nepočúva?",
+   "opts": [
+    "mať niečo za ušami",
+    "lámať si hlavu",
+    "hádzať hrach na stenu",
+    "biť do očí"
+   ]
+  },
+  {
+   "id": "sj-lex-045",
+   "q": "Ktoré slovo je antonymom slovesa „schvaľovať“?",
+   "opts": [
+    "povoľovať",
+    "zavrhovať",
+    "uznávať",
+    "podporovať"
+   ]
+  },
+  {
+   "id": "sj-lex-046",
+   "q": "Čo znamená sloveso „ignorovať“?",
+   "opts": [
+    "obdivovať",
+    "napodobňovať",
+    "zneužívať",
+    "nevšímať si"
+   ]
+  },
+  {
+   "id": "sj-lex-047",
+   "q": "Ktoré slovo je odborný lekársky názov pre slovo „zlomenina“?",
+   "opts": [
+    "fraktúra",
+    "fraza",
+    "faktúra",
+    "frakcia"
+   ]
+  },
+  {
+   "id": "sj-lex-048",
+   "q": "Ktorý slovenský výraz je ekvivalentom cudzieho slova „hendikep“?",
+   "opts": [
+    "úspech",
+    "znevýhodnenie",
+    "rozhodnutie",
+    "náskok"
+   ]
+  },
+  {
+   "id": "sj-lex-049",
+   "q": "Ktoré slovo je antonymom slova „vzácny“?",
+   "opts": [
+    "zriedkavý",
+    "drahý",
+    "bežný",
+    "starobylý"
+   ]
+  },
+  {
+   "id": "sj-lex-050",
+   "q": "Ktoré slovo patrí do školského slangu?",
+   "opts": [
+    "tabuľa",
+    "žiak",
+    "ťahák",
+    "zápisník"
+   ]
+  },
+  {
+   "id": "sj-lex-051",
+   "pid": "sj-lex:p1",
+   "q": "Aký je z textu vyvodený postoj Jozefa k jeho terajšiemu životu?",
+   "opts": [
+    "je rád, že už nemusí pracovať",
+    "cíti sa osamelý a zatrpknutý",
+    "je pokojný, hoci s ľútosťou",
+    "je nahnevaný na susedov"
+   ]
+  },
+  {
+   "id": "sj-lex-052",
+   "pid": "sj-lex:p1",
+   "q": "Prečo Jozef predal dielňu?",
+   "opts": [
+    "stratil o remeslo záujem",
+    "chcel sa hrať s vnukmi",
+    "odsťahoval sa k susedom",
+    "pre chorobu rúk"
+   ]
+  },
+  {
+   "id": "sj-lex-053",
+   "pid": "sj-lex:p1",
+   "q": "Čo znamená v texte sloveso „mihne“ vo vete: v očiach sa mu mihne úsmev?",
+   "opts": [
+    "nahlas sa ozve",
+    "krátko sa objaví",
+    "pomaly zmizne",
+    "dlho zotrvá"
+   ]
+  },
+  {
+   "id": "sj-lex-054",
+   "q": "Ktoré príslovie vyjadruje myšlienku, že úspech si treba zaslúžiť prácou?",
+   "opts": [
+    "Kto sa bojí, nesmie do lesa.",
+    "Zíde z očí, zíde z mysle.",
+    "Raz na vozíku, raz pod vozíkom.",
+    "Bez práce nie sú koláče."
+   ]
+  },
+  {
+   "id": "sj-lex-055",
+   "q": "Ktorý frazeologizmus vyjadruje, že niekto rád kradne?",
+   "opts": [
+    "mať ruky-nohy",
+    "mať zlaté ruky",
+    "mať dlhé prsty",
+    "mať srdce na dlani"
+   ]
+  },
+  {
+   "id": "sj-lex-056",
+   "q": "Slovo „noha“ vo význame časti tela a „noha stola“ ako časť nábytku sú príkladom, že slovo má viac súvisiacich významov. Ako sa tento jav nazýva?",
+   "opts": [
+    "synonymia",
+    "polysémia",
+    "antonymia",
+    "homonymia"
+   ]
+  },
+  {
+   "id": "sj-lex-057",
+   "q": "Ktoré slovo nepatrí do synonymického radu: hovoriť, rozprávať, vravieť, ......",
+   "opts": [
+    "debatovať",
+    "hlásať",
+    "mlčať",
+    "vyjadrovať sa"
+   ]
+  },
+  {
+   "id": "sj-lex-058",
+   "q": "Ktoré slovo je antonymom (opakom) slova „štedrý“?",
+   "opts": [
+    "dobrosrdečný",
+    "ľahostajný",
+    "skúpy",
+    "hlučný"
+   ]
+  },
+  {
+   "id": "sj-lex-059",
+   "q": "Ktorý slovenský výraz je ekvivalentom cudzieho slova „kompetencia“?",
+   "opts": [
+    "pozornosť",
+    "oprávnenie",
+    "trest",
+    "súťaživosť"
+   ]
+  },
+  {
+   "id": "sj-lex-060",
+   "q": "Ktorý frazeologizmus vyjadruje myšlienku, že sa niekto kvôli druhému vystavuje riziku?",
+   "opts": [
+    "pliesť sa pod nohy",
+    "stáť na vedľajšej koľaji",
+    "ísť z cesty",
+    "ísť s kožou na trh"
+   ]
+  },
+  {
+   "id": "sj-lex-061",
+   "q": "Ktoré slovo je slovenským ekvivalentom cudzieho slova „analógia“?",
+   "opts": [
+    "pravidlo",
+    "rozdielnosť",
+    "podobnosť",
+    "opak"
+   ]
+  },
+  {
+   "id": "sj-lex-062",
+   "q": "Ktorý frazeologizmus vyjadruje, že je mi niečo úplne ľahostajné?",
+   "opts": [
+    "mať niečo na háku",
+    "mať niečo v krvi",
+    "mať niečo za ušami",
+    "mať niečo na srdci"
+   ]
+  },
+  {
+   "id": "sj-lex-063",
+   "q": "Imigrant je človek, ktorý",
+   "opts": [
+    "sa do krajiny prisťahoval",
+    "krajinou len prechádza",
+    "z krajiny odišiel",
+    "krajinu spravuje"
+   ]
+  },
+  {
+   "id": "sj-lex-064",
+   "q": "Čo znamená frazeologizmus „hádzať flintu do žita“?",
+   "opts": [
+    "odložiť úlohu na neskôr",
+    "nahnevať sa a odísť",
+    "vzdať sa pri prvých ťažkostiach",
+    "vyhrať bez námahy"
+   ]
+  },
+  {
+   "id": "sj-lex-065",
+   "q": "Vo vete: Nad dedinou sa tiahlo pochmúrne ráno. Ktoré slovo možno použiť namiesto slova „pochmúrne“?",
+   "opts": [
+    "rozospaté",
+    "slávnostné",
+    "ponuré",
+    "slnečné"
+   ]
+  },
+  {
+   "id": "sj-lex-066",
+   "q": "Ktoré slovo nepatrí do slovotvornej rodiny slova „les“?",
+   "opts": [
+    "lesník",
+    "lesný",
+    "zalesniť",
+    "lesk"
+   ]
+  },
+  {
+   "id": "sj-lex-067",
+   "q": "Ktoré z uvedených slov je homonymum (má viac nesúvisiacich významov)?",
+   "opts": [
+    "zámok",
+    "večer",
+    "dážď",
+    "chlieb"
+   ]
+  },
+  {
+   "id": "sj-lex-068",
+   "q": "V ktorej vete je slovo použité v prenesenom význame?",
+   "opts": [
+    "Brat sedel pri okne.",
+    "Obloha plakala celý deň.",
+    "Mama upiekla veľký koláč.",
+    "Dedko si včera poranil nohu."
+   ]
+  },
+  {
+   "id": "sj-lex-069",
+   "q": "Ktorý slovenský výraz je ekvivalentom cudzieho slova „prestíž“?",
+   "opts": [
+    "bohatstvo",
+    "poriadok",
+    "vážnosť",
+    "skromnosť"
+   ]
+  },
+  {
+   "id": "sj-lex-070",
+   "q": "Ktoré slovo vzniklo pridaním predpony?",
+   "opts": [
+    "čítanka",
+    "prečítať",
+    "čitateľ",
+    "čitáreň"
+   ]
+  },
+  {
+   "id": "sj-lex-071",
+   "q": "Peter pripravil spolužiakovi nástrahu, ale sám do nej vkročil. Ktoré príslovie sa hodí na jeho situáciu?",
+   "opts": [
+    "Kto druhému jamu kopá, sám do nej padá.",
+    "Opakovanie je matka múdrosti.",
+    "Aký otec, taký syn.",
+    "Lepší vrabec v hrsti ako holub na streche."
+   ]
+  },
+  {
+   "id": "sj-lex-072",
+   "pid": "sj-lex:p7",
+   "q": "Ktoré tvrdenie vystihuje hlavnú myšlienku textu o cechoch?",
+   "opts": [
+    "Učni mali v stredoveku výsady.",
+    "Mestá cechy zakázali.",
+    "Cechy mali pre remeslá výhody aj nevýhody.",
+    "Cechy boli úplne bezvýznamné."
+   ]
+  },
+  {
+   "id": "sj-lex-073",
+   "pid": "sj-lex:p7",
+   "q": "Čo znamená slovo „konkurent“ v texte?",
+   "opts": [
+    "učeň pri majstrovi",
+    "zákazník majstra",
+    "súper v tej istej oblasti",
+    "spolupracovník v dielni"
+   ]
+  },
+  {
+   "id": "sj-lex-074",
+   "pid": "sj-lex:p7",
+   "q": "Kto by mohol cechy najpravdepodobnejšie kritizovať?",
+   "opts": [
+    "zákazník spokojný s kvalitou",
+    "mestský radný",
+    "majster, ktorý bol členom cechu",
+    "nový remeselník, ktorý do cechu nesmel vstúpiť"
+   ]
+  },
+  {
+   "id": "sj-lex-075",
+   "q": "V ktorej vete má slovo „list“ iný význam ako v ostatných vetách?",
+   "opts": [
+    "Z brezy opadol posledný list.",
+    "Na stole ležal ďalší list z Ameriky.",
+    "Nad pohárom sa zlatil dubový list.",
+    "Pod oknom šuchotal suchý list."
+   ]
+  },
+  {
+   "id": "sj-lex-076",
+   "q": "Ktoré slovo je utvorené rovnakým slovotvorným postupom (príponou -ár) ako slovo „rybár“?",
+   "opts": [
+    "pekáreň",
+    "chovateľ",
+    "pracovný",
+    "stolár"
+   ]
+  },
+  {
+   "id": "sj-lex-077",
+   "q": "Ktoré slovo je zložené z dvoch slov (kompozitum)?",
+   "opts": [
+    "vodič",
+    "vodný",
+    "vodiť",
+    "vodopád"
+   ]
+  },
+  {
+   "id": "sj-lex-078",
+   "q": "Ktorý slovenský výraz je ekvivalentom slova „iniciatíva“?",
+   "opts": [
+    "nepodstatný detail",
+    "oficiálny zákaz",
+    "podnet na začatie činnosti",
+    "povinná úloha"
+   ]
+  },
+  {
+   "id": "sj-lex-079",
+   "q": "Ktoré príslovie vyjadruje myšlienku, že je lepšie mať menej, ale isté, než veľa neistého?",
+   "opts": [
+    "Mnoho kuchárov pokazí kašu.",
+    "Koho chleba ješ, toho pieseň spievaj.",
+    "Pomaly ďalej zájdeš.",
+    "Lepší vrabec v hrsti ako holub na streche."
+   ]
+  },
+  {
+   "id": "sj-lex-080",
+   "q": "Ktoré slovo pomenúva miesto, kde sa niečo vykonáva alebo vyrába?",
+   "opts": [
+    "pekný",
+    "pečivo",
+    "pekáreň",
+    "pekár"
+   ]
+  }
+ ]
+}

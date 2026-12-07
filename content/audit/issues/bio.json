@@ -1,0 +1,628 @@
+[
+ {
+  "id": "bio-001",
+  "current": {
+   "q": "Ktorá bunková organela je hlavným miestom tvorby energie (bunkového dýchania)?",
+   "opts": [
+    "mitochondria",
+    "ribozóm",
+    "Golgiho aparát",
+    "vakuola"
+   ],
+   "a": "a",
+   "why": "V mitochondriách sa z živín uvoľňuje energia využiteľná bunkou."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Vo why je chyba vo vokalizácii predložky: pred 'ž' má byť 'zo', nie 'z' ('z živín').",
+    "fix": "why: \"V mitochondriách sa zo živín uvoľňuje energia využiteľná bunkou.\""
+   }
+  ]
+ },
+ {
+  "id": "bio-002",
+  "current": {
+   "q": "Čím sa rastlinná bunka odlišuje od živočíšnej bunky?",
+   "opts": [
+    "má jadro a cytoplazmu",
+    "má bunkovú stenu a chloroplasty",
+    "má bunkovú membránu",
+    "má ribozómy a mitochondrie"
+   ],
+   "a": "b",
+   "why": "Bunkovú stenu a chloroplasty majú rastlinné bunky; ostatné organely majú obe."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "bio-004",
+  "current": {
+   "q": "Ktorý typ svaloviny môžeme ovládať vlastnou vôľou?",
+   "opts": [
+    "hladká svalovina čreva",
+    "hladká svalovina ciev",
+    "srdcová svalovina",
+    "kostrová priečne pruhovaná"
+   ],
+   "a": "d",
+   "why": "Kostrové svaly sú ovládané vôľou, hladké svaly a srdce pracujú nezávisle od vôle."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Možnosť d nemá slovo 'svalovina', ostatné ho majú, takže sa formou odlišuje; navyše aj srdcová svalovina je priečne pruhovaná.",
+    "fix": "d: \"kostrová svalovina\""
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "bio-006",
+  "current": {
+   "q": "Ktorá kosť je najdlhšou kosťou ľudského tela?",
+   "opts": [
+    "predkolenná kosť",
+    "stehnová kosť",
+    "ramenná kosť",
+    "lakťová kosť"
+   ],
+   "a": "b",
+   "why": "Najdlhšou a najpevnejšou kosťou je stehnová kosť (femur)."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Výraz 'predkolenná kosť' nie je bežný názov; v slovenských učebniciach sa kosti predkolenia volajú píšťala a ihlica.",
+    "fix": "a: \"píšťala\""
+   }
+  ]
+ },
+ {
+  "id": "bio-010",
+  "current": {
+   "q": "Ktorá zložka krvi sa podieľa na jej zrážaní?",
+   "opts": [
+    "červené krvinky",
+    "krvné doštičky",
+    "biele krvinky",
+    "krvná plazma s vodou"
+   ],
+   "a": "b",
+   "why": "Krvné doštičky (trombocyty) uzatvárajú poranenú cievu a spúšťajú zrážanie krvi."
+  },
+  "issues": [
+   {
+    "type": "ambiguous",
+    "sev": 2,
+    "note": "Na zrážaní sa podieľa aj krvná plazma: obsahuje fibrinogén a ďalšie zrážacie faktory. Dištraktor d je teda obhájiteľný a aj jeho znenie 'krvná plazma s vodou' je nejasné.",
+    "fix": "d: \"krvné farbivo hemoglobín\" (alebo zadanie: \"Ktoré krvné bunky/útvary spúšťajú zrážanie krvi?\")"
+   }
+  ]
+ },
+ {
+  "id": "bio-012",
+  "current": {
+   "q": "Aká je hlavná úloha bielych krviniek?",
+   "opts": [
+    "prenos kyslíka",
+    "zrážanie krvi",
+    "transport živín v plazme",
+    "obrana organizmu pred infekciou"
+   ],
+   "a": "d",
+   "why": "Biele krvinky (leukocyty) ničia mikroorganizmy a tvoria súčasť imunity."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "bio-016",
+  "current": {
+   "q": "Kde prebieha výmena plynov medzi vzduchom a krvou?",
+   "opts": [
+    "v priedušnici",
+    "v hrtane",
+    "v prieduškách",
+    "v pľúcnych mechúrikoch"
+   ],
+   "a": "d",
+   "why": "Plynová výmena prebieha cez tenkú stenu pľúcnych mechúrikov (alveol) a vlásočníc."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "bio-027",
+  "current": {
+   "q": "Ktorá žľaza tvorí hormón inzulín?",
+   "opts": [
+    "štítna žľaza",
+    "nadobličky",
+    "podžalúdková žľaza",
+    "podmozgová žľaza"
+   ],
+   "a": "c",
+   "why": "Inzulín z podžalúdkovej žľazy znižuje hladinu cukru v krvi."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "bio-032",
+  "current": {
+   "q": "Na akom princípe funguje očkovanie?",
+   "opts": [
+    "do tela sa podajú hotové antibiotiká",
+    "telo dostane vitamíny proti chorobe",
+    "z tela sa odstránia baktérie",
+    "telo si po podaní oslabeného pôvodcu vytvorí protilátky"
+   ],
+   "a": "d",
+   "why": "Očkovaním sa vyvolá imunitná odpoveď a vytvorí sa pamäť na pôvodcu choroby."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "Správna možnosť d je výrazne dlhšia a konkrétnejšia ako dištraktory. Why aj d spomínajú iba oslabeného pôvodcu, hoci existujú aj usmrtené, podjednotkové a mRNA vakcíny.",
+    "fix": "d: \"telo si vytvorí protilátky a imunitnú pamäť\"; dištraktory predĺžiť (napr. \"do tela sa podajú hotové antibiotiká proti pôvodcovi\")"
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "bio-034",
+  "current": {
+   "q": "Ako správne poskytneš prvú pomoc pri popálenine malej plochy?",
+   "opts": [
+    "potrieť ju olejom",
+    "chladiť ju pod vlažnou tečúcou vodou",
+    "prepichnúť vzniknuté pľuzgiere",
+    "natrieť ju zubnou pastou"
+   ],
+   "a": "b",
+   "why": "Popálené miesto sa chladí vlažnou vodou; oleje a domáce mastičky môžu zhoršiť hojenie."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Zadanie je v 2. osobe ('Ako správne poskytneš'), ale možnosti sú v neurčitku ('potrieť', 'chladiť'), takže k zadaniu nepasujú.",
+    "fix": "q: \"Ako správne poskytnúť prvú pomoc pri popálenine malej plochy?\""
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "bio-036",
+  "current": {
+   "q": "Ktorá skupina organizmov rozkladá odumreté telá na jednoduché látky?",
+   "opts": [
+    "producenti",
+    "konzumenti prvého rádu",
+    "predátory",
+    "reducenti"
+   ],
+   "a": "d",
+   "why": "Baktérie a huby ako reducenti vracajú živiny do prostredia."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Tvar 'predátory' je nesprávny: 'predátor' je životné podstatné meno, takže množné číslo je 'predátori'.",
+    "fix": "c: \"predátori\""
+   }
+  ]
+ },
+ {
+  "id": "bio-040",
+  "current": {
+   "q": "Ktoré tvrdenie o vývine obojživelníkov je správne?",
+   "opts": [
+    "mláďa sa rodí živé a živí sa mliekom",
+    "z vajíčka sa vyvinie kukla a z nej imágo",
+    "z vajíčka sa hneď vyliahne mláďa podobné dospelému",
+    "z vajíčka sa vyvinie larva (napr. pulec), potom dospelý jedinec"
+   ],
+   "a": "d",
+   "why": "Žaby majú nepriamy vývin: vajíčko, pulec s žiabrami, dospelá žaba s pľúcami."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Vo why je 's žiabrami', správne je 'so žiabrami'. Správna možnosť d je navyše najdlhšia a jediná má príklad v zátvorke, čo napovedá.",
+    "fix": "why: \"...vajíčko, pulec so žiabrami, dospelá žaba s pľúcami.\"; d: \"z vajíčka sa vyvinie larva, potom dospelý jedinec\""
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "bio-041",
+  "current": {
+   "q": "Lišajníky sú príkladom spolužitia. Ktoré organizmy ich tvoria?",
+   "opts": [
+    "huba a riasa (alebo sinica)",
+    "huba a baktéria v koreňoch",
+    "riasa a machorast",
+    "mach a papraď"
+   ],
+   "a": "a",
+   "why": "Lišajník tvorí huba, ktorá poskytuje ochranu, a riasa alebo sinica, ktorá vyrába živiny fotosyntézou."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "Jedine správna možnosť má spresnenie v zátvorke, takže je dlhšia a pôsobí presnejšie.",
+    "fix": "a: \"huba a riasa\" (sinicu spomenúť iba vo why)"
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "bio-043",
+  "current": {
+   "q": "Čo z textu vyplýva o srdci pravidelne športujúceho človeka?",
+   "opts": [
+    "bije v pokoji rýchlejšie",
+    "je menšie než u iných ľudí",
+    "jedným úderom prečerpá viac krvi",
+    "nepotrebuje odpočinok"
+   ],
+   "a": "c",
+   "why": "Posilnené srdce prečerpá viac krvi jedným úderom, preto v pokoji stačí menej úderov.",
+   "passage": "Pri športovaní srdce bije rýchlejšie, pretože svaly potrebujú viac kyslíka a živín. Krv ich k svalom privádza tepnami a z nich odvádza oxid uhličitý žilami. Pravidelný pohyb srdce posilňuje, takže jedným úderom prečerpá viac krvi než srdce nešportujúceho človeka."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "bio-047",
+  "current": {
+   "q": "Aká bola podľa textu bezprostredná príčina hynutia rýb?",
+   "opts": [
+    "premnoženie šťuky po vypustení hnojív",
+    "vyhubenie perloočiek rybami",
+    "nedostatok kyslíka po rozklade odumretých rias",
+    "nedostatok svetla pre ryby"
+   ],
+   "a": "c",
+   "why": "Rozklad rias spotreboval kyslík, ryby sa udusili.",
+   "passage": "V malom jazere žijú riasy, perloočky, plotice a šťuka. Riasy využívajú svetlo na tvorbu organických látok, perloočky sa nimi živia, plotice požierajú perloočky a šťuka loví plotice. Keď sa do jazera dostalo veľa hnojív, riasy sa premnožili. Pri rozklade odumretých rias sa spotrebovalo toľko kyslíka, že v jazere začali hynúť ryby."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "bio-048",
+  "current": {
+   "q": "Čo bolo podľa textu príčinou skorbutu?",
+   "opts": [
+    "nedostatok bielkovín v krvi",
+    "dlhá plavba na mori",
+    "nadbytok citrusových plodov",
+    "nedostatok vitamínu C v strave"
+   ],
+   "a": "d",
+   "why": "Choroba sa dala predísť čerstvým ovocím s vitamínom C, teda vznikala jeho nedostatkom.",
+   "passage": "Námorníci na dlhých plavbách sa v minulosti často nakazili chorobou zvanou skorbut. Prejavovala sa krvácaním ďasien a slabosťou. Lekári neskôr zistili, že ochoreniu možno predísť, ak sa ľudia stravujú čerstvým ovocím, najmä citrusmi, ktoré obsahujú vitamín C."
+  },
+  "issues": [
+   {
+    "type": "ambiguous",
+    "sev": 2,
+    "note": "Text príčinu skorbutu priamo neuvádza, hovorí len o prevencii citrusmi; spája ho však s dlhými plavbami. Pri formulácii 'podľa textu' je preto obhájiteľná aj možnosť b.",
+    "fix": "q: \"Čo možno z textu usúdiť o skutočnej príčine skorbutu?\" alebo b nahradiť napr. \"nedostatok spánku\""
+   },
+   {
+    "type": "DIRECTIVE",
+    "sev": 3,
+    "note": "ROZHODNUTIE: preformuluj zadanie tak, aby sa dalo odpovedať z textu jednoznačne (napr. „Čo bolo podľa textu účinným spôsobom, ako skorbutu predísť?“ – kľúč: čerstvé ovocie s vitamínom C), alebo uprav text, aby príčinu (nedostatok vitamínu C) uvádzal; prispôsob možnosti a why.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "bio-050",
+  "current": {
+   "q": "Čo z textu najlepšie vystihuje hlavnú myšlienku?",
+   "opts": [
+    "námorníci boli menej odolní ako ostatní",
+    "niektorým chorobám možno predísť vhodnou stravou",
+    "každé ovocie lieči každú chorobu",
+    "skorbut sa prejavuje len v zime"
+   ],
+   "a": "b",
+   "why": "Text ukazuje, že skorbutu sa dalo predísť konzumáciou ovocia s vitamínom C.",
+   "passage": "Námorníci na dlhých plavbách sa v minulosti často nakazili chorobou zvanou skorbut. Prejavovala sa krvácaním ďasien a slabosťou. Lekári neskôr zistili, že ochoreniu možno predísť, ak sa ľudia stravujú čerstvým ovocím, najmä citrusmi, ktoré obsahujú vitamín C."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "bio-053",
+  "current": {
+   "q": "Prečo si zachránca nasadil jednorazové rukavice?",
+   "opts": [
+    "aby sa chránil pred prenosom infekcie z krvi",
+    "aby ranu zahrial",
+    "aby ranu rýchlejšie prekryl",
+    "aby zraneného upokojil"
+   ],
+   "a": "a",
+   "why": "Rukavice chránia pred kontaktom s krvou, ktorá môže prenášať choroby.",
+   "passage": "Pri silnom krvácaní z rany na ruke zachránca najprv zavolal na číslo 112. Potom si nasadil jednorazové rukavice, ranu prekryl čistou gázou a pevne ju stlačil. Zranenú ruku pridržal nad úrovňou srdca, kým nedorazila záchranná služba."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "Správna možnosť a je výrazne dlhšia a konkrétnejšia ako tri krátke dištraktory.",
+    "fix": "a: \"aby sa chránil pred infekciou\"; prípadne predĺžiť dištraktory"
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "bio-054",
+  "current": {
+   "q": "Prečo zachránca pridržal ruku nad úrovňou srdca?",
+   "opts": [
+    "aby sa krv rýchlejšie vrátila",
+    "aby sa zmenšil prítok krvi a krvácanie",
+    "aby sa rana rýchlejšie zahojila",
+    "aby zranený nepocítil bolesť"
+   ],
+   "a": "b",
+   "why": "Zdvihnutá ruka znižuje tlak krvi v mieste rany.",
+   "passage": "Pri silnom krvácaní z rany na ruke zachránca najprv zavolal na číslo 112. Potom si nasadil jednorazové rukavice, ranu prekryl čistou gázou a pevne ju stlačil. Zranenú ruku pridržal nad úrovňou srdca, kým nedorazila záchranná služba."
+  },
+  "issues": [
+   {
+    "type": "dated",
+    "sev": 2,
+    "note": "Usmernenia ERC pre prvú pomoc (2015, 2021) už zdvíhanie končatiny pri krvácaní neodporúčajú pre nedostatok dôkazov; odporúča sa priamy tlak na ranu. Text bio:p5 a otázka tak učia prekonaný postup a správnu odpoveď z textu ani nemožno vyčítať.",
+    "fix": "V texte bio:p5 vynechať zdvihnutie ruky; otázku zmeniť na: \"Prečo zachránca na ranu pevne tlačil?\" – \"aby zastavil krvácanie\""
+   },
+   {
+    "type": "DIRECTIVE",
+    "sev": 3,
+    "note": "ROZHODNUTIE: uprav text tak, aby nezahŕňal zdvihnutie končatiny (neodporúča sa podľa ERC); nahraď ho priamym tlakom na ranu a uprav otázku aj možnosti (správne: „aby sa zastavilo krvácanie“); zachovaj 3 otázky viazané na ten istý text (bio-053, bio-055 – ak ich text zmena ovplyvní, uprav aj tie, ale kľúče musia zostať správne).",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "bio-058",
+  "current": {
+   "q": "What is the outermost layer of the skin called?",
+   "opts": [
+    "the dermis",
+    "the epidermis",
+    "the hypodermis",
+    "the cartilage"
+   ],
+   "a": "b",
+   "why": "The epidermis is the top layer; below it are the dermis and the fatty hypodermis."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Duplicita s bio-008 (vrstvy kože), iba v angličtine.",
+    "fix": "Ponechať, len ak sú zámerné paralelné SK/EN verzie; inak nahradiť inou témou (napr. funkcia potných žliaz)."
+   }
+  ]
+ },
+ {
+  "id": "bio-059",
+  "current": {
+   "q": "How many bones does an adult human skeleton have?",
+   "opts": [
+    "106",
+    "260",
+    "206",
+    "312"
+   ],
+   "a": "c",
+   "why": "An adult has 206 bones."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Duplicita s bio-005 (206 kostí), iba v angličtine.",
+    "fix": "Nahradiť, napr. \"Which bone protects the brain?\" (the skull)."
+   }
+  ]
+ },
+ {
+  "id": "bio-060",
+  "current": {
+   "q": "Which blood cells carry oxygen around the body?",
+   "opts": [
+    "white blood cells",
+    "platelets",
+    "plasma cells",
+    "red blood cells"
+   ],
+   "a": "d",
+   "why": "Red blood cells contain haemoglobin, which carries oxygen."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Duplicita s bio-011 (červené krvinky prenášajú kyslík).",
+    "fix": "Nahradiť inou otázkou alebo ponechať len jednu jazykovú verziu."
+   }
+  ]
+ },
+ {
+  "id": "bio-061",
+  "current": {
+   "q": "Which organs filter the blood and produce urine?",
+   "opts": [
+    "the kidneys",
+    "the lungs",
+    "the liver",
+    "the bladder"
+   ],
+   "a": "a",
+   "why": "The kidneys filter waste from blood; the bladder only stores urine."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Duplicita s bio-022 (obličky tvoria moč).",
+    "fix": "Nahradiť inou otázkou alebo ponechať len jednu jazykovú verziu."
+   }
+  ]
+ },
+ {
+  "id": "bio-063",
+  "current": {
+   "q": "In which organ does most absorption of nutrients take place?",
+   "opts": [
+    "the stomach",
+    "the oesophagus",
+    "the small intestine",
+    "the large intestine"
+   ],
+   "a": "c",
+   "why": "The small intestine has villi that absorb most nutrients."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Duplicita s bio-020 (vstrebávanie v tenkom čreve).",
+    "fix": "Nahradiť inou otázkou alebo ponechať len jednu jazykovú verziu."
+   }
+  ]
+ },
+ {
+  "id": "bio-069",
+  "current": {
+   "q": "What is the main job of white blood cells?",
+   "opts": [
+    "to fight infections",
+    "to carry oxygen",
+    "to clot the blood",
+    "to carry glucose"
+   ],
+   "a": "a",
+   "why": "White blood cells are part of the immune system."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Duplicita s bio-012 (úloha bielych krviniek).",
+    "fix": "Nahradiť inou otázkou alebo ponechať len jednu jazykovú verziu."
+   }
+  ]
+ },
+ {
+  "id": "bio-071",
+  "current": {
+   "q": "Which hormone, made in the pancreas, controls the level of sugar in the blood?",
+   "opts": [
+    "adrenaline",
+    "thyroxine",
+    "insulin",
+    "oestrogen"
+   ],
+   "a": "c",
+   "why": "Insulin lowers blood sugar levels."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Duplicita s bio-027 (inzulín z podžalúdkovej žľazy).",
+    "fix": "Nahradiť inou otázkou alebo ponechať len jednu jazykovú verziu."
+   }
+  ]
+ }
+]

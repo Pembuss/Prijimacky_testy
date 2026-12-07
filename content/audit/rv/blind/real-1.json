@@ -1,0 +1,446 @@
+{
+ "pack": "real-1",
+ "cat": "real",
+ "passages": {
+  "real:p2": "Čičmany sú obec v Strážovských vrchoch, známa drevenicami s bielymi ornamentmi na tmavom dreve. Ornamenty maľovali ženy vápnom a domy tým získali ozdobný vzhľad. Čičmany sú dnes pamiatkovou rezerváciou ľudovej architektúry. Takou rezerváciou je aj Vlkolínec pri Ružomberku, ktorý je zapísaný na zozname UNESCO. Domy v oboch dedinách sa stavali z dreva, lebo to bol dostupný stavebný materiál.",
+  "real:p3": "Banská Štiavnica patrila v stredoveku k najvýznamnejším banským mestám Uhorska. Ťažilo sa tu striebro a zlato. Pretože bane zaplavovala podzemná voda, baníci vybudovali systém umelých jazier, takzvaných tajchov, ktoré zásobovali čerpadlá a stroje vodou. Mesto je zapísané na Zozname svetového dedičstva UNESCO. V roku 1762 tu vznikla Banícka akadémia, jedna z prvých technických škôl na svete.",
+  "real:p4": "Ľudovít Štúr sa narodil v Uhrovci a patril k vedúcim osobnostiam slovenského národného obrodenia. V roku 1843 sa na fare v Hlbokom stretol s Jozefom Miloslavom Hurbanom a Michalom Miloslavom Hodžom, aby sa dohodli na novom spisovnom jazyku. Základom sa stalo stredoslovenské nárečie, ktorým hovorila veľká časť obyvateľov. Predtým sa používala bernolákovčina, založená na západoslovenskom nárečí.",
+  "real:p5": "Fašiangy sú obdobím zábav a veselíc, ktoré sa začína po Troch kráľoch a trvá do Popolcovej stredy. Konali sa v ňom zábavy, svadby a sprievody maskovaných postáv. Posledné dni boli najveselšie: robili sa zabíjačky a pripravovali sa hojné jedlá, napríklad šišky a oškvarky. Po fašiangoch nasledoval pôst, počas ktorého sa ľudia zdržiavali zábav a mäsitých jedál.",
+  "real:p7": "In Slovakia, the main Christmas celebration takes place on 24 December, on Christmas Eve. The family sits down to a festive supper, which traditionally begins with a thin wafer eaten with honey. Cabbage soup, called kapustnica, is a popular dish on the table. Many families do not eat anything during the day before the supper, because they believe that a good fast will bring them luck.",
+  "real:p8": "Spiš Castle is one of the largest castle complexes in Central Europe. It stands on a hill above the town of Spišské Podhradie in eastern Slovakia. The castle was first built in the 12th century and rebuilt several times later. Today it is a ruin, but visitors can walk through its courtyards and towers. Together with Levoča and Spišská Kapitula, it is on the UNESCO World Heritage List."
+ },
+ "questions": [
+  {
+   "id": "real-005",
+   "pid": "real:p2",
+   "q": "Čo majú podľa textu spoločné Čičmany a Vlkolínec?",
+   "opts": [
+    "Obe sú rezerváciami ľudovej architektúry",
+    "Obe sú zapísané na zozname UNESCO",
+    "Obe ležia neďaleko mesta Ružomberok",
+    "Obe ležia v pohorí Strážovské vrchy"
+   ]
+  },
+  {
+   "id": "real-008",
+   "pid": "real:p3",
+   "q": "Na čo podľa textu slúžili umelé jazerá, takzvané tajchy?",
+   "opts": [
+    "Slúžili ako rybníky na chov rýb",
+    "Zásobovali vodou čerpadlá a stroje",
+    "Zásobovali mesto pitnou vodou",
+    "Chránili mesto pred povodňami"
+   ]
+  },
+  {
+   "id": "real-009",
+   "pid": "real:p3",
+   "q": "Ktoré tvrdenie vyplýva z textu?",
+   "opts": [
+    "V 18. storočí tu vznikla technická škola",
+    "Mesto v stredoveku ležalo mimo Uhorska",
+    "Bane v meste sa zatvorili ešte v stredoveku",
+    "Tajchy tu vybudovali až v 20. storočí"
+   ]
+  },
+  {
+   "id": "real-010",
+   "pid": "real:p4",
+   "q": "Ktoré nárečie sa podľa textu stalo základom Štúrovej spisovnej slovenčiny?",
+   "opts": [
+    "Stredoslovenské",
+    "Zemplínske",
+    "Východoslovenské",
+    "Západoslovenské"
+   ]
+  },
+  {
+   "id": "real-011",
+   "pid": "real:p4",
+   "q": "Prečo sa podľa textu zvolilo práve toto nárečie?",
+   "opts": [
+    "Bolo najstaršie zo všetkých nárečí",
+    "Používali ho iba učitelia",
+    "Bolo najpodobnejšie češtine",
+    "Hovorila ním veľká časť obyvateľov"
+   ]
+  },
+  {
+   "id": "real-012",
+   "pid": "real:p4",
+   "q": "Ktorý spisovný jazyk založený na západoslovenskom nárečí sa podľa textu používal pred Štúrovou kodifikáciou?",
+   "opts": [
+    "Latinčina",
+    "Staroslovienčina",
+    "Biblická čeština",
+    "Bernolákovčina"
+   ]
+  },
+  {
+   "id": "real-013",
+   "pid": "real:p5",
+   "q": "Do ktorého dňa podľa textu trvajú fašiangy?",
+   "opts": [
+    "Do sviatku Troch kráľov",
+    "Do Popolcovej stredy",
+    "Do Štedrého večera",
+    "Do Veľkonočnej nedele"
+   ]
+  },
+  {
+   "id": "real-014",
+   "pid": "real:p5",
+   "q": "Čo nasledovalo podľa textu po fašiangoch?",
+   "opts": [
+    "Pôst",
+    "Dožinky",
+    "Advent",
+    "Žatva"
+   ]
+  },
+  {
+   "id": "real-015",
+   "pid": "real:p5",
+   "q": "Čo z textu vyplýva o hojných jedlách v posledných dňoch fašiangov?",
+   "opts": [
+    "Pripravovali sa iba pre svadobných hostí",
+    "Pripravovali sa pred obdobím bez mäsitých jedál",
+    "Pripravovali sa pre sprievody maskovaných postáv",
+    "Pripravovali sa na oslavu prvého dňa žatvy"
+   ]
+  },
+  {
+   "id": "real-021",
+   "pid": "real:p7",
+   "q": "Why do many families not eat during the day before the supper, according to the text?",
+   "opts": [
+    "They believe a good fast will bring luck",
+    "They want to save food for the guests",
+    "The shops are closed all that day",
+    "They are too busy cooking the meal"
+   ]
+  },
+  {
+   "id": "real-023",
+   "pid": "real:p8",
+   "q": "What can visitors see at Spiš Castle today?",
+   "opts": [
+    "A hall where kings are crowned",
+    "A fully furnished royal palace",
+    "A modern hotel with a restaurant",
+    "A ruin with courtyards and towers"
+   ]
+  },
+  {
+   "id": "real-024",
+   "pid": "real:p8",
+   "q": "Which places are on the UNESCO list together with Spiš Castle?",
+   "opts": [
+    "Poprad and Spišská Belá",
+    "Levoča and Spišská Kapitula",
+    "Trnava and Liptovský Mikuláš",
+    "Banská Bystrica and Zvolen"
+   ]
+  },
+  {
+   "id": "real-029",
+   "q": "Do ktorého mora odteká väčšina vody zo slovenských riek, keďže väčšina územia patrí do povodia Dunaja?",
+   "opts": [
+    "Do Severného mora",
+    "Do Jadranského mora",
+    "Do Baltského mora",
+    "Do Čierneho mora"
+   ]
+  },
+  {
+   "id": "real-035",
+   "q": "V ktorom národnom parku sa pltníci plavia na drevených pltiach po Dunajci?",
+   "opts": [
+    "Malá Fatra",
+    "Pieniny",
+    "Slovenský kras",
+    "Nízke Tatry"
+   ]
+  },
+  {
+   "id": "real-038",
+   "q": "V ktorom historickom regióne Slovenska leží Ľubovniansky hrad?",
+   "opts": [
+    "Spiš",
+    "Zemplín",
+    "Gemer",
+    "Orava"
+   ]
+  },
+  {
+   "id": "real-040",
+   "q": "Ktorá jaskyňa v Nízkych Tatrách patrí medzi najznámejšie sprístupnené jaskyne Slovenska?",
+   "opts": [
+    "Demänovská jaskyňa slobody",
+    "Ochtinská aragonitová jaskyňa",
+    "Dobšinská ľadová jaskyňa",
+    "Belianska jaskyňa"
+   ]
+  },
+  {
+   "id": "real-041",
+   "q": "Ktorá z uvedených jaskýň je zapísaná na Zozname svetového dedičstva UNESCO?",
+   "opts": [
+    "Belianska jaskyňa",
+    "Demänovská ľadová jaskyňa",
+    "Dobšinská ľadová jaskyňa",
+    "Bystrianska jaskyňa"
+   ]
+  },
+  {
+   "id": "real-046",
+   "q": "V ktorom meste na Spiši stojí v Chráme svätého Jakuba najvyšší gotický drevený oltár sveta?",
+   "opts": [
+    "V Levoči",
+    "V Spišskej Novej Vsi",
+    "V Kežmarku",
+    "V Poprade"
+   ]
+  },
+  {
+   "id": "real-049",
+   "q": "Kým bol pôvodne Samo, ktorý stál na čele prvej známej slovanskej ríše?",
+   "opts": [
+    "Bulharský kňaz",
+    "Byzantský vojak",
+    "Franský kupec",
+    "Avarský chán"
+   ]
+  },
+  {
+   "id": "real-056",
+   "q": "Ktorý Slovák bol astronómom, generálom francúzskej armády a spoluzakladateľom Československa?",
+   "opts": [
+    "Pavol Országh Hviezdoslav",
+    "Ľudovít Velislav Štúr",
+    "Alexander Dubček",
+    "Milan Rastislav Štefánik"
+   ]
+  },
+  {
+   "id": "real-059",
+   "q": "Ktorého legendárneho zbojníka popravili v roku 1713 v Liptovskom Mikuláši?",
+   "opts": [
+    "Jakuba Surovca",
+    "Ondráša z Janovíc",
+    "Juraja Jánošíka",
+    "Tomáša Uhorčíka"
+   ]
+  },
+  {
+   "id": "real-060",
+   "q": "Aký dokument z roku 1861 žiadal rovnoprávnosť slovenského národa v Uhorsku?",
+   "opts": [
+    "Deklarácia slovenského národa",
+    "Žiadosti slovenského národa",
+    "Pittsburská dohoda",
+    "Memorandum národa slovenského"
+   ]
+  },
+  {
+   "id": "real-061",
+   "q": "Čo vyhlásila Martinská deklarácia z 30. októbra 1918?",
+   "opts": [
+    "Slovensko sa pripája k susednému Poľsku",
+    "Slovensko sa stáva samostatným štátom",
+    "Slovensko ostáva naďalej súčasťou Uhorska",
+    "Slováci chcú žiť v spoločnom štáte s Čechmi"
+   ]
+  },
+  {
+   "id": "real-063",
+   "q": "Ktorý rodák zo Spišskej Belej vypočítal v 19. storočí objektív pre fotografiu?",
+   "opts": [
+    "Ján Andrej Segner",
+    "Jozef Maximilián Petzval",
+    "Štefan Anián Jedlík",
+    "Wolfgang von Kempelen"
+   ]
+  },
+  {
+   "id": "real-066",
+   "q": "Ktorý slovenský cyklista získal tri tituly majstra sveta v cestných pretekoch s hromadným štartom po sebe v rokoch 2015 až 2017?",
+   "opts": [
+    "Ján Svorada",
+    "Peter Velits",
+    "Peter Sagan",
+    "Juraj Sagan"
+   ]
+  },
+  {
+   "id": "real-068",
+   "q": "Aký zvyk sa na Smrtnú nedeľu v minulosti konal na dedinách?",
+   "opts": [
+    "Vynášanie Moreny z dediny",
+    "Pálenie Judáša pri kostole",
+    "Chodenie Lucií po domoch",
+    "Stavanie mája pred domom"
+   ]
+  },
+  {
+   "id": "real-069",
+   "q": "Ktorý zvyk sa tradične koná na Veľkonočný pondelok?",
+   "opts": [
+    "Šibačka a oblievačka",
+    "Koledovanie po domoch",
+    "Stavanie mája pred domom",
+    "Pálenie jánskych ohňov"
+   ]
+  },
+  {
+   "id": "real-071",
+   "q": "Z akého mlieka sa tradične vyrába bryndza na bryndzové halušky?",
+   "opts": [
+    "Z kravského mlieka",
+    "Z ovčieho mlieka",
+    "Z byvolieho mlieka",
+    "Z kozieho mlieka"
+   ]
+  },
+  {
+   "id": "real-072",
+   "q": "Ktorý slovenský syr má tvar zvinutej špirály?",
+   "opts": [
+    "Parenica",
+    "Korbáčik",
+    "Oštiepok",
+    "Bryndza"
+   ]
+  },
+  {
+   "id": "real-076",
+   "q": "Aký motív je na slovenských dvojeurových minciach?",
+   "opts": [
+    "Dvojkríž na trojvrší",
+    "Tatranský štít Kriváň",
+    "Bratislavský hrad",
+    "Zrúcanina Spišského hradu"
+   ]
+  },
+  {
+   "id": "real-077",
+   "q": "Na ktoré tri hlavné skupiny sa členia slovenské nárečia?",
+   "opts": [
+    "Západoslovenské, stredoslovenské, východoslovenské",
+    "Záhorácke, gemerské, zemplínske",
+    "Severoslovenské, juhoslovenské, západoslovenské",
+    "Hornoslovenské, stredoslovenské, dolnoslovenské"
+   ]
+  },
+  {
+   "id": "real-078",
+   "q": "Which river flows through Bratislava?",
+   "opts": [
+    "The Nitra",
+    "The Váh",
+    "The Hron",
+    "The Danube"
+   ]
+  },
+  {
+   "id": "real-084",
+   "q": "Why are Cyril and Methodius important for Slovaks?",
+   "opts": [
+    "They united all Slavs in one empire",
+    "They founded the first Slovak parliament",
+    "They built the first castle in Bratislava",
+    "They brought Slavic writing and liturgy"
+   ]
+  },
+  {
+   "id": "real-089",
+   "q": "What are bryndzové halušky?",
+   "opts": [
+    "Potato dumplings with sheep cheese",
+    "Pancakes filled with poppy seeds",
+    "Pasta with tomato and basil sauce",
+    "Rice with chicken and vegetables"
+   ]
+  },
+  {
+   "id": "real-093",
+   "q": "What happens on Easter Monday in traditional Slovak villages?",
+   "opts": [
+    "People light bonfires on the hills around the village",
+    "Everyone plants a young tree in the village square",
+    "Children go from house to house singing carols",
+    "Boys splash girls with water and whip them with twigs"
+   ]
+  },
+  {
+   "id": "real-096",
+   "q": "What is fašiangy in Slovak traditions?",
+   "opts": [
+    "A spring festival of flowers",
+    "A party at the end of school",
+    "A harvest festival in autumn",
+    "The carnival season before Lent"
+   ]
+  },
+  {
+   "id": "real-098",
+   "q": "What is a fujara?",
+   "opts": [
+    "A kind of folk violin",
+    "A small drum made of wood",
+    "A very long shepherd's pipe",
+    "A fast dance for couples"
+   ]
+  },
+  {
+   "id": "real-099",
+   "q": "What is a valaška?",
+   "opts": [
+    "A decorated shepherd's axe",
+    "A woollen shepherd's coat",
+    "A thick soup with sausage",
+    "A traditional felt hat"
+   ]
+  },
+  {
+   "id": "real-101",
+   "q": "Who was Milan Rastislav Štefánik?",
+   "opts": [
+    "A ruler of Great Moravia who invited missionaries",
+    "The first president of the independent Slovak Republic",
+    "A poet and priest who wrote the first Slovak grammar",
+    "An astronomer and general who helped create Czechoslovakia"
+   ]
+  },
+  {
+   "id": "real-102",
+   "q": "What was Matica slovenská, founded in 1863?",
+   "opts": [
+    "A national cultural and scientific institution",
+    "A political party fighting for Slovak autonomy",
+    "A savings bank that lent money to Slovak farmers",
+    "A grammar school teaching all subjects in Slovak"
+   ]
+  },
+  {
+   "id": "real-103",
+   "q": "Who was Juraj Jánošík?",
+   "opts": [
+    "A famous painter of mountain landscapes",
+    "A Slovak scientist and inventor",
+    "A king of Hungary in the Middle Ages",
+    "A legendary highwayman and folk hero"
+   ]
+  },
+  {
+   "id": "real-109",
+   "q": "Slovakia has no sea. Which word describes such a country?",
+   "opts": [
+    "Insular",
+    "Coastal",
+    "Landlocked",
+    "Peninsular"
+   ]
+  }
+ ]
+}

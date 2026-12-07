@@ -1,0 +1,268 @@
+{
+ "bio-001": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Mitochondrion",
+  "evidence": "use aerobic respiration to generate adenosine triphosphate (ATP)",
+  "note": ""
+ },
+ "bio-002": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Plant_cell",
+  "evidence": "primary cell walls containing cellulose... the presence of plastids with the capability to perform photosynthesis",
+  "note": ""
+ },
+ "bio-003": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Cell_nucleus",
+  "evidence": "The cell nucleus contains most of the cell's genetic material",
+  "note": ""
+ },
+ "bio-004": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Skeletal_muscle",
+  "evidence": "striated voluntary muscle",
+  "note": ""
+ },
+ "bio-005": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Human_skeleton",
+  "evidence": "decreases to around 206 bones by adulthood",
+  "note": ""
+ },
+ "bio-006": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Femur",
+  "evidence": "the only bone in the upper leg and the longest bone in the human body",
+  "note": ""
+ },
+ "bio-007": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Ball-and-socket_joint",
+  "evidence": "Examples of this form of articulation are found in the hip",
+  "note": ""
+ },
+ "bio-008": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Skin",
+  "evidence": "The dermis is the layer of skin beneath the epidermis ... hypodermis ... lies below the dermis.",
+  "note": ""
+ },
+ "bio-009": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Melanin",
+  "evidence": "In humans, melanin is the primary determinant of skin color. ... protect skin cells from UVA and UVB radiation damage",
+  "note": ""
+ },
+ "bio-010": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Blood",
+  "evidence": "Platelets are important in the clotting of blood.",
+  "note": ""
+ },
+ "bio-011": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Blood",
+  "evidence": "Red blood cells contain the blood's hemoglobin and distribute oxygen.",
+  "note": ""
+ },
+ "bio-012": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Blood",
+  "evidence": "White blood cells help to resist infections and parasites.",
+  "note": ""
+ },
+ "bio-013": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/ABO_blood_group_system",
+  "evidence": "indicated absence of both A and B antigens (group C, later O)",
+  "note": ""
+ },
+ "bio-014": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Pulmonary_circulation",
+  "evidence": "In the lungs the blood is oxygenated and returned to the left atrium to complete the circuit.",
+  "note": ""
+ },
+ "bio-015": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Artery",
+  "evidence": "Blood vessels that carry blood away from the heart.",
+  "note": ""
+ },
+ "bio-016": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Pulmonary_alveolus",
+  "evidence": "Oxygen is exchanged for carbon dioxide at the blood–air barrier",
+  "note": ""
+ },
+ "bio-017": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Respiratory_tract",
+  "evidence": "through the nose to the nasal cavity ... Next, air moves into the pharynx ... From the larynx, air moves into the trachea",
+  "note": ""
+ },
+ "bio-018": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Salivary_amylase",
+  "evidence": "Amylase is found in saliva and breaks starch into maltose and dextrin.",
+  "note": ""
+ },
+ "bio-019": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Bile",
+  "evidence": "produced continuously by the liver, and is stored and concentrated in the gallbladder",
+  "note": ""
+ },
+ "bio-020": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Small_intestine",
+  "evidence": "where most of the absorption of nutrients from food takes place",
+  "note": ""
+ },
+ "bio-021": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Gastric_acid",
+  "evidence": "the acidic component – hydrochloric acid – of gastric juice",
+  "note": ""
+ },
+ "bio-022": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Kidney",
+  "evidence": "act to filter blood to create urine",
+  "note": ""
+ },
+ "bio-023": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Neuron",
+  "evidence": "neurons are the basic structural and functional units of the nervous system",
+  "note": ""
+ },
+ "bio-024": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Medulla_oblongata",
+  "evidence": "responsible for the autonomic functions of breathing, heart rate and blood pressure",
+  "note": ""
+ },
+ "bio-025": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Retina",
+  "evidence": "The primary light-sensing cells in the retina are the photoreceptor cells",
+  "note": ""
+ },
+ "bio-026": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Ossicles",
+  "evidence": "the malleus, incus and stapes (\"hammer, anvil, and stirrup\") of the middle ear",
+  "note": ""
+ },
+ "bio-027": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Insulin",
+  "evidence": "Insulin is produced by beta cells of the pancreatic islets",
+  "note": ""
+ },
+ "bio-028": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Goitre",
+  "evidence": "Worldwide, the most common cause for goitre is iodine deficiency.",
+  "note": ""
+ },
+ "bio-029": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Fertilisation",
+  "evidence": "usually occurring in the ampulla of the fallopian tube",
+  "note": ""
+ },
+ "bio-030": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Vitamin_D",
+  "evidence": "with adequate skin exposure to the ultraviolet B (UVB) radiation component of sunlight there is synthesis of cholecalciferol",
+  "note": ""
+ },
+ "bio-031": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Antibiotic",
+  "evidence": "antibiotics are not effective against viruses or fungi",
+  "note": ""
+ },
+ "bio-032": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Vaccine",
+  "evidence": "often made from weakened or killed forms of the microbe ... stimulates the immune system",
+  "note": ""
+ },
+ "bio-033": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Cardiopulmonary_resuscitation",
+  "evidence": "Chest compression to breathing ratios are set at 30 to 2 in adults.",
+  "note": ""
+ },
+ "bio-034": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Burn",
+  "evidence": "about 20 minutes of cool running water for smaller burns",
+  "note": "Wiki: cool water 10–25 °C, not ice water; \"vlažná\" zodpovedá."
+ },
+ "bio-035": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Karyotype",
+  "evidence": "2n = 46",
+  "note": ""
+ },
+ "bio-036": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Decomposer",
+  "evidence": "break down dead organisms and release the nutrients from the dead matter",
+  "note": "Jazyk: dištraktor \"predátory\" má byť správne \"predátori\" (životné podst. meno)."
+ },
+ "bio-037": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Photosynthesis",
+  "evidence": "splits water to liberate O2, and fixes CO2 into sugar",
+  "note": ""
+ },
+ "bio-038": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Gymnosperm",
+  "evidence": "Clade of non-flowering, naked-seeded vascular plants (spruce Picea, Pinaceae, conifer)",
+  "note": ""
+ }
+}

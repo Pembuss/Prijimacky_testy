@@ -1,0 +1,1155 @@
+{
+ "pack": "bio-1",
+ "passages": {
+  "bio:p1": "Pri športovaní srdce bije rýchlejšie, pretože svaly potrebujú viac kyslíka a živín. Krv ich k svalom privádza tepnami a z nich odvádza oxid uhličitý žilami. Pravidelný pohyb srdce posilňuje, takže jedným úderom prečerpá viac krvi než srdce nešportujúceho človeka.",
+  "bio:p2": "V malom jazere žijú riasy, perloočky, plotice a šťuka. Riasy využívajú svetlo na tvorbu organických látok, perloočky sa nimi živia, plotice požierajú perloočky a šťuka loví plotice. Keď sa do jazera dostalo veľa hnojív, riasy sa premnožili. Pri rozklade odumretých rias sa spotrebovalo toľko kyslíka, že v jazere začali hynúť ryby.",
+  "bio:p3": "Námorníci na dlhých plavbách sa v minulosti často nakazili chorobou zvanou skorbut. Prejavovala sa krvácaním ďasien a slabosťou. Lekári neskôr zistili, že ochoreniu možno predísť, ak sa ľudia stravujú čerstvým ovocím, najmä citrusmi, ktoré obsahujú vitamín C.",
+  "bio:p4": "Hnedá farba očí je dominantná nad modrou. Alelu pre hnedé oči označíme H, alelu pre modré oči h. Otec má genotyp Hh, matka genotyp hh. Obaja rodičia majú ďalej v rodine aj modrookých príbuzných.",
+  "bio:p5": "Pri silnom krvácaní z rany na ruke zachránca najprv zavolal na číslo 112. Potom si nasadil jednorazové rukavice, ranu prekryl čistou gázou a pevne ju stlačil. Zranenú ruku pridržal nad úrovňou srdca, kým nedorazila záchranná služba.",
+  "bio:p6": "The human heart is a muscular organ about the size of a fist. It has four chambers: two atria at the top and two ventricles at the bottom. The right side pumps blood to the lungs, where it picks up oxygen, while the left side pumps this oxygen-rich blood around the rest of the body."
+ },
+ "questions": [
+  {
+   "id": "bio-001",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá bunková organela je hlavným miestom tvorby energie (bunkového dýchania)?",
+   "opts": [
+    "mitochondria",
+    "ribozóm",
+    "Golgiho aparát",
+    "vakuola"
+   ],
+   "correct": "a",
+   "why": "V mitochondriách sa z živín uvoľňuje energia využiteľná bunkou."
+  },
+  {
+   "id": "bio-002",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Čím sa rastlinná bunka odlišuje od živočíšnej bunky?",
+   "opts": [
+    "má jadro a cytoplazmu",
+    "má bunkovú stenu a chloroplasty",
+    "má bunkovú membránu",
+    "má ribozómy a mitochondrie"
+   ],
+   "correct": "b",
+   "why": "Bunkovú stenu a chloroplasty majú rastlinné bunky; ostatné organely majú obe."
+  },
+  {
+   "id": "bio-003",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Kde sa v bunke nachádza väčšina dedičnej informácie (DNA)?",
+   "opts": [
+    "v bunkovej membráne",
+    "v cytoplazme",
+    "v bunkovom jadre",
+    "v ribozómoch"
+   ],
+   "correct": "c",
+   "why": "DNA je uložená v jadre bunky (malé množstvo aj v mitochondriách)."
+  },
+  {
+   "id": "bio-004",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý typ svaloviny môžeme ovládať vlastnou vôľou?",
+   "opts": [
+    "hladká svalovina čreva",
+    "hladká svalovina ciev",
+    "srdcová svalovina",
+    "kostrová priečne pruhovaná"
+   ],
+   "correct": "d",
+   "why": "Kostrové svaly sú ovládané vôľou, hladké svaly a srdce pracujú nezávisle od vôle."
+  },
+  {
+   "id": "bio-005",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Koľko kostí má kostra dospelého človeka?",
+   "opts": [
+    "206",
+    "108",
+    "306",
+    "412"
+   ],
+   "correct": "a",
+   "why": "Dospelý človek má 206 kostí (novorodenec ich má viac, niektoré sa spájajú)."
+  },
+  {
+   "id": "bio-006",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorá kosť je najdlhšou kosťou ľudského tela?",
+   "opts": [
+    "predkolenná kosť",
+    "stehnová kosť",
+    "ramenná kosť",
+    "lakťová kosť"
+   ],
+   "correct": "b",
+   "why": "Najdlhšou a najpevnejšou kosťou je stehnová kosť (femur)."
+  },
+  {
+   "id": "bio-007",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý kĺb je príkladom guľového kĺbu?",
+   "opts": [
+    "kolenný kĺb",
+    "lakťový kĺb",
+    "bedrový kĺb",
+    "kĺb medzi článkami prsta"
+   ],
+   "correct": "c",
+   "why": "Bedrový kĺb má guľovitú hlavicu v jamke, umožňuje pohyb do všetkých strán; kolenný, lakťový a prstové kĺby sú pántové."
+  },
+  {
+   "id": "bio-008",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré poradie vrstiev kože je správne zvonka dovnútra?",
+   "opts": [
+    "zamša, pokožka, podkožie",
+    "pokožka, podkožie, zamša",
+    "podkožie, zamša, pokožka",
+    "pokožka, zamša, podkožie"
+   ],
+   "correct": "d",
+   "why": "Koža má zvonka pokožku, pod ňou zamšu a najhlbšie podkožné väzivo."
+  },
+  {
+   "id": "bio-009",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktoré farbivo určuje farbu ľudskej kože a chráni pred UV žiarením?",
+   "opts": [
+    "melanín",
+    "hemoglobín",
+    "chlorofyl",
+    "karotén"
+   ],
+   "correct": "a",
+   "why": "Melanín tvoria bunky v pokožke; viac melanínu znamená tmavšiu pleť a lepšiu ochranu pred UV."
+  },
+  {
+   "id": "bio-010",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá zložka krvi sa podieľa na jej zrážaní?",
+   "opts": [
+    "červené krvinky",
+    "krvné doštičky",
+    "biele krvinky",
+    "krvná plazma s vodou"
+   ],
+   "correct": "b",
+   "why": "Krvné doštičky (trombocyty) uzatvárajú poranenú cievu a spúšťajú zrážanie krvi."
+  },
+  {
+   "id": "bio-011",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Čo obsahujú červené krvinky a čo vďaka tomu prenášajú?",
+   "opts": [
+    "hemoglobín; živiny",
+    "melanín; kyslík",
+    "hemoglobín; kyslík",
+    "inzulín; oxid uhličitý"
+   ],
+   "correct": "c",
+   "why": "Hemoglobín viaže kyslík a červené krvinky ho prenášajú z pľúc do tkanív."
+  },
+  {
+   "id": "bio-012",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Aká je hlavná úloha bielych krviniek?",
+   "opts": [
+    "prenos kyslíka",
+    "zrážanie krvi",
+    "transport živín v plazme",
+    "obrana organizmu pred infekciou"
+   ],
+   "correct": "d",
+   "why": "Biele krvinky (leukocyty) ničia mikroorganizmy a tvoria súčasť imunity."
+  },
+  {
+   "id": "bio-013",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Na červených krvinkách ktorej krvnej skupiny systému AB0 nie sú ani antigény A, ani antigény B?",
+   "opts": [
+    "0",
+    "A",
+    "B",
+    "AB"
+   ],
+   "correct": "a",
+   "why": "Skupina 0 nemá na krvinkách antigény A ani B; skupina AB ich má oba."
+  },
+  {
+   "id": "bio-014",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Medzi ktorými orgánmi vedie krv malý (pľúcny) krvný obeh?",
+   "opts": [
+    "medzi srdcom a mozgom",
+    "medzi srdcom a pľúcami",
+    "medzi srdcom a pečeňou",
+    "medzi srdcom a obličkami"
+   ],
+   "correct": "b",
+   "why": "V malom obehu krv z pravej srdcovej komory putuje do pľúc a okysličená sa vracia do ľavej predsiene."
+  },
+  {
+   "id": "bio-015",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ako sa nazývajú cievy, ktoré odvádzajú krv zo srdca?",
+   "opts": [
+    "žily",
+    "vlásočnice",
+    "tepny",
+    "lymfatické cievy"
+   ],
+   "correct": "c",
+   "why": "Tepny vedú krv od srdca, žily k srdcu, vlásočnice sú najjemnejšie cievy."
+  },
+  {
+   "id": "bio-016",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Kde prebieha výmena plynov medzi vzduchom a krvou?",
+   "opts": [
+    "v priedušnici",
+    "v hrtane",
+    "v prieduškách",
+    "v pľúcnych mechúrikoch"
+   ],
+   "correct": "d",
+   "why": "Plynová výmena prebieha cez tenkú stenu pľúcnych mechúrikov (alveol) a vlásočníc."
+  },
+  {
+   "id": "bio-017",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktoré poradie dýchacích ciest je správne?",
+   "opts": [
+    "nosová dutina, hltan, hrtan, priedušnica",
+    "nosová dutina, hrtan, hltan, priedušnica",
+    "hltan, nosová dutina, priedušnica, hrtan",
+    "nosová dutina, priedušnica, hrtan, hltan"
+   ],
+   "correct": "a",
+   "why": "Vzduch prechádza nosom, hltanom, hrtanom a priedušnicou do priedušiek."
+  },
+  {
+   "id": "bio-018",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Kde sa začína chemické trávenie škrobu?",
+   "opts": [
+    "v žalúdku",
+    "v ústnej dutine",
+    "v tenkom čreve",
+    "v hrubom čreve"
+   ],
+   "correct": "b",
+   "why": "Enzým slín (amyláza) štiepi škrob už v ústach."
+  },
+  {
+   "id": "bio-019",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý orgán tvorí žlč?",
+   "opts": [
+    "žlčník",
+    "žalúdok",
+    "pečeň",
+    "podžalúdková žľaza"
+   ],
+   "correct": "c",
+   "why": "Žlč sa tvorí v pečeni, žlčník ju iba zhromažďuje a zahusťuje."
+  },
+  {
+   "id": "bio-020",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "V ktorej časti tráviacej sústavy sa vstrebáva najviac živín?",
+   "opts": [
+    "v pažeráku",
+    "v žalúdku",
+    "v hrubom čreve",
+    "v tenkom čreve"
+   ],
+   "correct": "d",
+   "why": "Tenké črevo má veľký povrch vďaka klkom, preto sa tu vstrebáva väčšina živín."
+  },
+  {
+   "id": "bio-021",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorá kyselina je súčasťou žalúdočnej šťavy?",
+   "opts": [
+    "chlorovodíková",
+    "sírová",
+    "mliečna",
+    "octová"
+   ],
+   "correct": "a",
+   "why": "Kyselina chlorovodíková v žalúdku ničí baktérie a aktivuje tráviace enzýmy."
+  },
+  {
+   "id": "bio-022",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorý orgán čistí krv od odpadových látok a tvorí moč?",
+   "opts": [
+    "pečeň",
+    "oblička",
+    "slezina",
+    "žalúdok"
+   ],
+   "correct": "b",
+   "why": "Obličky filtrujú krv a vytvárajú moč."
+  },
+  {
+   "id": "bio-023",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ako sa nazýva základná stavebná a funkčná jednotka nervovej sústavy?",
+   "opts": [
+    "nefrón",
+    "osteocyt",
+    "neurón",
+    "erytrocyt"
+   ],
+   "correct": "c",
+   "why": "Neurón (nervová bunka) prenáša nervové vzruchy."
+  },
+  {
+   "id": "bio-024",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorá časť mozgu riadi životne dôležité funkcie, ako je dýchanie a činnosť srdca?",
+   "opts": [
+    "mozoček",
+    "mozgová kôra",
+    "talamus",
+    "predĺžená miecha"
+   ],
+   "correct": "d",
+   "why": "V predĺženej mieche sú centrá dýchania a srdcovej činnosti; mozoček riadi rovnováhu a koordináciu pohybov."
+  },
+  {
+   "id": "bio-025",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "V ktorej časti oka sa nachádzajú bunky citlivé na svetlo?",
+   "opts": [
+    "v sietnici",
+    "v rohovke",
+    "v dúhovke",
+    "v šošovke"
+   ],
+   "correct": "a",
+   "why": "Tyčinky a čapíky sú v sietnici."
+  },
+  {
+   "id": "bio-026",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 3,
+   "q": "V ktorej časti ucha sa nachádzajú sluchové kostičky kladivko, nákovka a strmienok?",
+   "opts": [
+    "vo vonkajšom uchu",
+    "v strednom uchu",
+    "vo vnútornom uchu",
+    "v zvukovode"
+   ],
+   "correct": "b",
+   "why": "Sluchové kostičky prenášajú chvenie z bubienka do vnútorného ucha a nachádzajú sa v strednom uchu."
+  },
+  {
+   "id": "bio-027",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá žľaza tvorí hormón inzulín?",
+   "opts": [
+    "štítna žľaza",
+    "nadobličky",
+    "podžalúdková žľaza",
+    "podmozgová žľaza"
+   ],
+   "correct": "c",
+   "why": "Inzulín z podžalúdkovej žľazy znižuje hladinu cukru v krvi."
+  },
+  {
+   "id": "bio-028",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Nedostatok akého prvku v strave môže spôsobiť poruchy štítnej žľazy (strumu)?",
+   "opts": [
+    "železa",
+    "vápnika",
+    "horčíka",
+    "jódu"
+   ],
+   "correct": "d",
+   "why": "Štítna žľaza potrebuje jód na tvorbu svojich hormónov."
+  },
+  {
+   "id": "bio-029",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Kde u človeka zvyčajne prebieha oplodnenie vajíčka?",
+   "opts": [
+    "vo vajcovode",
+    "v maternici",
+    "v pošve",
+    "vo vaječníku"
+   ],
+   "correct": "a",
+   "why": "Spermia sa spája s vajíčkom vo vajcovode, potom sa zárodok usadí v maternici."
+  },
+  {
+   "id": "bio-030",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý vitamín sa v koži tvorí pôsobením slnečného žiarenia a pomáha pri ukladaní vápnika do kostí?",
+   "opts": [
+    "vitamín C",
+    "vitamín D",
+    "vitamín B1",
+    "vitamín E"
+   ],
+   "correct": "b",
+   "why": "Vitamín D sa tvorí v koži na slnku a podporuje vstrebávanie vápnika."
+  },
+  {
+   "id": "bio-031",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Proti ktorým pôvodcom chorôb pôsobia antibiotiká?",
+   "opts": [
+    "proti vírusom",
+    "proti prvokom",
+    "proti baktériám",
+    "proti hubám"
+   ],
+   "correct": "c",
+   "why": "Antibiotiká pôsobia na baktérie, na vírusy (napr. chrípka) neúčinkujú."
+  },
+  {
+   "id": "bio-032",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Na akom princípe funguje očkovanie?",
+   "opts": [
+    "do tela sa podajú hotové antibiotiká",
+    "telo dostane vitamíny proti chorobe",
+    "z tela sa odstránia baktérie",
+    "telo si po podaní oslabeného pôvodcu vytvorí protilátky"
+   ],
+   "correct": "d",
+   "why": "Očkovaním sa vyvolá imunitná odpoveď a vytvorí sa pamäť na pôvodcu choroby."
+  },
+  {
+   "id": "bio-033",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 3,
+   "q": "V akom pomere sa pri resuscitácii dospelého striedajú stlačenia hrudníka a vdychy?",
+   "opts": [
+    "30 stlačení a 2 vdychy",
+    "15 stlačení a 1 vdych",
+    "5 stlačení a 2 vdychy",
+    "2 stlačenia a 30 vdychov"
+   ],
+   "correct": "a",
+   "why": "Odporúčaný pomer pri laickej resuscitácii dospelého je 30:2."
+  },
+  {
+   "id": "bio-034",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ako správne poskytneš prvú pomoc pri popálenine malej plochy?",
+   "opts": [
+    "potrieť ju olejom",
+    "chladiť ju pod vlažnou tečúcou vodou",
+    "prepichnúť vzniknuté pľuzgiere",
+    "natrieť ju zubnou pastou"
+   ],
+   "correct": "b",
+   "why": "Popálené miesto sa chladí vlažnou vodou; oleje a domáce mastičky môžu zhoršiť hojenie."
+  },
+  {
+   "id": "bio-035",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Koľko chromozómov má bežná telová bunka človeka?",
+   "opts": [
+    "23",
+    "44",
+    "46",
+    "48"
+   ],
+   "correct": "c",
+   "why": "Človek má 23 párov chromozómov, spolu 46."
+  },
+  {
+   "id": "bio-036",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá skupina organizmov rozkladá odumreté telá na jednoduché látky?",
+   "opts": [
+    "producenti",
+    "konzumenti prvého rádu",
+    "predátory",
+    "reducenti"
+   ],
+   "correct": "d",
+   "why": "Baktérie a huby ako reducenti vracajú živiny do prostredia."
+  },
+  {
+   "id": "bio-037",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Čo vzniká pri fotosyntéze z oxidu uhličitého a vody za pomoci svetla?",
+   "opts": [
+    "glukóza a kyslík",
+    "škrob a dusík",
+    "bielkoviny a vodík",
+    "tuky a oxid uhličitý"
+   ],
+   "correct": "a",
+   "why": "Pri fotosyntéze vzniká glukóza a ako vedľajší produkt kyslík."
+  },
+  {
+   "id": "bio-038",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá rastlina patrí medzi nahosemenné?",
+   "opts": [
+    "lipa srdcolistá",
+    "smrek obyčajný",
+    "pšenica",
+    "ruža šípová"
+   ],
+   "correct": "b",
+   "why": "Smrek má semená nechránené plodom (na šupinách šišiek), ostatné sú krytosemenné."
+  },
+  {
+   "id": "bio-039",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorý z uvedených živočíchov je cicavec?",
+   "opts": [
+    "žralok",
+    "tučniak",
+    "delfín",
+    "krokodíl"
+   ],
+   "correct": "c",
+   "why": "Delfín dýcha pľúcami, rodí živé mláďatá a kojí ich mliekom."
+  },
+  {
+   "id": "bio-040",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré tvrdenie o vývine obojživelníkov je správne?",
+   "opts": [
+    "mláďa sa rodí živé a živí sa mliekom",
+    "z vajíčka sa vyvinie kukla a z nej imágo",
+    "z vajíčka sa hneď vyliahne mláďa podobné dospelému",
+    "z vajíčka sa vyvinie larva (napr. pulec), potom dospelý jedinec"
+   ],
+   "correct": "d",
+   "why": "Žaby majú nepriamy vývin: vajíčko, pulec s žiabrami, dospelá žaba s pľúcami."
+  },
+  {
+   "id": "bio-041",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Lišajníky sú príkladom spolužitia. Ktoré organizmy ich tvoria?",
+   "opts": [
+    "huba a riasa (alebo sinica)",
+    "huba a baktéria v koreňoch",
+    "riasa a machorast",
+    "mach a papraď"
+   ],
+   "correct": "a",
+   "why": "Lišajník tvorí huba, ktorá poskytuje ochranu, a riasa alebo sinica, ktorá vyrába živiny fotosyntézou."
+  },
+  {
+   "id": "bio-042",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "bio:p1",
+   "q": "Prečo sa pri športovaní zrýchľuje činnosť srdca?",
+   "opts": [
+    "svaly potrebujú menej kyslíka",
+    "svaly potrebujú viac kyslíka a živín",
+    "žily sa pri pohybe zužujú",
+    "krv treba ochladiť na nižšiu teplotu"
+   ],
+   "correct": "b",
+   "why": "Text uvádza, že svaly pri športe potrebujú viac kyslíka a živín."
+  },
+  {
+   "id": "bio-043",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "bio:p1",
+   "q": "Čo z textu vyplýva o srdci pravidelne športujúceho človeka?",
+   "opts": [
+    "bije v pokoji rýchlejšie",
+    "je menšie než u iných ľudí",
+    "jedným úderom prečerpá viac krvi",
+    "nepotrebuje odpočinok"
+   ],
+   "correct": "c",
+   "why": "Posilnené srdce prečerpá viac krvi jedným úderom, preto v pokoji stačí menej úderov."
+  },
+  {
+   "id": "bio-044",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "bio:p1",
+   "q": "Čo odvádzajú žily zo svalov podľa textu?",
+   "opts": [
+    "kyslík",
+    "živiny",
+    "glukózu",
+    "oxid uhličitý"
+   ],
+   "correct": "d",
+   "why": "V texte stojí, že zo svalov žily odvádzajú oxid uhličitý."
+  },
+  {
+   "id": "bio-045",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "bio:p2",
+   "q": "Ktoré organizmy sú v potravnom reťazci z textu producentmi?",
+   "opts": [
+    "riasy",
+    "perloočky",
+    "plotice",
+    "šťuka"
+   ],
+   "correct": "a",
+   "why": "Riasy si vyrábajú organické látky fotosyntézou, preto sú producentmi."
+  },
+  {
+   "id": "bio-046",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "bio:p2",
+   "q": "Ktorý organizmus je v tomto potravnom reťazci konzumentom tretieho rádu?",
+   "opts": [
+    "plotice",
+    "šťuka",
+    "perloočky",
+    "riasy"
+   ],
+   "correct": "b",
+   "why": "Riasy, perloočky (1. rád), plotice (2. rád), šťuka (3. rád)."
+  },
+  {
+   "id": "bio-047",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "bio:p2",
+   "q": "Aká bola podľa textu bezprostredná príčina hynutia rýb?",
+   "opts": [
+    "premnoženie šťuky po vypustení hnojív",
+    "vyhubenie perloočiek rybami",
+    "nedostatok kyslíka po rozklade odumretých rias",
+    "nedostatok svetla pre ryby"
+   ],
+   "correct": "c",
+   "why": "Rozklad rias spotreboval kyslík, ryby sa udusili."
+  },
+  {
+   "id": "bio-048",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "bio:p3",
+   "q": "Čo bolo podľa textu príčinou skorbutu?",
+   "opts": [
+    "nedostatok bielkovín v krvi",
+    "dlhá plavba na mori",
+    "nadbytok citrusových plodov",
+    "nedostatok vitamínu C v strave"
+   ],
+   "correct": "d",
+   "why": "Choroba sa dala predísť čerstvým ovocím s vitamínom C, teda vznikala jeho nedostatkom."
+  },
+  {
+   "id": "bio-049",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "bio:p3",
+   "q": "Ktorá potravina by námorníkom podľa textu najlepšie pomohla predísť skorbutu?",
+   "opts": [
+    "citrón",
+    "solené mäso",
+    "sucháre",
+    "rum"
+   ],
+   "correct": "a",
+   "why": "Citrusy obsahujú vitamín C."
+  },
+  {
+   "id": "bio-050",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "bio:p3",
+   "q": "Čo z textu najlepšie vystihuje hlavnú myšlienku?",
+   "opts": [
+    "námorníci boli menej odolní ako ostatní",
+    "niektorým chorobám možno predísť vhodnou stravou",
+    "každé ovocie lieči každú chorobu",
+    "skorbut sa prejavuje len v zime"
+   ],
+   "correct": "b",
+   "why": "Text ukazuje, že skorbutu sa dalo predísť konzumáciou ovocia s vitamínom C."
+  },
+  {
+   "id": "bio-051",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "bio:p4",
+   "q": "Aká je pravdepodobnosť, že dieťa rodičov z textu bude mať modré oči?",
+   "opts": [
+    "0 %",
+    "25 %",
+    "50 %",
+    "100 %"
+   ],
+   "correct": "c",
+   "why": "Hh × hh dáva deti Hh (hnedé) a hh (modré) v pomere 1:1."
+  },
+  {
+   "id": "bio-052",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "bio:p4",
+   "q": "Akú farbu očí má podľa textu matka?",
+   "opts": [
+    "hnedú",
+    "zelenú",
+    "sivú",
+    "modrú"
+   ],
+   "correct": "d",
+   "why": "Genotyp hh znamená modré oči, lebo hnedá je dominantná."
+  },
+  {
+   "id": "bio-053",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "bio:p5",
+   "q": "Prečo si zachránca nasadil jednorazové rukavice?",
+   "opts": [
+    "aby sa chránil pred prenosom infekcie z krvi",
+    "aby ranu zahrial",
+    "aby ranu rýchlejšie prekryl",
+    "aby zraneného upokojil"
+   ],
+   "correct": "a",
+   "why": "Rukavice chránia pred kontaktom s krvou, ktorá môže prenášať choroby."
+  },
+  {
+   "id": "bio-054",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "bio:p5",
+   "q": "Prečo zachránca pridržal ruku nad úrovňou srdca?",
+   "opts": [
+    "aby sa krv rýchlejšie vrátila",
+    "aby sa zmenšil prítok krvi a krvácanie",
+    "aby sa rana rýchlejšie zahojila",
+    "aby zranený nepocítil bolesť"
+   ],
+   "correct": "b",
+   "why": "Zdvihnutá ruka znižuje tlak krvi v mieste rany."
+  },
+  {
+   "id": "bio-055",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "bio:p5",
+   "q": "Čo urobil zachránca ako prvé?",
+   "opts": [
+    "prekryl ranu gázou",
+    "nasadil si rukavice",
+    "zavolal na číslo 112",
+    "pridržal ruku nad srdcom"
+   ],
+   "correct": "c",
+   "why": "Podľa textu najprv zavolal na číslo 112."
+  },
+  {
+   "id": "bio-056",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which organ pumps blood around the human body?",
+   "opts": [
+    "the liver",
+    "the stomach",
+    "the kidney",
+    "the heart"
+   ],
+   "correct": "d",
+   "why": "The heart is a muscular pump that moves blood through the vessels."
+  },
+  {
+   "id": "bio-057",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which organs do we use for breathing?",
+   "opts": [
+    "the lungs",
+    "the kidneys",
+    "the intestines",
+    "the ribs"
+   ],
+   "correct": "a",
+   "why": "Gas exchange takes place in the lungs."
+  },
+  {
+   "id": "bio-058",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 2,
+   "q": "What is the outermost layer of the skin called?",
+   "opts": [
+    "the dermis",
+    "the epidermis",
+    "the hypodermis",
+    "the cartilage"
+   ],
+   "correct": "b",
+   "why": "The epidermis is the top layer; below it are the dermis and the fatty hypodermis."
+  },
+  {
+   "id": "bio-059",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 2,
+   "q": "How many bones does an adult human skeleton have?",
+   "opts": [
+    "106",
+    "260",
+    "206",
+    "312"
+   ],
+   "correct": "c",
+   "why": "An adult has 206 bones."
+  },
+  {
+   "id": "bio-060",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which blood cells carry oxygen around the body?",
+   "opts": [
+    "white blood cells",
+    "platelets",
+    "plasma cells",
+    "red blood cells"
+   ],
+   "correct": "d",
+   "why": "Red blood cells contain haemoglobin, which carries oxygen."
+  },
+  {
+   "id": "bio-061",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which organs filter the blood and produce urine?",
+   "opts": [
+    "the kidneys",
+    "the lungs",
+    "the liver",
+    "the bladder"
+   ],
+   "correct": "a",
+   "why": "The kidneys filter waste from blood; the bladder only stores urine."
+  },
+  {
+   "id": "bio-062",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 3,
+   "q": "Which part of the brain controls balance and coordination of movement?",
+   "opts": [
+    "the cerebrum",
+    "the cerebellum",
+    "the spinal cord",
+    "the hypothalamus"
+   ],
+   "correct": "b",
+   "why": "The cerebellum coordinates movement and balance."
+  },
+  {
+   "id": "bio-063",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 2,
+   "q": "In which organ does most absorption of nutrients take place?",
+   "opts": [
+    "the stomach",
+    "the oesophagus",
+    "the small intestine",
+    "the large intestine"
+   ],
+   "correct": "c",
+   "why": "The small intestine has villi that absorb most nutrients."
+  },
+  {
+   "id": "bio-064",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which gas do plants take in from the air for photosynthesis?",
+   "opts": [
+    "oxygen",
+    "nitrogen",
+    "hydrogen",
+    "carbon dioxide"
+   ],
+   "correct": "d",
+   "why": "Plants use carbon dioxide, water and light to make glucose and oxygen."
+  },
+  {
+   "id": "bio-065",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 3,
+   "q": "Which is the smallest bone in the human body?",
+   "opts": [
+    "the stapes",
+    "the femur",
+    "the radius",
+    "the patella"
+   ],
+   "correct": "a",
+   "why": "The stapes in the middle ear is the smallest bone."
+  },
+  {
+   "id": "bio-066",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 3,
+   "q": "Which vitamin is needed for normal blood clotting?",
+   "opts": [
+    "vitamin A",
+    "vitamin K",
+    "vitamin C",
+    "vitamin D"
+   ],
+   "correct": "b",
+   "why": "Vitamin K helps the liver make clotting factors."
+  },
+  {
+   "id": "bio-067",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 1,
+   "q": "What do we call an animal that eats only plants?",
+   "opts": [
+    "a carnivore",
+    "an omnivore",
+    "a herbivore",
+    "a predator"
+   ],
+   "correct": "c",
+   "why": "Herbivores eat plants; carnivores eat meat; omnivores eat both."
+  },
+  {
+   "id": "bio-068",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which part of the eye is coloured and controls the size of the pupil?",
+   "opts": [
+    "the retina",
+    "the cornea",
+    "the lens",
+    "the iris"
+   ],
+   "correct": "d",
+   "why": "The iris is the coloured muscle around the pupil."
+  },
+  {
+   "id": "bio-069",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 1,
+   "q": "What is the main job of white blood cells?",
+   "opts": [
+    "to fight infections",
+    "to carry oxygen",
+    "to clot the blood",
+    "to carry glucose"
+   ],
+   "correct": "a",
+   "why": "White blood cells are part of the immune system."
+  },
+  {
+   "id": "bio-070",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 2,
+   "q": "In a food chain, what is a producer?",
+   "opts": [
+    "an animal that hunts other animals",
+    "an organism that makes its own food",
+    "an organism that breaks down dead matter",
+    "an animal that eats only seeds"
+   ],
+   "correct": "b",
+   "why": "Producers, usually green plants, make food by photosynthesis."
+  },
+  {
+   "id": "bio-071",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which hormone, made in the pancreas, controls the level of sugar in the blood?",
+   "opts": [
+    "adrenaline",
+    "thyroxine",
+    "insulin",
+    "oestrogen"
+   ],
+   "correct": "c",
+   "why": "Insulin lowers blood sugar levels."
+  },
+  {
+   "id": "bio-072",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 3,
+   "q": "Which type of muscle is found in the walls of the stomach?",
+   "opts": [
+    "skeletal muscle",
+    "cardiac muscle",
+    "striated muscle",
+    "smooth muscle"
+   ],
+   "correct": "d",
+   "why": "Smooth muscle works involuntarily in the walls of organs such as the stomach and intestines."
+  },
+  {
+   "id": "bio-073",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 1,
+   "pid": "bio:p6",
+   "q": "How many chambers does the human heart have?",
+   "opts": [
+    "four",
+    "two",
+    "three",
+    "six"
+   ],
+   "correct": "a",
+   "why": "The text says the heart has four chambers."
+  },
+  {
+   "id": "bio-074",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 2,
+   "pid": "bio:p6",
+   "q": "Which side of the heart pumps oxygen-rich blood to the body?",
+   "opts": [
+    "the right side",
+    "the left side",
+    "the upper side",
+    "both sides equally"
+   ],
+   "correct": "b",
+   "why": "The text says the left side pumps oxygen-rich blood around the body."
+  },
+  {
+   "id": "bio-075",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 2,
+   "pid": "bio:p6",
+   "q": "What happens to the blood in the lungs, according to the text?",
+   "opts": [
+    "it loses oxygen",
+    "it is cleaned by the atria",
+    "it picks up oxygen",
+    "it is stored"
+   ],
+   "correct": "c",
+   "why": "The text says the blood picks up oxygen in the lungs."
+  }
+ ]
+}

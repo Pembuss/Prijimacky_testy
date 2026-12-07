@@ -1,0 +1,144 @@
+{
+ "pack": "chem-1",
+ "passages": {
+  "sci-chemfyz:p4": "Maya placed a lit candle on a plate and covered it with a glass jar. After a few seconds the flame went out. She repeated the test with a much larger jar and this time the candle burned for longer. Maya wrote in her notebook that a flame needs a certain gas from the air to keep burning, and that this gas runs out inside the jar."
+ },
+ "questions": [
+  {
+   "id": "sci-chemfyz-001",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorá z uvedených látok je homogénna zmes?",
+   "opts": [
+    "Slaná voda",
+    "Voda s pieskom",
+    "Olej s vodou",
+    "Múka s cukrom"
+   ],
+   "correct": "a",
+   "why": "V roztoku soli sa zložky nedajú rozlíšiť ani pod lupou, preto ide o homogénnu zmes."
+  },
+  {
+   "id": "sci-chemfyz-005",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý z roztokov má pH väčšie ako 7?",
+   "opts": [
+    "roztok kyseliny citrónovej",
+    "roztok kyseliny octovej",
+    "čistá destilovaná voda",
+    "roztok hydroxidu sodného"
+   ],
+   "correct": "d",
+   "why": "Hydroxid sodný je zásada, jeho roztok má pH väčšie ako 7; roztoky kyselín majú pH menšie ako 7 a destilovaná voda má pH 7."
+  },
+  {
+   "id": "sci-chemfyz-007",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Značka ortuti je:",
+   "opts": [
+    "Hg",
+    "Mg",
+    "Mn",
+    "Ag"
+   ],
+   "correct": "a",
+   "why": "Hg (hydrargyrum) je ortuť; Mg je horčík, Mn mangán a Ag striebro."
+  },
+  {
+   "id": "sci-chemfyz-010",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý z plynov obsiahnutých vo vzduchu je nevyhnutný na horenie?",
+   "opts": [
+    "dusík",
+    "kyslík",
+    "argón",
+    "vodná para"
+   ],
+   "correct": "b",
+   "why": "Horenie je reakcia látky s kyslíkom."
+  },
+  {
+   "id": "sci-chemfyz-015",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Kto v roku 1869 zostavil periodickú tabuľku prvkov?",
+   "opts": [
+    "Antoine Lavoisier",
+    "Ernest Rutherford",
+    "Albert Einstein",
+    "Dmitrij Mendelejev"
+   ],
+   "correct": "d",
+   "why": "Periodickú sústavu prvkov publikoval Dmitrij Ivanovič Mendelejev."
+  },
+  {
+   "id": "sci-chemfyz-023",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Astronaut prejde zo Zeme na Mesiac. Čo platí?",
+   "opts": [
+    "Hmotnosť aj tiažová sila budú menšie.",
+    "Hmotnosť bude menšia, tiažová sila rovnaká.",
+    "Hmotnosť aj tiažová sila sa nezmenia.",
+    "Hmotnosť sa nezmení, tiažová sila bude menšia."
+   ],
+   "correct": "d",
+   "why": "Hmotnosť telesa je stála; tiažová sila závisí od gravitácie, ktorá je na Mesiaci približne šesťkrát menšia."
+  },
+  {
+   "id": "sci-chemfyz-059",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "pid": "sci-chemfyz:p4",
+   "q": "Why did the candle burn longer under the larger jar?",
+   "opts": [
+    "The larger jar let fresh air in under its rim.",
+    "The glass of the larger jar kept the flame cooler.",
+    "The larger jar held less of the gas that stops flames.",
+    "The larger jar held more of the gas needed for burning."
+   ],
+   "correct": "d",
+   "why": "The text says the gas needed for burning runs out inside the jar; a larger jar contains more of it."
+  },
+  {
+   "id": "sci-chemfyz-061",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 1,
+   "q": "What is the SI unit of power?",
+   "opts": [
+    "joule",
+    "watt",
+    "pascal",
+    "newton"
+   ],
+   "correct": "b",
+   "why": "Power is measured in watts (W); 1 W = 1 J/s."
+  },
+  {
+   "id": "sci-chemfyz-066",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "q": "An object with a mass of 5 kg on Earth (g = 10 N/kg) has a weight of:",
+   "opts": [
+    "5 N",
+    "0.5 N",
+    "50 N",
+    "500 N"
+   ],
+   "correct": "c",
+   "why": "F = m·g = 5 · 10 = 50 N."
+  }
+ ]
+}

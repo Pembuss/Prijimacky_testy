@@ -1,0 +1,282 @@
+{
+ "sj-skladba-001": {
+  "ans": "c",
+  "how": "rule",
+  "src": "učebnica SJ – slohové postupy",
+  "evidence": "Text zachytáva statický obraz večerného lesa bez deja (vlastnosti, prirovnania) – opis.",
+  "note": ""
+ },
+ "sj-skladba-002": {
+  "ans": "b",
+  "how": "source",
+  "src": "text ukážky",
+  "evidence": "„Večerný les sa ticho ukladal na spánok.“",
+  "note": ""
+ },
+ "sj-skladba-003": {
+  "ans": "d",
+  "how": "source",
+  "src": "text ukážky",
+  "evidence": "„Nad potokom sa vznášala hmla ako biely závoj.“",
+  "note": ""
+ },
+ "sj-skladba-004": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://sk.wikipedia.org/wiki/Základná_skladobná_dvojica",
+  "evidence": "Podmet rybár (kto?), prísudok zahadzoval (čo robí?) – ZSD rybár – zahadzoval.",
+  "note": ""
+ },
+ "sj-skladba-005": {
+  "ans": "c",
+  "how": "rule",
+  "src": "školská gramatika SJ (skladba, 9. roč.)",
+  "evidence": "včera – kedy? → príslovkové určenie času.",
+  "note": ""
+ },
+ "sj-skladba-006": {
+  "ans": "c",
+  "how": "rule",
+  "src": "školská gramatika SJ (skladba, 9. roč.)",
+  "evidence": "starý – aký rybár? → zhodný prívlastok.",
+  "note": ""
+ },
+ "sj-skladba-007": {
+  "ans": "d",
+  "how": "rule",
+  "src": "školská gramatika SJ (skladba, 9. roč.)",
+  "evidence": "zahadzoval čo? sieť → predmet (akuzatív).",
+  "note": ""
+ },
+ "sj-skladba-008": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Súvetie",
+  "evidence": "Ak zajtra neprší (VV podmienková) + hlavná veta → podraďovacie súvetie.",
+  "note": ""
+ },
+ "sj-skladba-009": {
+  "ans": "a",
+  "how": "rule",
+  "src": "školská gramatika SJ (skladba, 9. roč.)",
+  "evidence": "Spojka a spája dve rovnocenné vety, deje sa zlučujú → zlučovací vzťah.",
+  "note": ""
+ },
+ "sj-skladba-010": {
+  "ans": "d",
+  "how": "source",
+  "src": "text ukážky",
+  "evidence": "Súvetia: 1. (Ak..., pôjdeme...) a 2. (Mama... a otec...); 3. „Je to dobrý nápad.“ je jednoduchá veta → 2.",
+  "note": ""
+ },
+ "sj-skladba-011": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://sk.wikipedia.org/wiki/Personifikácia",
+  "evidence": "Vietor (neživá vec) si pospevuje – ľudská činnosť → personifikácia.",
+  "note": ""
+ },
+ "sj-skladba-012": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://sk.wikipedia.org/wiki/Hyperbola",
+  "evidence": "„celú večnosť“ – zámerné zveličenie → hyperbola.",
+  "note": ""
+ },
+ "sj-skladba-013": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://sk.wikipedia.org/wiki/Prirovnanie",
+  "evidence": "Prirovnanie so spojkou ako: „znel ako strieborný zvonček“.",
+  "note": ""
+ },
+ "sj-skladba-014": {
+  "ans": "d",
+  "how": "source",
+  "src": "text ukážky",
+  "evidence": "„žiadam Vás o uvoľnenie môjho syna“ – žiadosť.",
+  "note": ""
+ },
+ "sj-skladba-015": {
+  "ans": "d",
+  "how": "rule",
+  "src": "školská gramatika SJ (skladba, 9. roč.)",
+  "evidence": "Poďakovanie pred podpisom je zdvorilostná záverečná formula úradného listu/žiadosti.",
+  "note": ""
+ },
+ "sj-skladba-016": {
+  "ans": "b",
+  "how": "rule",
+  "src": "učebnica SJ – funkčné štýly",
+  "evidence": "Žiadosť je útvar administratívneho štýlu.",
+  "note": ""
+ },
+ "sj-skladba-017": {
+  "ans": "c",
+  "how": "rule",
+  "src": "učebnica SJ – slohové postupy",
+  "evidence": "Časová postupnosť dejov v minulom čase, ja-rozprávač → rozprávanie.",
+  "note": ""
+ },
+ "sj-skladba-018": {
+  "ans": "b",
+  "how": "source",
+  "src": "text ukážky",
+  "evidence": "„Včera ráno som zaspal… Autobus však práve odišiel.“",
+  "note": ""
+ },
+ "sj-skladba-019": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Metonymia",
+  "evidence": "Metonymia autor za dielo – „čítať Kukučína“ = jeho dielo; pustili Mozarta = jeho hudbu.",
+  "note": ""
+ },
+ "sj-skladba-020": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Metonymia",
+  "evidence": "Miesto za ľudí (námestie = ľudia na ňom) – metonymia; porov. „Hrad reagoval okamžite (= kráľ)“.",
+  "note": ""
+ },
+ "sj-skladba-021": {
+  "ans": "b",
+  "how": "rule",
+  "src": "školská gramatika SJ (skladba, 9. roč.)",
+  "evidence": "Kto vošiel? žiak → podmet; nový = prívlastok, vošiel = prísudok.",
+  "note": ""
+ },
+ "sj-skladba-022": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://is.muni.cz/el/phil/jaro2013/CJBB132/um/Jednoclenne_vety.pdf",
+  "evidence": "„Mrzne.“ – slovesná jednočlenná veta (prírodný dej), ostatné dvojčlenné.",
+  "note": ""
+ },
+ "sj-skladba-023": {
+  "ans": "c",
+  "how": "rule",
+  "src": "školská gramatika SJ (skladba, 9. roč.)",
+  "evidence": "„Prišli sme“ – podmet my je nevyjadrený (vyplýva z tvaru slovesa); v ostatných je vyjadrený.",
+  "note": ""
+ },
+ "sj-skladba-024": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Súvetie",
+  "evidence": "Dva prísudky (hral, čítala) → súvetie; ostatné majú jeden prísudok.",
+  "note": ""
+ },
+ "sj-skladba-025": {
+  "ans": "b",
+  "how": "rule",
+  "src": "školská gramatika SJ (skladba, 9. roč.)",
+  "evidence": "Prísudky: prídem, umyjem sa, sadnem si → 3 jednoduché vety.",
+  "note": ""
+ },
+ "sj-skladba-026": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Súvetie",
+  "evidence": "Ak mi pomôžeš = vedľajšia podmienková veta → podraďovacie; ostatné priraďovacie.",
+  "note": ""
+ },
+ "sj-skladba-027": {
+  "ans": "b",
+  "how": "rule",
+  "src": "školská gramatika SJ (skladba, 9. roč.)",
+  "evidence": "Spojka ale, protiklad obsahu viet → odporovací vzťah.",
+  "note": ""
+ },
+ "sj-skladba-028": {
+  "ans": "a",
+  "how": "rule",
+  "src": "školská gramatika SJ (skladba, 9. roč.)",
+  "evidence": "alebo – vylučovacia spojka (preto dôsledková, ale odporovacia, a zlučovacia).",
+  "note": ""
+ },
+ "sj-skladba-029": {
+  "ans": "d",
+  "how": "rule",
+  "src": "školská gramatika SJ (skladba, 9. roč.)",
+  "evidence": "pretože – prečo zostal doma? → vedľajšia veta príčinná.",
+  "note": ""
+ },
+ "sj-skladba-030": {
+  "ans": "d",
+  "how": "rule",
+  "src": "školská gramatika SJ (skladba, 9. roč.)",
+  "evidence": "ktorý stál pri okne – aký muž? rozvíja podstatné meno → prívlastková VV.",
+  "note": ""
+ },
+ "sj-skladba-031": {
+  "ans": "a",
+  "how": "rule",
+  "src": "školská gramatika SJ (skladba, 9. roč.)",
+  "evidence": "Kiež by… – želacia veta (častica kiež, podmieňovací spôsob).",
+  "note": ""
+ },
+ "sj-skladba-032": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Prívlastok",
+  "evidence": "Nezhodný prívlastok – príklad „dom zo zlata“; náramok zo zlata.",
+  "note": ""
+ },
+ "sj-skladba-033": {
+  "ans": "b",
+  "how": "rule",
+  "src": "školská gramatika SJ (skladba, 9. roč.)",
+  "evidence": "Prísudok je slovesno-menný „je lekár“ → ZSD brat – je lekár.",
+  "note": ""
+ },
+ "sj-skladba-034": {
+  "ans": "d",
+  "how": "rule",
+  "src": "školská gramatika SJ (skladba, 9. roč.)",
+  "evidence": "pomaly – ako? → PU spôsobu (včera čas, pre chorobu príčina, v triede miesto).",
+  "note": ""
+ },
+ "sj-skladba-035": {
+  "ans": "c",
+  "how": "rule",
+  "src": "školská gramatika SJ (skladba, 9. roč.)",
+  "evidence": "Prečo sa triasol? od strachu → PU príčiny.",
+  "note": ""
+ },
+ "sj-skladba-036": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://is.muni.cz/el/phil/jaro2013/CJBB132/um/Jednoclenne_vety.pdf",
+  "evidence": "„Noc.“ – menná (neslovesná) jednočlenná veta; „Svitá.“ je slovesná.",
+  "note": ""
+ },
+ "sj-skladba-037": {
+  "ans": "c",
+  "how": "rule",
+  "src": "školská gramatika SJ (skladba, 9. roč.)",
+  "evidence": "Holá veta obsahuje len podmet a prísudok: Deti spievajú.",
+  "note": ""
+ },
+ "sj-skladba-038": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://pravidla.juls.savba.sk",
+  "evidence": "Čiarka pred vedľajšou vetou so spojkou že; pred zlučovacím a v jednoduchom spojení sa nepíše.",
+  "note": ""
+ },
+ "sj-skladba-039": {
+  "ans": "a",
+  "how": "rule",
+  "src": "školská gramatika SJ (skladba, 9. roč.)",
+  "evidence": "preto – druhá veta vyjadruje dôsledok prvej → dôsledkový vzťah.",
+  "note": ""
+ },
+ "sj-skladba-040": {
+  "ans": "a",
+  "how": "rule",
+  "src": "školská gramatika SJ (skladba, 9. roč.)",
+  "evidence": "Čo ležalo? jablká, hrušky a slivky → viacnásobný podmet.",
+  "note": ""
+ }
+}

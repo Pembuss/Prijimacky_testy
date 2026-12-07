@@ -1,0 +1,240 @@
+{
+ "mat-001": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "dur=9:00-8:15=45 min; 16:30+45+5 = 17:20",
+  "note": ""
+ },
+ "mat-002": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "45/(45/60) = 60",
+  "note": ""
+ },
+ "mat-003": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "8:15-12-18 = 7:45",
+  "note": ""
+ },
+ "mat-004": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "200/4*10 = 500",
+  "note": ""
+ },
+ "mat-005": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "500/4*6 = 750",
+  "note": ""
+ },
+ "mat-006": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "3/4*12 = 9",
+  "note": ""
+ },
+ "mat-007": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "24/3 = 8",
+  "note": ""
+ },
+ "mat-008": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "(24-8-6)/2 = 5",
+  "note": ""
+ },
+ "mat-009": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "8-5 = 3",
+  "note": ""
+ },
+ "mat-010": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "68/4 = 17",
+  "note": ""
+ },
+ "mat-011": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "18*5-68 = 22 (<=25)",
+  "note": ""
+ },
+ "mat-012": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "20/25*100 = 80",
+  "note": ""
+ },
+ "mat-013": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "2*(18+12) = 60",
+  "note": ""
+ },
+ "mat-014": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "18*12/3 = 72",
+  "note": ""
+ },
+ "mat-015": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "216-72-54 = 90",
+  "note": ""
+ },
+ "mat-016": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "18*40/60 = 12",
+  "note": ""
+ },
+ "mat-017": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "9:30+40+60+12/6*60(=120) = 13:10",
+  "note": ""
+ },
+ "mat-018": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "40+60+120 = 220 min",
+  "note": ""
+ },
+ "mat-019": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "25*10*2 = 500 m³ = 500000 L",
+  "note": ""
+ },
+ "mat-020": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "500/50 = 10",
+  "note": ""
+ },
+ "mat-021": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "2*25*2+2*10*2 = 140",
+  "note": ""
+ },
+ "mat-022": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "kombinácie (0,1,2 balíky): 24, 22, 20; min=20",
+  "note": ""
+ },
+ "mat-023": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "10*0.80*0.8 = 6.4",
+  "note": ""
+ },
+ "mat-024": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "2.40-10/5 = 0.4",
+  "note": ""
+ },
+ "mat-025": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "150-150*0.6 = 60",
+  "note": ""
+ },
+ "mat-026": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "90/2+60/3 = 65",
+  "note": ""
+ },
+ "mat-027": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "150-65 = 85",
+  "note": ""
+ },
+ "mat-028": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "6/5*8 = 9.6",
+  "note": ""
+ },
+ "mat-029": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "7*250/100 = 17.5",
+  "note": ""
+ },
+ "mat-030": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "6*12/9 = 8",
+  "note": ""
+ },
+ "mat-031": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "4*15/6 = 10",
+  "note": ""
+ },
+ "mat-032": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "45/9*60 = 300",
+  "note": ""
+ },
+ "mat-033": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "20*3/15 = 4 h",
+  "note": ""
+ },
+ "mat-034": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "22/7*0.70*10 = 21.999999999999996",
+  "note": ""
+ }
+}

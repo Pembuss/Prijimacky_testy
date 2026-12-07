@@ -1,0 +1,383 @@
+{
+ "pack": "sjlex-1",
+ "cat": "sj",
+ "passages": {
+  "sj-lex:p8": "Moja babka z Oravy vždy hovorila, že ráno je múdrejšie večera. Keď sme sa s bratom pred skúškou trápili s učivom, povedala: „Choďte spať, ráno bude jasnejšie.“ Poslúchli sme a po spánku sme si pamätali viac než večer. Odvtedy veríme, že odpočinok je súčasťou učenia.",
+  "sj-lex:p3": "Keď Mišo dostal z diktátu päťku, vzal si to k srdcu. Do konca týždňa sedel nad knihami a nedal si pokoj. Triedna učiteľka hovorila, že sa do učenia pustil zubami-nechtami, a bola rada, že chlapec nehodil flintu do žita. V ďalšom diktáte získal jednotku.",
+  "sj-lex:p5": "Naša škola oslávila sto rokov od založenia a vedenie pripravilo slávnostný program. Prejavy trvali tak dlho, že niektorí hostia začali pozerať na hodinky skôr než na rečníka. Až keď žiaci predviedli krátku scénku, v sále sa konečne ozval úprimný smiech. Dobrý program sa podľa mňa nepozná podľa počtu rečníkov, ale podľa toho, ako dokáže zaujať.",
+  "sj-lex:p4": "Netopiere sa často mylne považujú za hlodavce. V skutočnosti patria do samostatného radu cicavcov, ktorý je s hlodavcami len vzdialene príbuzný. Cez deň odpočívajú v jaskyniach alebo na povalách a až v súmraku vyletia na lov. Ich ultrazvukové volania im pomáhajú nájsť korisť aj v úplnej tme.",
+  "sj-lex:p6": "Rieka po týždni dažďov vystúpila z brehov. Voda zaplavila záhrady aj pivnice, no obyvatelia dediny neklesli na duchu. Spoločne vypratávali dvory, prenášali veci na vyššie miesta a pomáhali starším susedom. Starosta neskôr povedal, že takú súdržnosť nezažil mnoho rokov.",
+  "sj-lex:p2": "Mnohí rodičia tvrdia, že deti dnes trávia príliš veľa času pred obrazovkami. Učiteľka Jana však pri pozorovaní svojej triedy zistila, že žiaci, ktorí používajú tablet na vyhľadávanie informácií, sa na hodinách zapájajú viac než tí, ktorí si len prepisujú poznámky z tabule. Neznamená to, že obrazovky sú vždy dobré, hovorí. Dôležité je, na čo ich človek používa.",
+  "sj-lex:p1": "Starý Jozef býval celý život stolárom. Keď mu pred rokom ochoreli ruky, predal dielňu a väčšinu času trávi na lavičke pred domom. Susedia ho často vidia, ako sleduje dvor, kde sa hrajú jeho vnuci. Vtedy sa mu v očiach mihne spokojný, no zároveň trochu smutný úsmev.",
+  "sj-lex:p7": "V stredoveku si remeselníci v mestách zakladali cechy. Cech určoval, kto môže vykonávať dané remeslo, aké pravidlá musí dodržiavať a koľko učňov smie majster prijať. Hoci cechy chránili kvalitu výrobkov, zároveň sťažovali vstup novým konkurentom. Niektorí historici preto tvrdia, že spomaľovali rozvoj remesiel."
+ },
+ "questions": [
+  {
+   "id": "sj-lex-001",
+   "q": "Čo znamená frazeologizmus „mať niečo za ušami“?",
+   "opts": [
+    "byť prefíkaný, mať niečo vyvedené",
+    "byť tvrdohlavý, neposlúchať radu",
+    "mať slabý sluch, zle počuť",
+    "byť pyšný, chváliť sa úspechom"
+   ]
+  },
+  {
+   "id": "sj-lex-005",
+   "q": "Ktorý slovenský výraz je ekvivalentom cudzieho slova „reálny“?",
+   "opts": [
+    "predstavovaný",
+    "skutočný",
+    "výnimočný",
+    "vymyslený"
+   ]
+  },
+  {
+   "id": "sj-lex-008",
+   "pid": "sj-lex:p8",
+   "q": "Čo vyjadruje príslovie „ráno je múdrejšie večera“?",
+   "opts": [
+    "Múdri ľudia chodia spávať až neskoro.",
+    "Ráno treba vstávať skoro, ešte za tmy.",
+    "Večer sa treba učiť dlhšie ako ráno.",
+    "Problémy sa lepšie riešia po oddychu."
+   ]
+  },
+  {
+   "id": "sj-lex-010",
+   "pid": "sj-lex:p8",
+   "q": "Čo znamená výraz „trápili sme sa s učivom“?",
+   "opts": [
+    "učivo sme dobre ovládali",
+    "učili sme sa pomaly, ale radi",
+    "namáhavo sme sa s ním potýkali",
+    "učivo sme obchádzali"
+   ]
+  },
+  {
+   "id": "sj-lex-011",
+   "q": "Ktorý slovenský výraz je ekvivalentom cudzieho slova „kritérium“?",
+   "opts": [
+    "hľadisko posudzovania",
+    "spoločný názor väčšiny",
+    "časový úsek činnosti",
+    "zábavná slovná hra"
+   ]
+  },
+  {
+   "id": "sj-lex-014",
+   "pid": "sj-lex:p3",
+   "q": "Čo vyjadruje spojenie „pustil sa do učenia zubami-nechtami“?",
+   "opts": [
+    "učil sa nahlas a hlučne",
+    "učil sa veľmi neochotne",
+    "učil sa veľmi húževnato",
+    "učil sa len z nátlaku"
+   ]
+  },
+  {
+   "id": "sj-lex-015",
+   "pid": "sj-lex:p3",
+   "q": "Ktoré tvrdenie vystihuje hlavnú myšlienku textu o Mišovi?",
+   "opts": [
+    "Päťka je dôkazom nevedomosti.",
+    "Vytrvalá snaha vedie k zlepšeniu.",
+    "Učiteľka je na žiakov príliš prísna.",
+    "Diktáty nemajú pre žiakov význam."
+   ]
+  },
+  {
+   "id": "sj-lex-017",
+   "q": "Ktorá veta je vhodná do úradného listu riaditeľovi školy?",
+   "opts": [
+    "Čau, riaditeľ, prosím ťa, zajtra ma uvoľni zo školy, lebo mám program.",
+    "Čaute, zajtra tu nebudem, tak to nejako vybavte a nič neriešte.",
+    "Ahoj, zajtra fakt nemôžem prísť do školy, tak ma, prosím, ospravedlň.",
+    "Vážený pán riaditeľ, obraciam sa na Vás s prosbou o uvoľnenie z vyučovania."
+   ]
+  },
+  {
+   "id": "sj-lex-018",
+   "pid": "sj-lex:p5",
+   "q": "Aký postoj zaujíma autor k slávnostnému programu?",
+   "opts": [
+    "nadšene chváli prejavy a scénku považuje za zbytočnú",
+    "je ľahostajný k prejavom aj k scénke žiakov",
+    "chváli dĺžku prejavov a kritizuje herecké výkony",
+    "kriticky hodnotí dĺžku prejavov a oceňuje scénku"
+   ]
+  },
+  {
+   "id": "sj-lex-019",
+   "pid": "sj-lex:p5",
+   "q": "Čo sa z textu dá vyvodiť o hosťoch počas prejavov?",
+   "opts": [
+    "spievali a tlieskali spolu so žiakmi",
+    "pozorne si zapisovali poznámky",
+    "hlasno sa smiali a vtipkovali",
+    "nudili sa a pozerali na hodinky"
+   ]
+  },
+  {
+   "id": "sj-lex-023",
+   "pid": "sj-lex:p4",
+   "q": "Aký zámer má autor textu?",
+   "opts": [
+    "opraviť nesprávnu predstavu o netopieroch",
+    "presvedčiť čitateľa o ochrane jaskýň",
+    "pobaviť čitateľa vtipom o netopieroch",
+    "varovať ľudí pred nebezpečnými netopiermi"
+   ]
+  },
+  {
+   "id": "sj-lex-026",
+   "q": "Ktoré slovo patrí do hovorovej vrstvy slovnej zásoby?",
+   "opts": [
+    "kamoš",
+    "priateľ",
+    "známy",
+    "kolega"
+   ]
+  },
+  {
+   "id": "sj-lex-029",
+   "q": "Žiaci pripravovali nástenku. Každý chcel rozhodovať a výsledok bol chaotický. Ktoré príslovie sa k situácii hodí?",
+   "opts": [
+    "Veľa kuchárov – presolená kaša.",
+    "Kto skoro vstáva, ďaleko zájde.",
+    "Aká práca, taká odmena.",
+    "Dvakrát meraj, raz rež."
+   ]
+  },
+  {
+   "id": "sj-lex-030",
+   "pid": "sj-lex:p6",
+   "q": "Ktoré tvrdenie vystihuje hlavnú myšlienku textu o povodni?",
+   "opts": [
+    "Obyvatelia sa v nešťastí spoliehali len na pomoc starostu.",
+    "Po povodni sa mnohí obyvatelia z dediny odsťahovali.",
+    "Povodni sa dalo ľahko predísť, keby obec postavila hrádzu.",
+    "V nešťastí sa obyvatelia zomkli a vzájomne si pomáhali."
+   ]
+  },
+  {
+   "id": "sj-lex-031",
+   "pid": "sj-lex:p6",
+   "q": "Čo znamená frazeologizmus „neklesli na duchu“?",
+   "opts": [
+    "nestihli sa včas pripraviť",
+    "nestratili odvahu ani nádej",
+    "neprejavili nikomu vďačnosť",
+    "nezačali sa báť stúpajúcej vody"
+   ]
+  },
+  {
+   "id": "sj-lex-032",
+   "pid": "sj-lex:p6",
+   "q": "Ktoré slovo je najbližšie významu slova „súdržnosť“ v texte?",
+   "opts": [
+    "spolupatričnosť",
+    "všestrannosť",
+    "poslušnosť",
+    "nezávislosť"
+   ]
+  },
+  {
+   "id": "sj-lex-034",
+   "pid": "sj-lex:p2",
+   "q": "Ktoré tvrdenie vystihuje hlavnú myšlienku textu o obrazovkách?",
+   "opts": [
+    "Prepisovanie poznámok z tabule je najlepší spôsob učenia.",
+    "O prínose obrazoviek rozhoduje spôsob, akým sa používajú.",
+    "Tablety by sa v škole mali používať čo najčastejšie.",
+    "Deti by mali tablety úplne odložiť a učiť sa len z kníh."
+   ]
+  },
+  {
+   "id": "sj-lex-035",
+   "pid": "sj-lex:p2",
+   "q": "Ktorí žiaci sa podľa učiteľky Jany viac zapájali do hodín?",
+   "opts": [
+    "tí, čo vyhľadávali informácie na tablete",
+    "tí, čo trávili doma menej času pri obrazovke",
+    "tí, čo pracovali bez tabletu a počítača",
+    "tí, čo len prepisovali poznámky z tabule"
+   ]
+  },
+  {
+   "id": "sj-lex-036",
+   "pid": "sj-lex:p2",
+   "q": "Ktoré spojenie najlepšie vystihuje význam slovesa „zapájať sa“ v texte?",
+   "opts": [
+    "aktívne sa zúčastňovať",
+    "len pasívne pozorovať",
+    "skôr odchádzať z hodiny",
+    "často sa nahlas sťažovať"
+   ]
+  },
+  {
+   "id": "sj-lex-040",
+   "q": "Ktorý slovenský výraz je ekvivalentom cudzieho slova „diskrétny“ v spojení „diskrétny priateľ“?",
+   "opts": [
+    "hlučný",
+    "zvedavý",
+    "mlčanlivý",
+    "otvorený"
+   ]
+  },
+  {
+   "id": "sj-lex-042",
+   "q": "Ktorá dvojica slov NIE JE synonymná?",
+   "opts": [
+    "nadaný – talentovaný",
+    "skúpy – lakomý",
+    "pestrý – farebný",
+    "smelý – bojazlivý"
+   ]
+  },
+  {
+   "id": "sj-lex-044",
+   "q": "Ktorý frazeologizmus vyjadruje myšlienku, že niekto zbytočne hovorí k niekomu, kto ho nepočúva?",
+   "opts": [
+    "mať niečo za ušami",
+    "robiť z komára somára",
+    "hádzať hrach na stenu",
+    "chodiť okolo horúcej kaše"
+   ]
+  },
+  {
+   "id": "sj-lex-047",
+   "q": "Ktoré slovo je odborný lekársky názov pre slovo „zlomenina“?",
+   "opts": [
+    "fraktúra",
+    "fráza",
+    "faktúra",
+    "frakcia"
+   ]
+  },
+  {
+   "id": "sj-lex-051",
+   "pid": "sj-lex:p1",
+   "q": "Aký postoj Jozefa k jeho terajšiemu životu možno vyvodiť z textu?",
+   "opts": [
+    "je rád, že už nemusí pracovať",
+    "cíti sa osamelý a zatrpknutý",
+    "je pokojný, hoci s ľútosťou",
+    "je nahnevaný na susedov"
+   ]
+  },
+  {
+   "id": "sj-lex-057",
+   "q": "Ktoré slovo nepatrí do synonymického radu slov hovoriť, rozprávať, vravieť?",
+   "opts": [
+    "debatovať",
+    "hlásať",
+    "mlčať",
+    "vyjadrovať sa"
+   ]
+  },
+  {
+   "id": "sj-lex-060",
+   "q": "Ktorý frazeologizmus vyjadruje, že sa niekto vystavuje riziku?",
+   "opts": [
+    "pliesť sa pod nohy",
+    "stáť na vedľajšej koľaji",
+    "ísť z cesty",
+    "ísť s kožou na trh"
+   ]
+  },
+  {
+   "id": "sj-lex-063",
+   "q": "Imigrant je človek, ktorý",
+   "opts": [
+    "sa do krajiny prisťahoval",
+    "krajinou len prechádza",
+    "sa z krajiny odsťahoval",
+    "krajinu politicky spravuje"
+   ]
+  },
+  {
+   "id": "sj-lex-064",
+   "q": "Čo znamená frazeologizmus „hádzať flintu do žita“?",
+   "opts": [
+    "odložiť ťažkú úlohu na neskôr",
+    "nahnevať sa a odísť bez slova",
+    "vzdať sa pri prvých ťažkostiach",
+    "vyhrať bez akejkoľvek námahy"
+   ]
+  },
+  {
+   "id": "sj-lex-066",
+   "q": "Ktoré slovo nepatrí do slovotvornej rodiny slova „les“?",
+   "opts": [
+    "lesník",
+    "lesný",
+    "zalesniť",
+    "lesk"
+   ]
+  },
+  {
+   "id": "sj-lex-072",
+   "pid": "sj-lex:p7",
+   "q": "Ktoré tvrdenie vystihuje hlavnú myšlienku textu o cechoch?",
+   "opts": [
+    "Učni mali v cechoch väčšie výsady ako majstri.",
+    "Mestá cechy zakázali pre nízku kvalitu.",
+    "Cechy mali pre remeslá výhody aj nevýhody.",
+    "Cechy boli pre remeslá úplne bezvýznamné."
+   ]
+  },
+  {
+   "id": "sj-lex-073",
+   "pid": "sj-lex:p7",
+   "q": "Čo znamená slovo „konkurent“ v texte?",
+   "opts": [
+    "učeň pracujúci u majstra",
+    "stály zákazník majstra",
+    "súper v tej istej oblasti",
+    "spolupracovník v dielni"
+   ]
+  },
+  {
+   "id": "sj-lex-074",
+   "pid": "sj-lex:p7",
+   "q": "Kto by mohol cechy najpravdepodobnejšie kritizovať?",
+   "opts": [
+    "zákazník spokojný s kvalitou výrobkov",
+    "mestský radný, ktorý cechom udelil výsady",
+    "majster, ktorý v ceche rozhodoval o učňoch",
+    "remeselník, ktorého cech odmietol prijať"
+   ]
+  },
+  {
+   "id": "sj-lex-075",
+   "q": "V ktorej vete má slovo „list“ iný význam ako v ostatných vetách?",
+   "opts": [
+    "Z brezy opadol posledný list.",
+    "Na stole ležal ďalší list z Ameriky.",
+    "Na chodníku sa zlatil dubový list.",
+    "Pod oknom šuchotal suchý list."
+   ]
+  },
+  {
+   "id": "sj-lex-078",
+   "q": "Ktorý slovenský výraz je ekvivalentom slova „iniciatíva“?",
+   "opts": [
+    "nepodstatná drobnosť v texte",
+    "úradný zákaz činnosti",
+    "podnet na začatie činnosti",
+    "povinná úloha od nadriadeného"
+   ]
+  },
+  {
+   "id": "sj-lex-079",
+   "q": "Ktoré príslovie vyjadruje myšlienku, že je lepšie mať menej, ale isté, než veľa neistého?",
+   "opts": [
+    "Kto druhému jamu kope, sám do nej padne.",
+    "Koho chleba ješ, toho pieseň spievaj.",
+    "Keď sa dvaja bijú, tretí sa smeje.",
+    "Lepší vrabec v hrsti ako holub na streche."
+   ]
+  }
+ ]
+}

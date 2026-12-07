@@ -1,0 +1,282 @@
+{
+ "sj-lex-041": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wiktionary.org/wiki/make_a_mountain_out_of_a_molehill",
+  "evidence": "Slovak: urobiť z komára somára (make a mountain out of a molehill = zveličovať maličkosť)",
+  "note": ""
+ },
+ "sj-lex-042": {
+  "ans": "d",
+  "how": "rule",
+  "src": "KSSJ (slovnik.juls.savba.sk)",
+  "evidence": "smelý a bojazlivý sú antonymá; ostatné dvojice sú synonymá",
+  "note": ""
+ },
+ "sj-lex-043": {
+  "ans": "c",
+  "how": "rule",
+  "src": "KSSJ frazeológia",
+  "evidence": "byť v siedmom nebi = byť veľmi šťastný; byť na dne = opak",
+  "note": ""
+ },
+ "sj-lex-044": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://slovnik.juls.savba.sk/?w=hrach",
+  "evidence": "hádzať, sypať h. na stenu márne hovoriť, napomínať",
+  "note": ""
+ },
+ "sj-lex-045": {
+  "ans": "b",
+  "how": "rule",
+  "src": "KSSJ",
+  "evidence": "schvaľovať × zavrhovať (odmietať); povoľovať, uznávať, podporovať sú blízke synonymá",
+  "note": ""
+ },
+ "sj-lex-046": {
+  "ans": "d",
+  "how": "rule",
+  "src": "KSSJ / Slovník cudzích slov",
+  "evidence": "ignorovať = zámerne si nevšímať",
+  "note": ""
+ },
+ "sj-lex-047": {
+  "ans": "a",
+  "how": "rule",
+  "src": "Slovník cudzích slov",
+  "evidence": "fraktúra (lek.) = zlomenina; faktúra je účtovný doklad",
+  "note": ""
+ },
+ "sj-lex-048": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://slovnik.juls.savba.sk/?w=hendikep",
+  "evidence": "hendikep ... horšie podmienky, nevýhoda vôbec",
+  "note": ""
+ },
+ "sj-lex-049": {
+  "ans": "c",
+  "how": "rule",
+  "src": "KSSJ",
+  "evidence": "vzácny (zriedkavý) × bežný; zriedkavý je synonymum",
+  "note": ""
+ },
+ "sj-lex-050": {
+  "ans": "c",
+  "how": "rule",
+  "src": "KSSJ (ťahák – slang. škol.)",
+  "evidence": "ťahák je školský slangový výraz; ostatné sú spisovné neutrálne slová",
+  "note": ""
+ },
+ "sj-lex-051": {
+  "ans": "c",
+  "how": "source",
+  "src": "text sj-lex:p1",
+  "evidence": "spokojný, no zároveň trochu smutný úsmev",
+  "note": ""
+ },
+ "sj-lex-052": {
+  "ans": "d",
+  "how": "source",
+  "src": "text sj-lex:p1",
+  "evidence": "Keď mu pred rokom ochoreli ruky, predal dielňu",
+  "note": ""
+ },
+ "sj-lex-053": {
+  "ans": "b",
+  "how": "rule",
+  "src": "KSSJ",
+  "evidence": "mihnúť sa = krátko, na okamih sa objaviť",
+  "note": ""
+ },
+ "sj-lex-054": {
+  "ans": "d",
+  "how": "rule",
+  "src": "slovenské príslovia",
+  "evidence": "Bez práce nie sú koláče = úspech/odmena len za prácu",
+  "note": ""
+ },
+ "sj-lex-055": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://slovnik.juls.savba.sk/?w=prst",
+  "evidence": "mať dlhé, lepkavé p-y kradnúť",
+  "note": ""
+ },
+ "sj-lex-056": {
+  "ans": "b",
+  "how": "rule",
+  "src": "náuka o slovnej zásobe (učebnica SJ)",
+  "evidence": "viac súvisiacich významov jedného slova = polysémia (mnohovýznamovosť); homonymia = nesúvisiace významy",
+  "note": ""
+ },
+ "sj-lex-057": {
+  "ans": "c",
+  "how": "rule",
+  "src": "Synonymický slovník slovenčiny",
+  "evidence": "mlčať je opakom hovoriť, nepatrí do synonymického radu",
+  "note": ""
+ },
+ "sj-lex-058": {
+  "ans": "c",
+  "how": "rule",
+  "src": "KSSJ",
+  "evidence": "štedrý × skúpy",
+  "note": ""
+ },
+ "sj-lex-059": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://slovnik.juls.savba.sk/?w=kompetencia",
+  "evidence": "kompetencia ... okruh pôsobnosti, právomoc",
+  "note": "oprávnenie je najbližší ekvivalent (právomoc); ostatné nesúvisia"
+ },
+ "sj-lex-060": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "SSJ/KSSJ frazeológia",
+  "evidence": "ísť s kožou na trh = vystavovať sa nebezpečenstvu, riskovať (za niekoho)",
+  "note": "slovnik.juls.savba.sk zablokoval automatický prístup CAPTCHou, webové vyhľadávanie nenašlo slovenský zdroj; ostatné možnosti význam nemajú"
+ },
+ "sj-lex-061": {
+  "ans": "c",
+  "how": "rule",
+  "src": "Slovník cudzích slov",
+  "evidence": "analógia = podobnosť, obdoba",
+  "note": ""
+ },
+ "sj-lex-062": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://www.startitup.sk/vies-co-ti-v-zivote-pomoze-mat-ho-na-haku/",
+  "evidence": "mám to na háku (slang) = je mi to ľahostajné, nezaujíma ma to",
+  "note": ""
+ },
+ "sj-lex-063": {
+  "ans": "a",
+  "how": "rule",
+  "src": "Slovník cudzích slov",
+  "evidence": "imigrant = prisťahovalec; emigrant = vysťahovalec",
+  "note": ""
+ },
+ "sj-lex-064": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wiktionary.com/wiki/h%C3%A1zet_flintu_do_%C5%BEita",
+  "evidence": "to throw in the towel (to quit; to give up)",
+  "note": "zdroj pre češtinu, v slovenčine rovnaký frazeologizmus"
+ },
+ "sj-lex-065": {
+  "ans": "c",
+  "how": "rule",
+  "src": "Synonymický slovník slovenčiny",
+  "evidence": "pochmúrny – ponurý, zachmúrený (synonymá)",
+  "note": ""
+ },
+ "sj-lex-066": {
+  "ans": "d",
+  "how": "rule",
+  "src": "slovotvorba",
+  "evidence": "lesk (od lesknúť sa) nemá koreň les-; lesník, lesný, zalesniť áno",
+  "note": ""
+ },
+ "sj-lex-067": {
+  "ans": "a",
+  "how": "rule",
+  "src": "náuka o slovnej zásobe",
+  "evidence": "zámok (budova) × zámok (na dverách) – učebnicový príklad homonyma",
+  "note": ""
+ },
+ "sj-lex-068": {
+  "ans": "b",
+  "how": "rule",
+  "src": "štylistika – personifikácia",
+  "evidence": "Obloha plakala = prenesený význam (personifikácia/metafora)",
+  "note": ""
+ },
+ "sj-lex-069": {
+  "ans": "c",
+  "how": "rule",
+  "src": "Slovník cudzích slov",
+  "evidence": "prestíž = vážnosť, autorita, dobré meno",
+  "note": ""
+ },
+ "sj-lex-070": {
+  "ans": "b",
+  "how": "rule",
+  "src": "slovotvorba",
+  "evidence": "pre- + čítať = prečítať (predpona); ostatné sú príponové odvodeniny",
+  "note": ""
+ },
+ "sj-lex-071": {
+  "ans": "a",
+  "how": "rule",
+  "src": "slovenské príslovia",
+  "evidence": "Kto druhému jamu kopá, sám do nej padá – presne situácia",
+  "note": ""
+ },
+ "sj-lex-072": {
+  "ans": "c",
+  "how": "source",
+  "src": "text sj-lex:p7",
+  "evidence": "Hoci cechy chránili kvalitu výrobkov, zároveň sťažovali vstup novým konkurentom.",
+  "note": ""
+ },
+ "sj-lex-073": {
+  "ans": "c",
+  "how": "source",
+  "src": "text sj-lex:p7",
+  "evidence": "sťažovali vstup novým konkurentom – súper v tom istom remesle",
+  "note": ""
+ },
+ "sj-lex-074": {
+  "ans": "d",
+  "how": "source",
+  "src": "text sj-lex:p7",
+  "evidence": "sťažovali vstup novým konkurentom",
+  "note": ""
+ },
+ "sj-lex-075": {
+  "ans": "b",
+  "how": "rule",
+  "src": "polysémia slova list",
+  "evidence": "b) list = písomná správa; a, c, d = list rastliny",
+  "note": ""
+ },
+ "sj-lex-076": {
+  "ans": "d",
+  "how": "rule",
+  "src": "slovotvorba",
+  "evidence": "stol-ár ako ryb-ár (prípona -ár, názov osoby/remeselníka); pekáreň má -áreň",
+  "note": ""
+ },
+ "sj-lex-077": {
+  "ans": "d",
+  "how": "rule",
+  "src": "slovotvorba – skladanie",
+  "evidence": "vodopád = voda + padať (kompozitum)",
+  "note": ""
+ },
+ "sj-lex-078": {
+  "ans": "c",
+  "how": "rule",
+  "src": "Slovník cudzích slov",
+  "evidence": "iniciatíva = podnet, podnetnosť, prvý krok k činnosti",
+  "note": ""
+ },
+ "sj-lex-079": {
+  "ans": "d",
+  "how": "rule",
+  "src": "slovenské príslovia",
+  "evidence": "Lepší vrabec v hrsti ako holub na streche = radšej menej isté",
+  "note": ""
+ },
+ "sj-lex-080": {
+  "ans": "c",
+  "how": "rule",
+  "src": "slovotvorba – názvy miest (-áreň)",
+  "evidence": "pekáreň = miesto, kde sa pečie; pekár osoba, pečivo výrobok",
+  "note": ""
+ }
+}

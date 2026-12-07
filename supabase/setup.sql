@@ -68,6 +68,49 @@ grant select on public.profiles to authenticated;
 grant select, insert, update on public.attempts to authenticated;
 grant all on public.profiles, public.attempts to service_role;
 
+-- ===== v1.4.0: nahlasovanie chýb v otázkach a štatistika otázok =====
+create table if not exists public.question_reports (
+  id uuid primary key default gen_random_uuid(),
+  question_id text not null,
+  user_id uuid not null default auth.uid() references public.profiles(id) on delete cascade,
+  attempt_id uuid,
+  note text,
+  status text not null default 'new',   -- new | fixed | dismissed
+  created_at timestamptz not null default now()
+);
+create index if not exists question_reports_q_idx on public.question_reports(question_id);
+alter table public.question_reports enable row level security;
+
+drop policy if exists "reports: vloženie vlastného" on public.question_reports;
+create policy "reports: vloženie vlastného" on public.question_reports for insert with check (user_id = auth.uid());
+drop policy if exists "reports: čítanie" on public.question_reports;
+create policy "reports: čítanie" on public.question_reports for select using (user_id = auth.uid() or public.is_admin());
+drop policy if exists "reports: úprava adminom" on public.question_reports;
+create policy "reports: úprava adminom" on public.question_reports for update using (public.is_admin()) with check (public.is_admin());
+grant select, insert on public.question_reports to authenticated;
+grant update on public.question_reports to authenticated;
+grant all on public.question_reports to service_role;
+
+-- Štatistika odpovedí na otázky (iba admin): kolikrát sa otázka objavila, koľkokrát bola preskočená
+-- a ktorú PÔVODNÚ možnosť (0–3) žiaci volili. Kľúč správnej odpovede v databáze nie je – porovná sa v aplikácii.
+create or replace function public.question_stats()
+returns table(qid text, shown int, skipped int, c0 int, c1 int, c2 int, c3 int)
+language sql security definer set search_path = public stable as $$
+  with x as (
+    select e.item->>'id' as qid,
+           case when jsonb_typeof(a.answers->(e.idx::int - 1)) = 'number'
+                then (e.item->'order'->>((a.answers->>(e.idx::int - 1))::int))::int end as orig
+    from public.attempts a
+    cross join lateral jsonb_array_elements(a.items) with ordinality as e(item, idx)
+    where public.is_admin()
+  )
+  select qid, count(*)::int, (count(*) filter (where orig is null))::int,
+         (count(*) filter (where orig = 0))::int, (count(*) filter (where orig = 1))::int,
+         (count(*) filter (where orig = 2))::int, (count(*) filter (where orig = 3))::int
+  from x group by qid;
+$$;
+grant execute on function public.question_stats() to authenticated;
+
 -- ============================================================
 -- KROK 2 (po vytvorení tvojho admin účtu v Authentication -> Users):
 -- nahraď e-mail a spusti zvlášť:

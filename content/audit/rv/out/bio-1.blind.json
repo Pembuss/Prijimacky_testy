@@ -1,0 +1,198 @@
+{
+ "bio-001": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Mitochondrion",
+  "evidence": "use aerobic respiration to generate adenosine triphosphate (ATP)",
+  "note": ""
+ },
+ "bio-002": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Plant_cell",
+  "evidence": "Their distinctive features include primary cell walls containing cellulose...; chloroplasts distinguish them from other eukaryotes",
+  "note": ""
+ },
+ "bio-004": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Skeletal_muscle",
+  "evidence": "infobox synonym: \"striated voluntary muscle\"; \"Within the voluntary skeletal muscles...\"",
+  "note": ""
+ },
+ "bio-006": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Femur",
+  "evidence": "The femur is the only bone in the upper leg and the longest bone in the human body.",
+  "note": ""
+ },
+ "bio-010": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Platelet",
+  "evidence": "The fundamental function of platelets is to clump together to stop acute bleeding.",
+  "note": ""
+ },
+ "bio-012": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/White_blood_cell",
+  "evidence": "involved in protecting the body against both infectious disease and foreign entities",
+  "note": ""
+ },
+ "bio-016": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Pulmonary_alveolus",
+  "evidence": "Oxygen is exchanged for carbon dioxide at the blood–air barrier between the alveolar air and the pulmonary capillary.",
+  "note": ""
+ },
+ "bio-027": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Insulin",
+  "evidence": "a peptide hormone produced by beta cells of the pancreatic islets",
+  "note": ""
+ },
+ "bio-032": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Vaccine",
+  "evidence": "The immune system recognizes vaccine agents as foreign, destroys them, and \"remembers\" them.",
+  "note": ""
+ },
+ "bio-034": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://www.nhs.uk/conditions/burns-and-scalds/",
+  "evidence": "Hold the burn or scald under cool running water for 20 minutes. ... do not burst any blisters.",
+  "note": ""
+ },
+ "bio-036": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Decomposer",
+  "evidence": "break down dead organisms and release the nutrients from the dead matter",
+  "note": "reducenti = rozkladače (decomposers)"
+ },
+ "bio-040": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Amphibian",
+  "evidence": "Their life cycle typically starts out as aquatic larvae with gills known as tadpoles.",
+  "note": ""
+ },
+ "bio-041": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Lichen",
+  "evidence": "A lichen is a composite organism that emerges from algae or cyanobacteria living among the filaments [of fungi]",
+  "note": ""
+ },
+ "bio-043": {
+  "ans": "d",
+  "how": "source",
+  "src": "text bio:p1",
+  "evidence": "jedným úderom prečerpá viac krvi než srdce nešportujúceho človeka",
+  "note": ""
+ },
+ "bio-047": {
+  "ans": "b",
+  "how": "source",
+  "src": "text bio:p2",
+  "evidence": "Pri rozklade odumretých rias sa spotrebovalo toľko kyslíka, že v jazere začali hynúť ryby.",
+  "note": ""
+ },
+ "bio-048": {
+  "ans": "d",
+  "how": "source",
+  "src": "text bio:p3",
+  "evidence": "spôsobuje nedostatok vitamínu C v strave",
+  "note": ""
+ },
+ "bio-049": {
+  "ans": "c",
+  "how": "source",
+  "src": "text bio:p3",
+  "evidence": "stravujú čerstvým ovocím, najmä citrusmi, ktoré tento vitamín obsahujú",
+  "note": ""
+ },
+ "bio-050": {
+  "ans": "a",
+  "how": "source",
+  "src": "text bio:p3",
+  "evidence": "Ochoreniu preto možno predísť, ak sa ľudia stravujú čerstvým ovocím",
+  "note": ""
+ },
+ "bio-053": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "text bio:p5",
+  "evidence": "Potom si nasadil jednorazové rukavice",
+  "note": "text dôvod neuvádza výslovne; ochrana zachráncu pred infekciou (krv) je jediný zmysluplný dôvod, ostatné možnosti sú absurdné"
+ },
+ "bio-054": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "text bio:p5",
+  "evidence": "ranu prekryl čistou gázou a pevne na ňu tlačil",
+  "note": "text dôvod neuvádza výslovne; priamy tlak zastavuje krvácanie (štandard prvej pomoci), ostatné možnosti nezmyselné"
+ },
+ "bio-055": {
+  "ans": "c",
+  "how": "source",
+  "src": "text bio:p5",
+  "evidence": "zachránca najprv zavolal na číslo 112",
+  "note": ""
+ },
+ "bio-058": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Sweat_gland",
+  "evidence": "Their water-based secretion represents a primary form of cooling in humans.",
+  "note": ""
+ },
+ "bio-059": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Skull",
+  "evidence": "Like the skulls of other vertebrates, it protects the brain from injury.",
+  "note": ""
+ },
+ "bio-060": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Blood_plasma",
+  "evidence": "Blood plasma is a light amber-colored liquid component of blood in which blood cells are absent.",
+  "note": ""
+ },
+ "bio-061": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Esophagus",
+  "evidence": "an organ ... through which food passes, aided by peristaltic contractions, from the pharynx to the stomach",
+  "note": ""
+ },
+ "bio-063": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Large_intestine",
+  "evidence": "Water and salts are absorbed here",
+  "note": ""
+ },
+ "bio-069": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Capillary",
+  "evidence": "Capillaries are microvessels and the smallest blood vessels in the body.",
+  "note": ""
+ },
+ "bio-071": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Adrenaline",
+  "evidence": "It plays an essential role in the fight-or-flight response",
+  "note": ""
+ }
+}

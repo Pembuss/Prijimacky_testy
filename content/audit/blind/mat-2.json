@@ -1,0 +1,347 @@
+{
+ "pack": "mat-2",
+ "cat": "mat",
+ "passages": {},
+ "questions": [
+  {
+   "id": "mat-035",
+   "q": "Koleso má obvod 2 m. Koľko úplných otáčok urobí na dráhe 1,5 km?",
+   "opts": [
+    "1 500",
+    "300",
+    "750",
+    "480"
+   ]
+  },
+  {
+   "id": "mat-036",
+   "q": "What is the area of a right-angled triangle with legs 9 cm and 12 cm?",
+   "opts": [
+    "54 cm²",
+    "108 cm²",
+    "63 cm²",
+    "21 cm²"
+   ]
+  },
+  {
+   "id": "mat-037",
+   "q": "What is the perimeter of a right-angled triangle with legs 5 cm and 12 cm?",
+   "opts": [
+    "34 cm",
+    "60 cm",
+    "17 cm",
+    "30 cm"
+   ]
+  },
+  {
+   "id": "mat-038",
+   "q": "Pravouhlý trojuholník má preponu 10 cm a jednu odvesnu 6 cm. Aký je jeho obsah?",
+   "opts": [
+    "30 cm²",
+    "48 cm²",
+    "24 cm²",
+    "60 cm²"
+   ]
+  },
+  {
+   "id": "mat-039",
+   "q": "In a triangle ABC, the sides are 14 cm, 10 cm and 16 cm. How long is the midsegment parallel to the side of length 16 cm?",
+   "opts": [
+    "7 cm",
+    "16 cm",
+    "5 cm",
+    "8 cm"
+   ]
+  },
+  {
+   "id": "mat-040",
+   "q": "A midsegment of a triangle is 7.5 cm long. How long is the side of the triangle parallel to it?",
+   "opts": [
+    "22.5 cm",
+    "3.75 cm",
+    "7.5 cm",
+    "15 cm"
+   ]
+  },
+  {
+   "id": "mat-041",
+   "q": "Koľko rôznych obdĺžnikov s celočíselnými rozmermi strán v cm má obsah 24 cm²? (Obdĺžnik so stranami 2 cm a 12 cm je rovnaký ako obdĺžnik s 12 cm a 2 cm.)",
+   "opts": [
+    "4",
+    "3",
+    "8",
+    "6"
+   ]
+  },
+  {
+   "id": "mat-042",
+   "q": "How many different rectangles with whole-number side lengths (in cm) have an area of 36 cm²? A square counts as a rectangle and a 3 x 12 rectangle is the same as a 12 x 3 rectangle.",
+   "opts": [
+    "5",
+    "6",
+    "4",
+    "9"
+   ]
+  },
+  {
+   "id": "mat-043",
+   "q": "Among all rectangles with whole-number sides (in cm) and area 24 cm², what is the smallest possible perimeter?",
+   "opts": [
+    "22 cm",
+    "28 cm",
+    "20 cm",
+    "50 cm"
+   ]
+  },
+  {
+   "id": "mat-044",
+   "q": "What is 15% of 240?",
+   "opts": [
+    "360",
+    "32",
+    "24",
+    "36"
+   ]
+  },
+  {
+   "id": "mat-045",
+   "q": "A jacket costs €80. The price is raised by 25% and later lowered by 25%. What is the final price?",
+   "opts": [
+    "€80",
+    "€60",
+    "€100",
+    "€75"
+   ]
+  },
+  {
+   "id": "mat-046",
+   "q": "18 is what percentage of 72?",
+   "opts": [
+    "40%",
+    "4%",
+    "18%",
+    "25%"
+   ]
+  },
+  {
+   "id": "mat-047",
+   "q": "30 % z neznámeho čísla je 45. Aké je to číslo?",
+   "opts": [
+    "150",
+    "13,5",
+    "75",
+    "135"
+   ]
+  },
+  {
+   "id": "mat-048",
+   "q": "A coat costs €120. It is first reduced by 20% and then the reduced price is lowered by a further 10%. What is the final price?",
+   "opts": [
+    "€90.00",
+    "€86.40",
+    "€84.00",
+    "€88.00"
+   ]
+  },
+  {
+   "id": "mat-049",
+   "q": "Calculate: 3/4 + 2/3 =",
+   "opts": [
+    "5/12",
+    "5/7",
+    "1 5/12",
+    "1 1/12"
+   ]
+  },
+  {
+   "id": "mat-050",
+   "q": "Nádrž je naplnená z 1/5. Po dolití 24 litrov je naplnená z 3/5. Aký je objem celej nádrže?",
+   "opts": [
+    "40 l",
+    "120 l",
+    "60 l",
+    "80 l"
+   ]
+  },
+  {
+   "id": "mat-051",
+   "q": "Calculate: 2.4 : 0.06 =",
+   "opts": [
+    "40",
+    "0.4",
+    "400",
+    "4"
+   ]
+  },
+  {
+   "id": "mat-052",
+   "q": "Calculate: 5 - 2.38 =",
+   "opts": [
+    "3.38",
+    "2.72",
+    "2.62",
+    "3.62"
+   ]
+  },
+  {
+   "id": "mat-053",
+   "q": "Vypočítaj: 2³ · 3² =",
+   "opts": [
+    "72",
+    "54",
+    "36",
+    "15"
+   ]
+  },
+  {
+   "id": "mat-054",
+   "q": "What is the value of (-2)⁴?",
+   "opts": [
+    "8",
+    "16",
+    "-16",
+    "-8"
+   ]
+  },
+  {
+   "id": "mat-055",
+   "q": "Štvorec má obsah 81 cm². Aký je jeho obvod?",
+   "opts": [
+    "27 cm",
+    "81 cm",
+    "36 cm",
+    "18 cm"
+   ]
+  },
+  {
+   "id": "mat-056",
+   "q": "Calculate: √144 + √25 =",
+   "opts": [
+    "13",
+    "169",
+    "17",
+    "29"
+   ]
+  },
+  {
+   "id": "mat-057",
+   "q": "Solve the equation: 3x - 7 = 20",
+   "opts": [
+    "x = 9",
+    "x = 13",
+    "x = 27",
+    "x = 7"
+   ]
+  },
+  {
+   "id": "mat-058",
+   "q": "Solve the equation: 2(x + 3) = 5x - 9",
+   "opts": [
+    "x = 3",
+    "x = 1",
+    "x = 15",
+    "x = 5"
+   ]
+  },
+  {
+   "id": "mat-059",
+   "q": "Vyrieš rovnicu: x/4 + 3 = 8",
+   "opts": [
+    "x = 44",
+    "x = 12",
+    "x = 20",
+    "x = 5"
+   ]
+  },
+  {
+   "id": "mat-060",
+   "q": "How many positive integers x satisfy the inequality 2x - 5 < 9?",
+   "opts": [
+    "8",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "id": "mat-061",
+   "q": "What is the largest integer x that satisfies 3x + 4 ≤ 25?",
+   "opts": [
+    "8",
+    "9",
+    "7",
+    "6"
+   ]
+  },
+  {
+   "id": "mat-062",
+   "q": "Two cars are 300 km apart. They drive towards each other at 70 km/h and 80 km/h at the same time. After how many hours do they meet?",
+   "opts": [
+    "1.5 hours",
+    "4 hours",
+    "3 hours",
+    "2 hours"
+   ]
+  },
+  {
+   "id": "mat-063",
+   "q": "Nákladné auto ide rýchlosťou 45 km/h. Za ním je vo vzdialenosti 45 km osobné auto, ktoré ide rovnakým smerom rýchlosťou 60 km/h. Za koľko hodín osobné auto nákladné dohoní?",
+   "opts": [
+    "3 h",
+    "9 h",
+    "1,5 h",
+    "4 h"
+   ]
+  },
+  {
+   "id": "mat-064",
+   "q": "Anna paints a fence in 6 hours and Ben paints the same fence in 3 hours. How long will they need if they work together?",
+   "opts": [
+    "2 hours",
+    "3 hours",
+    "4.5 hours",
+    "1.5 hours"
+   ]
+  },
+  {
+   "id": "mat-065",
+   "q": "One pump fills a pool in 10 hours, another pump in 15 hours. How long do both pumps need together?",
+   "opts": [
+    "6 hours",
+    "7.5 hours",
+    "5 hours",
+    "12.5 hours"
+   ]
+  },
+  {
+   "id": "mat-066",
+   "q": "Zmiešame 2 kg kávy za 12 €/kg a 3 kg kávy za 22 €/kg. Aká je cena 1 kg zmesi?",
+   "opts": [
+    "18 €",
+    "16 €",
+    "19 €",
+    "17 €"
+   ]
+  },
+  {
+   "id": "mat-067",
+   "q": "A 200 g salt solution contains 10% salt. 50 g of pure salt is added and dissolved. What percentage of salt does the new solution contain?",
+   "opts": [
+    "30%",
+    "25%",
+    "28%",
+    "20%"
+   ]
+  },
+  {
+   "id": "mat-068",
+   "q": "A father is 4 times as old as his son. In 10 years he will be twice as old as his son. How old is the son now?",
+   "opts": [
+    "4",
+    "6",
+    "10",
+    "5"
+   ]
+  }
+ ]
+}

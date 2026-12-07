@@ -4,7 +4,7 @@
   "p1": "Večer sa skláňa nad tichým poľom,\nstojím tu sám so svojím bôľom.\nVietor mi nesie tvoj dávny hlas,\nspomínam na ten šťastný čas.",
   "p2": "Marek stál pri okne a pozeral, ako sused už po tretí raz zametá dvor, hoci na ňom nebolo ani lístka. „Zasa sa nudí,“ pomyslel si. Potom si všimol, že pod lavičkou leží zabudnutý dáždnik jeho babky, a bez slova vybehol von, aby jej ho doniesol skôr, ako sa spustí dážď.",
   "p3": "Vrabec sa pochválil, že on by hravo zdvihol aj najťažšiu vetvu. Keď mu havran podal tenkú halúzku, vrabec ju nadvihol len o chvíľu a spadol aj s ňou. „Veľa vravieť je ľahšie ako zdvihnúť,“ zakrákal havran.",
-  "p4": "Jeseň je maliar s mokrým štetcom,\nmaľuje listy do zlata a rudy.\nRáno sa vlečie ako unavený starec,\nvečer sa skrýva v tmavom plášti.",
+  "p4": "Jeseň je maliar s mokrým štetcom,\nmaľuje listy dozlata a dočervena.\nRáno sa vlečie ako unavený starec,\nvečer sa skrýva v tmavom plášti.",
   "p5": "RICHARD: (nahnevane) Kto mi zasa zjedol koláč?\nANNA: (nevinne) Ja určite nie.\nRICHARD: A čo to máš na brade?\nANNA: (zahanbene si utrie bradu) Nič... len trocha lekváru.",
   "p6": "Hovorí sa, že na kopci nad dedinou kedysi stál hrad zlého pána. Keď ľuďom odopieral chlieb, zem sa zachvela a hrad sa prepadol do hlbiny. Dodnes tam podľa starých ľudí v noci znie zvonček.",
   "p7": "Babka Zuzana nikdy nič nevyhodila. V komore mala škatuľky od zápaliek, gombíky, kúsky vlny aj pokrivené klince. Vnúčatá sa jej smiali, kým jedného dňa nepotrebovali zachrániť rozbitú hračku – a všetko, čo treba, našli práve u nej.",
@@ -103,15 +103,15 @@
    "lang": "sk",
    "diff": 3,
    "pid": "p2",
-   "q": "Čím je v ukážke veta „Zasa sa nudí,“ pomyslel si?",
+   "q": "Čo vyjadrujú v ukážke slová „Zasa sa nudí“?",
    "opts": [
-    "nahlas vyslovenou odpoveďou susedovi",
-    "opisom prostredia",
-    "vnútorným monológom (myšlienkou) postavy",
-    "komentárom autora k deju"
+    "nahlas vyslovenú odpoveď susedovi",
+    "opis prostredia, v ktorom stojí Marek",
+    "nevyslovenú myšlienku hlavnej postavy",
+    "komentár autora k priebehu deja"
    ],
    "a": 2,
-   "why": "Sloveso „pomyslel si“ ukazuje, že Marek hovorí sám pre seba v mysli – vnútorný monológ."
+   "why": "Uvádzacia veta „pomyslel si“ ukazuje, že Marek slová nevyslovil, iba si ich pomyslel – ide o vnútornú reč postavy."
   },
   {
    "id": "sj-literatura-007",
@@ -207,7 +207,7 @@
    "pid": "p4",
    "q": "Verš „Ráno sa vlečie ako unavený starec“ obsahuje",
    "opts": [
-    "metaforu",
+    "onomatopoju",
     "epiteton constans",
     "prirovnanie",
     "kontrast"
@@ -227,10 +227,10 @@
     "Verše sú spojené združeným rýmom.",
     "Verše sú spojené striedavým rýmom.",
     "Verše sú spojené obkročným rýmom.",
-    "Verše sa nerýmujú, báseň je písaná voľným veršom."
+    "Verše sa na konci vôbec nerýmujú."
    ],
    "a": 3,
-   "why": "Konce veršov (štetcom, rudy, starec, plášti) sa nerýmujú."
+   "why": "Konce veršov (štetcom, červena, starec, plášti) sa nerýmujú."
   },
   {
    "id": "sj-literatura-014",
@@ -241,13 +241,13 @@
    "pid": "p5",
    "q": "Ako sa nazývajú pokyny v zátvorkách, napríklad „(nahnevane)“?",
    "opts": [
-    "remarky (scénické poznámky)",
-    "monológy",
-    "dejstvá",
-    "prológy"
+    "scénické poznámky",
+    "vnútorné monológy",
+    "repliky postáv",
+    "divadelné výstupy"
    ],
    "a": 0,
-   "why": "Remarky autor drámy píše pre hercov a réžiu – udávajú spôsob prednesu alebo konania."
+   "why": "Scénické poznámky (remarky) píše autor drámy pre hercov a réžiu – udávajú spôsob prednesu alebo konania."
   },
   {
    "id": "sj-literatura-015",
@@ -258,13 +258,13 @@
    "pid": "p5",
    "q": "Podľa čoho možno poznať, že ukážka je z drámy?",
    "opts": [
-    "Dej tvoria rozhovory postáv doplnené poznámkami pre hercov.",
-    "Rozprávač opisuje dej v minulom čase.",
-    "Text vyjadruje city lyrického subjektu.",
-    "Veršovaná podoba je rozdelená na strofy."
+    "Text tvoria repliky postáv a scénické poznámky.",
+    "Rozprávač opisuje dej postáv v minulom čase.",
+    "Text vyjadruje city a nálady lyrického subjektu.",
+    "Text je písaný veršom a rozdelený na strofy."
    ],
    "a": 0,
-   "why": "Dramatický text sa skladá z replík postáv a remarkov, nie z rozprávania ani strof."
+   "why": "Dramatický text sa skladá z replík postáv a scénických poznámok (remariek), nie z rozprávania ani strof."
   },
   {
    "id": "sj-literatura-016",
@@ -309,10 +309,10 @@
    "pid": "p6",
    "q": "Aká myšlienka vystihuje osud pána z hradu?",
    "opts": [
-    "Hrady sa nemajú stavať na kopcoch.",
-    "Chlieb treba vždy šetriť.",
-    "V noci sa treba vyhýbať kopcom.",
-    "Neprávosť a tvrdosť voči ľuďom nezostanú bez trestu."
+    "Kto má moc, môže si s ľuďmi robiť, čo chce.",
+    "Bohatstvo a moc prinášajú človeku šťastie.",
+    "Starým hradom sa treba v noci vyhýbať.",
+    "Neprávosť voči ľuďom nezostane bez trestu."
    ],
    "a": 3,
    "why": "Zlý pán odopieral chlieb a hrad sa prepadol – trest za zlé skutky."
@@ -326,10 +326,10 @@
    "pid": "p6",
    "q": "Čo naznačuje výraz „podľa starých ľudí“?",
    "opts": [
-    "Príbeh je presným záznamom z kroniky.",
+    "Príbeh je presným záznamom z dedinskej kroniky.",
     "Príbeh sa šíri ústnym podaním a nedá sa overiť.",
-    "Príbeh vymyslel autor ako báseň.",
-    "Príbeh potvrdil vedecký výskum."
+    "Príbeh si vymyslel autor a napísal ho veršom.",
+    "Príbeh potvrdil vedecký výskum historikov."
    ],
    "a": 1,
    "why": "Povesti sa podávajú ústne z generácie na generáciu; ich pravdivosť nie je doložená."
@@ -360,10 +360,10 @@
    "pid": "p7",
    "q": "Ktorá myšlienka vystihuje ukážku?",
    "opts": [
-    "Staré veci treba hneď vyhodiť.",
-    "Šetrnosť a schovávanie užitočných vecí sa môže vyplatiť.",
-    "Z vnúčat sa nikdy nemá robiť žarty.",
-    "Hračky sa nemajú opravovať."
+    "Staré veci treba čo najskôr vyhodiť.",
+    "Schovávanie vecí sa môže vyplatiť.",
+    "Z cudzích ľudí si netreba robiť žarty.",
+    "Pokazené hračky sa nemajú opravovať."
    ],
    "a": 1,
    "why": "Vnúčatá nakoniec našli u babky všetko potrebné na opravu hračky."
@@ -377,9 +377,9 @@
    "pid": "p7",
    "q": "Z ktorého pohľadu je ukážka rozprávaná?",
    "opts": [
-    "z pohľadu babky v 1. osobe",
+    "z pohľadu babky Zuzany v 1. osobe",
     "z pohľadu vnúčaťa v 1. osobe",
-    "z pohľadu rozprávača v 3. osobe, ktorý nie je postavou",
+    "z pohľadu rozprávača v 3. osobe",
     "z pohľadu čitateľa v 2. osobe"
    ],
    "a": 2,
@@ -411,10 +411,10 @@
    "pid": "p8",
    "q": "Aká nálada prevláda v básni?",
    "opts": [
-    "zúfalstvo a beznádej",
+    "zúfalstvo a úplná beznádej",
     "nádej a viera v budúcnosť",
-    "nenávisť a hnev",
-    "ľahostajnosť a nuda"
+    "nenávisť a hnev na svet",
+    "ľahostajnosť a nuda zo života"
    ],
    "a": 1,
    "why": "Subjekt dýcha, vidí a očakáva nový deň – vyjadruje nádej."
@@ -457,15 +457,15 @@
    "sub": "literárne druhy",
    "lang": "sk",
    "diff": 2,
-   "q": "Ktorý literárny druh vyjadruje najmä city a nálady autora?",
+   "q": "Ktorý literárny druh vyjadruje najmä city, nálady a myšlienky a spravidla nerozpráva súvislý príbeh?",
    "opts": [
     "epika",
     "dráma",
-    "reportáž",
+    "publicistika",
     "lyrika"
    ],
    "a": 3,
-   "why": "Lyrika je citová, subjektívna – nerozpráva príbeh, ale vyjadruje pocity."
+   "why": "Lyrika je citová, subjektívna – nerozpráva príbeh, ale vyjadruje pocity lyrického subjektu."
   },
   {
    "id": "sj-literatura-028",
@@ -545,7 +545,7 @@
     "aforizmus"
    ],
    "a": 3,
-   "why": "Aforizmus je krátky myšlienkový výrok, napríklad „Čas sú peniaze“."
+   "why": "Aforizmus je krátky, vtipný a výstižný výrok známeho autora, ktorý vyjadruje všeobecnú pravdu."
   },
   {
    "id": "sj-literatura-033",
@@ -619,10 +619,10 @@
    "diff": 3,
    "q": "Čo je typické pre umeleckú literatúru?",
    "opts": [
-    "Podáva len overené fakty bez obrazných pomenovaní.",
-    "Autor využíva fantáziu a vytvára fiktívny svet pomocou umeleckých prostriedkov.",
-    "Obsahuje iba odborné termíny a vzorce.",
-    "Jej cieľom je výlučne podať návod na činnosť."
+    "Podáva overené fakty a vyhýba sa obrazným pomenovaniam.",
+    "Vytvára fiktívny svet a využíva obrazné pomenovania.",
+    "Opiera sa o odborné termíny, presné definície a vzorce.",
+    "Jej hlavným cieľom je podať čitateľovi návod na činnosť."
    ],
    "a": 1,
    "why": "Umelecká literatúra pôsobí na city a fantáziu čitateľa, často pomocou trópov a fikcie."
@@ -649,12 +649,12 @@
    "sub": "ľudová slovesnosť",
    "lang": "sk",
    "diff": 2,
-   "q": "Čím sa ľudová slovesnosť líši od umeleckej literatúry?",
+   "q": "Čím sa ľudová slovesnosť líši od autorskej (písanej) literatúry?",
    "opts": [
-    "Vždy je písaná veršom a rýmovaná.",
-    "Vznikla až v 20. storočí.",
-    "Nepozná sa autor, šírila sa ústnym podaním.",
-    "Má vždy jedného známeho autora."
+    "Je vždy písaná veršom a má pravidelný rým.",
+    "Vznikla až v 20. storočí v mestskom prostredí.",
+    "Autor býva neznámy a dielo sa šíri ústnym podaním.",
+    "Má vždy jedného známeho autora a vydavateľa."
    ],
    "a": 2,
    "why": "Ľudové rozprávky, piesne či hádanky sa šírili ústne a autor je neznámy."
@@ -673,7 +673,7 @@
     "počet slabík v jednom verši"
    ],
    "a": 1,
-   "why": "Rým je zvuková zhoda od posledného prízvučného vokálu na konci veršov."
+   "why": "Rým je zvuková zhoda slabík (hlások) na konci dvoch alebo viacerých veršov."
   },
   {
    "id": "sj-literatura-041",
@@ -684,9 +684,9 @@
    "q": "Ktorá dvojica slov tvorí rým?",
    "opts": [
     "lúka – múka",
-    "voda – hora",
+    "voda – kameň",
     "noc – deň",
-    "more – moje"
+    "more – lesy"
    ],
    "a": 0,
    "why": "Slová lúka a múka sa zhodujú v koncovke -úka."
@@ -737,7 +737,7 @@
     "odsek"
    ],
    "a": 2,
-   "why": "Strofa (slohový celok básne) je skupina veršov."
+   "why": "Strofa (sloha) je skupina veršov, ktorá tvorí ucelenú časť básne."
   },
   {
    "id": "sj-literatura-045",
@@ -747,13 +747,13 @@
    "diff": 3,
    "q": "Čo je rytmus vo verši?",
    "opts": [
-    "zhoda hlások na konci veršov",
-    "skupina viacerých veršov",
-    "opakovanie slova v básni",
-    "pravidelné striedanie dôrazných a nedôrazných slabík"
+    "zvuková zhoda hlások na konci dvoch veršov",
+    "skupina veršov tvoriaca ucelenú časť básne",
+    "opakovanie rovnakého slova na začiatku veršov",
+    "pravidelné striedanie prízvučných a neprízvučných slabík"
    ],
    "a": 3,
-   "why": "Rytmus je pravidelné striedanie, ktoré dáva básni zvukovú plynulosť."
+   "why": "Rytmus je pravidelné striedanie prízvučných a neprízvučných (príp. dlhých a krátkych) slabík vo verši."
   },
   {
    "id": "sj-literatura-046",
@@ -779,10 +779,10 @@
    "diff": 2,
    "q": "Čo je úlohou dramaturga v divadle?",
    "opts": [
-    "vyberať hru, upravovať text a pripravovať repertoár",
-    "navrhovať kostýmy a kulisy",
-    "hrať hlavné úlohy",
-    "predávať vstupenky"
+    "vyberať hry a upravovať ich text",
+    "navrhovať kostýmy a kulisy k hre",
+    "hrať hlavné postavy v inscenáciách",
+    "predávať vstupenky na predstavenia"
    ],
    "a": 0,
    "why": "Dramaturg pracuje s textom hry a skladá repertoár divadla."
@@ -795,10 +795,10 @@
    "diff": 2,
    "q": "Čo je scenár?",
    "opts": [
-    "báseň o filmovom hrdinovi",
-    "hodnotenie filmu kritikom",
-    "záznam z nakrúcania",
-    "písomná predloha filmu s dialógmi a popisom scén"
+    "báseň opisujúca osudy filmového hrdinu",
+    "písomná recenzia hotového filmu od kritika",
+    "videozáznam zo zákulisia počas nakrúcania",
+    "písomná predloha filmu s dialógmi a opisom scén"
    ],
    "a": 3,
    "why": "Scenár je literárna a technická predloha pre film alebo televízny program."
@@ -811,10 +811,10 @@
    "diff": 1,
    "q": "Čo sú kulisy?",
    "opts": [
-    "texty hercov",
-    "hudobný sprievod",
-    "javiskové dekorácie vytvárajúce prostredie hry",
-    "opona a svetlá"
+    "naučené texty hercov",
+    "hudobný sprievod hry",
+    "javiskové dekorácie",
+    "opona a reflektory"
    ],
    "a": 2,
    "why": "Kulisy sú maľované alebo stavané časti scény, ktoré znázorňujú miesto deja."
@@ -843,10 +843,10 @@
    "diff": 1,
    "q": "Čo je premiéra?",
    "opts": [
-    "posledné uvedenie hry",
-    "prvé verejné uvedenie divadelného predstavenia",
+    "posledné uvedenie hry v sezóne",
+    "prvé verejné uvedenie inscenácie",
     "generálna skúška bez divákov",
-    "prestávka medzi dejstvami"
+    "prestávka medzi dvoma dejstvami"
    ],
    "a": 1,
    "why": "Premiéra je prvé uvedenie inscenácie pred divákmi."
@@ -875,13 +875,14 @@
    "diff": 1,
    "q": "Kto je autorom básnického diela Hájnikova žena?",
    "opts": [
-    "Andrej Sládkovič",
+    "Svetozár Hurban Vajanský",
     "Pavol Országh Hviezdoslav",
-    "Ján Botto",
-    "Janko Kráľ"
+    "Jozef Gregor Tajovský",
+    "Andrej Sládkovič"
    ],
    "a": 1,
-   "why": "Hájnikovu ženu napísal Hviezdoslav."
+   "why": "Hájnikovu ženu napísal Hviezdoslav.",
+   "grp": "g-autori"
   },
   {
    "id": "sj-literatura-054",
@@ -905,15 +906,16 @@
    "sub": "slovenská literatúra",
    "lang": "sk",
    "diff": 2,
-   "q": "Ktorá spisovateľka napísala poviedku Ťapákovci?",
+   "q": "Ktorá spisovateľka je autorkou diela Ťapákovci?",
    "opts": [
-    "Hana Gregorová",
+    "Elena Maróthy-Šoltésová",
     "Ľudmila Podjavorinská",
     "Božena Slančíková-Timrava",
-    "Terézia Vansová"
+    "Mária Rázusová-Martáková"
    ],
    "a": 2,
-   "why": "Ťapákovci sú od Timravy."
+   "why": "Ťapákovci sú dielo Boženy Slančíkovej-Timravy.",
+   "grp": "g-autori"
   },
   {
    "id": "sj-literatura-056",
@@ -921,7 +923,7 @@
    "sub": "slovenská literatúra",
    "lang": "sk",
    "diff": 2,
-   "q": "Kto napísal lyricko-epickú báseň Marína?",
+   "q": "Kto je autorom básnickej skladby Marína?",
    "opts": [
     "Ján Botto",
     "Andrej Sládkovič",
@@ -929,7 +931,7 @@
     "Ján Hollý"
    ],
    "a": 1,
-   "why": "Marína je Sládkovičovo dielo."
+   "why": "Marína je básnická skladba Andreja Sládkoviča."
   },
   {
    "id": "sj-literatura-057",
@@ -1033,15 +1035,16 @@
    "sub": "slovenská literatúra",
    "lang": "sk",
    "diff": 3,
-   "q": "Označ nesprávnu dvojicu (autor – dielo).",
+   "q": "Ktorá dvojica autor – dielo je nesprávna?",
    "opts": [
-    "Pavol Országh Hviezdoslav – Ťapákovci",
+    "Andrej Sládkovič – Ťapákovci",
     "Martin Kukučín – Dom v stráni",
-    "Andrej Sládkovič – Marína",
+    "Pavol Országh Hviezdoslav – Hájnikova žena",
     "Ján Botto – Smrť Jánošíkova"
    ],
    "a": 0,
-   "why": "Ťapákovci sú od Timravy, nie od Hviezdoslava."
+   "why": "Ťapákovci sú dielo Boženy Slančíkovej-Timravy, nie Andreja Sládkoviča.",
+   "grp": "g-autori"
   },
   {
    "id": "sj-literatura-064",
@@ -1097,12 +1100,12 @@
    "sub": "svetová literatúra",
    "lang": "sk",
    "diff": 1,
-   "q": "Kto je autorom rozprávky Malý princ?",
+   "q": "Kto je autorom knihy Malý princ?",
    "opts": [
-    "Jules Verne",
+    "Jean de La Fontaine",
     "Antoine de Saint-Exupéry",
     "Hans Christian Andersen",
-    "Karel Čapek"
+    "Astrid Lindgrenová"
    ],
    "a": 1,
    "why": "Malého princa napísal Antoine de Saint-Exupéry."

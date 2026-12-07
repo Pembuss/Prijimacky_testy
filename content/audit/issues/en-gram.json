@@ -1,0 +1,258 @@
+[
+ {
+  "id": "en-gram-002",
+  "current": {
+   "q": "My sister plays ...... piano every evening.",
+   "opts": [
+    "a",
+    "the",
+    "an",
+    "no article"
+   ],
+   "a": "b",
+   "why": "S názvami hudobných nástrojov pri hraní sa používa the."
+  },
+  "issues": [
+   {
+    "type": "ambiguous",
+    "sev": 1,
+    "note": "V americkej angličtine je bežné aj 'plays piano' bez člena (Cambridge Grammar uvádza the s nástrojmi, ale AmE ho často vynecháva); 'no article' je teda čiastočne obhájiteľné.",
+    "fix": "Doplniť do why: „V britskej angličtine play the piano; v americkej sa člen niekedy vynecháva.“ alebo zmeniť dištraktor 'no article' na iný (napr. ponechať a, an, the + 'some')."
+   }
+  ]
+ },
+ {
+  "id": "en-gram-007",
+  "current": {
+   "q": "Anna studied ...... for the exam, so she passed.",
+   "opts": [
+    "hardly",
+    "harder",
+    "hardness",
+    "hard"
+   ],
+   "a": "d",
+   "why": "Hard je aj príslovka (usilovne); hardly znamená sotva."
+  },
+  "issues": [
+   {
+    "type": "ambiguous",
+    "sev": 2,
+    "note": "'Anna studied harder for the exam, so she passed.' je gramaticky správne (harder = usilovnejšie než predtým), takže dištraktor b je obhájiteľný.",
+    "fix": "Zadanie: „Anna studied very ...... for the exam, so she passed.“ (very harder nie je možné), alebo nahradiť 'harder' tvarom 'hardest'."
+   }
+  ]
+ },
+ {
+  "id": "en-gram-015",
+  "current": {
+   "q": "It is ...... to cross the road without looking.",
+   "opts": [
+    "danger",
+    "dangerous",
+    "dangerously",
+    "endanger"
+   ],
+   "a": "b",
+   "why": "Po it is nasleduje prídavné meno: dangerous."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Why je prehnane zovšeobecnené: po 'it is' môže nasledovať aj podstatné meno (It is a danger). Kľúč je správny.",
+    "fix": "why: „Po it is + to-infinitív tu potrebujeme prídavné meno: dangerous (nebezpečný).“"
+   }
+  ]
+ },
+ {
+  "id": "en-gram-036",
+  "current": {
+   "q": "Next summer I ...... visit my grandparents; we have already booked the tickets.",
+   "opts": [
+    "will",
+    "would",
+    "did",
+    "am going to"
+   ],
+   "a": "d",
+   "why": "Vopred pripravený plán - going to."
+  },
+  "issues": [
+   {
+    "type": "ambiguous",
+    "sev": 1,
+    "note": "'I will visit my grandparents next summer' je v bežnej angličtine prijateľné; kontext 'already booked' síce smeruje k going to, ale will nie je gramaticky chybné.",
+    "fix": "Nahradiť dištraktor 'will' tvarom 'visit' alebo 'visited'; alebo doplniť do why, že will by bol menej vhodný pre vopred dohodnutý plán."
+   }
+  ]
+ },
+ {
+  "id": "en-gram-039",
+  "current": {
+   "q": "English ...... in many countries around the world.",
+   "opts": [
+    "speaks",
+    "is speaking",
+    "has speak",
+    "is spoken"
+   ],
+   "a": "d",
+   "why": "Podmet sa nevykonáva dej - prítomné pasívum: is + 3. tvar."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Why obsahuje chybnú slovenčinu: „Podmet sa nevykonáva dej“ (zvratné sa navyše).",
+    "fix": "why: „Podmet (English) dej nevykonáva – prítomné pasívum: is + 3. tvar (spoken).“"
+   }
+  ]
+ },
+ {
+  "id": "en-gram-082",
+  "current": {
+   "q": "I'd like two ...... of water, please.",
+   "opts": [
+    "glass",
+    "glasses",
+    "glassis",
+    "glassing"
+   ],
+   "a": "b",
+   "why": "Počítateľná nádoba v množnom čísle: two glasses of water."
+  },
+  "issues": [
+   {
+    "type": "level",
+    "sev": 1,
+    "note": "Dištraktory \"glassis\" a \"glassing\" sú zjavne neexistujúce tvary, takže reálne sa vyberá len medzi glass/glasses; otázka je triviálna.",
+    "fix": "Nahradiť dištraktory napr. \"glass\", \"glasses\", \"glassful\", \"cups\" alebo zmeniť na \"two ...... of water\" s možnosťami glass / glasses / glasss / glass's."
+   }
+  ]
+ },
+ {
+  "id": "en-gram-087",
+  "current": {
+   "q": "He said, \"I am tired.\" -> He said that he ...... tired.",
+   "opts": [
+    "is",
+    "were",
+    "has been",
+    "was"
+   ],
+   "a": "d",
+   "why": "V nepriamej reči sa prítomný čas posúva do minulého."
+  },
+  "issues": [
+   {
+    "type": "ambiguous",
+    "sev": 1,
+    "note": "Podľa Cambridge English Grammar Today sa čas v nepriamej reči nemusí posúvať, ak situácia stále platí; \"He said that he is tired\" je obhájiteľné, keďže chýba časový kontext.",
+    "fix": "Doplniť časový posun: \"Yesterday he said, \\\"I am tired.\\\" -> He said that he ...... tired.\""
+   },
+   {
+    "type": "blind_unclear",
+    "sev": 2,
+    "note": "zamýšľané a (was, backshift); bez kontextu je však gramaticky prijateľné aj c (is)",
+    "fix": ""
+   },
+   {
+    "type": "DIRECTIVE",
+    "sev": 3,
+    "note": "ROZHODNUTIE: pridaj do zadania minulý časový kontext (napr. „Yesterday Tom said ...“), aby bol posun času jednoznačný a „is/will/has“ nebolo prijateľné.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-gram-088",
+  "current": {
+   "q": "She said, \"I will call you.\" -> She said she ...... call me.",
+   "opts": [
+    "would",
+    "will",
+    "can",
+    "did"
+   ],
+   "a": "a",
+   "why": "Will sa v nepriamej reči mení na would."
+  },
+  "issues": [
+   {
+    "type": "ambiguous",
+    "sev": 1,
+    "note": "Bez časového kontextu je \"She said she will call me\" prijateľné (sľub stále platí, backshift je nepovinný); dištraktor b je obhájiteľný.",
+    "fix": "Doplniť: \"Last week she said, \\\"I will call you.\\\" -> She said she ...... call me.\" (a dištraktor \"will\" prípadne nahradiť \"shall\")."
+   },
+   {
+    "type": "blind_unclear",
+    "sev": 2,
+    "note": "zamýšľané a (would); ak sľub stále platí, je prijateľné aj b (will)",
+    "fix": ""
+   },
+   {
+    "type": "DIRECTIVE",
+    "sev": 3,
+    "note": "ROZHODNUTIE: pridaj do zadania minulý časový kontext (napr. „Last week Anna promised ...“), aby bol posun času jednoznačný.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-gram-089",
+  "current": {
+   "q": "He said, \"I have finished.\" -> He said that he ...... finished.",
+   "opts": [
+    "has",
+    "have",
+    "had",
+    "was"
+   ],
+   "a": "c",
+   "why": "Prítomný perfektum sa v nepriamej reči mení na past perfect."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Vo why je gramatická chyba \"Prítomný perfektum\" (perfektum je stredného rodu); navyše bez časového kontextu je \"has finished\" pri nepovinnom backshifte obhájiteľné.",
+    "fix": "why: \"Predprítomný čas (present perfect) sa v nepriamej reči mení na predminulý (past perfect).\" Zadanie: \"Yesterday he said, \\\"I have finished.\\\" -> ...\""
+   },
+   {
+    "type": "blind_unclear",
+    "sev": 2,
+    "note": "zamýšľané a (had); bez backshiftu je prijateľné aj b (has)",
+    "fix": ""
+   },
+   {
+    "type": "DIRECTIVE",
+    "sev": 3,
+    "note": "ROZHODNUTIE: pridaj do zadania minulý časový kontext a oprav `why` (perfektum je stredného rodu: „Prítomný perfektum sa ... mení“).",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-gram-099",
+  "current": {
+   "q": "I'm waiting ...... the bus.",
+   "opts": [
+    "to",
+    "at",
+    "for",
+    "on"
+   ],
+   "a": "c",
+   "why": "Závislá predložka: wait for."
+  },
+  "issues": [
+   {
+    "type": "ambiguous",
+    "sev": 1,
+    "note": "\"wait on\" sa v americkej angličtine neformálne používa vo význame \"wait for\" (Cambridge Dictionary), a \"waiting on the bus\" môže znamenať aj čakanie vo vnútri autobusu; dištraktor d je čiastočne obhájiteľný.",
+    "fix": "Nahradiť možnosť \"on\" možnosťou \"from\" (to / at / for / from)."
+   }
+  ]
+ }
+]

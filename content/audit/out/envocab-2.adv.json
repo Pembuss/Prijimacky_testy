@@ -1,0 +1,296 @@
+{
+ "en-vocab-052": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-053": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-054": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-055": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-056": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-057": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-058": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "'A dog wagged its tail happily' – neurčitý člen pôsobí neprirodzene v izolovanej vete; prirodzenejšie je 'The dog'. Kľúč je správny.",
+  "fix": "Doplň.  The dog wagged ...... tail happily."
+ },
+ "en-vocab-059": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-060": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-061": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-062": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-063": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-064": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-065": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-066": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-067": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-068": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-069": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-070": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-071": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-072": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-073": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-074": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-075": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-076": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-077": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-078": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "V dialógu sú nekontrahované tvary ('You are welcome.'), čo v hovorenej angličtine znie strnulo; ustálené je 'You're welcome.' Kľúč je správny.",
+  "fix": "Možnosti: \"I'm sorry.\" / \"You're welcome.\" / \"Excuse me.\" / \"Good luck.\""
+ },
+ "en-vocab-079": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-080": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Dialóg bez kontrakcií ('I am sorry I am late.' – 'Do not worry about it.') je neprirodzený; v reči sa hovorí 'I'm sorry I'm late' – 'Don't worry about it.' Kľúč je správny.",
+  "fix": "'I'm sorry I'm late.' — ......  ; možnosť d: \"Don't worry about it.\", a: \"You're welcome.\""
+ },
+ "en-vocab-081": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-082": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-083": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-084": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-085": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-086": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-087": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-088": {
+  "v": "hint",
+  "sev": 1,
+  "note": "Tri dištraktory majú rovnakú šablónu 'someone very + adj.', iba správna možnosť má odlišnú štruktúru ('someone you can trust') – dá sa uhádnuť podľa formy.",
+  "fix": "Zjednotiť formu, napr.: 'someone you can laugh with' / 'someone with a lot of money' / 'someone who rarely speaks' / 'someone you can trust'."
+ },
+ "en-vocab-089": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-090": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-091": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Poradie slov v zátvorke v zadaní nezodpovedá poradiu možností (možnosti boli premiešané), čo môže zmiasť žiaka. Zátvorka: sister, uncle, cousin, teacher; možnosti: sister, uncle, teacher, cousin.",
+  "fix": "Odstrániť zátvorku so zoznamom zo zadania: 'Which word is different?' (slová sú v možnostiach), alebo zosúladiť poradie so zoznamom možností."
+ },
+ "en-vocab-092": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-093": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Poradie slov v zátvorke v zadaní nezodpovedá poradiu možností (možnosti boli premiešané), čo môže zmiasť žiaka. Zátvorka: Monday, July, Friday, Sunday; možnosti: July, Monday, Friday, Sunday.",
+  "fix": "Odstrániť zátvorku so zoznamom zo zadania: 'Which word is different?' (slová sú v možnostiach), alebo zosúladiť poradie so zoznamom možností."
+ },
+ "en-vocab-094": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Poradie slov v zátvorke v zadaní nezodpovedá poradiu možností (možnosti boli premiešané), čo môže zmiasť žiaka. Zátvorka: fridge, cooker, sofa, microwave; možnosti: fridge, sofa, cooker, microwave.",
+  "fix": "Odstrániť zátvorku so zoznamom zo zadania: 'Which word is different?' (slová sú v možnostiach), alebo zosúladiť poradie so zoznamom možností."
+ },
+ "en-vocab-095": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-096": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Dištraktor b 'Bring me a pencil, thank.' obsahuje zjavnú chybu ('thank' namiesto 'thanks/please'), takže sa vylúči bez znalosti rozdielu lend/borrow; ostatné možnosti končia 'please'.",
+  "fix": "b: 'Bring me a pencil, please.'"
+ },
+ "en-vocab-097": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-098": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-099": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-100": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

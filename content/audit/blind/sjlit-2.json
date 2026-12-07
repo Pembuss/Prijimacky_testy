@@ -1,0 +1,357 @@
+{
+ "pack": "sjlit-2",
+ "cat": "sj",
+ "passages": {},
+ "questions": [
+  {
+   "id": "sj-literatura-036",
+   "q": "Označ nesprávnu dvojicu (literárny druh – žáner).",
+   "opts": [
+    "epika – bájka",
+    "lyrika – óda",
+    "lyrika – povesť",
+    "dráma – komédia"
+   ]
+  },
+  {
+   "id": "sj-literatura-037",
+   "q": "Čo je typické pre umeleckú literatúru?",
+   "opts": [
+    "Obsahuje iba odborné termíny a vzorce.",
+    "Jej cieľom je výlučne podať návod na činnosť.",
+    "Podáva len overené fakty bez obrazných pomenovaní.",
+    "Autor využíva fantáziu a vytvára fiktívny svet pomocou umeleckých prostriedkov."
+   ]
+  },
+  {
+   "id": "sj-literatura-038",
+   "q": "Ako sa nazýva epicko-lyrická báseň s dramatickým dejom, často s tajomným alebo tragickým koncom?",
+   "opts": [
+    "óda",
+    "bájka",
+    "balada",
+    "aforizmus"
+   ]
+  },
+  {
+   "id": "sj-literatura-039",
+   "q": "Čím sa ľudová slovesnosť líši od umeleckej literatúry?",
+   "opts": [
+    "Nepozná sa autor, šírila sa ústnym podaním.",
+    "Vždy je písaná veršom a rýmovaná.",
+    "Má vždy jedného známeho autora.",
+    "Vznikla až v 20. storočí."
+   ]
+  },
+  {
+   "id": "sj-literatura-040",
+   "q": "Čo je rým?",
+   "opts": [
+    "opakovanie slova na začiatku verša",
+    "spojenie dvoch veršov do jednej vety",
+    "zhoda hlások na konci veršov",
+    "počet slabík v jednom verši"
+   ]
+  },
+  {
+   "id": "sj-literatura-041",
+   "q": "Ktorá dvojica slov tvorí rým?",
+   "opts": [
+    "noc – deň",
+    "lúka – múka",
+    "voda – hora",
+    "more – moje"
+   ]
+  },
+  {
+   "id": "sj-literatura-042",
+   "q": "Aký rým majú verše, ktorých koncové slová sú: sneh – hory – breh – dvory?",
+   "opts": [
+    "striedavý (abab)",
+    "obkročný (abba)",
+    "združený (aabb)",
+    "bez rýmu"
+   ]
+  },
+  {
+   "id": "sj-literatura-043",
+   "q": "Aký rým majú verše, ktorých koncové slová sú: kvet – sneh – breh – svet?",
+   "opts": [
+    "združený (aabb)",
+    "striedavý (abab)",
+    "obkročný (abba)",
+    "bez rýmu"
+   ]
+  },
+  {
+   "id": "sj-literatura-044",
+   "q": "Ako sa nazýva skupina veršov, ktorá tvorí ucelenú časť básne?",
+   "opts": [
+    "dejstvo",
+    "odsek",
+    "strofa",
+    "kapitola"
+   ]
+  },
+  {
+   "id": "sj-literatura-045",
+   "q": "Čo je rytmus vo verši?",
+   "opts": [
+    "zhoda hlások na konci veršov",
+    "pravidelné striedanie dôrazných a nedôrazných slabík",
+    "skupina viacerých veršov",
+    "opakovanie slova v básni"
+   ]
+  },
+  {
+   "id": "sj-literatura-046",
+   "q": "Kto vedie nácvik divadelného predstavenia a rozhoduje o jeho umeleckej podobe?",
+   "opts": [
+    "scenárista",
+    "režisér",
+    "dramaturg",
+    "herec"
+   ]
+  },
+  {
+   "id": "sj-literatura-047",
+   "q": "Čo je úlohou dramaturga v divadle?",
+   "opts": [
+    "vyberať hru, upravovať text a pripravovať repertoár",
+    "predávať vstupenky",
+    "navrhovať kostýmy a kulisy",
+    "hrať hlavné úlohy"
+   ]
+  },
+  {
+   "id": "sj-literatura-048",
+   "q": "Čo je scenár?",
+   "opts": [
+    "záznam z nakrúcania",
+    "báseň o filmovom hrdinovi",
+    "písomná predloha filmu s dialógmi a popisom scén",
+    "hodnotenie filmu kritikom"
+   ]
+  },
+  {
+   "id": "sj-literatura-049",
+   "q": "Čo sú kulisy?",
+   "opts": [
+    "texty hercov",
+    "javiskové dekorácie vytvárajúce prostredie hry",
+    "opona a svetlá",
+    "hudobný sprievod"
+   ]
+  },
+  {
+   "id": "sj-literatura-050",
+   "q": "Ako sa nazýva divadelné vyjadrenie bez slov, len gestami, mimikou a pohybom?",
+   "opts": [
+    "pantomíma",
+    "recitácia",
+    "prológ",
+    "monológ"
+   ]
+  },
+  {
+   "id": "sj-literatura-051",
+   "q": "Čo je premiéra?",
+   "opts": [
+    "prestávka medzi dejstvami",
+    "prvé verejné uvedenie divadelného predstavenia",
+    "generálna skúška bez divákov",
+    "posledné uvedenie hry"
+   ]
+  },
+  {
+   "id": "sj-literatura-052",
+   "q": "Ako sa nazývajú základné časti drámy oddelené spravidla zmenou scény alebo oponou?",
+   "opts": [
+    "verše",
+    "dejstvá",
+    "strofy",
+    "kapitoly"
+   ]
+  },
+  {
+   "id": "sj-literatura-053",
+   "q": "Kto je autorom básnického diela Hájnikova žena?",
+   "opts": [
+    "Andrej Sládkovič",
+    "Pavol Országh Hviezdoslav",
+    "Janko Kráľ",
+    "Ján Botto"
+   ]
+  },
+  {
+   "id": "sj-literatura-054",
+   "q": "Kto je autorom prózy Dom v stráni?",
+   "opts": [
+    "Jozef Gregor-Tajovský",
+    "Janko Jesenský",
+    "Božena Slančíková-Timrava",
+    "Martin Kukučín"
+   ]
+  },
+  {
+   "id": "sj-literatura-055",
+   "q": "Ktorá spisovateľka napísala poviedku Ťapákovci?",
+   "opts": [
+    "Terézia Vansová",
+    "Božena Slančíková-Timrava",
+    "Ľudmila Podjavorinská",
+    "Hana Gregorová"
+   ]
+  },
+  {
+   "id": "sj-literatura-056",
+   "q": "Kto napísal lyricko-epickú báseň Marína?",
+   "opts": [
+    "Samo Chalupka",
+    "Ján Hollý",
+    "Andrej Sládkovič",
+    "Ján Botto"
+   ]
+  },
+  {
+   "id": "sj-literatura-057",
+   "q": "Kto je autorom básne Smrť Jánošíkova?",
+   "opts": [
+    "Janko Kráľ",
+    "Ján Botto",
+    "Andrej Sládkovič",
+    "Ján Kollár"
+   ]
+  },
+  {
+   "id": "sj-literatura-058",
+   "q": "Ktorý autor napísal baladickú báseň Zakliata panna vo Váhu a divný Janko?",
+   "opts": [
+    "Ján Hollý",
+    "Pavol Országh Hviezdoslav",
+    "Janko Kráľ",
+    "Ján Botto"
+   ]
+  },
+  {
+   "id": "sj-literatura-059",
+   "q": "Ktorý básnik je autorom zbierky Zvony?",
+   "opts": [
+    "Miroslav Válek",
+    "Ivan Krasko",
+    "Milan Rúfus",
+    "Ľubomír Feldek"
+   ]
+  },
+  {
+   "id": "sj-literatura-060",
+   "q": "Ktorý autor napísal novelu Malka?",
+   "opts": [
+    "Alfonz Bednár",
+    "Dobroslav Chrobák",
+    "Ladislav Mňačko",
+    "František Švantner"
+   ]
+  },
+  {
+   "id": "sj-literatura-061",
+   "q": "Kto zozbieral a vydal Prostonárodné slovenské povesti?",
+   "opts": [
+    "Pavol Dobšinský",
+    "Ján Kollár",
+    "Ľudovít Štúr",
+    "Samo Chalupka"
+   ]
+  },
+  {
+   "id": "sj-literatura-062",
+   "q": "Kto je autorom románu Evanjelium čatára Matúša?",
+   "opts": [
+    "Peter Jilemnický",
+    "Alfonz Bednár",
+    "Vladimír Mináč",
+    "Ladislav Ťažký"
+   ]
+  },
+  {
+   "id": "sj-literatura-063",
+   "q": "Označ nesprávnu dvojicu (autor – dielo).",
+   "opts": [
+    "Andrej Sládkovič – Marína",
+    "Pavol Országh Hviezdoslav – Ťapákovci",
+    "Martin Kukučín – Dom v stráni",
+    "Ján Botto – Smrť Jánošíkova"
+   ]
+  },
+  {
+   "id": "sj-literatura-064",
+   "q": "Kto roku 1843 stál pri kodifikácii spisovnej slovenčiny na základe stredoslovenského nárečia?",
+   "opts": [
+    "Anton Bernolák",
+    "Ján Hollý",
+    "Ľudovít Štúr",
+    "Pavol Dobšinský"
+   ]
+  },
+  {
+   "id": "sj-literatura-065",
+   "q": "Kto je autorom románu Robinson Crusoe?",
+   "opts": [
+    "Jonathan Swift",
+    "Jules Verne",
+    "Daniel Defoe",
+    "Mark Twain"
+   ]
+  },
+  {
+   "id": "sj-literatura-066",
+   "q": "Kto je autorom Gulliverových ciest?",
+   "opts": [
+    "Daniel Defoe",
+    "Hans Christian Andersen",
+    "Jonathan Swift",
+    "Karel Čapek"
+   ]
+  },
+  {
+   "id": "sj-literatura-067",
+   "q": "Kto je autorom rozprávky Malý princ?",
+   "opts": [
+    "Karel Čapek",
+    "Jules Verne",
+    "Antoine de Saint-Exupéry",
+    "Hans Christian Andersen"
+   ]
+  },
+  {
+   "id": "sj-literatura-068",
+   "q": "Ktorý spisovateľ napísal dobrodružný román Dvadsaťtisíc míľ pod morom?",
+   "opts": [
+    "Mark Twain",
+    "Daniel Defoe",
+    "Jules Verne",
+    "Jonathan Swift"
+   ]
+  },
+  {
+   "id": "sj-literatura-069",
+   "q": "Ktorý spisovateľ napísal rozprávku Malá morská víla?",
+   "opts": [
+    "Jules Verne",
+    "Hans Christian Andersen",
+    "Karel Čapek",
+    "Antoine de Saint-Exupéry"
+   ]
+  },
+  {
+   "id": "sj-literatura-070",
+   "q": "Ktorý spisovateľ napísal divadelnú hru R.U.R., v ktorej sa objavilo slovo robot?",
+   "opts": [
+    "Jules Verne",
+    "Daniel Defoe",
+    "Karel Čapek",
+    "Jonathan Swift"
+   ]
+  }
+ ]
+}

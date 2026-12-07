@@ -1,0 +1,233 @@
+{
+ "en-gram-034": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/past-continuous-i-was-working",
+  "evidence": "Past continuous (was skiing) = background action; past simple (broke) = shorter completed action that interrupts it.",
+  "note": ""
+ },
+ "en-gram-035": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/will",
+  "evidence": "Will is used for offers/decisions made at the moment of speaking: 'I'll help you.'",
+  "note": ""
+ },
+ "en-gram-036": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/be-going-to",
+  "evidence": "Be going to = plans/intentions decided before speaking; tickets already booked = prior plan.",
+  "note": "will je gramaticky možné, ale pre vopred rozhodnutý plán je štandardná odpoveď going to (Cambridge rozlišuje)."
+ },
+ "en-gram-037": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/as-soon-as",
+  "evidence": "In time clauses (as soon as, when) referring to the future we use present simple, not will.",
+  "note": ""
+ },
+ "en-gram-038": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/will",
+  "evidence": "Will for predictions based on opinion, often after I think.",
+  "note": ""
+ },
+ "en-gram-039": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/passive-be-done",
+  "evidence": "Present simple passive: am/is/are + past participle (English is spoken).",
+  "note": ""
+ },
+ "en-gram-040": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/passive-be-done",
+  "evidence": "Past simple passive: was/were + past participle; finished past time (in 1998).",
+  "note": ""
+ },
+ "en-gram-041": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/passive-be-done",
+  "evidence": "Future passive: will be + past participle; agent introduced by 'by the mayor'.",
+  "note": ""
+ },
+ "en-gram-042": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/passive-be-done",
+  "evidence": "Past passive plural: were + past participle (photos were taken ... last year).",
+  "note": ""
+ },
+ "en-gram-043": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/passive-be-done",
+  "evidence": "Present perfect passive has/have been + pp; 'money' uncountable -> singular has; 'so far' -> present perfect.",
+  "note": ""
+ },
+ "en-gram-044": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/must",
+  "evidence": "Must expresses obligation/necessity (rules, laws).",
+  "note": ""
+ },
+ "en-gram-045": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/modals-obligation-necessity",
+  "evidence": "Don't have to = no obligation/not necessary; mustn't = prohibition.",
+  "note": ""
+ },
+ "en-gram-046": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/modals-obligation-necessity",
+  "evidence": "Mustn't expresses prohibition (it is forbidden).",
+  "note": ""
+ },
+ "en-gram-047": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/could",
+  "evidence": "Could = general ability in the past.",
+  "note": ""
+ },
+ "en-gram-048": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/must",
+  "evidence": "Can't = deduction that something is impossible; must = deduction that something is certain.",
+  "note": ""
+ },
+ "en-gram-049": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/must",
+  "evidence": "Must = logical deduction, being sure something is true.",
+  "note": ""
+ },
+ "en-gram-050": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/comparison-adjectives-bigger-biggest-more-and-most",
+  "evidence": "One-syllable adjectives: -er comparative + than (taller than).",
+  "note": ""
+ },
+ "en-gram-051": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/comparison-adjectives-bigger-biggest-more-and-most",
+  "evidence": "Long adjectives: the most + adjective for superlative; 'ever seen' -> superlative.",
+  "note": ""
+ },
+ "en-gram-052": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/comparison-adjectives-bigger-biggest-more-and-most",
+  "evidence": "Irregular: good - better - best; comparative with than.",
+  "note": ""
+ },
+ "en-gram-053": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/comparison-adjectives-bigger-biggest-more-and-most",
+  "evidence": "Double comparative: the + comparative ..., the + comparative (the more..., the better).",
+  "note": ""
+ },
+ "en-gram-054": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/less-and-the-least",
+  "evidence": "Less + adjective + than = comparison of inferiority; fewer only with plural nouns.",
+  "note": ""
+ },
+ "en-gram-056": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals-if",
+  "evidence": "First conditional: if + present simple, will + infinitive (real future possibility).",
+  "note": ""
+ },
+ "en-gram-057": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals-if",
+  "evidence": "Second conditional: if + past simple, would + infinitive (hypothetical present).",
+  "note": ""
+ },
+ "en-gram-058": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals-if",
+  "evidence": "Third conditional: if + past perfect, would have + past participle.",
+  "note": ""
+ },
+ "en-gram-059": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals-if",
+  "evidence": "Second conditional: would + infinitive in main clause, past simple (were) in if-clause.",
+  "note": ""
+ },
+ "en-gram-060": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals-if",
+  "evidence": "Third conditional: if + past perfect (hadn't missed), wouldn't have + pp.",
+  "note": ""
+ },
+ "en-gram-061": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/nothing",
+  "evidence": "Nothing = not anything; used with affirmative verb (There is nothing). 'Completely empty'.",
+  "note": ""
+ },
+ "en-gram-062": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/nobody-no-one",
+  "evidence": "Nobody takes a singular verb and is already negative (no double negative).",
+  "note": ""
+ },
+ "en-gram-063": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/everybody-everyone",
+  "evidence": "Everybody/everyone takes a singular verb; 'yesterday' -> past simple was.",
+  "note": ""
+ },
+ "en-gram-064": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/at",
+  "evidence": "At is used with clock times (at 8 o'clock).",
+  "note": ""
+ },
+ "en-gram-065": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/on",
+  "evidence": "On is used with dates and days (on 14 March).",
+  "note": ""
+ },
+ "en-gram-066": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/in",
+  "evidence": "In is used with years, months, centuries (in 2010).",
+  "note": ""
+ },
+ "en-gram-067": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/dictionary/english/afraid",
+  "evidence": "afraid (of): feeling fear, e.g. afraid of spiders/the dark.",
+  "note": ""
+ }
+}

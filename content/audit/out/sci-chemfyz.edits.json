@@ -1,0 +1,61 @@
+{
+  "sci-chemfyz-001": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Odstránená prezrádzajúca zátvorka, možnosti zjednotené dĺžkou a štýlom."
+  },
+  "sci-chemfyz-005": {
+    "changed": [
+      "opts",
+      "why"
+    ],
+    "note": "Dištraktory predĺžené do rovnakého štýlu ako správna odpoveď."
+  },
+  "sci-chemfyz-007": {
+    "changed": [
+      "opts",
+      "why"
+    ],
+    "note": "Vymyslené značky nahradené skutočnými značkami prvkov."
+  },
+  "sci-chemfyz-010": {
+    "changed": [
+      "q"
+    ],
+    "note": "Opravený slovosled zadania."
+  },
+  "sci-chemfyz-015": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory nahradené podobne dlhými menami vedcov."
+  },
+  "sci-chemfyz-023": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Možnosti zjednotené dĺžkou a štýlom (bez „naň pôsobiaca“)."
+  },
+  "sci-chemfyz-059": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Správna odpoveď skrátená, dištraktory predĺžené na podobnú dĺžku."
+  },
+  "sci-chemfyz-061": {
+    "changed": [
+      "sub",
+      "q",
+      "opts",
+      "why"
+    ],
+    "note": "Duplicita s 022 (jednotka sily) nahradená otázkou na jednotku výkonu; sub zmenené na power."
+  },
+  "sci-chemfyz-066": {
+    "changed": [
+      "q"
+    ],
+    "note": "Fyzikálne presná formulácia (váhu má teleso, nie hmotnosť)."
+  }
+}

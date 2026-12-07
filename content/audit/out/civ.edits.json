@@ -1,0 +1,104 @@
+{
+  "civ-003": {
+    "changed": [
+      "why"
+    ],
+    "note": "Odstránený pleonazmus vo vysvetlení."
+  },
+  "civ-012": {
+    "changed": [
+      "why"
+    ],
+    "note": "Spresnené vysvetlenie – Banská Bystrica bola centrom, nie jediným miestom vypuknutia."
+  },
+  "civ-013": {
+    "changed": [
+      "why"
+    ],
+    "note": "Opravený nepresný údaj o „piatich štátoch“ vo vysvetlení."
+  },
+  "civ-021": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Skrátená správna odpoveď a predĺžené dištraktory na podobnú dĺžku."
+  },
+  "civ-023": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory predĺžené na dĺžku správnej odpovede."
+  },
+  "civ-025": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory predĺžené a zjednotené štruktúrou (dvojčlenné so spojkou „a“)."
+  },
+  "civ-027": {
+    "changed": [
+      "why"
+    ],
+    "note": "Opravené tvrdenie, že Banič padák vynašiel (padáky existovali skôr)."
+  },
+  "civ-032": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory predĺžené a zjednotené štruktúrou „X a Y“."
+  },
+  "civ-046": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Distractors lengthened to match the correct answer."
+  },
+  "civ-048": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Opravený pravopis mena Salvador Dalí."
+  },
+  "civ-057": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Distractors lengthened to similar length and style."
+  },
+  "civ-058": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Distractors lengthened and made parallel in style."
+  },
+  "civ-059": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Distractors rewritten in the same definitional style and length."
+  },
+  "civ-062": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Distractors lengthened to similar length."
+  },
+  "civ-065": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Distractors lengthened to match the correct answer."
+  },
+  "civ-066": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Distractors lengthened; all now contain a name so the named option is not a giveaway."
+  },
+  "civ-068": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Distractors lengthened to similar length."
+  }
+}

@@ -1,0 +1,121 @@
+{
+ "civ-003": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Prezident_Slovenskej_republiky",
+  "evidence": "Prezidenta volia občania Slovenska od roku 1999 v priamych voľbách tajným hlasovaním.",
+  "note": ""
+ },
+ "civ-012": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Slovenské_národné_povstanie",
+  "evidence": "Začalo sa 29. augusta 1944 ako obrana pred nemeckými okupačnými jednotkami.",
+  "note": ""
+ },
+ "civ-013": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Warsaw_Pact_invasion_of_Czechoslovakia",
+  "evidence": "On 20–21 August 1968, the Czechoslovak Socialist Republic was jointly invaded by four fellow Warsaw Pact countries.",
+  "note": ""
+ },
+ "civ-021": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Daň_z_pridanej_hodnoty",
+  "evidence": "základný druh univerzálnej nepriamej dane; konečný spotrebiteľ daň ... zaplatí v cene výrobku",
+  "note": ""
+ },
+ "civ-023": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Hoax",
+  "evidence": "Hoax je anglické slovo, ktoré znamená podvod (klamstvo)",
+  "note": ""
+ },
+ "civ-025": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Cyberbullying",
+  "evidence": "recommends recording everything; solutions may be found if the parent, teacher, and victim work together",
+  "note": "zdroj odporúča zaznamenať dôkazy a zapojiť rodiča/učiteľa; ostatné možnosti sú zjavne nevhodné"
+ },
+ "civ-027": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Štefan_Banič",
+  "evidence": "25. augusta 1914 vydal Americký patentový úrad vo Washingtone patent na Baničov padák pod číslom 1 108 484.",
+  "note": ""
+ },
+ "civ-032": {
+  "ans": "c",
+  "how": "source",
+  "src": "text civ:p1",
+  "evidence": "Zastupiteľstvo schvaľuje rozpočet obce a všeobecne záväzné nariadenia",
+  "note": ""
+ },
+ "civ-046": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Tax",
+  "evidence": "a mandatory financial charge or levy ... to support government spending and public expenditures",
+  "note": ""
+ },
+ "civ-048": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/The_Starry_Night",
+  "evidence": "The Starry Night is an oil-on-canvas painting by the Dutch Post-Impressionist painter Vincent van Gogh.",
+  "note": ""
+ },
+ "civ-057": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Multi-factor_authentication",
+  "evidence": "in cases where exactly two types of evidence are to be supplied",
+  "note": ""
+ },
+ "civ-058": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Malware",
+  "evidence": "any software intentionally designed to cause disruption or destruction",
+  "note": ""
+ },
+ "civ-059": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Cyberbullying",
+  "evidence": "an aggressive, intentional act or behavior ... carried out ... using electronic contact, repeatedly and over time",
+  "note": ""
+ },
+ "civ-062": {
+  "ans": "c",
+  "how": "source",
+  "src": "text civ:p4",
+  "evidence": "This separation of powers prevents any one person or group from becoming too strong.",
+  "note": ""
+ },
+ "civ-065": {
+  "ans": "a",
+  "how": "source",
+  "src": "text civ:p5",
+  "evidence": "began in ancient Greece more than two thousand years ago, in a place called Olympia",
+  "note": ""
+ },
+ "civ-066": {
+  "ans": "d",
+  "how": "source",
+  "src": "text civ:p5",
+  "evidence": "revived in 1896 in Athens, thanks to a Frenchman, Pierre de Coubertin",
+  "note": ""
+ },
+ "civ-068": {
+  "ans": "d",
+  "how": "source",
+  "src": "text civ:p6",
+  "evidence": "Before sharing a news story, a careful reader checks who wrote it",
+  "note": ""
+ }
+}

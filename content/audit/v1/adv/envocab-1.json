@@ -1,0 +1,756 @@
+{
+ "pack": "envocab-1",
+ "passages": {},
+ "questions": [
+  {
+   "id": "en-vocab-001",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  Please ...... your shoes before you come into the house.",
+   "opts": [
+    "take off",
+    "put on",
+    "give up",
+    "look after"
+   ],
+   "correct": "a",
+   "why": "take off = vyzuť, vyzliecť."
+  },
+  {
+   "id": "en-vocab-002",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  It is very cold outside, so ...... your warm jacket.",
+   "opts": [
+    "take off",
+    "put on",
+    "give up",
+    "look at"
+   ],
+   "correct": "b",
+   "why": "put on = obliecť si."
+  },
+  {
+   "id": "en-vocab-003",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  Could you ...... my cat while I am on holiday?",
+   "opts": [
+    "look for",
+    "look at",
+    "look after",
+    "look up"
+   ],
+   "correct": "c",
+   "why": "look after = starať sa o niekoho."
+  },
+  {
+   "id": "en-vocab-004",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  My father decided to ...... smoking last year.",
+   "opts": [
+    "give in",
+    "give out",
+    "give away",
+    "give up"
+   ],
+   "correct": "d",
+   "why": "give up = vzdať sa, prestať s niečím."
+  },
+  {
+   "id": "en-vocab-005",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  It is dark in here. Please ...... the light.",
+   "opts": [
+    "turn on",
+    "turn into",
+    "turn over",
+    "turn round"
+   ],
+   "correct": "a",
+   "why": "turn on = zapnúť, rozsvietiť."
+  },
+  {
+   "id": "en-vocab-006",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  I do not know this word, so I will ...... it up in a dictionary.",
+   "opts": [
+    "take",
+    "look",
+    "put",
+    "give"
+   ],
+   "correct": "b",
+   "why": "look up = vyhľadať (v slovníku)."
+  },
+  {
+   "id": "en-vocab-007",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  The bus ...... on the way to school, so we had to walk.",
+   "opts": [
+    "broke off",
+    "broke out",
+    "broke down",
+    "broke in"
+   ],
+   "correct": "c",
+   "why": "break down = pokaziť sa (o stroji, vozidle)."
+  },
+  {
+   "id": "en-vocab-008",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  The football match was ...... until Saturday because of heavy rain.",
+   "opts": [
+    "put on",
+    "put up",
+    "put in",
+    "put off"
+   ],
+   "correct": "d",
+   "why": "put off = odložiť na neskôr."
+  },
+  {
+   "id": "en-vocab-009",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  Ann and Tom said ...... coming to the party tonight.",
+   "opts": [
+    "they're",
+    "their",
+    "there",
+    "them"
+   ],
+   "correct": "a",
+   "why": "they're = they are; their = ich; there = tam."
+  },
+  {
+   "id": "en-vocab-010",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  I need a cup of ...... to bake a cake.",
+   "opts": [
+    "flower",
+    "flour",
+    "floor",
+    "flavour"
+   ],
+   "correct": "b",
+   "why": "flour = múka; flower = kvet; floor = podlaha."
+  },
+  {
+   "id": "en-vocab-011",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  She put the beautiful ...... in a vase on the table.",
+   "opts": [
+    "flour",
+    "floor",
+    "flower",
+    "flavour"
+   ],
+   "correct": "c",
+   "why": "flower = kvet."
+  },
+  {
+   "id": "en-vocab-012",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  We swam in the ...... every day on our holiday.",
+   "opts": [
+    "see",
+    "seen",
+    "said",
+    "sea"
+   ],
+   "correct": "d",
+   "why": "sea = more; see = vidieť."
+  },
+  {
+   "id": "en-vocab-013",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  ...... is my pen? I cannot find it anywhere.",
+   "opts": [
+    "Where",
+    "Wear",
+    "Were",
+    "Ware"
+   ],
+   "correct": "a",
+   "why": "Where = kde; wear = nosiť (oblečenie)."
+  },
+  {
+   "id": "en-vocab-014",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  After the long war, there was ...... in the country.",
+   "opts": [
+    "piece",
+    "peace",
+    "pace",
+    "place"
+   ],
+   "correct": "b",
+   "why": "peace = mier; piece = kus."
+  },
+  {
+   "id": "en-vocab-015",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  Walk ...... the bank and then turn left at the traffic lights.",
+   "opts": [
+    "passed",
+    "pass",
+    "past",
+    "passes"
+   ],
+   "correct": "c",
+   "why": "past (predložka) = okolo, popri; passed je sloveso v minulom čase."
+  },
+  {
+   "id": "en-vocab-016",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  The strong wind ...... the tree down during the storm last night.",
+   "opts": [
+    "blue",
+    "blow",
+    "blown",
+    "blew"
+   ],
+   "correct": "d",
+   "why": "blew = minulý čas od blow; blue = modrá."
+  },
+  {
+   "id": "en-vocab-017",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  I have to ...... my homework before dinner.",
+   "opts": [
+    "do",
+    "make",
+    "take",
+    "put"
+   ],
+   "correct": "a",
+   "why": "do homework = robiť domácu úlohu."
+  },
+  {
+   "id": "en-vocab-018",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  Please do not ...... so much noise in the library.",
+   "opts": [
+    "do",
+    "make",
+    "take",
+    "put"
+   ],
+   "correct": "b",
+   "why": "make noise = robiť hluk."
+  },
+  {
+   "id": "en-vocab-019",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  Let us ...... a break and eat a snack.",
+   "opts": [
+    "make",
+    "do",
+    "take",
+    "get"
+   ],
+   "correct": "c",
+   "why": "take a break = dať si prestávku."
+  },
+  {
+   "id": "en-vocab-020",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  She wants to ...... a photo of the old castle.",
+   "opts": [
+    "make",
+    "do",
+    "keep",
+    "take"
+   ],
+   "correct": "d",
+   "why": "take a photo = urobiť fotku."
+  },
+  {
+   "id": "en-vocab-021",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  My brother ...... a big mistake in the test.",
+   "opts": [
+    "made",
+    "did",
+    "took",
+    "got"
+   ],
+   "correct": "a",
+   "why": "make a mistake = urobiť chybu."
+  },
+  {
+   "id": "en-vocab-022",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  Can you ...... me a favour and open the window?",
+   "opts": [
+    "make",
+    "do",
+    "take",
+    "give"
+   ],
+   "correct": "b",
+   "why": "do somebody a favour = urobiť niekomu láskavosť."
+  },
+  {
+   "id": "en-vocab-023",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  They ...... a lot of fun at the school party.",
+   "opts": [
+    "did",
+    "made",
+    "had",
+    "took"
+   ],
+   "correct": "c",
+   "why": "have fun = zabávať sa."
+  },
+  {
+   "id": "en-vocab-024",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  Please ...... attention to what the teacher is saying.",
+   "opts": [
+    "make",
+    "do",
+    "take",
+    "pay"
+   ],
+   "correct": "d",
+   "why": "pay attention = venovať pozornosť."
+  },
+  {
+   "id": "en-vocab-025",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  After a long talk with her parents, she ...... a decision.",
+   "opts": [
+    "made",
+    "did",
+    "had",
+    "got"
+   ],
+   "correct": "a",
+   "why": "make a decision = rozhodnúť sa."
+  },
+  {
+   "id": "en-vocab-026",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  She jumped for joy and her ...... was clear to everybody. (happy)",
+   "opts": [
+    "happyness",
+    "happiness",
+    "happily",
+    "unhappy"
+   ],
+   "correct": "b",
+   "why": "happy -> happiness (y mení na i + -ness)."
+  },
+  {
+   "id": "en-vocab-027",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  He is a very ...... boy and always has new ideas. (create)",
+   "opts": [
+    "creation",
+    "creatively",
+    "creative",
+    "creator"
+   ],
+   "correct": "c",
+   "why": "Prídavné meno: creative."
+  },
+  {
+   "id": "en-vocab-028",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  She drives very ......, so she never has accidents. (care)",
+   "opts": [
+    "careful",
+    "careless",
+    "carelessly",
+    "carefully"
+   ],
+   "correct": "d",
+   "why": "Príslovka: carefully (bez nehôd = opatrne)."
+  },
+  {
+   "id": "en-vocab-029",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  It was ...... to leave the door open at night. (wise)",
+   "opts": [
+    "unwise",
+    "inwise",
+    "miswise",
+    "nonwise"
+   ],
+   "correct": "a",
+   "why": "Opak: unwise."
+  },
+  {
+   "id": "en-vocab-030",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  The opposite of 'possible' is ......",
+   "opts": [
+    "unpossible",
+    "impossible",
+    "inpossible",
+    "dispossible"
+   ],
+   "correct": "b",
+   "why": "Pred p sa používa predpona im-: impossible."
+  },
+  {
+   "id": "en-vocab-031",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  The opposite of 'honest' is ......",
+   "opts": [
+    "unhonest",
+    "inhonest",
+    "dishonest",
+    "mishonest"
+   ],
+   "correct": "c",
+   "why": "honest -> dishonest."
+  },
+  {
+   "id": "en-vocab-032",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  A person who plays the piano is a ......",
+   "opts": [
+    "pianoer",
+    "pianian",
+    "pianor",
+    "pianist"
+   ],
+   "correct": "d",
+   "why": "Prípona -ist označuje osobu: pianist."
+  },
+  {
+   "id": "en-vocab-033",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  The film was so ......, I nearly fell asleep. (bore)",
+   "opts": [
+    "boring",
+    "bored",
+    "bore",
+    "boringly"
+   ],
+   "correct": "a",
+   "why": "-ing opisuje vlastnosť veci (nudný film); -ed pocit osoby."
+  },
+  {
+   "id": "en-vocab-034",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  She is very good ...... maths.",
+   "opts": [
+    "in",
+    "at",
+    "on",
+    "for"
+   ],
+   "correct": "b",
+   "why": "good at = dobrý v."
+  },
+  {
+   "id": "en-vocab-035",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  I am interested ...... history and old castles.",
+   "opts": [
+    "at",
+    "on",
+    "in",
+    "about"
+   ],
+   "correct": "c",
+   "why": "interested in = zaujímať sa o."
+  },
+  {
+   "id": "en-vocab-036",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  My little sister is afraid ...... spiders.",
+   "opts": [
+    "from",
+    "for",
+    "with",
+    "of"
+   ],
+   "correct": "d",
+   "why": "afraid of = báť sa niečoho."
+  },
+  {
+   "id": "en-vocab-037",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  Her aunt is married ...... a famous doctor.",
+   "opts": [
+    "to",
+    "with",
+    "for",
+    "by"
+   ],
+   "correct": "a",
+   "why": "married to = vydatá za / ženatý s."
+  },
+  {
+   "id": "en-vocab-039",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  She is very fond ...... ice cream.",
+   "opts": [
+    "for",
+    "about",
+    "of",
+    "at"
+   ],
+   "correct": "c",
+   "why": "fond of = mať rád."
+  },
+  {
+   "id": "en-vocab-040",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  Tom is quite different ...... his brother.",
+   "opts": [
+    "of",
+    "with",
+    "for",
+    "from"
+   ],
+   "correct": "d",
+   "why": "different from = odlišný od."
+  },
+  {
+   "id": "en-vocab-041",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  I am looking forward ...... seeing you again.",
+   "opts": [
+    "to",
+    "for",
+    "at",
+    "on"
+   ],
+   "correct": "a",
+   "why": "look forward to + -ing = tešiť sa na."
+  },
+  {
+   "id": "en-vocab-042",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  He apologised ...... being late for the lesson.",
+   "opts": [
+    "of",
+    "for",
+    "about",
+    "to"
+   ],
+   "correct": "b",
+   "why": "apologise for = ospravedlniť sa za."
+  },
+  {
+   "id": "en-vocab-043",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  Can you ...... me your pen, please? I forgot mine.",
+   "opts": [
+    "borrow",
+    "take",
+    "lend",
+    "bring"
+   ],
+   "correct": "c",
+   "why": "lend = požičať niekomu; borrow = požičať si od niekoho."
+  },
+  {
+   "id": "en-vocab-044",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  May I ...... your dictionary? Mine is at home.",
+   "opts": [
+    "lend",
+    "bring",
+    "rent",
+    "borrow"
+   ],
+   "correct": "d",
+   "why": "borrow = požičať si."
+  },
+  {
+   "id": "en-vocab-045",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  My grandmother ...... us a funny story yesterday.",
+   "opts": [
+    "told",
+    "said",
+    "spoke",
+    "talked"
+   ],
+   "correct": "a",
+   "why": "tell somebody something; say sa používa bez osoby."
+  },
+  {
+   "id": "en-vocab-046",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  Can you ...... English?",
+   "opts": [
+    "say",
+    "speak",
+    "tell",
+    "talk"
+   ],
+   "correct": "b",
+   "why": "speak a language = hovoriť jazykom."
+  },
+  {
+   "id": "en-vocab-047",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  Please ...... at the picture on the wall.",
+   "opts": [
+    "watch",
+    "see",
+    "look",
+    "hear"
+   ],
+   "correct": "c",
+   "why": "look at = pozrieť sa na."
+  },
+  {
+   "id": "en-vocab-048",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  We ...... TV all evening.",
+   "opts": [
+    "looked",
+    "saw",
+    "listened",
+    "watched"
+   ],
+   "correct": "d",
+   "why": "watch TV = pozerať televíziu."
+  },
+  {
+   "id": "en-vocab-049",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  Come to my party and ...... a friend with you.",
+   "opts": [
+    "bring",
+    "take",
+    "carry",
+    "fetch"
+   ],
+   "correct": "a",
+   "why": "bring = priniesť (smerom ku mne)."
+  },
+  {
+   "id": "en-vocab-050",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  Please ...... this parcel to the post office on your way.",
+   "opts": [
+    "bring",
+    "take",
+    "come",
+    "go"
+   ],
+   "correct": "b",
+   "why": "take = odniesť (smerom odo mňa)."
+  },
+  {
+   "id": "en-vocab-051",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  He ...... his keys and could not open the door.",
+   "opts": [
+    "missed",
+    "wasted",
+    "lost",
+    "failed"
+   ],
+   "correct": "c",
+   "why": "lose = stratiť; miss = zmeškať."
+  }
+ ]
+}

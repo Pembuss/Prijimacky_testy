@@ -1,0 +1,198 @@
+{
+ "sj-literatura-006": {
+  "ans": "d",
+  "how": "source",
+  "src": "text sj-literatura:p2",
+  "evidence": "„Zasa sa nudí,“ pomyslel si. – uvádzacia veta „pomyslel si“ = nevyslovená myšlienka",
+  "note": ""
+ },
+ "sj-literatura-011": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Metafora",
+  "evidence": "metafora = „prenesenie jedného pomenovania“ na základe podobnosti; bez porovnávacieho „ako“",
+  "note": ""
+ },
+ "sj-literatura-012": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Prirovnanie",
+  "evidence": "prirovnania najčastejšie používajú slová „ako“, „sťa“; verš: „vlečie ako unavený starec“",
+  "note": ""
+ },
+ "sj-literatura-013": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://sk.wikipedia.org/wiki/Rým",
+  "evidence": "koncové slová štetcom / červena / starec / plášti – žiadna zvuková zhoda",
+  "note": "rým: „zvuková zhoda dvoch alebo viacerých slabík … najčastejšie na ich koncoch“"
+ },
+ "sj-literatura-014": {
+  "ans": "c",
+  "how": "rule",
+  "src": "teória literatúry – dráma",
+  "evidence": "pokyny autora v zátvorkách k hereckému prejavu = scénické poznámky",
+  "note": ""
+ },
+ "sj-literatura-015": {
+  "ans": "a",
+  "how": "source",
+  "src": "text sj-literatura:p5",
+  "evidence": "text tvoria repliky (RICHARD:, ANNA:) a poznámky v zátvorkách",
+  "note": ""
+ },
+ "sj-literatura-018": {
+  "ans": "b",
+  "how": "source",
+  "src": "text sj-literatura:p6",
+  "evidence": "„Keď ľuďom odopieral chlieb, zem sa zachvela a hrad sa prepadol“",
+  "note": ""
+ },
+ "sj-literatura-019": {
+  "ans": "b",
+  "how": "source",
+  "src": "text sj-literatura:p6",
+  "evidence": "„Hovorí sa…“, „podľa starých ľudí“ – povesť šírená ústnym podaním",
+  "note": ""
+ },
+ "sj-literatura-021": {
+  "ans": "a",
+  "how": "source",
+  "src": "text sj-literatura:p7",
+  "evidence": "„všetko, čo treba, našli práve u nej“",
+  "note": ""
+ },
+ "sj-literatura-022": {
+  "ans": "c",
+  "how": "source",
+  "src": "text sj-literatura:p7",
+  "evidence": "„Babka Zuzana nikdy nič nevyhodila… Vnúčatá sa jej smiali“ – 3. osoba",
+  "note": ""
+ },
+ "sj-literatura-024": {
+  "ans": "d",
+  "how": "source",
+  "src": "text sj-literatura:p8",
+  "evidence": "„čaká na mňa nový deň“",
+  "note": ""
+ },
+ "sj-literatura-027": {
+  "ans": "d",
+  "how": "rule",
+  "src": "teória literatúry – literárne druhy",
+  "evidence": "lyrika vyjadruje city, nálady lyrického subjektu; reportáž nie je literárny druh",
+  "note": ""
+ },
+ "sj-literatura-032": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://www.wikipedia.com/wiki/Aphorism",
+  "evidence": "aphorism: concise, memorable expression of a general truth or principle",
+  "note": ""
+ },
+ "sj-literatura-037": {
+  "ans": "d",
+  "how": "rule",
+  "src": "teória literatúry – umelecká vs. vecná literatúra",
+  "evidence": "umelecká literatúra: fikcia, obraznosť; a–c sú znaky odbornej/náučnej",
+  "note": ""
+ },
+ "sj-literatura-039": {
+  "ans": "a",
+  "how": "rule",
+  "src": "teória literatúry – ľudová slovesnosť",
+  "evidence": "ľudová slovesnosť: anonymná, šírená ústne; b–d nepravdivé zovšeobecnenia",
+  "note": ""
+ },
+ "sj-literatura-040": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Rým",
+  "evidence": "„Rým je zvuková zhoda dvoch alebo viacerých slabík na istých bodoch veršov, najčastejšie na ich koncoch.“",
+  "note": ""
+ },
+ "sj-literatura-041": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://sk.wikipedia.org/wiki/Rým",
+  "evidence": "lúka – múka: zhoda „-úka“; ostatné dvojice bez zvukovej zhody",
+  "note": ""
+ },
+ "sj-literatura-044": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Strofa",
+  "evidence": "strofa „je uzavretá rytmická, významová … básnická jednotka skladajúca sa z minimálne dvoch veršov“",
+  "note": ""
+ },
+ "sj-literatura-045": {
+  "ans": "b",
+  "how": "rule",
+  "src": "teória literatúry – rytmus (sylabotónický verš)",
+  "evidence": "rytmus = pravidelné striedanie prízvučných a neprízvučných slabík; a=rým, c=strofa, d=anafora",
+  "note": ""
+ },
+ "sj-literatura-047": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://digilib.phil.muni.cz/_flysystem/fedora/pdf/108594.pdf",
+  "evidence": "dramaturgia sa podieľa na inscenácii „od jejího počátku (čtení, úprava textu apod.)“",
+  "note": ""
+ },
+ "sj-literatura-048": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "scenár",
+  "evidence": "scenár = písomná predloha filmu s dialógmi a opismi scén",
+  "note": "heslo v SSSJ nedostupné (CAPTCHA); ostatné možnosti zjavne nesprávne"
+ },
+ "sj-literatura-049": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wiktionary.org/wiki/kulisa",
+  "evidence": "kulisa: „backdrop or coulisse (part of theatre scenery)“",
+  "note": ""
+ },
+ "sj-literatura-051": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Premiéra",
+  "evidence": "„Premiéra (fr.) je prvé uvedenie divadelnej hry alebo filmu.“",
+  "note": ""
+ },
+ "sj-literatura-053": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://EN.wikipedia.com/wiki/Pavol_Orsz%C3%A1gh_Hviezdoslav",
+  "evidence": "Hájnikova žena – epic composition by Pavol Országh Hviezdoslav (1884–1886)",
+  "note": ""
+ },
+ "sj-literatura-055": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://snl.no/Timrava",
+  "evidence": "„I novellen Ťapákovci (Ťapák-familien, 1914) skapte hun…“ – Timrava (Božena Slančíková)",
+  "note": ""
+ },
+ "sj-literatura-056": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Mar%C3%ADna",
+  "evidence": "Marína – Slovak romantic poem by Andrej Sládkovič, published 1846",
+  "note": ""
+ },
+ "sj-literatura-063": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://snl.no/Timrava",
+  "evidence": "Ťapákovci napísala Timrava, nie Sládkovič; Dom v stráni – Kukučín, Smrť Jánošíkova – Botto (en.wikipedia)",
+  "note": ""
+ },
+ "sj-literatura-067": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "Malý princ (Le Petit Prince, 1943)",
+  "evidence": "autor Antoine de Saint-Exupéry",
+  "note": "sk.wikipedia stránka je rozcestník bez autora; všeobecne známy fakt"
+ }
+}

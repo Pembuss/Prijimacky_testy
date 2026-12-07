@@ -1,0 +1,65 @@
+{
+ "sci-chemfyz-001": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Homogeneous_and_heterogeneous_mixtures",
+  "evidence": "Several solid substances, such as salt and sugar, dissolve in water to form homogeneous mixtures",
+  "note": ""
+ },
+ "sci-chemfyz-005": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Sodium_hydroxide",
+  "evidence": "Sodium hydroxide is a popular strong base used in industry.",
+  "note": "zásada => pH > 7; kyseliny pH < 7, destilovaná voda pH 7"
+ },
+ "sci-chemfyz-007": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Mercury_(element)",
+  "evidence": "Mercury is a chemical element; it has symbol Hg (from Latin hydrargyrum) and atomic number 80.",
+  "note": ""
+ },
+ "sci-chemfyz-010": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Combustion",
+  "evidence": "between a fuel (the reductant) and an oxidant, usually atmospheric oxygen",
+  "note": ""
+ },
+ "sci-chemfyz-015": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Periodic_table",
+  "evidence": "The first periodic table to become generally accepted was that of the Russian chemist Dmitri Mendeleev in 1869.",
+  "note": ""
+ },
+ "sci-chemfyz-023": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Mass_versus_weight",
+  "evidence": "The weight of the bowling ball on the Moon would be one-sixth of that on the Earth, although its mass remains unchanged.",
+  "note": ""
+ },
+ "sci-chemfyz-059": {
+  "ans": "c",
+  "how": "source",
+  "src": "text sci-chemfyz:p4",
+  "evidence": "a flame needs a certain gas from the air to keep burning, and that this gas runs out inside the jar",
+  "note": ""
+ },
+ "sci-chemfyz-061": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Watt",
+  "evidence": "The watt (symbol: W) is the unit of power or radiant flux in the International System of Units (SI).",
+  "note": ""
+ },
+ "sci-chemfyz-066": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "G = m*g = 5*10 = 50 N",
+  "note": ""
+ }
+}

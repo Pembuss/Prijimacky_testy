@@ -1,0 +1,212 @@
+{
+ "sj-lex-001": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-005": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-008": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-010": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-011": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-014": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-015": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-017": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-018": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Why tvrdí „Autor spomína nudu“, ale text nudu výslovne nepomenúva (len pozeranie na hodinky); protirečí aj why pri sj-lex-019 („hoci to text výslovne nepomenúva“).",
+  "fix": "why: „Autor naznačuje, že dlhé prejavy hostí nudili (pozerali na hodinky), a kladne vyzdvihuje úprimný smiech pri scénke žiakov.“"
+ },
+ "sj-lex-019": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-023": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-026": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-029": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-030": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-031": {
+  "v": "ambiguous",
+  "sev": 1,
+  "note": "Dištraktor a) „nezačali sa báť stúpajúcej vody“ je blízky významu „nestratili odvahu“ (neklesnúť na duchu = nestratiť odvahu, nádej); žiak ho môže obhajovať.",
+  "fix": "Možnosť a) nahradiť napr. „nezačali sa hádať o škody“."
+ },
+ "sj-lex-032": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-034": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-035": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-036": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-040": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-042": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-044": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-047": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "„odborný lekársky názov pre slovo zlomenina“ – pomenúva sa jav, nie slovo; formulácia je nepresná.",
+  "fix": "q: „Ktoré slovo je odborný lekársky názov zlomeniny?“"
+ },
+ "sj-lex-051": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Možnosť a) „je pokojný, hoci s ľútosťou“ je štylisticky neobratná (hoci + predložkový pád bez slovesa) a od ostatných možností sa odlišuje stavbou.",
+  "fix": "a) „je spokojný, no zároveň trochu smutný“ alebo „je pokojný, ale cíti ľútosť“."
+ },
+ "sj-lex-057": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-060": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-063": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-064": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-066": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-072": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-073": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-074": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-075": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-078": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-079": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

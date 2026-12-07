@@ -1,0 +1,17 @@
+{
+"sj-pravopis-005":{"v":"ok","sev":0,"note":"","fix":""},
+"sj-pravopis-006":{"v":"bad_stem","sev":1,"note":"Kľúč b je správny, ale why tvrdí, že pohybové slovesá tvoria budúci čas predponou pô-; predponu pô- má len ísť (pôjdem), ostatné majú po- (pobežím, poletím, ponesiem).","fix":"V why nahradiť: „Pôjdeme je budúci čas slovesa ísť – niektoré pohybové slovesá tvoria budúci čas predponou po-/pô- (pôjdem, pobežím, poletím); koncovka -me označuje 1. osobu množného čísla.“"},
+"sj-pravopis-007":{"v":"ok","sev":0,"note":"","fix":""},
+"sj-pravopis-018":{"v":"ok","sev":0,"note":"","fix":""},
+"sj-pravopis-024":{"v":"ok","sev":0,"note":"","fix":""},
+"sj-pravopis-025":{"v":"ok","sev":0,"note":"","fix":""},
+"sj-pravopis-029":{"v":"ok","sev":0,"note":"","fix":""},
+"sj-pravopis-032":{"v":"ok","sev":0,"note":"","fix":""},
+"sj-pravopis-036":{"v":"ok","sev":0,"note":"","fix":""},
+"sj-pravopis-044":{"v":"ok","sev":0,"note":"","fix":""},
+"sj-pravopis-053":{"v":"bad_stem","sev":1,"note":"Formulácia „dvojica je utvorená predponou ne-“ je nepresná – predponou je utvorené len druhé slovo dvojice.","fix":"Zadanie: „V ktorej dvojici je druhé slovo utvorené od prvého predponou ne-?“"},
+"sj-pravopis-064":{"v":"ok","sev":0,"note":"","fix":""},
+"sj-pravopis-069":{"v":"ok","sev":0,"note":"","fix":""},
+"sj-pravopis-072":{"v":"ok","sev":0,"note":"","fix":""},
+"sj-pravopis-078":{"v":"ok","sev":0,"note":"","fix":""}
+}

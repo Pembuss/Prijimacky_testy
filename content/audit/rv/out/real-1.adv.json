@@ -1,0 +1,254 @@
+{
+ "real-005": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-008": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-009": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-010": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-011": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-012": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-013": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-014": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-015": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-021": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-023": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-024": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-029": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-035": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-038": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-040": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-041": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-046": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-049": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-056": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-059": {
+  "v": "ambiguous",
+  "sev": 2,
+  "note": "Tomáš Uhorčík (alias Martin Mravec) bol chytený spolu s Jánošíkom, súdený v apríli 1713 v Liptovskom Mikuláši a podľa dostupných zdrojov tam v tom istom roku aj popravený (noviny.sk, Kurucárová: 'Jánošíka súdili v marci a Uhorčík vyšiel na rad až v apríli'). Dištraktor a) je teda obhájiteľný.",
+  "fix": "Nahradiť dištraktor 'Tomáša Uhorčíka' zbojníkom bez väzby na rok 1713 a Liptovský Mikuláš (napr. 'Ďurka Langsfelda' – overiť), alebo spresniť zadanie: 'Ktorého legendárneho zbojníka, hrdinu mnohých ľudových piesní a povestí, popravili 17. marca 1713 v Liptovskom Mikuláši?'"
+ },
+ "real-060": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-061": {
+  "v": "hint",
+  "sev": 1,
+  "note": "Správna možnosť d) je najdlhšia a ako jediná začína 'Slováci chcú…', kým ostatné začínajú 'Slovensko sa/ostáva…' – štýlovo vyčnieva.",
+  "fix": "Zjednotiť: d) 'Slovensko bude spoločným štátom s Čechmi' (alebo preformulovať všetky na 'Slováci chcú…')."
+ },
+ "real-063": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-066": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-068": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-069": {
+  "v": "ambiguous",
+  "sev": 1,
+  "note": "Na Veľkonočný pondelok chodia šibači po domoch a v časti Slovenska (aj v češtine 'chodit na koledu') sa to nazýva aj veľkonočné koledovanie; dištraktor c) nie je úplne nesprávny.",
+  "fix": "Dištraktor 'Koledovanie po domoch' nahradiť napr. 'Vynášanie Moreny z dediny' alebo 'Chodenie s betlehemom'."
+ },
+ "real-071": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-072": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-076": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-077": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-078": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-084": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-089": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Duplicita s real-071 (bryndza z ovčieho mlieka); real-089 v správnej odpovedi prezrádza 'sheep cheese'.",
+  "fix": "Nezaraďovať real-071 a real-089 do toho istého testu."
+ },
+ "real-093": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Duplicita s real-069 (šibačka a oblievačka na Veľkonočný pondelok), len po anglicky.",
+  "fix": "Nezaraďovať real-069 a real-093 do toho istého testu, prípadne jednu vyradiť."
+ },
+ "real-096": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Obsahovo sa prekrýva s textom real:p5 a otázkami real-013/014 (fašiangy pred pôstom). Navyše 'What is fašiangy' – fašiangy je v slovenčine pomnožné; v balíku sa inde používa 'What are bryndzové halušky?'.",
+  "fix": "'What are fašiangy in Slovak tradition?' a nezaraďovať spolu s textom real:p5."
+ },
+ "real-098": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-099": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-101": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Duplicita: rovnaký fakt ako real-056 (Štefánik – astronóm, generál, spoluzakladateľ ČSR), len po anglicky; ak sa obe zobrazia v jednom teste, jedna prezradí druhú.",
+  "fix": "Ponechať iba jednu z dvojice alebo zabezpečiť, aby sa nezobrazovali v tom istom teste."
+ },
+ "real-102": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-103": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Duplicita s real-059 (Jánošík); real-059 v zadaní prezrádza, že Jánošík bol zbojník, čím odpovedá na real-103.",
+  "fix": "Nezaraďovať real-059 a real-103 do toho istého testu, prípadne jednu vyradiť."
+ },
+ "real-109": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

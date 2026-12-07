@@ -1,0 +1,219 @@
+{
+  "sj-lex-001": {
+    "changed": [
+      "opts",
+      "why"
+    ],
+    "note": "Dištraktory predĺžené na rovnakú dvojzložkovú štruktúru; spresnené why."
+  },
+  "sj-lex-005": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Obhájiteľný dištraktor „možný“ (reálny = uskutočniteľný) nahradený slovom „vymyslený“."
+  },
+  "sj-lex-008": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory predĺžené na dĺžku správnej odpovede."
+  },
+  "sj-lex-010": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Opravená zhoda v dištraktore c) (rada → radi)."
+  },
+  "sj-lex-011": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory predĺžené na podobnú dĺžku."
+  },
+  "sj-lex-014": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory vyrovnané dĺžkou."
+  },
+  "sj-lex-015": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory vyrovnané dĺžkou."
+  },
+  "sj-lex-017": {
+    "changed": [
+      "opts",
+      "why"
+    ],
+    "note": "Správna veta s oficiálnym oslovením a „Vás“; dištraktory predĺžené na podobnú dĺžku."
+  },
+  "sj-lex-018": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory prepísané na rovnako dvojzložkové a podobne dlhé."
+  },
+  "sj-lex-019": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory vyrovnané dĺžkou a štruktúrou."
+  },
+  "sj-lex-023": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory predĺžené na dĺžku správnej odpovede."
+  },
+  "sj-lex-026": {
+    "changed": [
+      "q"
+    ],
+    "note": "Vypustená zátvorka nesprávne stotožňujúca hovorovosť s citovým zafarbením."
+  },
+  "sj-lex-029": {
+    "changed": [
+      "opts",
+      "why"
+    ],
+    "note": "Ustálená slovenská podoba príslovia namiesto kalku; dištraktor „Raz sa žije.“ nahradený dlhším príslovím."
+  },
+  "sj-lex-030": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory prepísané na vierohodnejšie a podobne dlhé."
+  },
+  "sj-lex-031": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory vyrovnané dĺžkou."
+  },
+  "sj-lex-032": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Kľúč „pospolitosť“ nahradený presnejším synonymom „spolupatričnosť“, dištraktory vyrovnané dĺžkou."
+  },
+  "sj-lex-034": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory predĺžené a urobené vierohodnejšími."
+  },
+  "sj-lex-035": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory vyrovnané dĺžkou."
+  },
+  "sj-lex-036": {
+    "changed": [
+      "q",
+      "opts"
+    ],
+    "note": "Zadanie „slovo“ → „spojenie“; dištraktory vyrovnané dĺžkou."
+  },
+  "sj-lex-040": {
+    "changed": [
+      "q"
+    ],
+    "note": "Odstránená glosa, ktorá obsahovala koreň správnej odpovede."
+  },
+  "sj-lex-042": {
+    "changed": [
+      "q"
+    ],
+    "note": "Zjednodušené mätúce zadanie."
+  },
+  "sj-lex-044": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Krátke dištraktory nahradené podobne dlhými frazeologizmami."
+  },
+  "sj-lex-047": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Opravený pravopis dištraktora (fraza → fráza)."
+  },
+  "sj-lex-051": {
+    "changed": [
+      "q",
+      "why"
+    ],
+    "note": "Preformulované neobratné zadanie; why už netvrdí nič, čo text neuvádza."
+  },
+  "sj-lex-057": {
+    "changed": [
+      "q"
+    ],
+    "note": "Odstránené mätúce bodky v zadaní."
+  },
+  "sj-lex-060": {
+    "changed": [
+      "q"
+    ],
+    "note": "Odstránené nepresné obmedzenie „kvôli druhému“."
+  },
+  "sj-lex-063": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory vyrovnané dĺžkou a štruktúrou."
+  },
+  "sj-lex-064": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory vyrovnané dĺžkou."
+  },
+  "sj-lex-066": {
+    "changed": [
+      "why"
+    ],
+    "note": "Odstránené tautologické vysvetlenie."
+  },
+  "sj-lex-072": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory predĺžené na dĺžku správnej odpovede."
+  },
+  "sj-lex-073": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory vyrovnané dĺžkou."
+  },
+  "sj-lex-074": {
+    "changed": [
+      "opts",
+      "why"
+    ],
+    "note": "Správna odpoveď už doslovne neopakuje text, dištraktory vyrovnané; opravené why."
+  },
+  "sj-lex-075": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Neprirodzená veta c) nahradená prirodzenou."
+  },
+  "sj-lex-078": {
+    "changed": [
+      "opts",
+      "why"
+    ],
+    "note": "Dištraktory vyrovnané dĺžkou; why zosúladené so správnou odpoveďou."
+  },
+  "sj-lex-079": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Kalk o kuchároch a krátky dištraktor nahradené podobne dlhými ustálenými prísloviami."
+  }
+}

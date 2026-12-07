@@ -1,0 +1,100 @@
+{
+ "sj-skladba-008": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://pravidla.juls.savba.sk/",
+  "evidence": "Vedľajšia veta podmienková (ak) + hlavná veta → podraďovacie súvetie.",
+  "note": ""
+ },
+ "sj-skladba-009": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://pravidla.juls.savba.sk/",
+  "evidence": "Spojka a, deje sa pridávajú → zlučovací vzťah.",
+  "note": ""
+ },
+ "sj-skladba-010": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://pravidla.juls.savba.sk/",
+  "evidence": "Súvetia: 1. veta (2 prísudky) a 2. veta (2 prísudky); 3. veta jednoduchá → 2.",
+  "note": ""
+ },
+ "sj-skladba-015": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://pravidla.juls.savba.sk/",
+  "evidence": "Poďakovanie pred podpisom = záverečná zdvorilostná formula úradného listu.",
+  "note": ""
+ },
+ "sj-skladba-025": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://pravidla.juls.savba.sk/",
+  "evidence": "Prísudky: prídem, umyjem sa, zapne → 3 jednoduché vety.",
+  "note": ""
+ },
+ "sj-skladba-039": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://pravidla.juls.savba.sk/",
+  "evidence": "preto – spojka dôsledkového vzťahu.",
+  "note": ""
+ },
+ "sj-skladba-041": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://pravidla.juls.savba.sk/",
+  "evidence": "Súvetie = spojenie aspoň dvoch jednoduchých viet; ostatné tvrdenia nepravdivé.",
+  "note": ""
+ },
+ "sj-skladba-044": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://pravidla.juls.savba.sk/",
+  "evidence": "V spisovnej slovenčine je prízvuk na prvej slabike slova.",
+  "note": ""
+ },
+ "sj-skladba-055": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://pravidla.juls.savba.sk/",
+  "evidence": "Rytmické krátenie: po dvojhláske ie nasleduje krátka samohláska → biely, nie bielý.",
+  "note": ""
+ },
+ "sj-skladba-056": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://pravidla.juls.savba.sk/",
+  "evidence": "ú, ý, é, í sú dlhé; ostatné rady obsahujú krátke samohlásky alebo dvojhlásky.",
+  "note": ""
+ },
+ "sj-skladba-059": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://pravidla.juls.savba.sk/",
+  "evidence": "Mesiac „sa usmieval“ – ľudská vlastnosť neživej veci = personifikácia.",
+  "note": ""
+ },
+ "sj-skladba-062": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://pravidla.juls.savba.sk/",
+  "evidence": "Metonymia – prenesenie na základe vecnej súvislosti; metafora – na základe podobnosti.",
+  "note": ""
+ },
+ "sj-skladba-071": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://pravidla.juls.savba.sk/",
+  "evidence": "Opis pracovného postupu: kroky v časovej postupnosti, vecný štýl.",
+  "note": ""
+ },
+ "sj-skladba-078": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Ľudovít_Štúr",
+  "evidence": "\"based on central Slovak dialects – a common language that would unify all Slovaks\"",
+  "note": ""
+ }
+}

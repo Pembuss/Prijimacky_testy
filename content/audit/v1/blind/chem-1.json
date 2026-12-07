@@ -1,0 +1,416 @@
+{
+ "pack": "chem-1",
+ "cat": "sci",
+ "passages": {
+  "sci-chemfyz:p1": "Žiak mal v miske zmes železných pilín, piesku a kuchynskej soli. Najprv k zmesi priblížil magnet, ktorý z nej vytiahol všetky železné piliny. Zvyšok zmesi nasypal do pohára s vodou a miešal. Soľ sa rozpustila, piesok klesol na dno. Obsah pohára preliala cez filtračný papier. Na papieri ostal piesok a do kadičky pretiekol číry slaný roztok. Ten žiak nechal pomaly odparovať na tanieri.",
+  "sci-chemfyz:p3": "Žiak zostavil jednoduchý elektrický obvod z batérie, spínača a žiarovky. Po zapnutí spínača žiarovka svietila. Potom zapojil za prvú žiarovku druhú, rovnakú, tak, že obvod tvoril jediný uzavretý okruh. Obe žiarovky svietili slabšie ako predtým. Keď jednu z nich vyskrutkoval z objímky, druhá okamžite zhasla."
+ },
+ "questions": [
+  {
+   "id": "sci-chemfyz-001",
+   "q": "Ktorá z uvedených látok je homogénna zmes?",
+   "opts": [
+    "Slaná voda (roztok soli vo vode)",
+    "Voda s pieskom",
+    "Zmes oleja a vody",
+    "Zmes múky a cukru v miske"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-002",
+   "q": "Premena pevnej látky na kvapalinu sa nazýva:",
+   "opts": [
+    "kondenzácia",
+    "vyparovanie",
+    "topenie",
+    "tuhnutie"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-003",
+   "q": "Najväčšiu časť vzduchu (asi 78 %) tvorí:",
+   "opts": [
+    "argón",
+    "dusík",
+    "oxid uhličitý",
+    "kyslík"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-004",
+   "q": "Roztok s pH 3 je:",
+   "opts": [
+    "kyslý",
+    "slabo zásaditý",
+    "neutrálny",
+    "zásaditý"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-005",
+   "q": "Ktorý z roztokov má pH väčšie ako 7?",
+   "opts": [
+    "roztok hydroxidu sodného",
+    "potravinársky ocot",
+    "citrónová šťava",
+    "destilovaná voda"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-006",
+   "q": "Značka zlata je:",
+   "opts": [
+    "Au",
+    "Zn",
+    "Fe",
+    "Ag"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-007",
+   "q": "Značka ortuti je:",
+   "opts": [
+    "Hg",
+    "Hr",
+    "Hm",
+    "Mg"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-008",
+   "q": "Ktorá dvojica správne priraďuje názov prvku a jeho značku?",
+   "opts": [
+    "olovo – Pb",
+    "zlato – Ag",
+    "draslík – Na",
+    "sodík – S"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-009",
+   "q": "Ktorý z uvedených dejov je chemická reakcia?",
+   "opts": [
+    "rozpúšťanie cukru vo vode",
+    "topenie ľadu",
+    "hrdzavenie železa",
+    "vyparovanie vody"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-010",
+   "q": "Ktorá látka je z plynov vzduchu nevyhnutná na horenie?",
+   "opts": [
+    "vodná para",
+    "argón",
+    "kyslík",
+    "dusík"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-011",
+   "q": "Ktorá z uvedených látok je zlúčenina?",
+   "opts": [
+    "kyslík",
+    "vodík",
+    "zlato",
+    "voda"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-012",
+   "q": "Chemický vzorec kuchynskej soli je:",
+   "opts": [
+    "NaOH",
+    "KCl",
+    "CaCO₃",
+    "NaCl"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-013",
+   "q": "Ktorý z uvedených prvkov je nekov?",
+   "opts": [
+    "síra",
+    "železo",
+    "meď",
+    "hliník"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-014",
+   "q": "Chemický vzorec oxidu uhličitého je:",
+   "opts": [
+    "O₂",
+    "CO₂",
+    "CH₄",
+    "CO"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-015",
+   "q": "Kto v roku 1869 zostavil periodickú tabuľku prvkov?",
+   "opts": [
+    "Isaac Newton",
+    "Dmitrij Mendelejev",
+    "John Dalton",
+    "Albert Einstein"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-016",
+   "q": "Ktorá z uvedených látok sa vo vode nerozpúšťa?",
+   "opts": [
+    "kuchynská soľ",
+    "cukor",
+    "jedlá sóda",
+    "piesok"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-017",
+   "q": "Bronz je zliatina medi a:",
+   "opts": [
+    "zinku",
+    "hliníka",
+    "cínu",
+    "olova"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-018",
+   "q": "Pri horení uhlíka v dostatku kyslíka vzniká:",
+   "opts": [
+    "oxid uhoľnatý",
+    "oxid uhličitý",
+    "vodná para",
+    "oxid siričitý"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-019",
+   "pid": "sci-chemfyz:p1",
+   "q": "Prečo magnet z misky vytiahol iba železné piliny?",
+   "opts": [
+    "Piesok je ľahší než železné piliny.",
+    "Piliny sú najťažšou zložkou zmesi.",
+    "Soľ sa na magnet rozpustila.",
+    "Železo magnet priťahuje, piesok a soľ nie."
+   ]
+  },
+  {
+   "id": "sci-chemfyz-020",
+   "pid": "sci-chemfyz:p1",
+   "q": "Čo ostalo na filtračnom papieri?",
+   "opts": [
+    "kuchynská soľ",
+    "železné piliny",
+    "piesok",
+    "slaný roztok"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-021",
+   "pid": "sci-chemfyz:p1",
+   "q": "Čo ostane na tanieri, keď sa všetka voda odparí?",
+   "opts": [
+    "piesok",
+    "kuchynská soľ",
+    "železné piliny",
+    "čistá voda"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-022",
+   "q": "Jednotkou sily v sústave SI je:",
+   "opts": [
+    "newton",
+    "watt",
+    "pascal",
+    "joule"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-023",
+   "q": "Astronaut prejde zo Zeme na Mesiac. Čo platí?",
+   "opts": [
+    "Jeho hmotnosť sa nezmení, tiažová sila naň pôsobiaca bude menšia.",
+    "Jeho hmotnosť aj tiažová sila budú menšie.",
+    "Jeho hmotnosť bude menšia, tiažová sila rovnaká.",
+    "Jeho hmotnosť aj tiažová sila sa nezmenia."
+   ]
+  },
+  {
+   "id": "sci-chemfyz-024",
+   "q": "Teleso má hmotnosť 200 g a objem 50 cm³. Aká je jeho hustota?",
+   "opts": [
+    "0,25 g/cm³",
+    "40 g/cm³",
+    "4 g/cm³",
+    "150 g/cm³"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-025",
+   "q": "Kus kovu s hustotou 8 g/cm³ má objem 25 cm³. Aká je jeho hmotnosť?",
+   "opts": [
+    "200 g",
+    "33 g",
+    "3,2 g",
+    "17 g"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-026",
+   "q": "Cyklista prešiel 36 km za 2 hodiny. Aká bola jeho priemerná rýchlosť?",
+   "opts": [
+    "34 km/h",
+    "72 km/h",
+    "18 km/h",
+    "9 km/h"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-027",
+   "q": "Auto ide stálou rýchlosťou 90 km/h. Akú dráhu prejde za 40 minút?",
+   "opts": [
+    "45 km",
+    "120 km",
+    "75 km",
+    "60 km"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-028",
+   "q": "Na rezistore s odporom 20 Ω je napätie 10 V. Aký prúd ním prechádza?",
+   "opts": [
+    "5 A",
+    "200 A",
+    "2 A",
+    "0,5 A"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-029",
+   "q": "Rezistorom s odporom 5 Ω prechádza prúd 3 A. Aké je na ňom napätie?",
+   "opts": [
+    "15 V",
+    "8 V",
+    "0,6 V",
+    "2 V"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-030",
+   "q": "Sila 50 N posunie teleso v smere sily o 4 m. Akú prácu vykoná?",
+   "opts": [
+    "200 J",
+    "46 J",
+    "54 J",
+    "12,5 J"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-031",
+   "q": "Motor vykonal prácu 6 000 J za 20 s. Aký je jeho výkon?",
+   "opts": [
+    "120 000 W",
+    "300 W",
+    "3 000 W",
+    "30 W"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-032",
+   "q": "Sila 100 N pôsobí kolmo na plochu 0,5 m². Aký je tlak?",
+   "opts": [
+    "50 Pa",
+    "20 Pa",
+    "200 Pa",
+    "0,005 Pa"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-033",
+   "q": "Lúč svetla dopadne na rovinné zrkadlo pod uhlom dopadu 30°. Aký je uhol odrazu?",
+   "opts": [
+    "30°",
+    "0°",
+    "60°",
+    "90°"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-034",
+   "q": "Kde sa zvuk nemôže šíriť?",
+   "opts": [
+    "vo vode",
+    "vo vzduchu",
+    "v oceli",
+    "vo vákuu"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-035",
+   "q": "Dva rovnomenné póly magnetov sa navzájom:",
+   "opts": [
+    "odpudzujú",
+    "priťahujú",
+    "spájajú",
+    "neovplyvňujú"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-036",
+   "q": "Jednotkou energie a tepla v sústave SI je:",
+   "opts": [
+    "joule",
+    "newton",
+    "kelvin",
+    "watt"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-037",
+   "q": "Pri horení dreva sa chemická energia mení najmä na:",
+   "opts": [
+    "pohybovú a magnetickú",
+    "tepelnú a svetelnú",
+    "elektrickú a jadrovú",
+    "mechanickú a zvukovú"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-038",
+   "pid": "sci-chemfyz:p3",
+   "q": "Prečo druhá žiarovka zhasla po vyskrutkovaní prvej?",
+   "opts": [
+    "Obvod sa prerušil.",
+    "Napätie v obvode sa zvýšilo.",
+    "Spínač sa sám vypol.",
+    "Batéria sa okamžite vybila."
+   ]
+  },
+  {
+   "id": "sci-chemfyz-039",
+   "pid": "sci-chemfyz:p3",
+   "q": "Ako boli žiarovky v obvode zapojené?",
+   "opts": [
+    "každá k vlastnej batérii",
+    "vedľa seba (paralelne)",
+    "iba jedna bola v obvode",
+    "za sebou (sériovo)"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-040",
+   "pid": "sci-chemfyz:p3",
+   "q": "Ktorá súčasť obvodu umožnila žiakovi obvod zapnúť a vypnúť?",
+   "opts": [
+    "žiarovka",
+    "batéria",
+    "spínač",
+    "objímka"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "pack": "envocab-1",
+ "cat": "en",
+ "passages": {},
+ "questions": [
+  {
+   "id": "en-vocab-011",
+   "q": "Doplň.  She put the beautiful ...... in a vase on the table.",
+   "opts": [
+    "flour",
+    "follower",
+    "flow",
+    "flower"
+   ]
+  },
+  {
+   "id": "en-vocab-019",
+   "q": "Doplň.  Let's ...... a break and eat a snack.",
+   "opts": [
+    "take",
+    "do",
+    "make",
+    "get"
+   ]
+  },
+  {
+   "id": "en-vocab-029",
+   "q": "Doplň.  It was ...... to leave the door open at night. (wise)",
+   "opts": [
+    "wisely",
+    "unwise",
+    "wisdom",
+    "unwisely"
+   ]
+  },
+  {
+   "id": "en-vocab-043",
+   "q": "Doplň.  Can you ...... me your pen, please? I forgot mine.",
+   "opts": [
+    "borrow",
+    "take",
+    "keep",
+    "lend"
+   ]
+  },
+  {
+   "id": "en-vocab-045",
+   "q": "Doplň.  My grandmother ...... us a funny story yesterday.",
+   "opts": [
+    "told",
+    "spoke",
+    "said",
+    "talked"
+   ]
+  },
+  {
+   "id": "en-vocab-058",
+   "q": "Doplň.  The dog wagged ...... tail happily.",
+   "opts": [
+    "itself",
+    "its",
+    "it's",
+    "their"
+   ]
+  },
+  {
+   "id": "en-vocab-076",
+   "q": "What does 'It costs an arm and a leg' mean?",
+   "opts": [
+    "It is very painful.",
+    "It is very dangerous.",
+    "It is very expensive.",
+    "It is very cheap."
+   ]
+  },
+  {
+   "id": "en-vocab-078",
+   "q": "'Thanks a lot!' — ......",
+   "opts": [
+    "Good luck to you.",
+    "Nice to meet you.",
+    "I'm very sorry.",
+    "You're welcome."
+   ]
+  },
+  {
+   "id": "en-vocab-080",
+   "q": "'I'm sorry I'm late.' — ......",
+   "opts": [
+    "That's all right.",
+    "You're welcome.",
+    "The same to you.",
+    "Here you are."
+   ]
+  },
+  {
+   "id": "en-vocab-088",
+   "q": "She is a reliable friend: she never breaks a promise. 'Reliable' means ......",
+   "opts": [
+    "someone you can laugh with",
+    "someone with a lot of money",
+    "someone you can trust",
+    "someone who rarely speaks"
+   ]
+  },
+  {
+   "id": "en-vocab-091",
+   "q": "Which word is different?",
+   "opts": [
+    "cousin",
+    "uncle",
+    "teacher",
+    "sister"
+   ]
+  },
+  {
+   "id": "en-vocab-093",
+   "q": "Which word does not belong with the others?",
+   "opts": [
+    "Friday",
+    "July",
+    "Sunday",
+    "Monday"
+   ]
+  },
+  {
+   "id": "en-vocab-094",
+   "q": "Which word is the odd one out?",
+   "opts": [
+    "fridge",
+    "sofa",
+    "cooker",
+    "microwave"
+   ]
+  },
+  {
+   "id": "en-vocab-096",
+   "q": "Choose the correct translation: 'Požičaj mi, prosím, ceruzku.'",
+   "opts": [
+    "Borrow me a pencil, please.",
+    "Take me a pencil, please.",
+    "Bring me a pencil, please.",
+    "Lend me a pencil, please."
+   ]
+  }
+ ]
+}

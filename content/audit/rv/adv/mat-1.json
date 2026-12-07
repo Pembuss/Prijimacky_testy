@@ -1,0 +1,84 @@
+{
+ "pack": "mat-1",
+ "passages": {
+  "mat:p9": "V škole je 150 žiakov, z toho 60 % tvoria chlapci. Futbal hrá polovica chlapcov a tretina dievčat."
+ },
+ "questions": [
+  {
+   "id": "mat-026",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "mat:p9",
+   "q": "Koľko žiakov školy hrá futbal?",
+   "opts": [
+    "65",
+    "50",
+    "55",
+    "75"
+   ],
+   "correct": "a",
+   "why": "Futbal hrá 90 : 2 = 45 chlapcov a 60 : 3 = 20 dievčat, spolu 65 žiakov."
+  },
+  {
+   "id": "mat-051",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 2,
+   "q": "Calculate: 2.4 ÷ 0.06 =",
+   "opts": [
+    "4",
+    "40",
+    "0.4",
+    "400"
+   ],
+   "correct": "b",
+   "why": "2.4 ÷ 0.06 = 240 ÷ 6 = 40."
+  },
+  {
+   "id": "mat-068",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 3,
+   "q": "A father is 4 times as old as his son. In 20 years he will be twice as old as his son. How old is the son now?",
+   "opts": [
+    "12",
+    "8",
+    "10",
+    "5"
+   ],
+   "correct": "c",
+   "why": "4s + 20 = 2(s + 20), so 2s = 20 and s = 10 (father 40 now, 60 vs 30 in 20 years)."
+  },
+  {
+   "id": "mat-087",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý z týchto štvoruholníkov nemá žiadnu os súmernosti?",
+   "opts": [
+    "štvorec",
+    "kosoštvorec",
+    "rovnoramenný lichobežník",
+    "všeobecný rovnobežník"
+   ],
+   "correct": "d",
+   "why": "Štvorec, kosoštvorec aj rovnoramenný lichobežník majú os súmernosti, všeobecný rovnobežník (ktorý nie je obdĺžnik ani kosoštvorec) nemá žiadnu."
+  },
+  {
+   "id": "mat-093",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 3,
+   "q": "Five friends meet and each of them shakes hands with every other friend exactly once. How many handshakes are there in total?",
+   "opts": [
+    "10",
+    "20",
+    "15",
+    "25"
+   ],
+   "correct": "a",
+   "why": "5 · 4 : 2 = 10."
+  }
+ ]
+}

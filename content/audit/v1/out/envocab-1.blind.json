@@ -1,0 +1,233 @@
+{
+ "en-vocab-001": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://dictionary.cambridge.org/dictionary/english/take-off",
+  "evidence": "take off = remove clothes/shoes; 'take off your shoes' (put on = opak, nesedí s kontextom)",
+  "note": ""
+ },
+ "en-vocab-002": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://dictionary.cambridge.org/dictionary/english/put-on",
+  "evidence": "put on = to put clothes on your body; 'Put your coat on'",
+  "note": ""
+ },
+ "en-vocab-003": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://dictionary.cambridge.org/dictionary/english/look-after",
+  "evidence": "look after = to take care of somebody/something",
+  "note": ""
+ },
+ "en-vocab-004": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://dictionary.cambridge.org/dictionary/english/give-up",
+  "evidence": "give up (doing) something = stop doing a habit, e.g. give up smoking",
+  "note": ""
+ },
+ "en-vocab-005": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://dictionary.cambridge.org/dictionary/english/turn-on",
+  "evidence": "turn on = start a device/light working",
+  "note": ""
+ },
+ "en-vocab-006": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://dictionary.cambridge.org/dictionary/english/look-up",
+  "evidence": "look something up = find information in a dictionary/reference book",
+  "note": ""
+ },
+ "en-vocab-007": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://dictionary.cambridge.org/dictionary/essential-british-english/break-down_1",
+  "evidence": "If a car or machine breaks down, it stops working",
+  "note": ""
+ },
+ "en-vocab-008": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://www.oxfordlearnersdictionaries.com/definition/english/put-off",
+  "evidence": "put off = to change something to a later time or date; 'put off our wedding until September'",
+  "note": ""
+ },
+ "en-vocab-009": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/dictionary/english/they-re",
+  "evidence": "they're = they are; 'said they're coming' (their/there/them gramaticky nesedia)",
+  "note": ""
+ },
+ "en-vocab-010": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://www.oxfordlearnersdictionaries.com/definition/english/flour_1",
+  "evidence": "flour = fine powder made from grain, used for making bread, cakes",
+  "note": ""
+ },
+ "en-vocab-011": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://www.oxfordlearnersdictionaries.com/definition/english/flower_1",
+  "evidence": "flower = coloured part of a plant; flowers put in a vase",
+  "note": ""
+ },
+ "en-vocab-012": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://dictionary.cambridge.org/dictionary/english/sea",
+  "evidence": "sea = the salty water covering much of the earth; swim in the sea",
+  "note": ""
+ },
+ "en-vocab-013": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/dictionary/english/where",
+  "evidence": "where = question word asking about place: 'Where is my pen?'",
+  "note": ""
+ },
+ "en-vocab-014": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://dictionary.cambridge.org/dictionary/english/peace",
+  "evidence": "peace = freedom from war and violence",
+  "note": ""
+ },
+ "en-vocab-015": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://dictionary.cambridge.org/dictionary/english/past",
+  "evidence": "past (preposition) = up to and beyond a place; 'walk past the bank'",
+  "note": ""
+ },
+ "en-vocab-016": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/dictionary/english/blow",
+  "evidence": "blow – blew – blown; minulý čas 'last night' -> blew",
+  "note": ""
+ },
+ "en-vocab-017": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://www.learnenglishfeelgood.com/lessonplans/ia-advanced-collocations.pdf",
+  "evidence": "collocation do homework (do = práca/úlohy)",
+  "note": ""
+ },
+ "en-vocab-018": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://www.learnenglishfeelgood.com/lessonplans/ia-advanced-collocations.pdf",
+  "evidence": "We say 'make a noise' not 'do a noise'",
+  "note": ""
+ },
+ "en-vocab-019": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://dictionary.cambridge.org/dictionary/learner-english/take",
+  "evidence": "take a break = stop working for a while (B1); 'get a break' v tomto význame neidiomatické",
+  "note": ""
+ },
+ "en-vocab-020": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://dictionary.cambridge.org/us/dictionary/english/take-a-photo-of",
+  "evidence": "take a photo of someone/something (collocation)",
+  "note": ""
+ },
+ "en-vocab-021": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://dictionaryblog.cambridge.org/2018/10/17/making-an-effort-and-telling-a-joke-avoiding-common-errors-with-collocations",
+  "evidence": "correct collocation is make a mistake",
+  "note": ""
+ },
+ "en-vocab-022": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://dictionary.cambridge.org/dictionary/english/favour",
+  "evidence": "do somebody a favour = help somebody",
+  "note": ""
+ },
+ "en-vocab-023": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://dictionary.cambridge.org/dictionary/english/fun",
+  "evidence": "have fun = enjoy yourself; 'make fun of' má iný význam a vyžaduje 'of'",
+  "note": ""
+ },
+ "en-vocab-024": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://dictionary.cambridge.org/dictionary/english/attention",
+  "evidence": "pay attention (to) = watch, listen to or think about something carefully (B1)",
+  "note": ""
+ },
+ "en-vocab-025": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://www.learnenglishfeelgood.com/lessonplans/ia-advanced-collocations.pdf",
+  "evidence": "make a decision / a mistake / an effort... (make collocations)",
+  "note": "'take a decision' (BrE) by bolo tiež OK, ale nie je v možnostiach"
+ },
+ "en-vocab-026": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://dictionary.cambridge.org/dictionary/english/happiness",
+  "evidence": "happiness = the feeling of being happy; podstatné meno, 'happyness' je pravopisne zlé",
+  "note": ""
+ },
+ "en-vocab-027": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://dictionary.cambridge.org/dictionary/english/creative",
+  "evidence": "creative = producing original and unusual ideas; prídavné meno pred 'boy'",
+  "note": ""
+ },
+ "en-vocab-028": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://dictionary.cambridge.org/dictionary/english/carefully",
+  "evidence": "príslovka k slovesu 'drives'; 'never has accidents' -> carefully (nie carelessly)",
+  "note": ""
+ },
+ "en-vocab-029": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://www.oxfordlearnersdictionaries.com/definition/english/unwise",
+  "evidence": "unwise = showing a lack of good judgement; jediný existujúci tvar",
+  "note": ""
+ },
+ "en-vocab-030": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://dictionary.cambridge.org/grammar/british-grammar/negative-prefixes-and-suffixes",
+  "evidence": "possible – impossible",
+  "note": ""
+ },
+ "en-vocab-031": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://www.oxfordlearnersdictionaries.com/definition/english/dis_2",
+  "evidence": "dis- 'not; the opposite of' – example dishonest",
+  "note": ""
+ },
+ "en-vocab-032": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://dictionary.cambridge.org/dictionary/english/pianist",
+  "evidence": "pianist = a person who plays the piano",
+  "note": ""
+ },
+ "en-vocab-033": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://dictionary.cambridge.org/dictionary/english/boring",
+  "evidence": "boring = not interesting; -ing opisuje vec (film), -ed pocit osoby",
+  "note": ""
+ }
+}

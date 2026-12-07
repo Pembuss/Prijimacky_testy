@@ -1,0 +1,337 @@
+{
+ "pack": "engram-1",
+ "cat": "en",
+ "passages": {},
+ "questions": [
+  {
+   "id": "en-gram-001",
+   "q": "My brother wants to be ...... engineer when he grows up.",
+   "opts": [
+    "a",
+    "the",
+    "an",
+    "no article"
+   ]
+  },
+  {
+   "id": "en-gram-002",
+   "q": "My sister plays ...... piano every evening.",
+   "opts": [
+    "an",
+    "no article",
+    "the",
+    "a"
+   ]
+  },
+  {
+   "id": "en-gram-003",
+   "q": "She goes to ...... school by bus every morning.",
+   "opts": [
+    "the",
+    "an",
+    "a",
+    "no article"
+   ]
+  },
+  {
+   "id": "en-gram-004",
+   "q": "Is there ...... university in your town?",
+   "opts": [
+    "no article",
+    "the",
+    "a",
+    "an"
+   ]
+  },
+  {
+   "id": "en-gram-005",
+   "q": "I bought a jacket and a scarf yesterday. ...... jacket was expensive.",
+   "opts": [
+    "no article",
+    "A",
+    "The",
+    "An"
+   ]
+  },
+  {
+   "id": "en-gram-006",
+   "q": "She spoke so ...... that nobody could hear her.",
+   "opts": [
+    "quietly",
+    "quietest",
+    "quiet",
+    "quieter"
+   ]
+  },
+  {
+   "id": "en-gram-007",
+   "q": "Anna studied ...... for the exam, so she passed.",
+   "opts": [
+    "hardness",
+    "hard",
+    "harder",
+    "hardly"
+   ]
+  },
+  {
+   "id": "en-gram-008",
+   "q": "It was ...... a cold day that we stayed at home.",
+   "opts": [
+    "too",
+    "very",
+    "so",
+    "such"
+   ]
+  },
+  {
+   "id": "en-gram-009",
+   "q": "The water is ...... cold to swim in.",
+   "opts": [
+    "so",
+    "very",
+    "enough",
+    "too"
+   ]
+  },
+  {
+   "id": "en-gram-010",
+   "q": "We arrived ...... at the station, so we missed the train.",
+   "opts": [
+    "lately",
+    "lateness",
+    "latest",
+    "late"
+   ]
+  },
+  {
+   "id": "en-gram-011",
+   "q": "The film was so ...... that I almost fell asleep.",
+   "opts": [
+    "bore",
+    "boring",
+    "bored",
+    "boringly"
+   ]
+  },
+  {
+   "id": "en-gram-012",
+   "q": "The children were ...... when they saw the huge snowman.",
+   "opts": [
+    "amazed",
+    "amazing",
+    "amazingly",
+    "amaze"
+   ]
+  },
+  {
+   "id": "en-gram-013",
+   "q": "Are you ...... in modern art?",
+   "opts": [
+    "interest",
+    "interestingly",
+    "interesting",
+    "interested"
+   ]
+  },
+  {
+   "id": "en-gram-014",
+   "q": "The ...... of the new bridge took three years.",
+   "opts": [
+    "constructively",
+    "constructive",
+    "construct",
+    "construction"
+   ]
+  },
+  {
+   "id": "en-gram-015",
+   "q": "It is ...... to cross the road without looking.",
+   "opts": [
+    "endanger",
+    "dangerously",
+    "dangerous",
+    "danger"
+   ]
+  },
+  {
+   "id": "en-gram-016",
+   "q": "Look! The children ...... in the garden.",
+   "opts": [
+    "play",
+    "are playing",
+    "plays",
+    "played"
+   ]
+  },
+  {
+   "id": "en-gram-017",
+   "q": "My mother usually ...... coffee in the morning.",
+   "opts": [
+    "drink",
+    "drank",
+    "is drinking",
+    "drinks"
+   ]
+  },
+  {
+   "id": "en-gram-018",
+   "q": "Water ...... at 100 degrees Celsius.",
+   "opts": [
+    "boils",
+    "boiled",
+    "boil",
+    "is boiling"
+   ]
+  },
+  {
+   "id": "en-gram-019",
+   "q": "Where ...... your cousin live?",
+   "opts": [
+    "has",
+    "is",
+    "does",
+    "do"
+   ]
+  },
+  {
+   "id": "en-gram-020",
+   "q": "I can't talk now. I ...... dinner at the moment.",
+   "opts": [
+    "cooked",
+    "am cooking",
+    "cook",
+    "cooks"
+   ]
+  },
+  {
+   "id": "en-gram-021",
+   "q": "Yesterday I ...... my keys, so I couldn't open the door.",
+   "opts": [
+    "lose",
+    "have lost",
+    "lost",
+    "was losing"
+   ]
+  },
+  {
+   "id": "en-gram-022",
+   "q": "I ...... TV last night because I was tired.",
+   "opts": [
+    "didn't watched",
+    "don't watch",
+    "haven't watched",
+    "didn't watch"
+   ]
+  },
+  {
+   "id": "en-gram-023",
+   "q": "...... you see the match on Sunday?",
+   "opts": [
+    "Have",
+    "Were",
+    "Do",
+    "Did"
+   ]
+  },
+  {
+   "id": "en-gram-024",
+   "q": "Shakespeare ...... many famous plays.",
+   "opts": [
+    "was written",
+    "writes",
+    "has written",
+    "wrote"
+   ]
+  },
+  {
+   "id": "en-gram-025",
+   "q": "I have known him ...... five years.",
+   "opts": [
+    "for",
+    "during",
+    "since",
+    "ago"
+   ]
+  },
+  {
+   "id": "en-gram-026",
+   "q": "She has lived in Žilina ...... 2015.",
+   "opts": [
+    "since",
+    "for",
+    "from",
+    "in"
+   ]
+  },
+  {
+   "id": "en-gram-027",
+   "q": "...... you ever been to Scotland?",
+   "opts": [
+    "Do",
+    "Have",
+    "Are",
+    "Did"
+   ]
+  },
+  {
+   "id": "en-gram-028",
+   "q": "It has been raining ...... three hours.",
+   "opts": [
+    "during",
+    "for",
+    "ago",
+    "since"
+   ]
+  },
+  {
+   "id": "en-gram-029",
+   "q": "How long ...... you been waiting for the bus?",
+   "opts": [
+    "have",
+    "did",
+    "are",
+    "do"
+   ]
+  },
+  {
+   "id": "en-gram-030",
+   "q": "She is out of breath. She ...... for the last twenty minutes.",
+   "opts": [
+    "has been running",
+    "ran",
+    "runs",
+    "is running"
+   ]
+  },
+  {
+   "id": "en-gram-031",
+   "q": "Have you finished your homework ......?",
+   "opts": [
+    "just now",
+    "ago",
+    "yet",
+    "yesterday"
+   ]
+  },
+  {
+   "id": "en-gram-032",
+   "q": "I ...... TV when the phone rang.",
+   "opts": [
+    "watched",
+    "was watching",
+    "am watching",
+    "have watched"
+   ]
+  },
+  {
+   "id": "en-gram-033",
+   "q": "What ...... you doing at 8 o'clock last night?",
+   "opts": [
+    "were",
+    "are",
+    "have",
+    "did"
+   ]
+  }
+ ]
+}

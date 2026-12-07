@@ -1,0 +1,165 @@
+{
+ "pack": "sjprav-1",
+ "cat": "sj",
+ "passages": {
+  "sj-pravopis:p2": "Ach, aký krásny deň! Rýchlo som obliekol novú bundu a vybehol som von. Pred domom už čakali kamaráti, ale nikto nechcel ísť k rieke. Napokon sme sa dohodli, že pôjdeme do lesa.",
+  "sj-pravopis:p3": "Janko a Marienka sa vybrali s dedkom na trh. Kúpili si jablká, hrušky a veľký koláč s makom. Dedko zaplatil päťeurovou bankovkou a predavačke poďakoval.",
+  "sj-pravopis:p6": "Do mesta prišiel cirkus ktorý sme dlho očakávali. Sedeli sme v prvom rade a pozerali sme na šikovných artistov. Najviac sa nám páčili klauni ale aj kúzelník bol výborný."
+ },
+ "questions": [
+  {
+   "id": "sj-pravopis-005",
+   "pid": "sj-pravopis:p2",
+   "q": "Koľko predložiek je v texte?",
+   "opts": [
+    "5",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "id": "sj-pravopis-006",
+   "pid": "sj-pravopis:p2",
+   "q": "Aký tvar má sloveso pôjdeme?",
+   "opts": [
+    "budúci čas, 3. osoba množného čísla",
+    "minulý čas, 1. osoba množného čísla",
+    "prítomný čas, 1. osoba množného čísla",
+    "budúci čas, 1. osoba množného čísla"
+   ]
+  },
+  {
+   "id": "sj-pravopis-007",
+   "pid": "sj-pravopis:p3",
+   "q": "V ktorom páde je v texte tvar dedkom?",
+   "opts": [
+    "7. pád",
+    "4. pád",
+    "6. pád",
+    "3. pád"
+   ]
+  },
+  {
+   "id": "sj-pravopis-018",
+   "pid": "sj-pravopis:p6",
+   "q": "Prečo sa v druhej vete pred spojkou a nepíše čiarka?",
+   "opts": [
+    "Spojka a tu spája deje v zlučovacom vzťahu.",
+    "Pred spojkou a sa čiarka nepíše v žiadnej vete.",
+    "Druhá veta je vedľajšia, preto čiarku nemá.",
+    "Veta je jednočlenná, preto čiarky nepotrebuje."
+   ]
+  },
+  {
+   "id": "sj-pravopis-024",
+   "q": "Označ slovo, ktoré je napísané nesprávne.",
+   "opts": [
+    "krásný",
+    "hlúpy",
+    "pekný",
+    "cudzí"
+   ]
+  },
+  {
+   "id": "sj-pravopis-025",
+   "q": "Ktorá veta je správna z hľadiska i/y v koncovkách?",
+   "opts": [
+    "Susedy sa dohadovali pred domom.",
+    "Stromi v záhrade už odkvitli.",
+    "Kamaráty prišli včera na návštevu.",
+    "Stromy v záhrade už odkvitli."
+   ]
+  },
+  {
+   "id": "sj-pravopis-029",
+   "q": "Doplň správnu predložku: ... Zvolene máme príbuzných.",
+   "opts": [
+    "V",
+    "Vo",
+    "Z",
+    "Zo"
+   ]
+  },
+  {
+   "id": "sj-pravopis-032",
+   "q": "Pred ktorou spojkou sa v súvetí spravidla čiarka nepíše?",
+   "opts": [
+    "ale",
+    "no",
+    "a",
+    "lebo"
+   ]
+  },
+  {
+   "id": "sj-pravopis-036",
+   "q": "V ktorom názve pohoria je pravopisná chyba?",
+   "opts": [
+    "Biele Karpaty",
+    "Malá Fatra",
+    "Nízke tatry",
+    "Vysoké Tatry"
+   ]
+  },
+  {
+   "id": "sj-pravopis-044",
+   "q": "Ktoré slovo je zložené z dvoch slov?",
+   "opts": [
+    "zemeguľa",
+    "záhradník",
+    "pekáreň",
+    "učiteľ"
+   ]
+  },
+  {
+   "id": "sj-pravopis-053",
+   "q": "Ktorá dvojica je utvorená predponou ne-?",
+   "opts": [
+    "ďaleko – blízko",
+    "známy – neznámy",
+    "vysoký – nízky",
+    "veselý – smutný"
+   ]
+  },
+  {
+   "id": "sj-pravopis-064",
+   "q": "Ktoré slovo je vo vete „Vari si zabudol kľúče?“ časticou?",
+   "opts": [
+    "si",
+    "Vari",
+    "zabudol",
+    "kľúče"
+   ]
+  },
+  {
+   "id": "sj-pravopis-069",
+   "q": "Aký je rod podstatného mena dievča?",
+   "opts": [
+    "stredný",
+    "ženský",
+    "nemá rod",
+    "mužský"
+   ]
+  },
+  {
+   "id": "sj-pravopis-072",
+   "q": "Doplň správny tvar: Mama kúpila dve ... (kniha).",
+   "opts": [
+    "kníh",
+    "knihy",
+    "knihám",
+    "knihe"
+   ]
+  },
+  {
+   "id": "sj-pravopis-078",
+   "q": "Ktoré prídavné meno sa skloňuje podľa vzoru pekný?",
+   "opts": [
+    "cudzí",
+    "páví",
+    "otcov",
+    "nový"
+   ]
+  }
+ ]
+}

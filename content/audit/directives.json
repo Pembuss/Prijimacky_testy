@@ -1,0 +1,11 @@
+{
+ "mat-068": "ROZHODNUTIE: zmeň v zadaní „In 10 years“ na „In 20 years“ (otec 4× starší; o 20 rokov 2× starší). Výsledok: syn je 10 rokov (otec 40). Aktualizuj možnosti tak, aby 10 bola správna a ostatné vierohodné (napr. 10, 5, 8, 12 – bez dalších správnych), nastav správny index `a` a uprav `why`. Výsledok over programom.",
+ "sj-skladba-025": "ROZHODNUTIE: použi vetu s rôznymi podmetmi, aby bol počet viet jednoznačný (napr. „Keď prídem domov, umyjem sa a brat zapne počítač.“ – tri jednoduché vety), aktualizuj `why`.",
+ "bio-054": "ROZHODNUTIE: uprav text tak, aby nezahŕňal zdvihnutie končatiny (neodporúča sa podľa ERC); nahraď ho priamym tlakom na ranu a uprav otázku aj možnosti (správne: „aby sa zastavilo krvácanie“); zachovaj 3 otázky viazané na ten istý text (bio-053, bio-055 – ak ich text zmena ovplyvní, uprav aj tie, ale kľúče musia zostať správne).",
+ "bio-048": "ROZHODNUTIE: preformuluj zadanie tak, aby sa dalo odpovedať z textu jednoznačne (napr. „Čo bolo podľa textu účinným spôsobom, ako skorbutu predísť?“ – kľúč: čerstvé ovocie s vitamínom C), alebo uprav text, aby príčinu (nedostatok vitamínu C) uvádzal; prispôsob možnosti a why.",
+ "en-gram-087": "ROZHODNUTIE: pridaj do zadania minulý časový kontext (napr. „Yesterday Tom said ...“), aby bol posun času jednoznačný a „is/will/has“ nebolo prijateľné.",
+ "en-gram-088": "ROZHODNUTIE: pridaj do zadania minulý časový kontext (napr. „Last week Anna promised ...“), aby bol posun času jednoznačný.",
+ "en-gram-089": "ROZHODNUTIE: pridaj do zadania minulý časový kontext a oprav `why` (perfektum je stredného rodu: „Prítomný perfektum sa ... mení“).",
+ "real-041": "ROZHODNUTIE: preformuluj podľa návrhu (UNESCO zoznam, bez prezrádzajúcej „ľadová“ v zadaní).",
+ "real-038": "ROZHODNUTIE: nahraď otázkou, ktorá nie je zodpovedaná zadaním (napr. Ľubovniansky hrad – Spiš) a uprav možnosti/why."
+}

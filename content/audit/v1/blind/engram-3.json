@@ -1,0 +1,337 @@
+{
+ "pack": "engram-3",
+ "cat": "en",
+ "passages": {},
+ "questions": [
+  {
+   "id": "en-gram-068",
+   "q": "I'm interested ...... history.",
+   "opts": [
+    "in",
+    "at",
+    "on",
+    "for"
+   ]
+  },
+  {
+   "id": "en-gram-069",
+   "q": "She is good ...... maths.",
+   "opts": [
+    "with",
+    "in",
+    "on",
+    "at"
+   ]
+  },
+  {
+   "id": "en-gram-070",
+   "q": "He arrived ...... the airport at noon.",
+   "opts": [
+    "on",
+    "at",
+    "to",
+    "into"
+   ]
+  },
+  {
+   "id": "en-gram-071",
+   "q": "The bank is ...... the post office and the library.",
+   "opts": [
+    "over",
+    "among",
+    "across",
+    "between"
+   ]
+  },
+  {
+   "id": "en-gram-072",
+   "q": "Jane is ...... holiday this week.",
+   "opts": [
+    "by",
+    "in",
+    "at",
+    "on"
+   ]
+  },
+  {
+   "id": "en-gram-073",
+   "q": "What time ...... the film begin?",
+   "opts": [
+    "do",
+    "has",
+    "does",
+    "is"
+   ]
+  },
+  {
+   "id": "en-gram-074",
+   "q": "She can swim, ......?",
+   "opts": [
+    "won't she",
+    "isn't she",
+    "doesn't she",
+    "can't she"
+   ]
+  },
+  {
+   "id": "en-gram-075",
+   "q": "You haven't got a pen, ......?",
+   "opts": [
+    "haven't you",
+    "did you",
+    "do you",
+    "have you"
+   ]
+  },
+  {
+   "id": "en-gram-076",
+   "q": "Who ...... the window yesterday?",
+   "opts": [
+    "broke",
+    "was breaking",
+    "did break",
+    "breaks"
+   ]
+  },
+  {
+   "id": "en-gram-077",
+   "q": "He doesn't like fish, and ...... I.",
+   "opts": [
+    "so do",
+    "either do",
+    "neither don't",
+    "neither do"
+   ]
+  },
+  {
+   "id": "en-gram-078",
+   "q": "'I love pizza.' '...... do I.'",
+   "opts": [
+    "So",
+    "Neither",
+    "Too",
+    "Also"
+   ]
+  },
+  {
+   "id": "en-gram-079",
+   "q": "How ...... sugar do you take in your coffee?",
+   "opts": [
+    "many",
+    "a few",
+    "much",
+    "few"
+   ]
+  },
+  {
+   "id": "en-gram-080",
+   "q": "There aren't ...... chairs in the room.",
+   "opts": [
+    "a little",
+    "little",
+    "many",
+    "much"
+   ]
+  },
+  {
+   "id": "en-gram-081",
+   "q": "Can you give me ...... advice?",
+   "opts": [
+    "many",
+    "some",
+    "a few",
+    "an"
+   ]
+  },
+  {
+   "id": "en-gram-082",
+   "q": "I'd like two ...... of water, please.",
+   "opts": [
+    "glass",
+    "glassis",
+    "glasses",
+    "glassing"
+   ]
+  },
+  {
+   "id": "en-gram-083",
+   "q": "She has ...... her wallet on the bus.",
+   "opts": [
+    "leaven",
+    "left",
+    "lefted",
+    "leaved"
+   ]
+  },
+  {
+   "id": "en-gram-084",
+   "q": "He ...... a beautiful picture last week.",
+   "opts": [
+    "drew",
+    "drawing",
+    "drawn",
+    "drawed"
+   ]
+  },
+  {
+   "id": "en-gram-085",
+   "q": "The glass fell and ...... into pieces.",
+   "opts": [
+    "breaks",
+    "broke",
+    "broken",
+    "breaked"
+   ]
+  },
+  {
+   "id": "en-gram-086",
+   "q": "We have already ...... lunch.",
+   "opts": [
+    "eat",
+    "eaten",
+    "eated",
+    "ate"
+   ]
+  },
+  {
+   "id": "en-gram-087",
+   "q": "He said, \"I am tired.\" -> He said that he ...... tired.",
+   "opts": [
+    "was",
+    "were",
+    "is",
+    "has been"
+   ]
+  },
+  {
+   "id": "en-gram-088",
+   "q": "She said, \"I will call you.\" -> She said she ...... call me.",
+   "opts": [
+    "would",
+    "will",
+    "did",
+    "can"
+   ]
+  },
+  {
+   "id": "en-gram-089",
+   "q": "He said, \"I have finished.\" -> He said that he ...... finished.",
+   "opts": [
+    "had",
+    "has",
+    "have",
+    "was"
+   ]
+  },
+  {
+   "id": "en-gram-090",
+   "q": "\"Do you like pizza?\" she asked me. -> She asked me ...... I liked pizza.",
+   "opts": [
+    "if",
+    "what",
+    "do",
+    "that"
+   ]
+  },
+  {
+   "id": "en-gram-091",
+   "q": "\"Open the door,\" the teacher said to us. -> The teacher told us ...... the door.",
+   "opts": [
+    "to open",
+    "opening",
+    "open",
+    "that open"
+   ]
+  },
+  {
+   "id": "en-gram-092",
+   "q": "\"Don't touch it!\" he said to me. -> He told me ...... touch it.",
+   "opts": [
+    "not to",
+    "don't",
+    "no",
+    "didn't"
+   ]
+  },
+  {
+   "id": "en-gram-093",
+   "q": "We spent our holiday at ...... seaside in Croatia.",
+   "opts": [
+    "an",
+    "the",
+    "no article",
+    "a"
+   ]
+  },
+  {
+   "id": "en-gram-094",
+   "q": "She ...... football on Saturdays.",
+   "opts": [
+    "isn't playing",
+    "don't play",
+    "doesn't plays",
+    "doesn't play"
+   ]
+  },
+  {
+   "id": "en-gram-095",
+   "q": "When ...... you move to this town?",
+   "opts": [
+    "do",
+    "were",
+    "did",
+    "have"
+   ]
+  },
+  {
+   "id": "en-gram-096",
+   "q": "We haven't met ...... last Christmas.",
+   "opts": [
+    "for",
+    "ago",
+    "since",
+    "in"
+   ]
+  },
+  {
+   "id": "en-gram-097",
+   "q": "The thief ...... by the police yesterday.",
+   "opts": [
+    "has caught",
+    "was caught",
+    "is caught",
+    "caught"
+   ]
+  },
+  {
+   "id": "en-gram-098",
+   "q": "Her ...... is to become a doctor.",
+   "opts": [
+    "ambition",
+    "ambitions",
+    "ambitious",
+    "ambitiously"
+   ]
+  },
+  {
+   "id": "en-gram-099",
+   "q": "I'm waiting ...... the bus.",
+   "opts": [
+    "to",
+    "on",
+    "for",
+    "at"
+   ]
+  },
+  {
+   "id": "en-gram-100",
+   "q": "There is ...... traffic in the city centre today.",
+   "opts": [
+    "a few",
+    "a lot of",
+    "few",
+    "many"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,439 @@
+{
+ "pack": "bio-1",
+ "passages": {
+  "bio:p1": "Pri športovaní srdce bije rýchlejšie, pretože svaly potrebujú viac kyslíka a živín. Krv ich k svalom privádza tepnami a z nich odvádza oxid uhličitý žilami. Pravidelný pohyb srdce posilňuje, takže jedným úderom prečerpá viac krvi než srdce nešportujúceho človeka.",
+  "bio:p2": "V malom jazere žijú riasy, perloočky, plotice a šťuka. Riasy využívajú svetlo na tvorbu organických látok, perloočky sa nimi živia, plotice požierajú perloočky a šťuka loví plotice. Keď sa do jazera dostalo veľa hnojív, riasy sa premnožili. Pri rozklade odumretých rias sa spotrebovalo toľko kyslíka, že v jazere začali hynúť ryby.",
+  "bio:p3": "Námorníci na dlhých plavbách v minulosti často ochoreli na skorbut. Prejavoval sa krvácaním ďasien a slabosťou. Lekári neskôr zistili, že ho spôsobuje nedostatok vitamínu C v strave. Ochoreniu preto možno predísť, ak sa ľudia stravujú čerstvým ovocím, najmä citrusmi, ktoré tento vitamín obsahujú.",
+  "bio:p5": "Pri silnom krvácaní z rany na ruke zachránca najprv zavolal na číslo 112. Potom si nasadil jednorazové rukavice, ranu prekryl čistou gázou a pevne na ňu tlačil. Tlak neuvoľnil, kým nedorazila záchranná služba."
+ },
+ "questions": [
+  {
+   "id": "bio-001",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá bunková organela je hlavným miestom tvorby energie (bunkového dýchania)?",
+   "opts": [
+    "mitochondria",
+    "ribozóm",
+    "Golgiho aparát",
+    "vakuola"
+   ],
+   "correct": "a",
+   "why": "V mitochondriách sa zo živín uvoľňuje energia využiteľná bunkou."
+  },
+  {
+   "id": "bio-002",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Čím sa rastlinná bunka odlišuje od živočíšnej bunky?",
+   "opts": [
+    "má jadro a tekutú cytoplazmu",
+    "má bunkovú stenu a chloroplasty",
+    "má bunkovú membránu a jadro",
+    "má ribozómy a mitochondrie"
+   ],
+   "correct": "b",
+   "why": "Bunkovú stenu a chloroplasty majú len rastlinné bunky; ostatné uvedené súčasti majú obe."
+  },
+  {
+   "id": "bio-004",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý typ svaloviny môžeme ovládať vlastnou vôľou?",
+   "opts": [
+    "hladká svalovina čreva",
+    "hladká svalovina ciev",
+    "srdcová svalovina",
+    "kostrová svalovina"
+   ],
+   "correct": "d",
+   "why": "Kostrová svalovina je ovládaná vôľou, hladká a srdcová svalovina pracujú nezávisle od vôle."
+  },
+  {
+   "id": "bio-006",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorá kosť je najdlhšou kosťou ľudského tela?",
+   "opts": [
+    "kľúčna kosť",
+    "stehnová kosť",
+    "ramenná kosť",
+    "lakťová kosť"
+   ],
+   "correct": "b",
+   "why": "Najdlhšou a najpevnejšou kosťou je stehnová kosť (femur)."
+  },
+  {
+   "id": "bio-010",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá zložka krvi sa podieľa na jej zrážaní?",
+   "opts": [
+    "červené krvinky",
+    "krvné doštičky",
+    "biele krvinky",
+    "krvné farbivo"
+   ],
+   "correct": "b",
+   "why": "Krvné doštičky (trombocyty) uzatvárajú poranenú cievu a spúšťajú zrážanie krvi."
+  },
+  {
+   "id": "bio-012",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Aká je hlavná úloha bielych krviniek?",
+   "opts": [
+    "prenos kyslíka do tkanív",
+    "zrážanie krvi pri poranení",
+    "transport živín v plazme",
+    "obrana tela pred infekciou"
+   ],
+   "correct": "d",
+   "why": "Biele krvinky (leukocyty) ničia mikroorganizmy a tvoria súčasť imunity."
+  },
+  {
+   "id": "bio-016",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Kde prebieha výmena plynov medzi vzduchom a krvou?",
+   "opts": [
+    "v stene priedušnice",
+    "v nosovej dutine",
+    "v hlavných prieduškách",
+    "v pľúcnych mechúrikoch"
+   ],
+   "correct": "d",
+   "why": "Plynová výmena prebieha cez tenkú stenu pľúcnych mechúrikov (alveol) a vlásočníc."
+  },
+  {
+   "id": "bio-027",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá žľaza tvorí hormón inzulín?",
+   "opts": [
+    "štítna žľaza",
+    "príštítne telieska",
+    "podžalúdková žľaza",
+    "podmozgová žľaza"
+   ],
+   "correct": "c",
+   "why": "Inzulín z podžalúdkovej žľazy znižuje hladinu cukru v krvi."
+  },
+  {
+   "id": "bio-032",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Na akom princípe funguje očkovanie?",
+   "opts": [
+    "do tela sa podajú hotové antibiotiká",
+    "telo dostane zásobu vitamínov proti chorobe",
+    "z tela sa odstránia všetky baktérie",
+    "telo si vytvorí protilátky a imunitnú pamäť"
+   ],
+   "correct": "d",
+   "why": "Očkovacia látka (oslabený či usmrtený pôvodca alebo jeho časť) vyvolá imunitnú odpoveď: telo si vytvorí protilátky a pamäťové bunky."
+  },
+  {
+   "id": "bio-034",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ako správne poskytnúť prvú pomoc pri popálenine malej plochy?",
+   "opts": [
+    "potrieť ju rastlinným olejom",
+    "chladiť ju tečúcou vodou",
+    "prepichnúť vzniknuté pľuzgiere",
+    "natrieť ju zubnou pastou"
+   ],
+   "correct": "b",
+   "why": "Popálené miesto sa chladí vlažnou tečúcou vodou; oleje a domáce mastičky môžu zhoršiť hojenie a pľuzgiere sa neprepichujú."
+  },
+  {
+   "id": "bio-036",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá skupina organizmov rozkladá odumreté telá na jednoduché látky?",
+   "opts": [
+    "producenti",
+    "konzumenti prvého rádu",
+    "predátori",
+    "reducenti"
+   ],
+   "correct": "d",
+   "why": "Baktérie a huby ako reducenti vracajú živiny do prostredia."
+  },
+  {
+   "id": "bio-040",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré tvrdenie o vývine obojživelníkov je správne?",
+   "opts": [
+    "mláďa sa rodí živé a živí sa mliekom",
+    "z vajíčka sa vyvinie kukla a z nej imágo",
+    "z vajíčka sa hneď vyliahne mláďa podobné dospelému",
+    "z vajíčka sa vyvinie larva a z nej dospelý jedinec"
+   ],
+   "correct": "d",
+   "why": "Žaby majú nepriamy vývin: vajíčko, larva (pulec) so žiabrami, dospelá žaba s pľúcami."
+  },
+  {
+   "id": "bio-041",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Lišajníky sú príkladom spolužitia. Ktoré organizmy ich tvoria?",
+   "opts": [
+    "huba a riasa",
+    "huba a koreň stromu",
+    "riasa a machorast",
+    "mach a papraď"
+   ],
+   "correct": "a",
+   "why": "Lišajník tvorí huba, ktorá poskytuje ochranu a vodu, a riasa (prípadne sinica), ktorá vyrába živiny fotosyntézou."
+  },
+  {
+   "id": "bio-043",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "bio:p1",
+   "q": "Čo z textu vyplýva o srdci pravidelne športujúceho človeka?",
+   "opts": [
+    "aj v pokoji bije veľmi rýchlo",
+    "je menšie než srdce iných ľudí",
+    "jedným úderom prečerpá viac krvi",
+    "nepotrebuje žiadny odpočinok"
+   ],
+   "correct": "c",
+   "why": "Posilnené srdce prečerpá viac krvi jedným úderom, preto v pokoji stačí menej úderov."
+  },
+  {
+   "id": "bio-047",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "bio:p2",
+   "q": "Aká bola podľa textu bezprostredná príčina hynutia rýb?",
+   "opts": [
+    "otrava rýb látkami z hnojív",
+    "vyhubenie perloočiek rybami",
+    "nedostatok kyslíka vo vode",
+    "nedostatok svetla pre ryby"
+   ],
+   "correct": "c",
+   "why": "Pri rozklade odumretých rias sa spotreboval kyslík a ryby sa udusili."
+  },
+  {
+   "id": "bio-048",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "bio:p3",
+   "q": "Čo bolo podľa textu príčinou skorbutu?",
+   "opts": [
+    "nedostatok bielkovín v krvi",
+    "nákaza od iných námorníkov",
+    "nadbytok citrusových plodov",
+    "nedostatok vitamínu C v strave"
+   ],
+   "correct": "d",
+   "why": "Text výslovne uvádza, že skorbut spôsobuje nedostatok vitamínu C v strave; dlhé plavby boli len okolnosťou, keď chýbalo čerstvé ovocie."
+  },
+  {
+   "id": "bio-049",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "bio:p3",
+   "q": "Ktorá potravina by námorníkom podľa textu najlepšie pomohla predísť skorbutu?",
+   "opts": [
+    "citrón",
+    "solené mäso",
+    "sucháre",
+    "rum"
+   ],
+   "correct": "a",
+   "why": "Citrusy obsahujú vitamín C."
+  },
+  {
+   "id": "bio-050",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "bio:p3",
+   "q": "Čo z textu najlepšie vystihuje hlavnú myšlienku?",
+   "opts": [
+    "námorníci boli menej odolní ako ostatní",
+    "skorbutu možno predísť vhodnou stravou",
+    "každé ovocie dokáže vyliečiť každú chorobu",
+    "skorbut postihoval námorníkov len v zime"
+   ],
+   "correct": "b",
+   "why": "Text ukazuje, že skorbut vzniká z nedostatku vitamínu C a dá sa mu predísť stravou s čerstvým ovocím."
+  },
+  {
+   "id": "bio-053",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "bio:p5",
+   "q": "Prečo si zachránca nasadil jednorazové rukavice?",
+   "opts": [
+    "aby sa chránil pred infekciou",
+    "aby si zahrial studené ruky",
+    "aby ranu rýchlejšie prekryl",
+    "aby zraneného upokojil"
+   ],
+   "correct": "a",
+   "why": "Rukavice chránia pred kontaktom s krvou, ktorá môže prenášať choroby."
+  },
+  {
+   "id": "bio-054",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "bio:p5",
+   "q": "Prečo zachránca na ranu pevne tlačil?",
+   "opts": [
+    "aby sa rana skôr zahojila",
+    "aby sa zastavilo krvácanie",
+    "aby zranený necítil bolesť",
+    "aby sa ruka lepšie zahriala"
+   ],
+   "correct": "b",
+   "why": "Priamy pevný tlak na ranu je najúčinnejší spôsob, ako zastaviť silné krvácanie."
+  },
+  {
+   "id": "bio-055",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "bio:p5",
+   "q": "Čo urobil zachránca ako prvé?",
+   "opts": [
+    "prekryl ranu gázou",
+    "nasadil si rukavice",
+    "zavolal na číslo 112",
+    "tlačil na ranu rukou"
+   ],
+   "correct": "c",
+   "why": "Podľa textu najprv zavolal na číslo 112."
+  },
+  {
+   "id": "bio-058",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 2,
+   "q": "What is the main function of sweat glands in the skin?",
+   "opts": [
+    "to store body fat",
+    "to cool the body down",
+    "to make hair grow",
+    "to block UV light"
+   ],
+   "correct": "b",
+   "why": "Sweat evaporates from the skin surface and takes heat away, which cools the body."
+  },
+  {
+   "id": "bio-059",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which bone protects the brain?",
+   "opts": [
+    "the pelvis",
+    "the sternum",
+    "the skull",
+    "the femur"
+   ],
+   "correct": "c",
+   "why": "The skull (cranium) surrounds and protects the brain."
+  },
+  {
+   "id": "bio-060",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 1,
+   "q": "What is the liquid part of the blood called?",
+   "opts": [
+    "bile",
+    "saliva",
+    "mucus",
+    "plasma"
+   ],
+   "correct": "d",
+   "why": "Plasma is the yellowish liquid in which blood cells and platelets float."
+  },
+  {
+   "id": "bio-061",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which tube carries food from the mouth to the stomach?",
+   "opts": [
+    "the oesophagus",
+    "the trachea",
+    "the ureter",
+    "the aorta"
+   ],
+   "correct": "a",
+   "why": "The oesophagus carries swallowed food to the stomach; the trachea carries air to the lungs."
+  },
+  {
+   "id": "bio-063",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 2,
+   "q": "What is the main role of the large intestine?",
+   "opts": [
+    "to produce bile",
+    "to digest proteins",
+    "to absorb water",
+    "to make insulin"
+   ],
+   "correct": "c",
+   "why": "The large intestine absorbs water and salts from undigested food, forming faeces."
+  },
+  {
+   "id": "bio-069",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which are the smallest blood vessels in the body?",
+   "opts": [
+    "capillaries",
+    "arteries",
+    "veins",
+    "the aorta"
+   ],
+   "correct": "a",
+   "why": "Capillaries are tiny vessels with thin walls that connect arteries to veins."
+  },
+  {
+   "id": "bio-071",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which hormone is released in moments of danger and prepares the body for “fight or flight”?",
+   "opts": [
+    "insulin",
+    "thyroxine",
+    "adrenaline",
+    "oestrogen"
+   ],
+   "correct": "c",
+   "why": "Adrenaline, made in the adrenal glands, speeds up the heart and breathing in danger."
+  }
+ ]
+}

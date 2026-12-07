@@ -1,0 +1,390 @@
+{
+ "pack": "sjlit-1",
+ "cat": "sj",
+ "passages": {
+  "sj-literatura:p1": "Večer sa skláňa nad tichým poľom,\nstojím tu sám so svojím bôľom.\nVietor mi nesie tvoj dávny hlas,\nspomínam na ten šťastný čas.",
+  "sj-literatura:p2": "Marek stál pri okne a pozeral, ako sused už po tretí raz zametá dvor, hoci na ňom nebolo ani lístka. „Zasa sa nudí,“ pomyslel si. Potom si všimol, že pod lavičkou leží zabudnutý dáždnik jeho babky, a bez slova vybehol von, aby jej ho doniesol skôr, ako sa spustí dážď.",
+  "sj-literatura:p3": "Vrabec sa pochválil, že on by hravo zdvihol aj najťažšiu vetvu. Keď mu havran podal tenkú halúzku, vrabec ju nadvihol len o chvíľu a spadol aj s ňou. „Veľa vravieť je ľahšie ako zdvihnúť,“ zakrákal havran.",
+  "sj-literatura:p4": "Jeseň je maliar s mokrým štetcom,\nmaľuje listy do zlata a rudy.\nRáno sa vlečie ako unavený starec,\nvečer sa skrýva v tmavom plášti.",
+  "sj-literatura:p5": "RICHARD: (nahnevane) Kto mi zasa zjedol koláč?\nANNA: (nevinne) Ja určite nie.\nRICHARD: A čo to máš na brade?\nANNA: (zahanbene si utrie bradu) Nič... len trocha lekváru.",
+  "sj-literatura:p6": "Hovorí sa, že na kopci nad dedinou kedysi stál hrad zlého pána. Keď ľuďom odopieral chlieb, zem sa zachvela a hrad sa prepadol do hlbiny. Dodnes tam podľa starých ľudí v noci znie zvonček.",
+  "sj-literatura:p7": "Babka Zuzana nikdy nič nevyhodila. V komore mala škatuľky od zápaliek, gombíky, kúsky vlny aj pokrivené klince. Vnúčatá sa jej smiali, kým jedného dňa nepotrebovali zachrániť rozbitú hračku – a všetko, čo treba, našli práve u nej.",
+  "sj-literatura:p8": "Ešte som tu, ešte dýcham,\nešte vidím, ešte viem,\nže za každou horou, riekou\nčaká na mňa nový deň."
+ },
+ "questions": [
+  {
+   "id": "sj-literatura-001",
+   "pid": "sj-literatura:p1",
+   "q": "Aký rým má báseň?",
+   "opts": [
+    "báseň je nerýmovaná",
+    "obkročný (abba)",
+    "striedavý (abab)",
+    "združený (aabb)"
+   ]
+  },
+  {
+   "id": "sj-literatura-002",
+   "pid": "sj-literatura:p1",
+   "q": "Do ktorého literárneho druhu patrí ukážka?",
+   "opts": [
+    "lyrika",
+    "náučná literatúra",
+    "epika",
+    "dráma"
+   ]
+  },
+  {
+   "id": "sj-literatura-003",
+   "pid": "sj-literatura:p1",
+   "q": "Aký je lyrický subjekt v básni?",
+   "opts": [
+    "radostný, oslavuje prírodu",
+    "nahnevaný, protestuje proti svetu",
+    "ľahostajný, nezúčastnene pozoruje",
+    "smutný, spomína na niekoho blízkeho"
+   ]
+  },
+  {
+   "id": "sj-literatura-004",
+   "pid": "sj-literatura:p1",
+   "q": "Ako sa nazýva básnický prostriedok vo verši „Večer sa skláňa nad tichým poľom“?",
+   "opts": [
+    "onomatopoja",
+    "personifikácia",
+    "prirovnanie",
+    "hyperbola"
+   ]
+  },
+  {
+   "id": "sj-literatura-005",
+   "pid": "sj-literatura:p2",
+   "q": "Ktoré vlastnosti Marka vyplývajú z ukážky?",
+   "opts": [
+    "zlomyseľný a závistlivý",
+    "ľahostajný a lenivý",
+    "bojazlivý a nerozhodný",
+    "pozorný a ochotný"
+   ]
+  },
+  {
+   "id": "sj-literatura-006",
+   "pid": "sj-literatura:p2",
+   "q": "Čím je v ukážke veta „Zasa sa nudí,“ pomyslel si?",
+   "opts": [
+    "nahlas vyslovenou odpoveďou susedovi",
+    "komentárom autora k deju",
+    "opisom prostredia",
+    "vnútorným monológom (myšlienkou) postavy"
+   ]
+  },
+  {
+   "id": "sj-literatura-007",
+   "pid": "sj-literatura:p2",
+   "q": "Prečo Marek vybehol von z domu?",
+   "opts": [
+    "aby babke doniesol zabudnutý dáždnik",
+    "aby susedovi pomohol so zametaním",
+    "aby susedovi vrátil požičanú metlu",
+    "aby sa stihol schovať pred dažďom"
+   ]
+  },
+  {
+   "id": "sj-literatura-008",
+   "pid": "sj-literatura:p3",
+   "q": "Ktorý žáner predstavuje príbeh o vrabcovi a havranovi?",
+   "opts": [
+    "povesť",
+    "báj",
+    "balada",
+    "bájka"
+   ]
+  },
+  {
+   "id": "sj-literatura-009",
+   "pid": "sj-literatura:p3",
+   "q": "Ktoré poučenie z ukážky vyplýva?",
+   "opts": [
+    "Kto veľa hovorí, nemusí vedieť aj konať.",
+    "Silní majú vždy pomáhať slabším.",
+    "Tenké vetvy sa lámu ľahšie ako hrubé.",
+    "Havrany sú múdrejšie než vrabce."
+   ]
+  },
+  {
+   "id": "sj-literatura-010",
+   "pid": "sj-literatura:p3",
+   "q": "Akú ľudskú vlastnosť zosobňuje vrabec?",
+   "opts": [
+    "štedrosť",
+    "lenivosť",
+    "chvastavosť",
+    "zlomyseľnosť"
+   ]
+  },
+  {
+   "id": "sj-literatura-011",
+   "pid": "sj-literatura:p4",
+   "q": "Ktorý básnický prostriedok je vo verši „Jeseň je maliar s mokrým štetcom“?",
+   "opts": [
+    "prirovnanie",
+    "hyperbola",
+    "onomatopoja",
+    "metafora"
+   ]
+  },
+  {
+   "id": "sj-literatura-012",
+   "pid": "sj-literatura:p4",
+   "q": "Verš „Ráno sa vlečie ako unavený starec“ obsahuje",
+   "opts": [
+    "prirovnanie",
+    "kontrast",
+    "epiteton constans",
+    "metaforu"
+   ]
+  },
+  {
+   "id": "sj-literatura-013",
+   "pid": "sj-literatura:p4",
+   "q": "Ktoré tvrdenie o stavbe básne je správne?",
+   "opts": [
+    "Verše sú spojené obkročným rýmom.",
+    "Verše sú spojené združeným rýmom.",
+    "Verše sa nerýmujú, báseň je písaná voľným veršom.",
+    "Verše sú spojené striedavým rýmom."
+   ]
+  },
+  {
+   "id": "sj-literatura-014",
+   "pid": "sj-literatura:p5",
+   "q": "Ako sa nazývajú pokyny v zátvorkách, napríklad „(nahnevane)“?",
+   "opts": [
+    "dejstvá",
+    "prológy",
+    "remarky (scénické poznámky)",
+    "monológy"
+   ]
+  },
+  {
+   "id": "sj-literatura-015",
+   "pid": "sj-literatura:p5",
+   "q": "Podľa čoho možno poznať, že ukážka je z drámy?",
+   "opts": [
+    "Dej tvoria rozhovory postáv doplnené poznámkami pre hercov.",
+    "Rozprávač opisuje dej v minulom čase.",
+    "Text vyjadruje city lyrického subjektu.",
+    "Veršovaná podoba je rozdelená na strofy."
+   ]
+  },
+  {
+   "id": "sj-literatura-016",
+   "pid": "sj-literatura:p5",
+   "q": "Čo možno z ukážky usúdiť?",
+   "opts": [
+    "Anna koláč zjedla a nepriamo sa prezradila.",
+    "Koláč zjedol sused a Anna to vie.",
+    "Koláč nikto nezjedol, bol stratený.",
+    "Richard koláč zjedol sám a obviňuje Annu."
+   ]
+  },
+  {
+   "id": "sj-literatura-017",
+   "pid": "sj-literatura:p6",
+   "q": "Čo je ukážka o hrade zlého pána?",
+   "opts": [
+    "novela",
+    "povesť",
+    "óda",
+    "bájka"
+   ]
+  },
+  {
+   "id": "sj-literatura-018",
+   "pid": "sj-literatura:p6",
+   "q": "Aká myšlienka vystihuje osud pána z hradu?",
+   "opts": [
+    "Chlieb treba vždy šetriť.",
+    "Neprávosť a tvrdosť voči ľuďom nezostanú bez trestu.",
+    "Hrady sa nemajú stavať na kopcoch.",
+    "V noci sa treba vyhýbať kopcom."
+   ]
+  },
+  {
+   "id": "sj-literatura-019",
+   "pid": "sj-literatura:p6",
+   "q": "Čo naznačuje výraz „podľa starých ľudí“?",
+   "opts": [
+    "Príbeh potvrdil vedecký výskum.",
+    "Príbeh sa šíri ústnym podaním a nedá sa overiť.",
+    "Príbeh vymyslel autor ako báseň.",
+    "Príbeh je presným záznamom z kroniky."
+   ]
+  },
+  {
+   "id": "sj-literatura-020",
+   "pid": "sj-literatura:p7",
+   "q": "Aká je babka Zuzana?",
+   "opts": [
+    "šetrná a praktická",
+    "lenivá a ľahostajná",
+    "rozhadzovačná a nedbanlivá",
+    "nahnevaná a nepriateľská"
+   ]
+  },
+  {
+   "id": "sj-literatura-021",
+   "pid": "sj-literatura:p7",
+   "q": "Ktorá myšlienka vystihuje ukážku?",
+   "opts": [
+    "Šetrnosť a schovávanie užitočných vecí sa môže vyplatiť.",
+    "Hračky sa nemajú opravovať.",
+    "Z vnúčat sa nikdy nemá robiť žarty.",
+    "Staré veci treba hneď vyhodiť."
+   ]
+  },
+  {
+   "id": "sj-literatura-022",
+   "pid": "sj-literatura:p7",
+   "q": "Z ktorého pohľadu je ukážka rozprávaná?",
+   "opts": [
+    "z pohľadu čitateľa v 2. osobe",
+    "z pohľadu vnúčaťa v 1. osobe",
+    "z pohľadu rozprávača v 3. osobe, ktorý nie je postavou",
+    "z pohľadu babky v 1. osobe"
+   ]
+  },
+  {
+   "id": "sj-literatura-023",
+   "pid": "sj-literatura:p8",
+   "q": "Ako sa nazýva opakovanie slova „ešte“ na začiatku viacerých veršov?",
+   "opts": [
+    "metafora",
+    "onomatopoja",
+    "kontrast",
+    "anafora"
+   ]
+  },
+  {
+   "id": "sj-literatura-024",
+   "pid": "sj-literatura:p8",
+   "q": "Aká nálada prevláda v básni?",
+   "opts": [
+    "zúfalstvo a beznádej",
+    "ľahostajnosť a nuda",
+    "nenávisť a hnev",
+    "nádej a viera v budúcnosť"
+   ]
+  },
+  {
+   "id": "sj-literatura-025",
+   "q": "Ktorý literárny druh je určený predovšetkým na predvedenie na javisku?",
+   "opts": [
+    "epika",
+    "publicistika",
+    "dráma",
+    "lyrika"
+   ]
+  },
+  {
+   "id": "sj-literatura-026",
+   "q": "Pre ktorý literárny druh je typické rozprávanie deja o postavách?",
+   "opts": [
+    "poézia",
+    "epika",
+    "lyrika",
+    "dráma"
+   ]
+  },
+  {
+   "id": "sj-literatura-027",
+   "q": "Ktorý literárny druh vyjadruje najmä city a nálady autora?",
+   "opts": [
+    "reportáž",
+    "epika",
+    "dráma",
+    "lyrika"
+   ]
+  },
+  {
+   "id": "sj-literatura-028",
+   "q": "Ktorý žáner vysvetľuje príbehmi o bohoch a hrdinoch pôvod sveta a prírodných javov?",
+   "opts": [
+    "bájka",
+    "novela",
+    "aforizmus",
+    "báj"
+   ]
+  },
+  {
+   "id": "sj-literatura-029",
+   "q": "Ako sa nazýva oslavná báseň venovaná človeku, udalosti alebo myšlienke?",
+   "opts": [
+    "balada",
+    "elégia",
+    "sonet",
+    "óda"
+   ]
+  },
+  {
+   "id": "sj-literatura-030",
+   "q": "Ako sa nazýva smutná, trúchlivá báseň o strate alebo smrti?",
+   "opts": [
+    "satira",
+    "komédia",
+    "óda",
+    "elégia"
+   ]
+  },
+  {
+   "id": "sj-literatura-031",
+   "q": "Z koľkých veršov sa skladá sonet?",
+   "opts": [
+    "zo 16 veršov",
+    "z 8 veršov",
+    "zo 12 veršov",
+    "zo 14 veršov"
+   ]
+  },
+  {
+   "id": "sj-literatura-032",
+   "q": "Ktorý útvar je krátky, výstižný a často vtipný výrok vyjadrujúci všeobecnú pravdu?",
+   "opts": [
+    "povesť",
+    "balada",
+    "novela",
+    "aforizmus"
+   ]
+  },
+  {
+   "id": "sj-literatura-033",
+   "q": "V ktorom dramatickom žánri hlavný hrdina v zásadnom konflikte zahynie alebo zlyhá a dej je vážny?",
+   "opts": [
+    "v tragédii",
+    "v komédii",
+    "v aforizme",
+    "v bájke"
+   ]
+  },
+  {
+   "id": "sj-literatura-034",
+   "q": "Ktorý útvar je kratší prozaický epický útvar s jednou dejovou líniou a často prekvapivým záverom?",
+   "opts": [
+    "novela",
+    "román",
+    "elégia",
+    "óda"
+   ]
+  },
+  {
+   "id": "sj-literatura-035",
+   "q": "Ktorý útvar je rozsiahle epické dielo s viacerými dejovými líniami a množstvom postáv?",
+   "opts": [
+    "sonet",
+    "aforizmus",
+    "román",
+    "novela"
+   ]
+  }
+ ]
+}

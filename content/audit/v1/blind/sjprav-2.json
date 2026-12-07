@@ -1,0 +1,387 @@
+{
+ "pack": "sjprav-2",
+ "cat": "sj",
+ "passages": {},
+ "questions": [
+  {
+   "id": "sj-pravopis-042",
+   "q": "V ktorom slovnom spojení je použitá nesprávna predložka?",
+   "opts": [
+    "zodpovednosť za škodu",
+    "pýtať sa za cestu",
+    "záujem o šport",
+    "pozvanie na obed"
+   ]
+  },
+  {
+   "id": "sj-pravopis-043",
+   "q": "Doplň: Išiel som do školy ... sestrou a ... bratom.",
+   "opts": [
+    "so – so",
+    "s – s",
+    "s – so",
+    "so – s"
+   ]
+  },
+  {
+   "id": "sj-pravopis-044",
+   "q": "Ktoré slovo je zložené z dvoch slov?",
+   "opts": [
+    "vodopád",
+    "záhradník",
+    "pekáreň",
+    "učiteľ"
+   ]
+  },
+  {
+   "id": "sj-pravopis-045",
+   "q": "Slovotvorným základom slova rybár je slovo",
+   "opts": [
+    "ryba",
+    "rybník",
+    "rybací",
+    "rybárčiť"
+   ]
+  },
+  {
+   "id": "sj-pravopis-046",
+   "q": "Ktoré slovo je utvorené predponou?",
+   "opts": [
+    "chodník",
+    "prechod",
+    "chodiť",
+    "chodba"
+   ]
+  },
+  {
+   "id": "sj-pravopis-048",
+   "q": "Ktoré slovo je utvorené rovnakým spôsobom ako slovo hlavolam?",
+   "opts": [
+    "vodovod",
+    "hlavička",
+    "rýchlik",
+    "domček"
+   ]
+  },
+  {
+   "id": "sj-pravopis-049",
+   "q": "Ktoré slovo má predponu aj príponu?",
+   "opts": [
+    "zelenina",
+    "predmestský",
+    "kvetinár",
+    "učiteľ"
+   ]
+  },
+  {
+   "id": "sj-pravopis-050",
+   "q": "Ktoré slovo nepatrí do slovotvornej rodiny slova voda?",
+   "opts": [
+    "vodník",
+    "vodič",
+    "vodný",
+    "podvodný"
+   ]
+  },
+  {
+   "id": "sj-pravopis-051",
+   "q": "Ktoré slovo je zdrobnenina?",
+   "opts": [
+    "domáci",
+    "domček",
+    "domovina",
+    "domov"
+   ]
+  },
+  {
+   "id": "sj-pravopis-052",
+   "q": "Ktoré slovo je základné (nie je odvodené)?",
+   "opts": [
+    "dom",
+    "domovina",
+    "domáci",
+    "domček"
+   ]
+  },
+  {
+   "id": "sj-pravopis-053",
+   "q": "Ktorá dvojica je utvorená predponou ne-?",
+   "opts": [
+    "ďaleko – blízko",
+    "šťastný – nešťastný",
+    "vysoký – nízky",
+    "dobrý – zlý"
+   ]
+  },
+  {
+   "id": "sj-pravopis-054",
+   "q": "Aká je prípona v slove prechádzka?",
+   "opts": [
+    "-ádzka",
+    "-ka",
+    "-zka",
+    "-dzka"
+   ]
+  },
+  {
+   "id": "sj-pravopis-055",
+   "q": "Čo majú spoločné slová chodiť, chodník, prechod a vchod?",
+   "opts": [
+    "rovnakú predponu",
+    "spoločný koreň chod-",
+    "rovnakú príponu",
+    "rovnaký slovný druh"
+   ]
+  },
+  {
+   "id": "sj-pravopis-056",
+   "q": "Ktoré slovo je podstatné meno?",
+   "opts": [
+    "rýchly",
+    "pekne",
+    "beh",
+    "bežať"
+   ]
+  },
+  {
+   "id": "sj-pravopis-057",
+   "q": "Ktoré slovo je príslovka?",
+   "opts": [
+    "dobrý",
+    "dobrota",
+    "dobre",
+    "dobro"
+   ]
+  },
+  {
+   "id": "sj-pravopis-058",
+   "q": "Ktoré sloveso je v budúcom čase?",
+   "opts": [
+    "pracoval",
+    "bude pracovať",
+    "pracoval by",
+    "pracuje"
+   ]
+  },
+  {
+   "id": "sj-pravopis-059",
+   "q": "Ktoré sloveso je dokonavé?",
+   "opts": [
+    "píše",
+    "napísať",
+    "písať",
+    "písal"
+   ]
+  },
+  {
+   "id": "sj-pravopis-060",
+   "q": "Ktorý tvar je v podmieňovacom spôsobe?",
+   "opts": [
+    "príď",
+    "príde",
+    "prišiel",
+    "prišiel by"
+   ]
+  },
+  {
+   "id": "sj-pravopis-061",
+   "q": "Ktorý tvar je v rozkazovacom spôsobe?",
+   "opts": [
+    "napíš",
+    "napísať",
+    "napíše",
+    "napísal"
+   ]
+  },
+  {
+   "id": "sj-pravopis-062",
+   "q": "Určte osobu a číslo slovesa čítame.",
+   "opts": [
+    "3. osoba množného čísla",
+    "1. osoba množného čísla",
+    "1. osoba jednotného čísla",
+    "2. osoba množného čísla"
+   ]
+  },
+  {
+   "id": "sj-pravopis-063",
+   "q": "Ktoré slovo je spojka?",
+   "opts": [
+    "pretože",
+    "hurá",
+    "veľmi",
+    "okolo"
+   ]
+  },
+  {
+   "id": "sj-pravopis-064",
+   "q": "Ktoré slovo je vo vete Vari si zabudol kľúče? častica?",
+   "opts": [
+    "si",
+    "Vari",
+    "zabudol",
+    "kľúče"
+   ]
+  },
+  {
+   "id": "sj-pravopis-065",
+   "q": "Ktoré z uvedených slov je citoslovce?",
+   "opts": [
+    "hore",
+    "hurá",
+    "hora",
+    "horí"
+   ]
+  },
+  {
+   "id": "sj-pravopis-066",
+   "q": "Koľko predložiek je vo vete: Pred domom stál pes s dlhým chvostom a čakal na majiteľa.",
+   "opts": [
+    "4",
+    "2",
+    "3",
+    "5"
+   ]
+  },
+  {
+   "id": "sj-pravopis-067",
+   "q": "Ktoré slovo je osobné zámeno?",
+   "opts": [
+    "ona",
+    "niekto",
+    "ten",
+    "môj"
+   ]
+  },
+  {
+   "id": "sj-pravopis-068",
+   "q": "Ktoré slovo je radová číslovka?",
+   "opts": [
+    "päť",
+    "piaty",
+    "piatok",
+    "päťkrát"
+   ]
+  },
+  {
+   "id": "sj-pravopis-069",
+   "q": "Aký je rod podstatného mena dievča?",
+   "opts": [
+    "stredný",
+    "ženský",
+    "nemá rod",
+    "mužský"
+   ]
+  },
+  {
+   "id": "sj-pravopis-070",
+   "q": "Ktoré podstatné meno sa skloňuje podľa vzoru chlap?",
+   "opts": [
+    "kosť",
+    "sused",
+    "hrdina",
+    "mesto"
+   ]
+  },
+  {
+   "id": "sj-pravopis-071",
+   "q": "V ktorej vete je slovo kamarát v lokáli (6. páde)?",
+   "opts": [
+    "Videli sme kamaráta.",
+    "Hovorili sme o kamarátovi.",
+    "Prišiel k nám kamarát.",
+    "Kráčal som s kamarátom."
+   ]
+  },
+  {
+   "id": "sj-pravopis-072",
+   "q": "Doplň správny tvar: Mama kúpila dve ... (kniha).",
+   "opts": [
+    "kníh",
+    "knihy",
+    "knihám",
+    "knihe"
+   ]
+  },
+  {
+   "id": "sj-pravopis-073",
+   "q": "Aký je genitív množného čísla slova žena?",
+   "opts": [
+    "ženou",
+    "žene",
+    "žien",
+    "ženy"
+   ]
+  },
+  {
+   "id": "sj-pravopis-074",
+   "q": "Doplň správny tvar: Cestoval s ... (priateľ).",
+   "opts": [
+    "priateľovi",
+    "priateľom",
+    "priateľem",
+    "priateľa"
+   ]
+  },
+  {
+   "id": "sj-pravopis-075",
+   "q": "Aký je nominatív množného čísla slova dievča?",
+   "opts": [
+    "dievčatí",
+    "dievčatá",
+    "dievčatia",
+    "dievčaty"
+   ]
+  },
+  {
+   "id": "sj-pravopis-076",
+   "q": "Ktoré podstatné meno je pomnožné?",
+   "opts": [
+    "nožnice",
+    "noha",
+    "nôž",
+    "nožík"
+   ]
+  },
+  {
+   "id": "sj-pravopis-077",
+   "q": "Aký je tretí stupeň prídavného mena dobrý?",
+   "opts": [
+    "najlepší",
+    "najdobrejší",
+    "lepší",
+    "najlepšie"
+   ]
+  },
+  {
+   "id": "sj-pravopis-078",
+   "q": "Ktoré prídavné meno sa skloňuje podľa vzoru pekný?",
+   "opts": [
+    "cudzí",
+    "páví",
+    "otcov",
+    "nový"
+   ]
+  },
+  {
+   "id": "sj-pravopis-079",
+   "q": "Ktorá otázka patrí 4. pádu (akuzatívu)?",
+   "opts": [
+    "koho, čo",
+    "kom, čom",
+    "koho, čoho",
+    "komu, čomu"
+   ]
+  },
+  {
+   "id": "sj-pravopis-080",
+   "q": "Ktoré podstatné meno sa skloňuje podľa vzoru kosť?",
+   "opts": [
+    "dlaň",
+    "dedina",
+    "radosť",
+    "ulica"
+   ]
+  }
+ ]
+}

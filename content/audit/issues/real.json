@@ -1,0 +1,935 @@
+[
+ {
+  "id": "real-005",
+  "current": {
+   "q": "Čo majú podľa textu spoločné Čičmany a Vlkolínec?",
+   "opts": [
+    "Obe ležia v Strážovských vrchoch",
+    "Obe sú zapísané na zozname UNESCO",
+    "Obe ležia pri Ružomberku",
+    "Sú pamiatkovými rezerváciami ľudovej architektúry"
+   ],
+   "a": "d",
+   "why": "Podľa textu sú oba objekty rezerváciami ľudovej architektúry; UNESCO a Ružomberok sa v texte týkajú len Vlkolínca.",
+   "passage": "Čičmany sú obec v Strážovských vrchoch, známa drevenicami s bielymi ornamentmi na tmavom dreve. Ornamenty maľovali ženy vápnom a domy tým získali ozdobný vzhľad. Čičmany sú dnes pamiatkovou rezerváciou ľudovej architektúry. Takou rezerváciou je aj Vlkolínec pri Ružomberku, ktorý je zapísaný na zozname UNESCO. Domy v oboch dedinách sa stavali z dreva, lebo to bol dostupný stavebný materiál."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "Tri dištraktory začínajú 'Obe ...', iba správna možnosť d má inú stavbu ('Sú ...'), čím vyčnieva. Vo why je 'oba objekty' (obce, nie objekty).",
+    "fix": "d: 'Obe sú pamiatkovými rezerváciami ľudovej architektúry'; why: '... sú obe obce rezerváciami ľudovej architektúry ...'"
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "real-008",
+  "current": {
+   "q": "Na čo podľa textu slúžili umelé jazerá, takzvané tajchy?",
+   "opts": [
+    "Chránili mesto pred povodňami",
+    "Zásobovali vodou čerpadlá a stroje",
+    "Slúžili na chov rýb",
+    "Zásobovali mesto pitnou vodou"
+   ],
+   "a": "b",
+   "why": "Tajchy zásobovali čerpadlá a stroje vodou.",
+   "passage": "Banská Štiavnica patrila v stredoveku k najvýznamnejším banským mestám Uhorska. Ťažilo sa tu striebro a zlato. Pretože bane zaplavovala podzemná voda, baníci vybudovali systém umelých jazier, takzvaných tajchov, ktoré zásobovali čerpadlá a stroje vodou. Mesto je zapísané na Zozname svetového dedičstva UNESCO. V roku 1762 tu vznikla Banícka akadémia, jedna z prvých technických škôl na svete."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "real-009",
+  "current": {
+   "q": "Ktoré tvrdenie vyplýva z textu?",
+   "opts": [
+    "Bane v meste sa zatvorili ešte v stredoveku",
+    "Tajchy vybudovali až v 20. storočí",
+    "V 18. storočí tu vznikla jedna z prvých technických škôl na svete",
+    "Mesto leží mimo územia Uhorska"
+   ],
+   "a": "c",
+   "why": "Banícka akadémia vznikla v roku 1762, teda v 18. storočí.",
+   "passage": "Banská Štiavnica patrila v stredoveku k najvýznamnejším banským mestám Uhorska. Ťažilo sa tu striebro a zlato. Pretože bane zaplavovala podzemná voda, baníci vybudovali systém umelých jazier, takzvaných tajchov, ktoré zásobovali čerpadlá a stroje vodou. Mesto je zapísané na Zozname svetového dedičstva UNESCO. V roku 1762 tu vznikla Banícka akadémia, jedna z prvých technických škôl na svete."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "real-012",
+  "current": {
+   "q": "Čo sa podľa textu používalo pred Štúrovou kodifikáciou?",
+   "opts": [
+    "Latinčina",
+    "Bernolákovčina",
+    "Staroslovienčina",
+    "Biblická čeština"
+   ],
+   "a": "b",
+   "why": "Pred Štúrom sa používala bernolákovčina na západoslovenskom základe.",
+   "passage": "Ľudovít Štúr sa narodil v Uhrovci a patril k vedúcim osobnostiam slovenského národného obrodenia. V roku 1843 sa na fare v Hlbokom stretol s Jozefom Miloslavom Hurbanom a Michalom Miloslavom Hodžom, aby sa dohodli na novom spisovnom jazyku. Základom sa stalo stredoslovenské nárečie, ktorým hovorila veľká časť obyvateľov. Pred tým sa používala bernolákovčina, založená na západoslovenskom nárečí."
+  },
+  "issues": [
+   {
+    "type": "ambiguous",
+    "sev": 1,
+    "note": "Pred Štúrom sa reálne používala aj biblická čeština (evanjelici, vrátane štúrovcov) a latinčina; text je zjednodušený, žiak so znalosťami môže váhať. V texte p4 je navyše 'Pred tým' namiesto príslovky 'Predtým'.",
+    "fix": "Stem: 'Ktorý spisovný jazyk založený na západoslovenskom nárečí sa podľa textu používal pred Štúrovou kodifikáciou?'; v p4 opraviť na 'Predtým sa používala bernolákovčina...'"
+   }
+  ]
+ },
+ {
+  "id": "real-013",
+  "current": {
+   "q": "Ktorým dňom sa podľa textu fašiangy končili?",
+   "opts": [
+    "Troma kráľmi",
+    "Popolcovou stredou",
+    "Veľkou nocou",
+    "Štedrým dňom"
+   ],
+   "a": "b",
+   "why": "Fašiangy trvali do Popolcovej stredy.",
+   "passage": "Fašiangy sú obdobím zábav a veselíc, ktoré sa začínalo po Troch kráľoch a trvalo do Popolcovej stredy. Konali sa v ňom zábavy, svadby a sprievody maskovaných postáv. Posledné dni boli najveselšie: robili sa zabíjačky a pripravovali sa hojné jedlá, napríklad šišky a oškvarky. Po fašiangoch nasledoval pôst, počas ktorého sa ľudia zdržiavali zábav a mäsitých jedál."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Text hovorí, že fašiangy trvali 'do Popolcovej stredy' (končia sa utorkom pred ňou); otázka 'Ktorým dňom sa končili' je mierne nepresná. V p5 tiež časový nesúlad 'sú obdobím..., ktoré sa začínalo'.",
+    "fix": "'Do ktorého dňa podľa textu trvali fašiangy?' (možnosti: 'Do Troch kráľov', 'Do Popolcovej stredy', 'Do Veľkej noci', 'Do Štedrého dňa'); v p5 'ktoré sa začína ... a trvá'"
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "real-015",
+  "current": {
+   "q": "Čo z textu vyplýva o hojných jedlách v posledných dňoch fašiangov?",
+   "opts": [
+    "Pripravovali sa pre sprievody maskovaných postáv",
+    "Pripravovali sa na prvý deň žatvy",
+    "Pripravovali sa iba pre svadobných hostí",
+    "Pripravovali sa pred pôstom, keď sa mäsité jedlá nejedli"
+   ],
+   "a": "d",
+   "why": "Po fašiangoch nasledoval pôst bez mäsitých jedál, preto sa hojne jedlo vopred.",
+   "passage": "Fašiangy sú obdobím zábav a veselíc, ktoré sa začínalo po Troch kráľoch a trvalo do Popolcovej stredy. Konali sa v ňom zábavy, svadby a sprievody maskovaných postáv. Posledné dni boli najveselšie: robili sa zabíjačky a pripravovali sa hojné jedlá, napríklad šišky a oškvarky. Po fašiangoch nasledoval pôst, počas ktorého sa ľudia zdržiavali zábav a mäsitých jedál."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "Správna možnosť d je výrazne dlhšia a konkrétnejšia ako dištraktory. Zároveň prezrádza odpoveď na real-014 (pôst po fašiangoch).",
+    "fix": "Skrátiť d na 'Jedlo sa hojne pred pôstom' a predĺžiť dištraktory na podobnú dĺžku, napr. 'Pripravovali sa pre sprievody masiek na námestí'."
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "real-021",
+  "current": {
+   "q": "Why do many families not eat during the day before the supper, according to the text?",
+   "opts": [
+    "They are too busy cooking",
+    "The shops are closed that day",
+    "They believe a good fast will bring luck",
+    "They want to save food for the guests"
+   ],
+   "a": "c",
+   "why": "The text says they believe that a good fast will bring them luck.",
+   "passage": "In Slovakia, the main Christmas celebration takes place on 24 December, on Christmas Eve. The family sits down to a festive supper, which traditionally begins with a thin wafer eaten with honey. Cabbage soup, called kapustnica, is a popular dish on the table. Many families do not eat anything during the day before the supper, because they believe that a good fast will bring them luck."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "real-023",
+  "current": {
+   "q": "What can visitors see at Spiš Castle today?",
+   "opts": [
+    "A fully furnished palace",
+    "A modern hotel",
+    "A hall where kings are crowned",
+    "A ruin with courtyards and towers"
+   ],
+   "a": "d",
+   "why": "Today it is a ruin, but visitors can walk through courtyards and towers.",
+   "passage": "Spiš Castle is one of the largest castle complexes in Central Europe. It stands on a hill above the town of Spišské Podhradie in eastern Slovakia. The castle was first built in the 12th century and rebuilt several times later. Today it is a ruin, but visitors can walk through its courtyards and towers. Together with Levoča and Spišská Kapitula, it is on the UNESCO World Heritage List."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "real-024",
+  "current": {
+   "q": "Which places are on the UNESCO list together with Spiš Castle?",
+   "opts": [
+    "Levoča and Spišská Kapitula",
+    "Bardejov and Košice",
+    "Nitra and Trnava",
+    "Žilina and Martin"
+   ],
+   "a": "a",
+   "why": "The text names Levoča and Spišská Kapitula.",
+   "passage": "Spiš Castle is one of the largest castle complexes in Central Europe. It stands on a hill above the town of Spišské Podhradie in eastern Slovakia. The castle was first built in the 12th century and rebuilt several times later. Today it is a ruin, but visitors can walk through its courtyards and towers. Together with Levoča and Spišská Kapitula, it is on the UNESCO World Heritage List."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "real-029",
+  "current": {
+   "q": "Do ktorého mora odteká väčšina vody zo slovenských riek, keďže väčšina z nich ústi do Dunaja?",
+   "opts": [
+    "Do Čierneho mora",
+    "Do Baltského mora",
+    "Do Severného mora",
+    "Do Jadranského mora"
+   ],
+   "a": "a",
+   "why": "Dunaj ústi do Čierneho mora."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Tvrdenie 'väčšina z nich ústi do Dunaja' je nepresné – mnohé rieky (napr. východoslovenské) ústia do Tisy či iných prítokov; presnejšie je 'patria do povodia Dunaja'. Kľúč (Čierne more) je správny.",
+    "fix": "'Do ktorého mora odteká väčšina vody zo slovenských riek, keďže väčšina územia patrí do povodia Dunaja?'"
+   }
+  ]
+ },
+ {
+  "id": "real-035",
+  "current": {
+   "q": "V ktorom národnom parku sa pltníci plavia na drevených pltiach po Dunajci?",
+   "opts": [
+    "Slovenský kras",
+    "Pieninský národný park",
+    "Nízke Tatry",
+    "Malá Fatra"
+   ],
+   "a": "b",
+   "why": "Splavovanie Dunajca na pltiach je vizitkou Pienin."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "Otázka sa pýta na národný park a iba správna možnosť b obsahuje slová 'národný park', ostatné sú len názvy pohorí/oblastí.",
+    "fix": "b: 'Pieniny' (alebo všetkým možnostiam doplniť 'Národný park ...')"
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "real-038",
+  "current": {
+   "q": "V ktorom regióne Slovenska leží Oravský hrad?",
+   "opts": [
+    "Gemer",
+    "Zemplín",
+    "Spiš",
+    "Orava"
+   ],
+   "a": "d",
+   "why": "Oravský hrad stojí na skale nad riekou Orava."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 2,
+    "note": "Odpoveď je priamo v zadaní – Oravský hrad leží na Orave; otázka nič neoveruje.",
+    "fix": "'V ktorom historickom regióne Slovenska leží Ľubovniansky hrad?' s možnosťami Gemer / Zemplín / Spiš / Orava, kľúč Spiš."
+   },
+   {
+    "type": "DIRECTIVE",
+    "sev": 3,
+    "note": "ROZHODNUTIE: nahraď otázkou, ktorá nie je zodpovedaná zadaním (napr. Ľubovniansky hrad – Spiš) a uprav možnosti/why.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "real-040",
+  "current": {
+   "q": "Ktorá jaskyňa v Nízkych Tatrách patrí medzi najznámejšie sprístupnené jaskyne Slovenska?",
+   "opts": [
+    "Dobšinská ľadová jaskyňa",
+    "Belianska jaskyňa",
+    "Demänovská jaskyňa slobody",
+    "Domica"
+   ],
+   "a": "c",
+   "why": "Demänovská jaskyňa slobody leží v Nízkych Tatrách."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "real-041",
+  "current": {
+   "q": "Ktorá jaskyňa je známa ľadovou výzdobou a patrí do Jaskýň Slovenského krasu zapísaných na zozname UNESCO?",
+   "opts": [
+    "Demänovská jaskyňa slobody",
+    "Dobšinská ľadová jaskyňa",
+    "Bystrianska jaskyňa",
+    "Belianska jaskyňa"
+   ],
+   "a": "b",
+   "why": "Dobšinská ľadová jaskyňa je zapísaná na zozname UNESCO."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 2,
+    "note": "Zadanie 'známa ľadovou výzdobou' prezrádza odpoveď – jediná možnosť so slovom 'ľadová'. Navyše Dobšinská ľadová jaskyňa leží v Slovenskom raji; do UNESCO patrí ako súčasť lokality 'Jaskyne Aggteleckého krasu a Slovenského krasu', znenie 'patrí do Jaskýň Slovenského krasu' je zavádzajúce.",
+    "fix": "'Ktorá z uvedených jaskýň je zapísaná na Zozname svetového dedičstva UNESCO?' s možnosťami Dobšinská ľadová jaskyňa / Demänovská ľadová jaskyňa / Belianska jaskyňa / Bystrianska jaskyňa (kľúč Dobšinská)."
+   },
+   {
+    "type": "DIRECTIVE",
+    "sev": 3,
+    "note": "ROZHODNUTIE: preformuluj podľa návrhu (UNESCO zoznam, bez prezrádzajúcej „ľadová“ v zadaní).",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "real-046",
+  "current": {
+   "q": "V ktorom meste na Spiši stojí v Chráme svätého Jakuba najvyšší gotický drevený oltár sveta?",
+   "opts": [
+    "V Kežmarku",
+    "V Poprade",
+    "V Spišskej Novej Vsi",
+    "V Levoči"
+   ],
+   "a": "d",
+   "why": "Oltár Majstra Pavla z Levoče je najvyšším gotickým drevenom oltárom na svete."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Gramatická chyba vo why: 'najvyšším gotickým drevenom oltárom' (správne inštrumentál 'dreveným').",
+    "fix": "why: 'Oltár Majstra Pavla z Levoče je najvyšším gotickým dreveným oltárom na svete.'"
+   }
+  ]
+ },
+ {
+  "id": "real-049",
+  "current": {
+   "q": "Aký bol pôvodne panovník Samo, ktorý stál na čele prvej známej slovanskej ríše?",
+   "opts": [
+    "Byzantský vojak",
+    "Avarský chán",
+    "Frankský kupec",
+    "Bulharský kňaz"
+   ],
+   "a": "c",
+   "why": "Samo bol podľa kroník frankský kupec a v 7. storočí sa stal vládcom slovanského kmeňového zväzu."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Spisovná podoba je 'franský' (Franská ríša; aj real-001 má 'Franského'), nie 'Frankský'. Zadanie 'Aký bol pôvodne panovník Samo' je štylisticky neobratné.",
+    "fix": "Stem: 'Kým bol pôvodne Samo, ktorý stál na čele prvej známej slovanskej ríše?'; c: 'Franský kupec'; why: 'franský kupec'"
+   }
+  ]
+ },
+ {
+  "id": "real-056",
+  "current": {
+   "q": "Ktorý Slovák bol astronóm, generál francúzskej armády a spoluzakladateľom Československa?",
+   "opts": [
+    "Alexander Dubček",
+    "Ľudovít Štúr",
+    "Milan Hodža",
+    "Milan Rastislav Štefánik"
+   ],
+   "a": "d",
+   "why": "Štefánik pracoval ako astronóm a vojak a s Masarykom a Benešom sa pričinil o vznik ČSR."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Nesúrodé pády v zadaní: 'bol astronóm, generál ... a spoluzakladateľom' (miešanie nominatívu a inštrumentálu).",
+    "fix": "'Ktorý Slovák bol astronómom, generálom francúzskej armády a spoluzakladateľom Československa?'"
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "real-059",
+  "current": {
+   "q": "Ktorého legendárneho zbojníka popravili v roku 1713 v Liptovskom Mikuláši?",
+   "opts": [
+    "Ľudovíta Štúra",
+    "Juraja Jánošíka",
+    "Jozefa Murgaša",
+    "Pavla Országha Hviezdoslava"
+   ],
+   "a": "b",
+   "why": "Juraj Jánošík bol popravený v roku 1713 v Liptovskom Mikuláši."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "Jediná možnosť je zbojník; Štúr, Murgaš a Hviezdoslav sú zjavne nesúvisiace osobnosti, takže stačí slovo 'zbojník' v zadaní.",
+    "fix": "Nahradiť dištraktory inými zbojníkmi z povestí, napr. Tomáš Uhorčík, Jakub Surovec, Ondráš Fuček."
+   }
+  ]
+ },
+ {
+  "id": "real-060",
+  "current": {
+   "q": "Aký dokument z roku 1861 žiadal rovnoprávnosť slovenského národa v Uhorsku?",
+   "opts": [
+    "Memorandum národa slovenského",
+    "Martinská deklarácia",
+    "Žilinská dohoda",
+    "Pittsburská dohoda"
+   ],
+   "a": "a",
+   "why": "Memorandum národa slovenského bolo prijaté v Martine v roku 1861."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "real-061",
+  "current": {
+   "q": "Čo vyhlásila Martinská deklarácia z 30. októbra 1918?",
+   "opts": [
+    "Slovensko sa stáva samostatným štátom",
+    "Slovensko ostáva súčasťou Uhorska",
+    "Slovensko sa pripája k Poľsku",
+    "Slováci chcú žiť v spoločnom štáte s Čechmi"
+   ],
+   "a": "d",
+   "why": "Deklarácia sa vyslovila za spoločný štát Čechov a Slovákov."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "real-063",
+  "current": {
+   "q": "Ktorý rodák zo Spišskej Belej vypočítal v 19. storočí objektív pre fotografiu?",
+   "opts": [
+    "Jozef Murgaš",
+    "Ján Andrej Segner",
+    "Jozef Maximilián Petzval",
+    "Wolfgang Kempelen"
+   ],
+   "a": "c",
+   "why": "Petzval vypočítal slávny portrétny objektív."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "real-066",
+  "current": {
+   "q": "Ktorý slovenský cyklista získal tri tituly majstra sveta v cestných pretekoch s hromadným štartom po sebe v rokoch 2015 až 2017?",
+   "opts": [
+    "Michal Martikán",
+    "Zdeno Chára",
+    "Marián Hossa",
+    "Peter Sagan"
+   ],
+   "a": "d",
+   "why": "Peter Sagan vyhral tri tituly majstra sveta po sebe."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "Martikán (vodný slalom), Chára a Hossa (hokej) nie sú cyklisti, takže zadanie 'slovenský cyklista' samo prezrádza odpoveď. Navyše sa prekrýva s real-104.",
+    "fix": "Nahradiť dištraktory slovenskými cyklistami, napr. Juraj Sagan, Ján Svorada, Peter Velits."
+   }
+  ]
+ },
+ {
+  "id": "real-068",
+  "current": {
+   "q": "Aký zvyk sa na Smrtnú nedeľu v minulosti konal na dedinách?",
+   "opts": [
+    "Stavanie mája pred domom",
+    "Pálenie Judáša pri kostole",
+    "Vynášanie Moreny a jej hodenie do vody",
+    "Chodenie Lucií po domoch"
+   ],
+   "a": "c",
+   "why": "Morenu, symbol zimy a smrti, vynášali z dediny a hádzali do potoka."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "real-069",
+  "current": {
+   "q": "Ktorý zvyk sa tradične koná na Veľkonočný pondelok?",
+   "opts": [
+    "Stavanie mája",
+    "Pálenie ohňov",
+    "Koledovanie",
+    "Šibačka a oblievačka"
+   ],
+   "a": "d",
+   "why": "Chlapci šibali dievčatá korbáčmi a polievali ich vodou."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "real-071",
+  "current": {
+   "q": "Aký syr sa používa do bryndzových halušiek?",
+   "opts": [
+    "Kravský tvaroh",
+    "Ovčia bryndza",
+    "Údená parenica",
+    "Strúhaný eidam"
+   ],
+   "a": "b",
+   "why": "Bryndzové halušky sa pripravujú zo zemiakových halušiek a ovčej bryndze."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "Slovo 'bryndza' je už v názve jedla v zadaní, takže odpoveď je samozrejmá.",
+    "fix": "Preformulovať: 'Z akého mlieka sa tradične vyrába bryndza na bryndzové halušky?' a možnosti: ovčieho / kravského / kozieho / byvolieho."
+   }
+  ]
+ },
+ {
+  "id": "real-072",
+  "current": {
+   "q": "Ktorý slovenský syr sa vyrába parením a zvinutím do tvaru špirály?",
+   "opts": [
+    "Oštiepok",
+    "Parenica",
+    "Korbáčik",
+    "Žinčica"
+   ],
+   "a": "b",
+   "why": "Parenica je parený syr zvinutý do špirály."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "'Parením' upomína na názov parenica (oštiepok aj korbáčik sú tiež parené syry, takže to neodlišuje). Žinčica je nápoj, nie syr, preto je slabý dištraktor.",
+    "fix": "'Ktorý slovenský syr má tvar zvinutej špirály?' a Žinčicu nahradiť Bryndzou."
+   }
+  ]
+ },
+ {
+  "id": "real-076",
+  "current": {
+   "q": "Aký motív je na slovenských dvojeurových minciach?",
+   "opts": [
+    "Bratislavský hrad",
+    "Dvojkríž na troch vrchoch",
+    "Kriváň",
+    "Spišský hrad"
+   ],
+   "a": "b",
+   "why": "Na 1- a 2-eurových minciach je dvojkríž na trojvrší."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "real-077",
+  "current": {
+   "q": "Na ktoré tri hlavné skupiny sa členia slovenské nárečia?",
+   "opts": [
+    "Severné, južné, západné",
+    "Západoslovenské, stredoslovenské, východoslovenské",
+    "Oravské, spišské, zemplínske",
+    "Horské, nížinné, mestské"
+   ],
+   "a": "b",
+   "why": "Slovenské nárečia sa delia na západoslovenské, stredoslovenské a východoslovenské."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "real-078",
+  "current": {
+   "q": "Which river flows through Bratislava?",
+   "opts": [
+    "The Danube",
+    "The Váh",
+    "The Hron",
+    "The Morava"
+   ],
+   "a": "a",
+   "why": "Bratislava lies on the Danube."
+  },
+  "issues": [
+   {
+    "type": "ambiguous",
+    "sev": 1,
+    "note": "Morava sa vlieva do Dunaja pri Devíne, ktorý je mestskou časťou Bratislavy, a tečie po hranici mesta, takže dištraktor sa dá čiastočne obhájiť.",
+    "fix": "Nahradiť 'The Morava' riekou 'The Hornád' alebo 'The Nitra'."
+   }
+  ]
+ },
+ {
+  "id": "real-084",
+  "current": {
+   "q": "Why are Cyril and Methodius important for Slovaks?",
+   "opts": [
+    "They built the first castle in Bratislava",
+    "They founded the first Slovak parliament",
+    "They united all Slavs in one empire",
+    "They brought writing and Christian teaching in a language people understood"
+   ],
+   "a": "d",
+   "why": "They created the Glagolitic script and taught in a language the people understood."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "Správna možnosť je výrazne dlhšia a konkrétnejšia než dištraktory.",
+    "fix": "Vyrovnať dĺžku, napr. kratšie d) 'They brought Slavic writing and liturgy' alebo predĺžiť dištraktory."
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "real-089",
+  "current": {
+   "q": "What are bryndzové halušky?",
+   "opts": [
+    "Rice with chicken",
+    "Pasta with tomato sauce",
+    "Pancakes with poppy seeds",
+    "Potato dumplings with sheep cheese"
+   ],
+   "a": "d",
+   "why": "Bryndzové halušky are potato dumplings with bryndza, a soft sheep cheese."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "real-093",
+  "current": {
+   "q": "What happens on Easter Monday in traditional Slovak villages?",
+   "opts": [
+    "Boys sprinkle girls with water and whip them gently with willow twigs",
+    "Everyone plants a tree in the village",
+    "People light bonfires on the hills",
+    "Children go from house to house singing carols"
+   ],
+   "a": "a",
+   "why": "This custom is called šibačka and oblievačka."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "Správna možnosť je asi dvojnásobne dlhšia a podrobnejšia než ostatné.",
+    "fix": "Skrátiť a) na 'Boys pour water on girls and whip them with willow twigs' a predĺžiť dištraktory podobnými detailmi."
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "real-096",
+  "current": {
+   "q": "What is fašiangy in Slovak traditions?",
+   "opts": [
+    "The carnival season before Lent",
+    "A harvest festival",
+    "A spring flower festival",
+    "A school graduation party"
+   ],
+   "a": "a",
+   "why": "Fašiangy is the carnival period before Lent."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "real-098",
+  "current": {
+   "q": "What is a fujara?",
+   "opts": [
+    "A very long shepherd's pipe",
+    "A small drum",
+    "A kind of violin",
+    "A folk dance"
+   ],
+   "a": "a",
+   "why": "The fujara is a large traditional pipe played by shepherds."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "real-099",
+  "current": {
+   "q": "What is a valaška?",
+   "opts": [
+    "A traditional hat",
+    "A decorated shepherd's axe",
+    "A kind of soup",
+    "A folk dance"
+   ],
+   "a": "b",
+   "why": "The valaška is a decorated shepherd's axe used as a walking stick."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "real-101",
+  "current": {
+   "q": "Who was Milan Rastislav Štefánik?",
+   "opts": [
+    "An astronomer and general who helped create Czechoslovakia",
+    "A king of Great Moravia",
+    "A famous Slovak poet",
+    "The first president of Slovakia"
+   ],
+   "a": "a",
+   "why": "Štefánik was an astronomer, a general in the French army and a founder of Czechoslovakia."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "Správna možnosť je najdlhšia a jediná obsahuje dva údaje.",
+    "fix": "Predĺžiť dištraktory, napr. 'A poet and priest who wrote the first Slovak grammar', 'A king of Great Moravia who invited Cyril and Methodius'."
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "real-102",
+  "current": {
+   "q": "What was Matica slovenská, founded in 1863?",
+   "opts": [
+    "A political party",
+    "A bank for farmers",
+    "A football club",
+    "A national cultural and scientific institution"
+   ],
+   "a": "d",
+   "why": "Matica slovenská was founded in Martin to support Slovak culture and science."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "Správna možnosť je zreteľne najdlhšia a najkonkrétnejšia, zatiaľ čo dištraktory sú krátke a zjavne nevhodné (futbalový klub).",
+    "fix": "Dištraktory: 'A political party fighting for Slovak autonomy', 'A savings bank for Slovak farmers', 'A secondary school teaching in Slovak'."
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "real-103",
+  "current": {
+   "q": "Who was Juraj Jánošík?",
+   "opts": [
+    "A king of Hungary",
+    "A famous painter",
+    "A legendary highwayman and folk hero",
+    "A Slovak scientist"
+   ],
+   "a": "c",
+   "why": "Jánošík is a legendary hero of folk tales and songs."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "real-109",
+  "current": {
+   "q": "Slovakia has no sea. Which word describes such a country?",
+   "opts": [
+    "Peninsular",
+    "Coastal",
+    "Landlocked",
+    "Island"
+   ],
+   "a": "c",
+   "why": "A country without access to the sea is landlocked."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Možnosť 'Island' je podstatné meno, kým ostatné sú prídavné mená, takže nesedí do vety 'Which word describes such a country?'.",
+    "fix": "Zmeniť 'Island' na 'Insular' (alebo 'Island-based')."
+   }
+  ]
+ }
+]

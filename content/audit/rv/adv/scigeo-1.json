@@ -1,0 +1,197 @@
+{
+ "pack": "scigeo-1",
+ "passages": {
+  "sci-geo:p4": "The Earth rotates once around its axis in about 24 hours, which causes day and night. It also travels around the Sun, a journey that takes about 365 days. The Earth's axis is tilted, so in June the Northern Hemisphere leans towards the Sun and has long days and summer. In December the situation is reversed.",
+  "sci-geo:p5": "Tropical rainforests grow close to the equator, where it is warm and wet all year round. They cover only a small part of the Earth's land, yet they are home to more than half of all plant and animal species. The largest rainforest in the world is in the Amazon basin in South America. Trees are cut down for timber and to make room for farms, which threatens many species.",
+  "sci-geo:p6": "Ropa, zemný plyn a uhlie sa nazývajú fosílne palivá. Vznikali počas miliónov rokov z odumretých organizmov, preto sa po vyčerpaní zásob v ľudskom živote neobnovia. Energia vetra, vody a Slnka sa naopak stále obnovuje. Slovensko má vlastné zásoby uhlia, no ropu a zemný plyn musí väčšinou dovážať.",
+  "sci-geo:p7": "Dunaj je po Volge druhou najdlhšou riekou Európy. Pramení v Čiernom lese v Nemecku a ústi do Čierneho mora. Preteká desiatimi štátmi, medzi nimi aj Slovenskom, kde tvorí časť hranice s Rakúskom a Maďarskom. Na jeho brehoch ležia aj hlavné mestá Slovenska a Rakúska."
+ },
+ "questions": [
+  {
+   "id": "sci-geo-013",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "pid": "sci-geo:p4",
+   "q": "What season is it in the Southern Hemisphere in June?",
+   "opts": [
+    "Summer",
+    "Winter",
+    "Spring",
+    "There are no seasons"
+   ],
+   "correct": "b",
+   "why": "In June the Northern Hemisphere leans towards the Sun and has summer, so the Southern Hemisphere leans away from it and has winter."
+  },
+  {
+   "id": "sci-geo-014",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "pid": "sci-geo:p5",
+   "q": "What is the main idea of the text?",
+   "opts": [
+    "Rainforests cover most of the Earth's land",
+    "Farms are more useful to people than rainforests",
+    "Rainforests are found only in South America",
+    "Rainforests are rich in wildlife but under threat"
+   ],
+   "correct": "d",
+   "why": "The text describes rainforest wildlife and then the danger from logging and farming."
+  },
+  {
+   "id": "sci-geo-019",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "sci-geo:p6",
+   "q": "Prečo sa fosílne palivá nazývajú neobnoviteľné?",
+   "opts": [
+    "Ich nové zásoby by vznikali milióny rokov.",
+    "Nachádzajú sa iba v niekoľkých štátoch sveta.",
+    "Pri ich spaľovaní vzniká škodlivý oxid uhličitý.",
+    "Vznikajú len z rastlín, ktoré už nerastú."
+   ],
+   "correct": "a",
+   "why": "Vznikali miliónmi rokov, takže ich zásoby sa v ľudskom živote neobnovia."
+  },
+  {
+   "id": "sci-geo-020",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "sci-geo:p7",
+   "q": "Do ktorého mora ústi Dunaj?",
+   "opts": [
+    "do Čierneho mora",
+    "do Baltského mora",
+    "do Severného mora",
+    "do Stredozemného mora"
+   ],
+   "correct": "a",
+   "why": "Text uvádza, že Dunaj ústi do Čierneho mora."
+  },
+  {
+   "id": "sci-geo-021",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "sci-geo:p7",
+   "q": "Ktorá rieka je podľa textu najdlhšia v Európe?",
+   "opts": [
+    "Dunaj",
+    "Rýn",
+    "Visla",
+    "Volga"
+   ],
+   "correct": "d",
+   "why": "Dunaj je po Volge druhou najdlhšou riekou, teda najdlhšia je Volga."
+  },
+  {
+   "id": "sci-geo-022",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "sci-geo:p7",
+   "q": "Ktoré dve hlavné mestá ležia podľa textu na brehoch Dunaja?",
+   "opts": [
+    "Bratislava a Viedeň",
+    "Praha a Viedeň",
+    "Bratislava a Varšava",
+    "Praha a Varšava"
+   ],
+   "correct": "a",
+   "why": "Text spomína hlavné mestá Slovenska a Rakúska: Bratislavu a Viedeň."
+  },
+  {
+   "id": "sci-geo-031",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Cez ktoré miesto prechádza nultý (základný) poludník?",
+   "opts": [
+    "cez Paríž",
+    "cez Rím",
+    "cez Londýn",
+    "cez Berlín"
+   ],
+   "correct": "c",
+   "why": "Nultý poludník prechádza londýnskou štvrťou Greenwich (cez tamojšiu hvezdáreň)."
+  },
+  {
+   "id": "sci-geo-037",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Okolo ktorého oceánu leží tzv. ohnivý kruh s častými sopkami a zemetraseniami?",
+   "opts": [
+    "okolo Tichého oceánu",
+    "okolo Atlantického oceánu",
+    "okolo Indického oceánu",
+    "okolo Severného ľadového oceánu"
+   ],
+   "correct": "a",
+   "why": "Tzv. ohnivý kruh (nazývaný aj Pacifický ohnivý kruh) obklopuje Tichý oceán."
+  },
+  {
+   "id": "sci-geo-041",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý národný park je najstarším národným parkom na Slovensku?",
+   "opts": [
+    "Národný park Slovenský raj",
+    "Národný park Malá Fatra",
+    "Tatranský národný park",
+    "Národný park Poloniny"
+   ],
+   "correct": "c",
+   "why": "TANAP vznikol ako prvý národný park na Slovensku v roku 1949."
+  },
+  {
+   "id": "sci-geo-073",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "q": "On a 1 : 25 000 map, how many kilometres does 4 cm represent?",
+   "opts": [
+    "1 km",
+    "0.1 km",
+    "10 km",
+    "100 km"
+   ],
+   "correct": "a",
+   "why": "4 cm · 25 000 = 100 000 cm = 1 km."
+  },
+  {
+   "id": "sci-geo-077",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 3,
+   "q": "What is a city with more than 10 million inhabitants usually called?",
+   "opts": [
+    "A megacity",
+    "A market town",
+    "A conurbation",
+    "A suburb"
+   ],
+   "correct": "a",
+   "why": "Cities over 10 million people are called megacities."
+  },
+  {
+   "id": "sci-geo-080",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ako sa nazýva zoskupenie viacerých miest a obcí, ktoré sa spájajú s veľkým mestom do súvislého osídlenia?",
+   "opts": [
+    "periféria",
+    "regionalizmus",
+    "urbanizácia",
+    "aglomerácia"
+   ],
+   "correct": "d",
+   "why": "Aglomerácia je územie so súvislým osídlením okolo veľkého mesta."
+  }
+ ]
+}

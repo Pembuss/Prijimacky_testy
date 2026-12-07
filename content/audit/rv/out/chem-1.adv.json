@@ -1,0 +1,56 @@
+{
+ "sci-chemfyz-001": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-005": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-007": {
+  "v": "level",
+  "sev": 1,
+  "note": "Obsahovo v poriadku, ale diff 3 je pre základnú značku prvku z učiva 7. ročníka nadhodnotené.",
+  "fix": "diff: 1"
+ },
+ "sci-chemfyz-010": {
+  "v": "level",
+  "sev": 1,
+  "note": "Kyslík ako podmienka horenia je základné učivo; diff 3 je nadhodnotené.",
+  "fix": "diff: 1"
+ },
+ "sci-chemfyz-015": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-023": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "„Astronaut prejde zo Zeme na Mesiac“ – sloveso „prejsť“ (pešo) je štylisticky nevhodné.",
+  "fix": "Astronaut sa presunie (preletí) zo Zeme na Mesiac. Čo platí?"
+ },
+ "sci-chemfyz-059": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-061": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-066": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

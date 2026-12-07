@@ -1,0 +1,60 @@
+{
+ "pack": "mat-1",
+ "cat": "mat",
+ "passages": {
+  "mat:p9": "V škole je 150 žiakov, z toho 60 % tvoria chlapci. Futbal hrá polovica chlapcov a tretina dievčat."
+ },
+ "questions": [
+  {
+   "id": "mat-026",
+   "pid": "mat:p9",
+   "q": "Koľko žiakov školy hrá futbal?",
+   "opts": [
+    "65",
+    "50",
+    "55",
+    "75"
+   ]
+  },
+  {
+   "id": "mat-051",
+   "q": "Calculate: 2.4 ÷ 0.06 =",
+   "opts": [
+    "40",
+    "0.4",
+    "400",
+    "4"
+   ]
+  },
+  {
+   "id": "mat-068",
+   "q": "A father is 4 times as old as his son. In 20 years he will be twice as old as his son. How old is the son now?",
+   "opts": [
+    "5",
+    "8",
+    "12",
+    "10"
+   ]
+  },
+  {
+   "id": "mat-087",
+   "q": "Ktorý z týchto štvoruholníkov nemá žiadnu os súmernosti?",
+   "opts": [
+    "všeobecný rovnobežník",
+    "rovnoramenný lichobežník",
+    "štvorec",
+    "kosoštvorec"
+   ]
+  },
+  {
+   "id": "mat-093",
+   "q": "Five friends meet and each of them shakes hands with every other friend exactly once. How many handshakes are there in total?",
+   "opts": [
+    "20",
+    "10",
+    "15",
+    "25"
+   ]
+  }
+ ]
+}

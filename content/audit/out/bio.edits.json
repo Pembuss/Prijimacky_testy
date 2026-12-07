@@ -1,0 +1,193 @@
+{
+  "bio-001": {
+    "changed": [
+      "why"
+    ],
+    "note": "Oprava vokalizácie predložky vo why (zo živín)."
+  },
+  "bio-002": {
+    "changed": [
+      "opts",
+      "why"
+    ],
+    "note": "Dištraktory predĺžené na podobnú dĺžku a štruktúru ako správna odpoveď."
+  },
+  "bio-004": {
+    "changed": [
+      "opts",
+      "why"
+    ],
+    "note": "Správna odpoveď zjednotená na „kostrová svalovina“ (bez nápovedy a nepresnosti „priečne pruhovaná“)."
+  },
+  "bio-006": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Neštandardný názov „predkolenná kosť“ nahradený dištraktorom „kľúčna kosť“."
+  },
+  "bio-010": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Obhájiteľný dištraktor „krvná plazma“ (fibrinogén) nahradený „krvné farbivo“."
+  },
+  "bio-012": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Vyrovnané dĺžky možností."
+  },
+  "bio-016": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory predĺžené na podobnú dĺžku."
+  },
+  "bio-027": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Krátky dištraktor nahradený „príštítne telieska“ kvôli vyrovnaniu dĺžky."
+  },
+  "bio-032": {
+    "changed": [
+      "opts",
+      "why"
+    ],
+    "note": "Vyrovnané dĺžky; správna odpoveď a why už neobmedzujú vakcíny na oslabeného pôvodcu."
+  },
+  "bio-034": {
+    "changed": [
+      "q",
+      "opts",
+      "why"
+    ],
+    "note": "Zadanie zosúladené s neurčitkom v možnostiach, vyrovnané dĺžky."
+  },
+  "bio-036": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Oprava tvaru „predátori“."
+  },
+  "bio-040": {
+    "changed": [
+      "opts",
+      "why"
+    ],
+    "note": "Oprava „so žiabrami“ vo why, odstránená nápovedná zátvorka v správnej možnosti."
+  },
+  "bio-041": {
+    "changed": [
+      "opts",
+      "why"
+    ],
+    "note": "Odstránená nápovedná zátvorka; dištraktor s baktériou nahradený (sinica je baktéria – bol by obhájiteľný)."
+  },
+  "bio-043": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Vyrovnané dĺžky možností."
+  },
+  "bio-047": {
+    "changed": [
+      "opts",
+      "why"
+    ],
+    "note": "Skrátená správna odpoveď, vyrovnané dĺžky dištraktorov."
+  },
+  "bio-048": {
+    "changed": [
+      "opts",
+      "why",
+      "passage"
+    ],
+    "note": "DIRECTIVE: text p3 teraz príčinu (nedostatok vitamínu C) uvádza a namiesto „nakazili sa“ (skorbut nie je nákazlivý) má „ochoreli“; dištraktor „dlhá plavba“ nahradený."
+  },
+  "bio-050": {
+    "changed": [
+      "opts",
+      "why"
+    ],
+    "note": "Vyrovnané dĺžky možností; why zosúladené s upraveným textom p3."
+  },
+  "bio-053": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Skrátená správna odpoveď a vyrovnané dĺžky dištraktorov."
+  },
+  "bio-054": {
+    "changed": [
+      "q",
+      "opts",
+      "why",
+      "passage"
+    ],
+    "note": "DIRECTIVE: z textu p5 odstránené zdvíhanie končatiny (ERC ho neodporúča), nahradené priamym tlakom; nová otázka a možnosti."
+  },
+  "bio-055": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktor so zdvihnutím ruky nahradený krokom z upraveného textu p5 (kľúč nezmenený)."
+  },
+  "bio-058": {
+    "changed": [
+      "q",
+      "opts",
+      "why"
+    ],
+    "note": "Duplicita s bio-008 nahradená otázkou o funkcii potných žliaz."
+  },
+  "bio-059": {
+    "changed": [
+      "q",
+      "opts",
+      "why",
+      "diff"
+    ],
+    "note": "Duplicita s bio-005 nahradená otázkou o lebke."
+  },
+  "bio-060": {
+    "changed": [
+      "q",
+      "opts",
+      "why"
+    ],
+    "note": "Duplicita s bio-011 nahradená otázkou o krvnej plazme."
+  },
+  "bio-061": {
+    "changed": [
+      "q",
+      "opts",
+      "why"
+    ],
+    "note": "Duplicita s bio-022 nahradená otázkou o pažeráku."
+  },
+  "bio-063": {
+    "changed": [
+      "q",
+      "opts",
+      "why"
+    ],
+    "note": "Duplicita s bio-020 nahradená otázkou o hrubom čreve."
+  },
+  "bio-069": {
+    "changed": [
+      "q",
+      "opts",
+      "why"
+    ],
+    "note": "Duplicita s bio-012 nahradená otázkou o vlásočniciach."
+  },
+  "bio-071": {
+    "changed": [
+      "q",
+      "opts",
+      "why"
+    ],
+    "note": "Duplicita s bio-027 nahradená otázkou o adrenalíne."
+  }
+}

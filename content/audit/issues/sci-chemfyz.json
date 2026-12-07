@@ -1,0 +1,219 @@
+[
+ {
+  "id": "sci-chemfyz-001",
+  "current": {
+   "q": "Ktorá z uvedených látok je homogénna zmes?",
+   "opts": [
+    "Slaná voda (roztok soli vo vode)",
+    "Voda s pieskom",
+    "Zmes oleja a vody",
+    "Zmes múky a cukru v miske"
+   ],
+   "a": "a",
+   "why": "V roztoku soli sa zložky nedajú rozlíšiť ani pod lupou, preto ide o homogénnu zmes."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "Správna možnosť obsahuje v zátvorke vysvetlenie „roztok soli vo vode“, je najdlhšia a samotné slovo „roztok“ prezrádza homogénnosť.",
+    "fix": "Skrátiť na „slaná voda“ (bez zátvorky), prípadne pridať zátvorky aj k dištraktorom."
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "sci-chemfyz-005",
+  "current": {
+   "q": "Ktorý z roztokov má pH väčšie ako 7?",
+   "opts": [
+    "citrónová šťava",
+    "potravinársky ocot",
+    "destilovaná voda",
+    "roztok hydroxidu sodného"
+   ],
+   "a": "d",
+   "why": "Hydroxid sodný je zásada, jeho roztok má pH väčšie ako 7."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "sci-chemfyz-007",
+  "current": {
+   "q": "Značka ortuti je:",
+   "opts": [
+    "Hg",
+    "Mg",
+    "Hr",
+    "Hm"
+   ],
+   "a": "a",
+   "why": "Hg (hydrargyrum) je ortuť; Mg je horčík."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "Dištraktory „Hr“ a „Hm“ nie sú značky žiadneho prvku, takže otázka sa dá vyriešiť vylúčením; označenie diff 3 nezodpovedá náročnosti.",
+    "fix": "Nahradiť dištraktory reálnymi značkami, napr. „Hg, Mg, H, Ho“ (alebo „Hg, Mg, Mn, Hf“), alebo znížiť diff na 1."
+   }
+  ]
+ },
+ {
+  "id": "sci-chemfyz-010",
+  "current": {
+   "q": "Ktorá látka je z plynov vzduchu nevyhnutná na horenie?",
+   "opts": [
+    "dusík",
+    "kyslík",
+    "argón",
+    "vodná para"
+   ],
+   "a": "b",
+   "why": "Horenie je reakcia látky s kyslíkom."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Neobratný slovosled „Ktorá látka je z plynov vzduchu…“; obsahovo sa prekrýva s textovou otázkou 058 (kyslík a horenie).",
+    "fix": "„Ktorý z plynov obsiahnutých vo vzduchu je nevyhnutný na horenie?“"
+   }
+  ]
+ },
+ {
+  "id": "sci-chemfyz-015",
+  "current": {
+   "q": "Kto v roku 1869 zostavil periodickú tabuľku prvkov?",
+   "opts": [
+    "Isaac Newton",
+    "John Dalton",
+    "Albert Einstein",
+    "Dmitrij Mendelejev"
+   ],
+   "a": "d",
+   "why": "Periodickú sústavu prvkov publikoval Dmitrij Ivanovič Mendelejev."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "sci-chemfyz-023",
+  "current": {
+   "q": "Astronaut prejde zo Zeme na Mesiac. Čo platí?",
+   "opts": [
+    "Jeho hmotnosť aj tiažová sila budú menšie.",
+    "Jeho hmotnosť bude menšia, tiažová sila rovnaká.",
+    "Jeho hmotnosť aj tiažová sila sa nezmenia.",
+    "Jeho hmotnosť sa nezmení, tiažová sila naň pôsobiaca bude menšia."
+   ],
+   "a": "d",
+   "why": "Hmotnosť telesa je stála; tiažová sila závisí od gravitácie, ktorá je na Mesiaci približne šesťkrát menšia."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "Správna možnosť d je výrazne dlhšia a jediná obsahuje spresnenie „naň pôsobiaca“, čím sa odlišuje štýlom od dištraktorov.",
+    "fix": "Zjednotiť dĺžku: „Hmotnosť sa nezmení, tiažová sila bude menšia.“"
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "sci-chemfyz-059",
+  "current": {
+   "q": "Why did the candle burn longer under the larger jar?",
+   "opts": [
+    "The larger jar let fresh air in from outside.",
+    "The glass of the larger jar stayed cooler.",
+    "The larger jar held less of the gas that stops flames.",
+    "The larger jar held more air, so more of the gas needed for burning."
+   ],
+   "a": "d",
+   "why": "The text says the gas needed for burning runs out inside the jar; a larger jar contains more of it.",
+   "passage": "Maya placed a lit candle on a plate and covered it with a glass jar. After a few seconds the flame went out. She repeated the test with a much larger jar and this time the candle burned for longer. Maya wrote in her notebook that a flame needs a certain gas from the air to keep burning, and that this gas runs out inside the jar."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "Správna možnosť d je najdlhšia a jediná obsahuje zdôvodnenie („so more of the gas needed for burning“), takže sa dá uhádnuť zo štýlu.",
+    "fix": "Skrátiť d na „It contained more air.“ alebo rozšíriť dištraktory na podobnú dĺžku."
+   },
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "sci-chemfyz-061",
+  "current": {
+   "q": "What is the SI unit of force?",
+   "opts": [
+    "joule",
+    "newton",
+    "pascal",
+    "watt"
+   ],
+   "a": "b",
+   "why": "Force is measured in newtons (N)."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Duplicita s otázkou 022 (rovnaká otázka o jednotke sily s identickými možnosťami joule/newton/pascal/watt, iba v angličtine).",
+    "fix": "Nahradiť inou otázkou, napr. „What is the SI unit of pressure?“ (správne: pascal)."
+   }
+  ]
+ },
+ {
+  "id": "sci-chemfyz-066",
+  "current": {
+   "q": "A mass of 5 kg on Earth (g = 10 N/kg) has a weight of:",
+   "opts": [
+    "5 N",
+    "0.5 N",
+    "50 N",
+    "500 N"
+   ],
+   "a": "c",
+   "why": "F = m·g = 5 · 10 = 50 N."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Formulácia „A mass of 5 kg … has a weight of“ je fyzikálne nepresná – váhu má teleso, nie hmotnosť.",
+    "fix": "„An object with a mass of 5 kg on Earth (g = 10 N/kg) has a weight of:“"
+   }
+  ]
+ }
+]
