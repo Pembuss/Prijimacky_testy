@@ -1,5 +1,10 @@
 # Zmeny
 
+## 1.5.0
+- Administrácia: **celkový čas testovania** každého žiaka (prehľad, detail aj export do Excelu).
+- Administrátor môže test **vyradiť zo štatistiky** (dá sa vrátiť) alebo **natrvalo vymazať**; obe akcie vyžadujú dvojité potvrdenie.
+  Vyradené testy sa nezapočítavajú do priemeru, času, oblastí, slabých oblastí, opakovania chýb ani do štatistiky otázok.
+
 ## 1.4.0
 - **Audit celej banky otázok** (1 108 otázok): nezávislé riešenie naslepo so zdrojom/výpočtom (1 018 otázok, 0 rozporov s kľúčom),
   adverzárna kontrola všetkých otázok, opravy 266 otázok a ich opätovné overenie (229/229 naslepo zhoda, 0 nesprávnych kľúčov).
