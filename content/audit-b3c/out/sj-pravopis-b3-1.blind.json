@@ -1,0 +1,51 @@
+{
+ "sj-pravopis-b3-001": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://www.juls.savba.sk/ediela/psp2000/psp.pdf",
+  "evidence": "výr (sova, vybrané slovo po v) - vír (krútivý pohyb)",
+  "note": ""
+ },
+ "sj-pravopis-b3-003": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://www.juls.savba.sk/ediela/psp2000/psp.pdf",
+  "evidence": "Odvážni hasiči zachránili dve mačky (N pl. živ. -i, vzor hrdina/muž; l-ové príčastie -li; ženské A pl. -y)",
+  "note": ""
+ },
+ "sj-pravopis-b3-020": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://www.juls.savba.sk/ediela/psp2000/psp.pdf",
+  "evidence": "deti [ďeťi]; v jeden, hnedej (prídavná koncovka), model (prevzaté) je d tvrdé",
+  "note": ""
+ },
+ "sj-pravopis-b3-021": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://is.muni.cz/el/phil/podzim2008/SKA105/Slovenstina-vysl.pdf",
+  "evidence": "Slovenské /v/ na konci slabiky sa vyslovuje ako [w]: kriv-da",
+  "note": ""
+ },
+ "sj-pravopis-b3-034": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://zssambra.sk/blog/pomnozne-podstatne-mena-pomocka/",
+  "evidence": "Skupinové číslovky pri pomnožných menách: dvoje, troje",
+  "note": ""
+ },
+ "sj-pravopis-b3-037": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://sk.wiktionary.org/wiki/okolo",
+  "evidence": "Príslovka okolo: Keď pôjdem zajtra okolo, určite sa u teba zastavím.",
+  "note": ""
+ },
+ "sj-pravopis-b3-038": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://sk.wiktionary.org/wiki/v%C4%8Faka",
+  "evidence": "Predložka: Vďaka nemu tam budeme rýchlejšie.",
+  "note": ""
+ }
+}

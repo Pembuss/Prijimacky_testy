@@ -1,0 +1,282 @@
+{
+ "sci-geo-b3-001": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "A 150000/2000 = 75; B 60000/500 = 120; C 200000/4000 = 50 obyv./km2",
+  "note": ""
+ },
+ "sci-geo-b3-002": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "75*4000 - 200000 = 100000",
+  "note": ""
+ },
+ "sci-geo-b3-003": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Rain_shadow",
+  "evidence": "the moist air is driven upslope towards the peak, where it expands, cools, and its moisture condenses and starts to precipitate.",
+  "note": ""
+ },
+ "sci-geo-b3-004": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Rain_shadow",
+  "evidence": "significantly reduced rainfall behind a mountainous region, on the side facing away from prevailing winds",
+  "note": "Pri východnom vetre sa náveternou stane východná strana."
+ },
+ "sci-geo-b3-005": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "620 + 8*10 = 700 m",
+  "note": ""
+ },
+ "sci-geo-b3-006": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "6 cm * 25000 = 150000 cm = 1.5 km",
+  "note": ""
+ },
+ "sci-geo-b3-007": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Contour_line",
+  "evidence": "When the lines are close together the magnitude of the gradient is large: the variation is steep.",
+  "note": ""
+ },
+ "sci-geo-b3-008": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Poprad_(rieka)",
+  "evidence": "Dunajec sa vlieva do Visly a tá do Baltského mora, je teda tokom III.",
+  "note": "Poprad sa vlieva do Dunajca v Poľsku."
+ },
+ "sci-geo-b3-009": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://slovakia.travel/en/liptovska-mara-dam",
+  "evidence": "It is the largest water reservoir in Slovakia in terms of the confined water volume.",
+  "note": "Z možností je to Liptovská Mara (cca 361,9 mil. m3). Pozor: sk Wikipédia uvádza Oravskú priehradu (375,5 mil. m3) ako väčšiu a LM ako druhú; Oravská priehrada nie je medzi možnosťami. Odporúčam overiť u SVP alebo preformulovať na \"Ktorá z týchto nádrží\"."
+ },
+ "sci-geo-b3-010": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://www.teraz.sk/regiony/bodrog-zemplin-rekordy/60349-clanok.html",
+  "evidence": "najnižšie položené miesto na Slovensku",
+  "note": "Miesto pri obci Klin nad Bodrogom, cca 30 m od pravého brehu Bodrogu, 94 m n. m."
+ },
+ "sci-geo-b3-011": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Slovensko",
+  "evidence": "Okolo stredného toku Hrona sa rozkladá skupina sopečných pohorí – Kremnické vrchy, Vtáčnik, Poľana, Javorie, Štiavnické vrchy a ďalšie.",
+  "note": ""
+ },
+ "sci-geo-b3-012": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Trnavsk%C3%BD_kraj",
+  "evidence": "Ako jediný kraj na Slovensku susedí s 3 štátmi.",
+  "note": ""
+ },
+ "sci-geo-b3-013": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/%C4%8Cernozem",
+  "evidence": "Černozem je najúrodnejší typ pôdy.",
+  "note": ""
+ },
+ "sci-geo-b3-014": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Inverzia_teploty_vzduchu",
+  "evidence": "teplotná inverzia je meteorologický jav, keď teplota vzduchu v niektorej vrstve dolnej atmosféry s výškou neklesá, ale stúpa.",
+  "note": ""
+ },
+ "sci-geo-b3-015": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Subsolar_point",
+  "evidence": "On Earth, the subsolar point only occurs within the tropics.",
+  "note": "Bombaj leží na cca 19° s. š. (v obratníkoch); ostatné mestá sú severnejšie."
+ },
+ "sci-geo-b3-016": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://wiki.openstreetmap.org/wiki/Buenos_Aires",
+  "evidence": "34°37′12.00″ South, longitude 58°25′48.00″ West",
+  "note": ""
+ },
+ "sci-geo-b3-017": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "4° * 111.2 km = 444.8 km",
+  "note": ""
+ },
+ "sci-geo-b3-018": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "(22-17)*4 = 20 min; východnejšie miesto má poludnie skôr",
+  "note": ""
+ },
+ "sci-geo-b3-019": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Midnight_sun",
+  "evidence": "occurs in the summer months in places north of the Arctic Circle or south of the Antarctic Circle, when the Sun remains visible",
+  "note": ""
+ },
+ "sci-geo-b3-020": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Equator",
+  "evidence": "The length of daylight (sunrise to sunset) is almost constant throughout the year",
+  "note": ""
+ },
+ "sci-geo-b3-021": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Monsoon_of_South_Asia",
+  "evidence": "Precipitation then occurs on the windward side of the highlands because of adiabatic cooling and condensation of the moist rising air.",
+  "note": ""
+ },
+ "sci-geo-b3-022": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Aral_Sea",
+  "evidence": "began shrinking in the 1960s after the rivers that fed it were diverted by Soviet irrigation projects.",
+  "note": ""
+ },
+ "sci-geo-b3-023": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Dead_Sea",
+  "evidence": "It is an endorheic lake, meaning there are no outlet streams.",
+  "note": ""
+ },
+ "sci-geo-b3-024": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Strait_of_Gibraltar",
+  "evidence": "connects the Atlantic Ocean to the Mediterranean Sea and separates Europe from Africa.",
+  "note": ""
+ },
+ "sci-geo-b3-025": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Bosporus",
+  "evidence": "The Bosporus connects the Black Sea to the Sea of Marmara",
+  "note": ""
+ },
+ "sci-geo-b3-026": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Paraguay",
+  "evidence": "Paraguay, officially the Republic of Paraguay, is a landlocked country located in the central region of South America.",
+  "note": ""
+ },
+ "sci-geo-b3-027": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Liechtenstein",
+  "evidence": "one of the world's two doubly landlocked countries – countries wholly surrounded by other landlocked countries (the other is Uzbekistan).",
+  "note": ""
+ },
+ "sci-geo-b3-028": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Lesotho",
+  "evidence": "Surrounded by South Africa, it is the largest of the three sovereign, non-exclave enclaves in the world.",
+  "note": ""
+ },
+ "sci-geo-b3-029": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Caspian_Sea",
+  "evidence": "The Caspian Sea is the largest inland body of water in the world by area",
+  "note": ""
+ },
+ "sci-geo-b3-030": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Iceland",
+  "evidence": "Iceland is on a rift between tectonic plates, and its geologic activity includes geysers and frequent volcanic eruptions.",
+  "note": ""
+ },
+ "sci-geo-b3-031": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Tsunami",
+  "evidence": "Earthquakes, volcanic eruptions, underwater explosions, landslides, glacier calvings, meteorite impacts and other disturbances",
+  "note": "Zemetrasenie pod morským dnom je najčastejšia príčina (všeobecne uvádzané)."
+ },
+ "sci-geo-b3-032": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Marble",
+  "evidence": "Marble is a rock resulting from metamorphism of sedimentary carbonate rocks, most commonly limestone or dolomite.",
+  "note": ""
+ },
+ "sci-geo-b3-033": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Mediterranean_climate",
+  "evidence": "Such climates typically have dry summers and wet winters, with summer conditions being hot and winter conditions typically being mild.",
+  "note": ""
+ },
+ "sci-geo-b3-034": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "2000000+20000-16000+3000-9000 = 1998000",
+  "note": ""
+ },
+ "sci-geo-b3-035": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Mercator_projection",
+  "evidence": "landmasses such as Greenland and Antarctica appear far larger than they actually are relative to landmasses near the equator.",
+  "note": ""
+ },
+ "sci-geo-b3-036": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Danube",
+  "evidence": "the river passes through or touches the borders of 10 countries.",
+  "note": ""
+ },
+ "sci-geo-b3-037": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "(60+180) % 360 = 240°",
+  "note": ""
+ },
+ "sci-geo-b3-038": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Atacama_Desert",
+  "evidence": "The constant temperature inversion caused by the cool north-flowing Humboldt ocean current and the strong Pacific anticyclone contribute to the extreme aridity",
+  "note": ""
+ },
+ "sci-geo-b3-039": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Dew_point",
+  "evidence": "the relative humidity rises as the temperature falls",
+  "note": "Pri stálom množstve pary a ochladzovaní RH stúpa až po rosný bod."
+ },
+ "sci-geo-b3-040": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "(45+180) % 360 = 225° = juhozápad",
+  "note": ""
+ }
+}

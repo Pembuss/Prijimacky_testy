@@ -1045,7 +1045,8 @@
     "carbon dioxide"
    ],
    "a": 3,
-   "why": "Plants use carbon dioxide, water and light to make glucose and oxygen."
+   "why": "Plants use carbon dioxide, water and light to make glucose and oxygen.",
+   "grp": "rev-bio-064"
   },
   {
    "id": "bio-065",

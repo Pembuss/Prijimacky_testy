@@ -1004,7 +1004,8 @@
     "domovina"
    ],
    "a": 0,
-   "why": "Domček je zdrobnenina slova dom."
+   "why": "Domček je zdrobnenina slova dom.",
+   "grp": "rev-sj-pravopis-051"
   },
   {
    "id": "sj-skladba-062",
@@ -1052,7 +1053,7 @@
     "obľúbený film"
    ],
    "a": 3,
-   "why": "Životopis obsahuje osobné údaje, vzdelanie, praxi a znalosti, nie obľúbený film."
+   "why": "Životopis obsahuje osobné údaje, vzdelanie, prax a znalosti, nie obľúbený film."
   },
   {
    "id": "sj-skladba-065",
@@ -1260,7 +1261,8 @@
     "východoslovenské"
    ],
    "a": 0,
-   "why": "Slovenské nárečia sa členia na západoslovenské, stredoslovenské a východoslovenské."
+   "why": "Slovenské nárečia sa členia na západoslovenské, stredoslovenské a východoslovenské.",
+   "grp": "rev-real-077"
   },
   {
    "id": "sj-skladba-078",
@@ -1276,7 +1278,8 @@
     "kultúrnej češtiny"
    ],
    "a": 1,
-   "why": "Štúrovci sa v roku 1843 dohodli na spisovnej slovenčine založenej na stredoslovenskom nárečí; kodifikovaná bola v dielach z roku 1846 (Nárečja slovenskuo…, Náuka reči slovenskej)."
+   "why": "Štúrovci sa v roku 1843 dohodli na spisovnej slovenčine založenej na stredoslovenskom nárečí; kodifikovaná bola v dielach z roku 1846 (Nárečja slovenskuo…, Nauka reči slovenskej).",
+   "grp": "rev-sj-literatura-064"
   },
   {
    "id": "sj-skladba-079",

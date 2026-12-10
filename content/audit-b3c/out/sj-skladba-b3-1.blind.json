@@ -1,0 +1,37 @@
+{
+ "sj-skladba-b3-003": {
+  "ans": "a",
+  "how": "rule",
+  "src": "passage sj-skladba-b3:p1",
+  "evidence": "Vety 1, 2, 4 majú dva prísudky (súvetia), veta 3 jeden (vzala)",
+  "note": ""
+ },
+ "sj-skladba-b3-019": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://soseza.edupage.org/files/Syntax.pdf",
+  "evidence": "Zistili sme (hlavná); keď sme dorazili (časová), že obchod je zatvorený (predmetová)",
+  "note": ""
+ },
+ "sj-skladba-b3-023": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://zssambra.sk/blog/jazykovy-styl-pomocka/",
+  "evidence": "Výklad objektívne vysvetľuje, úvaha je subjektívne zhodnotenie.",
+  "note": ""
+ },
+ "sj-skladba-b3-030": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://zssambra.sk/blog/znele-spoluhlasky-pomocka/",
+  "evidence": "Párové spoluhlásky: h (znelá) - ch (neznelá)",
+  "note": ""
+ },
+ "sj-skladba-b3-031": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://www.teraz.sk/slovensko/prichod-cyrila-a-metoda-na-velku-mora/806612-clanok.html",
+  "evidence": "Konštantín a Metod prišli na Veľkú Moravu v roku 863.",
+  "note": ""
+ }
+}

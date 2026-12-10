@@ -1,0 +1,9 @@
+{
+ "mat-b3-020": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "2028 % 5 = 3; \"MATHS\"[2] = T",
+  "note": ""
+ }
+}

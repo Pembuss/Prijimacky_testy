@@ -1,0 +1,314 @@
+{
+ "en-gram-b3-001": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-002": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-003": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-004": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-005": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-006": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-007": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-008": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-009": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-010": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-011": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-012": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-013": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-014": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-015": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-016": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-017": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-018": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-019": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-020": {
+  "v": "ambiguous",
+  "sev": 2,
+  "note": "Dištraktor \"each\" je obhájiteľný: po \"each of them\" je v neformálnej angličtine bežné aj plurálové sloveso, takže \"each of them play basketball\" nie je jednoznačne chybné.",
+  "fix": "Nahradiť možnosť \"each\" možnosťou \"all\" (o dvoch bratoch \"all of them\" nevyhovuje, správne ostáva \"both\")."
+ },
+ "en-gram-b3-021": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-022": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-023": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-024": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-025": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-026": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-027": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-028": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-029": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-030": {
+  "v": "ambiguous",
+  "sev": 1,
+  "note": "\"She always is late for school.\" je gramatická emfatická podoba (príslovka pred zdôrazneným \"be\"), hoci neutrálny slovosled je len c.",
+  "fix": "Nahradiť možnosť d za \"She is late for always school.\""
+ },
+ "en-gram-b3-031": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-032": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-033": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-034": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-035": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-036": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-037": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-038": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-039": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-040": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-041": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-042": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-043": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-044": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-045": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-046": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-047": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-048": {
+  "v": "ambiguous",
+  "sev": 1,
+  "note": "\"mustn't have taken\" sa v niektorých britských nárečiach a neformálnom úze používa aj na dedukciu o minulosti; štandardom je \"can't\".",
+  "fix": "Nahradiť dištraktor \"mustn't\" za \"must\" (po dôvetku o Londýne je jednoznačne nelogický)."
+ },
+ "en-gram-b3-049": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-050": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-051": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-gram-b3-052": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

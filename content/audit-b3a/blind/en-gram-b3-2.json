@@ -1,0 +1,267 @@
+{
+ "pack": "en-gram-b3-2",
+ "cat": "en",
+ "passages": {},
+ "questions": [
+  {
+   "id": "en-gram-b3-027",
+   "q": "Complete: Peter does not run as fast ...... his sister.",
+   "opts": [
+    "so",
+    "as",
+    "like",
+    "than"
+   ]
+  },
+  {
+   "id": "en-gram-b3-028",
+   "q": "Complete: You must finish the test ...... 11 o'clock; after that, nobody may write.",
+   "opts": [
+    "since",
+    "during",
+    "until",
+    "by"
+   ]
+  },
+  {
+   "id": "en-gram-b3-029",
+   "q": "Complete: I invited five friends, but ...... of them could come.",
+   "opts": [
+    "no",
+    "none",
+    "nobody",
+    "neither"
+   ]
+  },
+  {
+   "id": "en-gram-b3-030",
+   "q": "Which sentence has the correct word order?",
+   "opts": [
+    "She is always late for school.",
+    "Always she is late for school.",
+    "She always is late for school.",
+    "She is late always for school."
+   ]
+  },
+  {
+   "id": "en-gram-b3-031",
+   "q": "Complete: Dinner ...... when we arrived, so we had to wait.",
+   "opts": [
+    "was still being cooked",
+    "was still cooking by",
+    "has still been cooked",
+    "is still being cooked"
+   ]
+  },
+  {
+   "id": "en-gram-b3-032",
+   "q": "Complete: No sooner had we left the house ...... it started to pour.",
+   "opts": [
+    "then",
+    "when",
+    "that",
+    "than"
+   ]
+  },
+  {
+   "id": "en-gram-b3-033",
+   "q": "Complete: Not until I got home ...... that I had lost my wallet.",
+   "opts": [
+    "noticed I",
+    "I did notice",
+    "did I notice",
+    "I noticed"
+   ]
+  },
+  {
+   "id": "en-gram-b3-034",
+   "q": "Complete: If I ...... afraid of heights, I would have climbed the tower with you yesterday.",
+   "opts": [
+    "am not",
+    "wouldn't be",
+    "weren't",
+    "will not be"
+   ]
+  },
+  {
+   "id": "en-gram-b3-035",
+   "q": "Complete: ...... you need any help, please do not hesitate to call me.",
+   "opts": [
+    "Will",
+    "Should",
+    "Might",
+    "Would"
+   ]
+  },
+  {
+   "id": "en-gram-b3-036",
+   "q": "Complete: It is nearly midnight. It's high time you ...... to bed.",
+   "opts": [
+    "went",
+    "will go",
+    "have gone",
+    "would go"
+   ]
+  },
+  {
+   "id": "en-gram-b3-037",
+   "q": "Complete: My neighbour practises the drums every night. I wish he ...... that.",
+   "opts": [
+    "doesn't do",
+    "will not do",
+    "won't do",
+    "wouldn't do"
+   ]
+  },
+  {
+   "id": "en-gram-b3-038",
+   "q": "Complete: The old man is believed ...... a famous footballer in his youth.",
+   "opts": [
+    "to have been",
+    "to be being",
+    "that he was",
+    "having been"
+   ]
+  },
+  {
+   "id": "en-gram-b3-039",
+   "q": "Complete: We were made ...... in the rain for an hour.",
+   "opts": [
+    "wait",
+    "to wait",
+    "waiting",
+    "waited"
+   ]
+  },
+  {
+   "id": "en-gram-b3-040",
+   "q": "Complete: I must get my glasses ...... before the trip.",
+   "opts": [
+    "repairing",
+    "repaired",
+    "to repair",
+    "repair"
+   ]
+  },
+  {
+   "id": "en-gram-b3-041",
+   "q": "Complete: The grass in our garden is very long. It needs ...... .",
+   "opts": [
+    "cut",
+    "cutting",
+    "to cut",
+    "being cut"
+   ]
+  },
+  {
+   "id": "en-gram-b3-042",
+   "q": "Anna was running. Then she paused because she wanted a drink of water. Which sentence says this?",
+   "opts": [
+    "She stopped to drink some water.",
+    "She stopped from drinking some water.",
+    "She stopped drinking some water.",
+    "She stopped for drink some water."
+   ]
+  },
+  {
+   "id": "en-gram-b3-043",
+   "q": "Complete: The computer will not start. Have you tried ...... it off and on again?",
+   "opts": [
+    "turn",
+    "turning",
+    "to have turned",
+    "turned"
+   ]
+  },
+  {
+   "id": "en-gram-b3-044",
+   "q": "Complete: The guide warned the children ...... too close to the edge.",
+   "opts": [
+    "not to go",
+    "that don't go",
+    "against not to go",
+    "to not going"
+   ]
+  },
+  {
+   "id": "en-gram-b3-045",
+   "q": "Which sentence is NOT correct?",
+   "opts": [
+    "My friend advised me to join the club.",
+    "My friend suggested me to join the club.",
+    "My friend suggested joining the club.",
+    "My friend suggested that I join the club."
+   ]
+  },
+  {
+   "id": "en-gram-b3-046",
+   "q": "Complete: Her eyes were red because she ...... for an hour.",
+   "opts": [
+    "had been crying",
+    "is crying",
+    "has been crying",
+    "has cried"
+   ]
+  },
+  {
+   "id": "en-gram-b3-047",
+   "q": "Complete: This time next week we ...... on a beach in Greece.",
+   "opts": [
+    "will have lain",
+    "will to lie",
+    "will be lying",
+    "are lie"
+   ]
+  },
+  {
+   "id": "en-gram-b3-048",
+   "q": "Complete: Lucy ...... have taken my keys; she was in London all week.",
+   "opts": [
+    "needn't",
+    "shouldn't",
+    "can't",
+    "mustn't"
+   ]
+  },
+  {
+   "id": "en-gram-b3-049",
+   "q": "Complete: He failed his driving test, ...... surprised everyone.",
+   "opts": [
+    "which",
+    "that",
+    "who",
+    "what"
+   ]
+  },
+  {
+   "id": "en-gram-b3-050",
+   "q": "Which sentence uses articles correctly?",
+   "opts": [
+    "My uncle has climbed Mont Blanc.",
+    "They flew over the Lake Balaton.",
+    "She has never visited the Slovakia.",
+    "We swam in Danube last summer."
+   ]
+  },
+  {
+   "id": "en-gram-b3-051",
+   "q": "'Do you think it will rain at the weekend?' 'I ...... . We want to go hiking.'",
+   "opts": [
+    "hope no",
+    "don't hope so",
+    "don't hope",
+    "hope not"
+   ]
+  },
+  {
+   "id": "en-gram-b3-052",
+   "q": "Which sentence is NOT correct? (agreement)",
+   "opts": [
+    "The number of tourists are growing.",
+    "The police are looking for him.",
+    "Mathematics is my favourite subject.",
+    "Neither of the answers is right."
+   ]
+  }
+ ]
+}

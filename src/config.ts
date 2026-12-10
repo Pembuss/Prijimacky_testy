@@ -5,3 +5,6 @@ export const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiO
 
 /** Používateľské meno sa v Supabase mapuje na fiktívny e-mail (žiadne e-maily sa neposielajú). */
 export const EMAIL_DOMAIN = 'prijimacky.app';
+
+/** Verejná adresa aplikácie – posiela sa v pozvánke pre žiaka. */
+export const APP_URL = 'https://pembuss.github.io/Prijimacky_testy/';

@@ -1,0 +1,27 @@
+{
+ "pack": "en-vocab-b3-1",
+ "cat": "en",
+ "passages": {},
+ "questions": [
+  {
+   "id": "en-vocab-b3-026",
+   "q": "The opposite of 'regular' is ......",
+   "opts": [
+    "irregular",
+    "unregular",
+    "inregular",
+    "disregular"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-045",
+   "q": "Complete the proverb: 'Actions speak louder than ......'",
+   "opts": [
+    "shouts",
+    "songs",
+    "voices",
+    "words"
+   ]
+  }
+ ]
+}

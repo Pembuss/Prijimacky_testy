@@ -1,0 +1,267 @@
+{
+ "pack": "en-vocab-b3-1",
+ "cat": "en",
+ "passages": {},
+ "questions": [
+  {
+   "id": "en-vocab-b3-001",
+   "q": "Doplň.  While I was tidying the attic, I came ...... an old photo of my grandparents.",
+   "opts": [
+    "along",
+    "up",
+    "round",
+    "across"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-002",
+   "q": "Doplň.  Tom gets ...... very well with his new classmates.",
+   "opts": [
+    "at",
+    "up",
+    "by",
+    "on"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-003",
+   "q": "Doplň.  She turned ...... the invitation because she already had other plans.",
+   "opts": [
+    "over",
+    "off",
+    "down",
+    "out"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-004",
+   "q": "Doplň.  I cannot put ...... with this noise any longer, so I am closing the window.",
+   "opts": [
+    "down",
+    "on",
+    "off",
+    "up"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-005",
+   "q": "Doplň.  The deadline is next week, so we must come ...... with a plan before then.",
+   "opts": [
+    "over",
+    "up",
+    "round",
+    "in"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-006",
+   "q": "Doplň.  Our teacher pointed ...... that the date in the textbook was wrong.",
+   "opts": [
+    "at",
+    "out",
+    "off",
+    "to"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-007",
+   "q": "What does 'to look down on somebody' mean?",
+   "opts": [
+    "to take care of them while they are ill",
+    "to think you are better than them",
+    "to try to find them in a large crowd",
+    "to admire them and want to copy them"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-008",
+   "q": "'The old cinema was pulled down last year.' The phrasal verb 'pulled down' means ......",
+   "opts": [
+    "sold",
+    "demolished",
+    "repaired",
+    "closed"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-009",
+   "q": "Doplň.  The talks fell ...... at the last minute, so no agreement was signed.",
+   "opts": [
+    "down",
+    "over",
+    "through",
+    "off"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-010",
+   "q": "Doplň.  He mumbles so much that it is hard to make ...... what he is saying.",
+   "opts": [
+    "off",
+    "up",
+    "out",
+    "over"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-011",
+   "q": "Doplň.  I wanted to buy an old motorbike, but my parents talked me ...... it.",
+   "opts": [
+    "off from",
+    "out of",
+    "away from",
+    "down from"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-012",
+   "q": "Doplň.  Our class ...... part in a charity run last spring.",
+   "opts": [
+    "made",
+    "got",
+    "took",
+    "had"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-013",
+   "q": "Doplň.  The streets were flooded after a night of ...... rain.",
+   "opts": [
+    "fat",
+    "strong",
+    "big",
+    "heavy"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-014",
+   "q": "Doplň.  Could you ...... the table, please? Dinner is almost ready.",
+   "opts": [
+    "make",
+    "lay",
+    "put",
+    "lie"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-015",
+   "q": "Doplň.  You can trust Peter because he always ...... his word.",
+   "opts": [
+    "stands",
+    "keeps",
+    "saves",
+    "holds"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-016",
+   "q": "Doplň.  We would like to ...... a complaint about the food.",
+   "opts": [
+    "make",
+    "say",
+    "tell",
+    "do"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-017",
+   "q": "Doplň.  He ...... a living by repairing old watches.",
+   "opts": [
+    "wins",
+    "takes",
+    "does",
+    "earns"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-018",
+   "q": "Doplň.  Try not to ...... your temper, even if your brother annoys you.",
+   "opts": [
+    "miss",
+    "lose",
+    "leave",
+    "drop"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-019",
+   "q": "Doplň.  Please ...... in mind that the shop closes early on Saturdays.",
+   "opts": [
+    "wear",
+    "put",
+    "bear",
+    "bring"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-020",
+   "q": "Doplň.  The new evidence ...... doubt on his story.",
+   "opts": [
+    "set",
+    "dropped",
+    "cast",
+    "laid"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-021",
+   "q": "Doplň.  My grandfather ...... great pride in his garden.",
+   "opts": [
+    "does",
+    "makes",
+    "takes",
+    "gives"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-022",
+   "q": "Doplň.  We were ...... disappointed when the trip was cancelled.",
+   "opts": [
+    "sharply",
+    "bitterly",
+    "heavily",
+    "thickly"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-023",
+   "q": "Doplň.  The ...... of the swimming pool is 25 metres. (long)",
+   "opts": [
+    "lengthen",
+    "longing",
+    "longness",
+    "length"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-024",
+   "q": "Doplň.  Reading is a good way to ...... your vocabulary. (large)",
+   "opts": [
+    "largen",
+    "largify",
+    "enlarge",
+    "inlarge"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-025",
+   "q": "Doplň.  This medicine will ...... the pain in a few minutes. (less)",
+   "opts": [
+    "lessen",
+    "unless",
+    "lesser",
+    "lesson"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-026",
+   "q": "The opposite of 'regular' is ......",
+   "opts": [
+    "disregular",
+    "inregular",
+    "irregular",
+    "unregular"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "sci-geo-b3-009": {
+  "v": "bad_stem",
+  "sev": 2,
+  "note": "Kľúč je správny, ale why tvrdí „oveľa viac ako ostatné tri“, pričom Zemplínska šírava má asi 334 mil. m³ oproti 360 mil. m³ (rozdiel len asi 8 %).",
+  "fix": "Liptovská Mara na Váhu má objem asi 360 miliónov m³; Zemplínska šírava približne 334 miliónov m³, Veľká Domaša a Ružín výrazne menej."
+ }
+}

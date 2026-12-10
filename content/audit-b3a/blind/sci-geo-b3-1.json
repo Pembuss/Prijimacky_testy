@@ -1,0 +1,418 @@
+{
+ "pack": "sci-geo-b3-1",
+ "cat": "sci",
+ "passages": {
+  "sci-geo-b3:p1": "Tri oblasti jedného štátu majú tieto údaje. Oblasť A má rozlohu 2 000 km² a žije v nej 150 000 obyvateľov. Oblasť B má rozlohu 500 km² a 60 000 obyvateľov. Oblasť C má rozlohu 4 000 km² a 200 000 obyvateľov.",
+  "sci-geo-b3:p2": "A mountain ridge runs from north to south across an island. The wind there almost always blows from the west, straight from the sea. Villages west of the ridge get about 2,000 mm of rain a year, while villages east of it get only about 500 mm.",
+  "sci-geo-b3:p3": "Turisti majú mapu s mierkou 1 : 25 000, na ktorej sú vrstevnice po 10 metroch. Chata leží na vrstevnici 620 m. Vrchol je o osem vrstevnicových intervalov vyššie a na mape je od chaty vzdialený 6 cm vzdušnou čiarou. Na východnej strane vrcholu sú vrstevnice husto pri sebe, na západnej ďaleko od seba."
+ },
+ "questions": [
+  {
+   "id": "sci-geo-b3-001",
+   "pid": "sci-geo-b3:p1",
+   "q": "Ktoré tvrdenie o hustote zaľudnenia oblastí v texte je správne?",
+   "opts": [
+    "Najhustejšie je zaľudnená oblasť C.",
+    "Oblasti A a B majú rovnakú hustotu.",
+    "Najredšie je zaľudnená oblasť A.",
+    "Najhustejšie je zaľudnená oblasť B."
+   ]
+  },
+  {
+   "id": "sci-geo-b3-002",
+   "pid": "sci-geo-b3:p1",
+   "q": "O koľko obyvateľov by sa musel zvýšiť počet ľudí v oblasti C, aby mala rovnakú hustotu zaľudnenia ako oblasť A?",
+   "opts": [
+    "o 100 000",
+    "o 50 000",
+    "o 300 000",
+    "o 150 000"
+   ]
+  },
+  {
+   "id": "sci-geo-b3-003",
+   "pid": "sci-geo-b3:p2",
+   "q": "What best explains why the villages east of the ridge get much less rain?",
+   "opts": [
+    "The sea on the eastern side is too cold for any water to evaporate.",
+    "The air loses most of its moisture as it rises over the western slopes.",
+    "The air becomes colder and wetter as it sinks down the eastern slopes.",
+    "The mountains stop the sunshine from reaching the eastern villages."
+   ]
+  },
+  {
+   "id": "sci-geo-b3-004",
+   "pid": "sci-geo-b3:p2",
+   "q": "Imagine that the wind on this island started to blow mostly from the east, also from the open sea. What would most probably happen?",
+   "opts": [
+    "The western side would stay as rainy as it is today.",
+    "The eastern side would become wetter than the western side.",
+    "Both sides would get exactly the same amount of rain.",
+    "Rain would stop falling on both sides of the ridge."
+   ]
+  },
+  {
+   "id": "sci-geo-b3-005",
+   "pid": "sci-geo-b3:p3",
+   "q": "V akej nadmorskej výške leží vrchol opísaný v texte?",
+   "opts": [
+    "628 m",
+    "680 m",
+    "780 m",
+    "700 m"
+   ]
+  },
+  {
+   "id": "sci-geo-b3-006",
+   "pid": "sci-geo-b3:p3",
+   "q": "Aká je skutočná vzdušná vzdialenosť chaty od vrcholu?",
+   "opts": [
+    "1,5 km",
+    "15 km",
+    "150 m",
+    "2,5 km"
+   ]
+  },
+  {
+   "id": "sci-geo-b3-007",
+   "pid": "sci-geo-b3:p3",
+   "q": "Čo vyplýva z priebehu vrstevníc okolo vrcholu v texte?",
+   "opts": [
+    "Na západnej strane je skalná stena.",
+    "Východná strana je nižšie než chata.",
+    "Západný svah je strmší než východný.",
+    "Východný svah je strmší než západný."
+   ]
+  },
+  {
+   "id": "sci-geo-b3-008",
+   "q": "Väčšina územia Slovenska patrí do úmoria Čierneho mora. Ktorá z týchto riek však odvádza vodu do Baltského mora?",
+   "opts": [
+    "Kysuca",
+    "Poprad",
+    "Hornád",
+    "Orava"
+   ]
+  },
+  {
+   "id": "sci-geo-b3-009",
+   "q": "Ktorá vodná nádrž na Slovensku zadržiava najväčší objem vody?",
+   "opts": [
+    "Ružín",
+    "Veľká Domaša",
+    "Liptovská Mara",
+    "Zemplínska šírava"
+   ]
+  },
+  {
+   "id": "sci-geo-b3-010",
+   "q": "Pri ktorej rieke leží najnižšie položené miesto Slovenska?",
+   "opts": [
+    "pri Morave",
+    "pri Dunaji",
+    "pri Ipli",
+    "pri Bodrogu"
+   ]
+  },
+  {
+   "id": "sci-geo-b3-011",
+   "q": "Ktoré z týchto slovenských pohorí je sopečného pôvodu?",
+   "opts": [
+    "Malá Fatra",
+    "Poľana",
+    "Pieniny",
+    "Biele Karpaty"
+   ]
+  },
+  {
+   "id": "sci-geo-b3-012",
+   "q": "Ktorý slovenský kraj hraničí až s tromi susednými štátmi?",
+   "opts": [
+    "Trnavský kraj",
+    "Žilinský kraj",
+    "Košický kraj",
+    "Bratislavský kraj"
+   ]
+  },
+  {
+   "id": "sci-geo-b3-013",
+   "q": "Ktorý pôdny typ v našich nížinách patrí k najúrodnejším?",
+   "opts": [
+    "litozem",
+    "rendzina",
+    "černozem",
+    "podzol"
+   ]
+  },
+  {
+   "id": "sci-geo-b3-014",
+   "q": "Počas zimného rána je v kotline −12 °C a na okolitých horách −2 °C. Ako sa nazýva tento jav?",
+   "opts": [
+    "horúca vlna",
+    "skleníkový efekt",
+    "zrážkový tieň",
+    "teplotná inverzia"
+   ]
+  },
+  {
+   "id": "sci-geo-b3-015",
+   "q": "V ktorom z týchto miest môže byť Slnko na poludnie priamo v nadhlavníku (zenite)?",
+   "opts": [
+    "v Bratislave",
+    "v Bombaji",
+    "v Káhire",
+    "v Aténach"
+   ]
+  },
+  {
+   "id": "sci-geo-b3-016",
+   "q": "Ktoré z týchto miest leží na južnej a zároveň na západnej pologuli?",
+   "opts": [
+    "Buenos Aires",
+    "Kapské Mesto",
+    "Mexiko (hlavné mesto)",
+    "Sydney"
+   ]
+  },
+  {
+   "id": "sci-geo-b3-017",
+   "q": "Dve miesta ležia na tom istom poludníku, jedno na 48° s. š. a druhé na 52° s. š. Aká je približne vzdialenosť medzi nimi po povrchu Zeme?",
+   "opts": [
+    "111 km",
+    "222 km",
+    "444 km",
+    "880 km"
+   ]
+  },
+  {
+   "id": "sci-geo-b3-018",
+   "q": "Miesto X leží na 17° v. d. a miesto Y na 22° v. d. Kedy nastane podľa slnka (miestneho času) poludnie v mieste Y v porovnaní s miestom X?",
+   "opts": [
+    "o 20 minút skôr",
+    "o 20 minút neskôr",
+    "o 5 minút neskôr",
+    "o 5 minút skôr"
+   ]
+  },
+  {
+   "id": "sci-geo-b3-019",
+   "q": "Na ktorom z týchto miest Slnko okolo 21. júna vôbec nezapadne?",
+   "opts": [
+    "na 70° j. š.",
+    "na 50° s. š.",
+    "na 70° s. š.",
+    "na rovníku"
+   ]
+  },
+  {
+   "id": "sci-geo-b3-020",
+   "q": "How long does daylight last at the Equator during the year?",
+   "opts": [
+    "about 12 hours all year",
+    "about 18 hours in June",
+    "almost 24 hours in December",
+    "about 6 hours in January"
+   ]
+  },
+  {
+   "id": "sci-geo-b3-021",
+   "q": "Prečo prináša letný monzún do Indie silné dažde?",
+   "opts": [
+    "Teplý vzduch prúdi z púští Strednej Ázie.",
+    "Studený vzduch prúdi od severného pólu.",
+    "Suchý vzduch prúdi z pevniny na oceán.",
+    "Vlhký vzduch prúdi z oceánu na pevninu."
+   ]
+  },
+  {
+   "id": "sci-geo-b3-022",
+   "q": "Čo bolo hlavnou príčinou výrazného zmenšenia Aralského jazera v 20. storočí?",
+   "opts": [
+    "pokles dna po silných zemetraseniach",
+    "topenie ľadovcov v okolitých horách",
+    "odber vody z riek na zavlažovanie polí",
+    "stavba prieplavu do Čierneho mora"
+   ]
+  },
+  {
+   "id": "sci-geo-b3-023",
+   "q": "Why is the water of the Dead Sea so salty?",
+   "opts": [
+    "Heavy rain washes salt into it throughout the whole year.",
+    "No river flows out of it and a lot of water evaporates.",
+    "Ocean water flows into it through a wide, deep strait.",
+    "Melting glaciers bring large amounts of salt into it."
+   ]
+  },
+  {
+   "id": "sci-geo-b3-024",
+   "q": "Which strait separates Europe from Africa?",
+   "opts": [
+    "the Strait of Magellan",
+    "the Strait of Dover",
+    "the Bering Strait",
+    "the Strait of Gibraltar"
+   ]
+  },
+  {
+   "id": "sci-geo-b3-025",
+   "q": "The Bosphorus is a narrow strait in Turkey. Which two seas does it connect?",
+   "opts": [
+    "the Aegean Sea and the Sea of Marmara",
+    "the Black Sea and the Sea of Marmara",
+    "the Black Sea and the Sea of Azov",
+    "the Black Sea and the Caspian Sea"
+   ]
+  },
+  {
+   "id": "sci-geo-b3-026",
+   "q": "Which of these South American countries has no sea coast?",
+   "opts": [
+    "Peru",
+    "Ecuador",
+    "Uruguay",
+    "Paraguay"
+   ]
+  },
+  {
+   "id": "sci-geo-b3-027",
+   "q": "Which European country is surrounded only by countries that have no sea coast?",
+   "opts": [
+    "Liechtenstein",
+    "Switzerland",
+    "Austria",
+    "Hungary"
+   ]
+  },
+  {
+   "id": "sci-geo-b3-028",
+   "q": "Which country is completely surrounded by the territory of South Africa?",
+   "opts": [
+    "Namibia",
+    "Eswatini",
+    "Botswana",
+    "Lesotho"
+   ]
+  },
+  {
+   "id": "sci-geo-b3-029",
+   "q": "Which is the largest lake in the world by surface area?",
+   "opts": [
+    "Lake Baikal",
+    "the Caspian Sea",
+    "Lake Superior",
+    "Lake Victoria"
+   ]
+  },
+  {
+   "id": "sci-geo-b3-030",
+   "q": "Why are there so many volcanoes in Iceland?",
+   "opts": [
+    "It lies where two large plates collide and form high mountains.",
+    "Its thick ice cap melts the rocks deep underground.",
+    "It lies where two tectonic plates are moving apart.",
+    "It is part of the Ring of Fire around the Pacific."
+   ]
+  },
+  {
+   "id": "sci-geo-b3-031",
+   "q": "Čo je najčastejšou príčinou vzniku cunami?",
+   "opts": [
+    "silný vietor počas hurikánu",
+    "dlhotrvajúce dažde nad oceánom",
+    "príťažlivosť Mesiaca pri splne",
+    "zemetrasenie pod morským dnom"
+   ]
+  },
+  {
+   "id": "sci-geo-b3-032",
+   "q": "Marble is a metamorphic rock. Which rock does it form from under high heat and pressure?",
+   "opts": [
+    "sandstone",
+    "limestone",
+    "granite",
+    "basalt"
+   ]
+  },
+  {
+   "id": "sci-geo-b3-033",
+   "q": "Which weather is typical of a Mediterranean climate?",
+   "opts": [
+    "cold dry summers and warm wet winters",
+    "heavy rain and high heat all year",
+    "long frosty winters and short cool summers",
+    "hot dry summers and mild wet winters"
+   ]
+  },
+  {
+   "id": "sci-geo-b3-034",
+   "q": "A country had 2,000,000 people. In one year there were 20,000 births, 16,000 deaths, 3,000 immigrants and 9,000 emigrants. What was its population at the end of the year?",
+   "opts": [
+    "2,010,000",
+    "2,004,000",
+    "1,994,000",
+    "1,998,000"
+   ]
+  },
+  {
+   "id": "sci-geo-b3-035",
+   "q": "On many world maps (Mercator projection) Greenland looks about as big as Africa, although Africa is about 14 times larger. Why?",
+   "opts": [
+    "This projection uses a different scale for every continent.",
+    "This projection enlarges areas that lie far from the Equator.",
+    "This projection enlarges the areas that lie near the Equator.",
+    "This projection shrinks all areas that are covered with ice."
+   ]
+  },
+  {
+   "id": "sci-geo-b3-036",
+   "q": "Ktorá rieka preteká alebo tvorí hranicu v desiatich štátoch, viac než ktorákoľvek iná rieka v Európe?",
+   "opts": [
+    "Volga",
+    "Dneper",
+    "Dunaj",
+    "Rýn"
+   ]
+  },
+  {
+   "id": "sci-geo-b3-037",
+   "q": "Turista išiel z tábora k prameňu stále s azimutom 60°. Akým azimutom sa má vrátiť tou istou priamou cestou?",
+   "opts": [
+    "120°",
+    "60°",
+    "300°",
+    "240°"
+   ]
+  },
+  {
+   "id": "sci-geo-b3-038",
+   "q": "Púšť Atacama leží priamo pri Tichom oceáne, a napriek tomu je mimoriadne suchá. Čo k tomu významne prispieva?",
+   "opts": [
+    "blízkosť severného obratníka",
+    "teplý morský prúd pri pobreží",
+    "pravidelné monzúny z pevniny",
+    "studený morský prúd pri pobreží"
+   ]
+  },
+  {
+   "id": "sci-geo-b3-039",
+   "q": "Vzduch sa v noci ochladzuje, pričom množstvo vodnej pary v ňom sa nemení. Čo sa deje s jeho relatívnou vlhkosťou?",
+   "opts": [
+    "klesá, až vzduch úplne vyschne",
+    "klesne na nulu pri bode mrazu",
+    "stúpa, až môže vzniknúť rosa",
+    "nemení sa, lebo pary je rovnako"
+   ]
+  },
+  {
+   "id": "sci-geo-b3-040",
+   "q": "You are facing north-east and turn around by 180°. Which direction are you facing now?",
+   "opts": [
+    "due south",
+    "south-east",
+    "north-west",
+    "south-west"
+   ]
+  }
+ ]
+}

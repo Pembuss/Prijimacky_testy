@@ -1,0 +1,838 @@
+{
+ "batch": "en-vocab-b3",
+ "passages": {},
+ "questions": [
+  {
+   "id": "en-vocab-b3-001",
+   "cat": "en",
+   "sub": "frázové slovesá",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  While I was tidying the attic, I came ...... an old photo of my grandparents.",
+   "opts": [
+    "across",
+    "up",
+    "along",
+    "round"
+   ],
+   "a": 0,
+   "why": "'Come across' znamená náhodou na niečo naraziť."
+  },
+  {
+   "id": "en-vocab-b3-002",
+   "cat": "en",
+   "sub": "frázové slovesá",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  Tom gets ...... very well with his new classmates.",
+   "opts": [
+    "by",
+    "at",
+    "on",
+    "up"
+   ],
+   "a": 2,
+   "why": "'Get on well with somebody' znamená dobre s niekým vychádzať."
+  },
+  {
+   "id": "en-vocab-b3-003",
+   "cat": "en",
+   "sub": "frázové slovesá",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  She turned ...... the invitation because she already had other plans.",
+   "opts": [
+    "off",
+    "over",
+    "down",
+    "out"
+   ],
+   "a": 2,
+   "why": "'Turn down' znamená odmietnuť ponuku alebo pozvanie."
+  },
+  {
+   "id": "en-vocab-b3-004",
+   "cat": "en",
+   "sub": "frázové slovesá",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  I cannot put ...... with this noise any longer, so I am closing the window.",
+   "opts": [
+    "on",
+    "off",
+    "up",
+    "down"
+   ],
+   "a": 2,
+   "why": "'Put up with something' znamená niečo znášať, tolerovať."
+  },
+  {
+   "id": "en-vocab-b3-005",
+   "cat": "en",
+   "sub": "frázové slovesá",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  The deadline is next week, so we must come ...... with a plan before then.",
+   "opts": [
+    "in",
+    "over",
+    "round",
+    "up"
+   ],
+   "a": 3,
+   "why": "'Come up with a plan' znamená vymyslieť plán."
+  },
+  {
+   "id": "en-vocab-b3-006",
+   "cat": "en",
+   "sub": "frázové slovesá",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  Our teacher pointed ...... that the date in the textbook was wrong.",
+   "opts": [
+    "at",
+    "off",
+    "out",
+    "to"
+   ],
+   "a": 2,
+   "why": "'Point out that...' znamená upozorniť na niečo."
+  },
+  {
+   "id": "en-vocab-b3-007",
+   "cat": "en",
+   "sub": "frázové slovesá",
+   "lang": "en",
+   "diff": 2,
+   "q": "What does 'to look down on somebody' mean?",
+   "opts": [
+    "to admire them and want to copy them",
+    "to take care of them while they are ill",
+    "to think you are better than them",
+    "to try to find them in a large crowd"
+   ],
+   "a": 2,
+   "why": "'Look down on' znamená pozerať sa na niekoho zvrchu; opakom je 'look up to'."
+  },
+  {
+   "id": "en-vocab-b3-008",
+   "cat": "en",
+   "sub": "frázové slovesá",
+   "lang": "en",
+   "diff": 2,
+   "q": "'The old cinema was pulled down last year.' The phrasal verb 'pulled down' means ......",
+   "opts": [
+    "repaired",
+    "closed",
+    "sold",
+    "demolished"
+   ],
+   "a": 3,
+   "why": "'Pull down a building' znamená zbúrať budovu."
+  },
+  {
+   "id": "en-vocab-b3-009",
+   "cat": "en",
+   "sub": "frázové slovesá",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  The talks fell ...... at the last minute, so no agreement was signed.",
+   "opts": [
+    "down",
+    "off",
+    "through",
+    "over"
+   ],
+   "a": 2,
+   "why": "'Fall through' znamená stroskotať, neuskutočniť sa."
+  },
+  {
+   "id": "en-vocab-b3-010",
+   "cat": "en",
+   "sub": "frázové slovesá",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  He mumbles so much that it is hard to make ...... what he is saying.",
+   "opts": [
+    "up",
+    "out",
+    "off",
+    "over"
+   ],
+   "a": 1,
+   "why": "'Make out' znamená rozoznať, porozumieť; 'make up' znamená vymyslieť si."
+  },
+  {
+   "id": "en-vocab-b3-011",
+   "cat": "en",
+   "sub": "frázové slovesá",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  I wanted to buy an old motorbike, but my parents talked me ...... it.",
+   "opts": [
+    "off from",
+    "out of",
+    "away from",
+    "down from"
+   ],
+   "a": 1,
+   "why": "'Talk somebody out of something' znamená niekomu niečo vyhovoriť."
+  },
+  {
+   "id": "en-vocab-b3-012",
+   "cat": "en",
+   "sub": "collocations",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  Our class ...... part in a charity run last spring.",
+   "opts": [
+    "made",
+    "took",
+    "had",
+    "got"
+   ],
+   "a": 1,
+   "why": "Ustálené spojenie je 'take part in' (zúčastniť sa)."
+  },
+  {
+   "id": "en-vocab-b3-013",
+   "cat": "en",
+   "sub": "collocations",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  The streets were flooded after a night of ...... rain.",
+   "opts": [
+    "strong",
+    "big",
+    "fat",
+    "heavy"
+   ],
+   "a": 3,
+   "why": "Silný dážď je po anglicky 'heavy rain'."
+  },
+  {
+   "id": "en-vocab-b3-014",
+   "cat": "en",
+   "sub": "collocations",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  Could you ...... the table, please? Dinner is almost ready.",
+   "opts": [
+    "lie",
+    "put",
+    "lay",
+    "make"
+   ],
+   "a": 2,
+   "why": "Prestrieť stôl je 'lay the table'."
+  },
+  {
+   "id": "en-vocab-b3-015",
+   "cat": "en",
+   "sub": "collocations",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  You can trust Peter because he always ...... his word.",
+   "opts": [
+    "holds",
+    "keeps",
+    "saves",
+    "stands"
+   ],
+   "a": 1,
+   "why": "Dodržať slovo je 'keep your word'."
+  },
+  {
+   "id": "en-vocab-b3-016",
+   "cat": "en",
+   "sub": "collocations",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  We would like to ...... a complaint about the food.",
+   "opts": [
+    "do",
+    "make",
+    "say",
+    "tell"
+   ],
+   "a": 1,
+   "why": "Podať sťažnosť je 'make a complaint'."
+  },
+  {
+   "id": "en-vocab-b3-017",
+   "cat": "en",
+   "sub": "collocations",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  He ...... a living by repairing old watches.",
+   "opts": [
+    "wins",
+    "takes",
+    "does",
+    "earns"
+   ],
+   "a": 3,
+   "why": "Zarábať si na živobytie je 'earn a living'."
+  },
+  {
+   "id": "en-vocab-b3-018",
+   "cat": "en",
+   "sub": "collocations",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  Try not to ...... your temper, even if your brother annoys you.",
+   "opts": [
+    "miss",
+    "drop",
+    "leave",
+    "lose"
+   ],
+   "a": 3,
+   "why": "'Lose your temper' znamená stratiť nervy, rozčúliť sa."
+  },
+  {
+   "id": "en-vocab-b3-019",
+   "cat": "en",
+   "sub": "collocations",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  Please ...... in mind that the shop closes early on Saturdays.",
+   "opts": [
+    "wear",
+    "bring",
+    "put",
+    "bear"
+   ],
+   "a": 3,
+   "why": "'Bear in mind' znamená mať na pamäti."
+  },
+  {
+   "id": "en-vocab-b3-020",
+   "cat": "en",
+   "sub": "collocations",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  The new evidence ...... doubt on his story.",
+   "opts": [
+    "laid",
+    "set",
+    "dropped",
+    "cast"
+   ],
+   "a": 3,
+   "why": "Ustálené spojenie je 'cast doubt on' (spochybniť)."
+  },
+  {
+   "id": "en-vocab-b3-021",
+   "cat": "en",
+   "sub": "collocations",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  My grandfather ...... great pride in his garden.",
+   "opts": [
+    "makes",
+    "does",
+    "gives",
+    "takes"
+   ],
+   "a": 3,
+   "why": "'Take pride in something' znamená byť na niečo hrdý."
+  },
+  {
+   "id": "en-vocab-b3-022",
+   "cat": "en",
+   "sub": "collocations",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  We were ...... disappointed when the trip was cancelled.",
+   "opts": [
+    "bitterly",
+    "sharply",
+    "heavily",
+    "thickly"
+   ],
+   "a": 0,
+   "why": "Ustálená kolokácia je 'bitterly disappointed' (trpko sklamaný)."
+  },
+  {
+   "id": "en-vocab-b3-023",
+   "cat": "en",
+   "sub": "word formation",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  The ...... of the swimming pool is 25 metres. (long)",
+   "opts": [
+    "length",
+    "longness",
+    "longing",
+    "lengthen"
+   ],
+   "a": 0,
+   "why": "Podstatné meno od 'long' (dĺžka) je 'length'."
+  },
+  {
+   "id": "en-vocab-b3-024",
+   "cat": "en",
+   "sub": "word formation",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  Reading is a good way to ...... your vocabulary. (large)",
+   "opts": [
+    "largen",
+    "inlarge",
+    "enlarge",
+    "largify"
+   ],
+   "a": 2,
+   "why": "Sloveso od 'large' sa tvorí predponou en-: 'enlarge'."
+  },
+  {
+   "id": "en-vocab-b3-025",
+   "cat": "en",
+   "sub": "word formation",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  This medicine will ...... the pain in a few minutes. (less)",
+   "opts": [
+    "lessen",
+    "lesson",
+    "lesser",
+    "unless"
+   ],
+   "a": 0,
+   "why": "'Lessen' znamená zmierniť; 'lesson' je vyučovacia hodina."
+  },
+  {
+   "id": "en-vocab-b3-026",
+   "cat": "en",
+   "sub": "word formation",
+   "lang": "en",
+   "diff": 2,
+   "q": "The opposite of 'regular' is ......",
+   "opts": [
+    "unregular",
+    "inregular",
+    "irregular",
+    "disregular"
+   ],
+   "a": 2,
+   "why": "Zápor od 'regular' sa tvorí predponou ir-: 'irregular'. Neplatí to však pre všetky slová na r- (napr. 'unreal')."
+  },
+  {
+   "id": "en-vocab-b3-027",
+   "cat": "en",
+   "sub": "word formation",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  He ...... the instructions and pressed the wrong button. (understand)",
+   "opts": [
+    "disunderstood",
+    "ununderstood",
+    "misunderstanded",
+    "misunderstood"
+   ],
+   "a": 3,
+   "why": "Predpona mis- znamená nesprávne; minulý tvar je 'misunderstood'."
+  },
+  {
+   "id": "en-vocab-b3-028",
+   "cat": "en",
+   "sub": "word formation",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  It was very ...... of you to bring me my homework when I was ill. (think)",
+   "opts": [
+    "thoughtless",
+    "thoughtful",
+    "thinkable",
+    "thinking"
+   ],
+   "a": 1,
+   "why": "'Thoughtful' znamená pozorný, ohľaduplný; 'thoughtless' je opak."
+  },
+  {
+   "id": "en-vocab-b3-029",
+   "cat": "en",
+   "sub": "word formation",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  The factory pays its ...... on the last day of each month. (employ)",
+   "opts": [
+    "employees",
+    "employers",
+    "employments",
+    "employings"
+   ],
+   "a": 0,
+   "why": "'Employee' je zamestnanec, 'employer' je zamestnávateľ."
+  },
+  {
+   "id": "en-vocab-b3-030",
+   "cat": "en",
+   "sub": "word formation",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  Our results look poor in ...... with theirs. (compare)",
+   "opts": [
+    "comparation",
+    "comparison",
+    "comparing",
+    "comparative"
+   ],
+   "a": 1,
+   "why": "Ustálené spojenie je 'in comparison with'."
+  },
+  {
+   "id": "en-vocab-b3-031",
+   "cat": "en",
+   "sub": "word formation",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  The accident was ......; nobody could have prevented it. (avoid)",
+   "opts": [
+    "avoidable",
+    "unavoided",
+    "avoidance",
+    "unavoidable"
+   ],
+   "a": 3,
+   "why": "'Unavoidable' znamená nevyhnutný, ktorému sa nedalo zabrániť."
+  },
+  {
+   "id": "en-vocab-b3-032",
+   "cat": "en",
+   "sub": "word formation",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  My sister is so ...... that it takes her an hour to choose a T-shirt. (decide)",
+   "opts": [
+    "indecisive",
+    "decisive",
+    "undecisive",
+    "decided"
+   ],
+   "a": 0,
+   "why": "'Indecisive' znamená nerozhodný; tvar 'undecisive' sa nepoužíva."
+  },
+  {
+   "id": "en-vocab-b3-033",
+   "cat": "en",
+   "sub": "synonymá a antonymá",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which word is closest in meaning to 'purchase'?",
+   "opts": [
+    "sell",
+    "buy",
+    "borrow",
+    "order"
+   ],
+   "a": 1,
+   "why": "'Purchase' je formálnejší výraz pre 'buy'."
+  },
+  {
+   "id": "en-vocab-b3-034",
+   "cat": "en",
+   "sub": "synonymá a antonymá",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which word means the opposite of 'expand'?",
+   "opts": [
+    "shrink",
+    "stretch",
+    "spread",
+    "swell"
+   ],
+   "a": 0,
+   "why": "'Expand' je rozširovať sa, 'shrink' je zmenšovať sa."
+  },
+  {
+   "id": "en-vocab-b3-035",
+   "cat": "en",
+   "sub": "synonymá a antonymá",
+   "lang": "en",
+   "diff": 3,
+   "q": "Which word means the opposite of 'arrogant'?",
+   "opts": [
+    "humble",
+    "proud",
+    "rude",
+    "confident"
+   ],
+   "a": 0,
+   "why": "'Arrogant' znamená namyslený, opakom je 'humble' (skromný)."
+  },
+  {
+   "id": "en-vocab-b3-036",
+   "cat": "en",
+   "sub": "synonymá a antonymá",
+   "lang": "en",
+   "diff": 3,
+   "q": "Which word is closest in meaning to 'obstinate'?",
+   "opts": [
+    "obedient",
+    "forgetful",
+    "stubborn",
+    "curious"
+   ],
+   "a": 2,
+   "why": "'Obstinate' aj 'stubborn' znamenajú tvrdohlavý."
+  },
+  {
+   "id": "en-vocab-b3-037",
+   "cat": "en",
+   "sub": "synonymá a antonymá",
+   "lang": "en",
+   "diff": 3,
+   "q": "Which word means the opposite of 'accidental'?",
+   "opts": [
+    "unexpected",
+    "deliberate",
+    "sudden",
+    "careless"
+   ],
+   "a": 1,
+   "why": "'Accidental' je náhodný, 'deliberate' je zámerný."
+  },
+  {
+   "id": "en-vocab-b3-038",
+   "cat": "en",
+   "sub": "rozdiel medzi podobnými slovami",
+   "lang": "en",
+   "diff": 1,
+   "q": "Doplň.  Everybody came to the party ...... Peter, who was ill.",
+   "opts": [
+    "accept",
+    "except",
+    "expect",
+    "excerpt"
+   ],
+   "a": 1,
+   "why": "'Except' znamená okrem; 'accept' je prijať a 'expect' očakávať."
+  },
+  {
+   "id": "en-vocab-b3-039",
+   "cat": "en",
+   "sub": "rozdiel medzi podobnými slovami",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  The twins look so alike that I can hardly ...... them apart.",
+   "opts": [
+    "say",
+    "speak",
+    "talk",
+    "tell"
+   ],
+   "a": 3,
+   "why": "'Tell apart' znamená rozlíšiť od seba."
+  },
+  {
+   "id": "en-vocab-b3-040",
+   "cat": "en",
+   "sub": "rozdiel medzi podobnými slovami",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  Keep the ...... in case you want to return the shoes.",
+   "opts": [
+    "recipe",
+    "reception",
+    "receipt",
+    "record"
+   ],
+   "a": 2,
+   "why": "'Receipt' je potvrdenie o zaplatení, 'recipe' je kuchársky recept."
+  },
+  {
+   "id": "en-vocab-b3-041",
+   "cat": "en",
+   "sub": "rozdiel medzi podobnými slovami",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  Julia is a very ...... girl and often cries when she hears a sad song.",
+   "opts": [
+    "sensible",
+    "sensational",
+    "sensitive",
+    "senseless"
+   ],
+   "a": 2,
+   "why": "'Sensitive' znamená citlivý, 'sensible' rozumný."
+  },
+  {
+   "id": "en-vocab-b3-042",
+   "cat": "en",
+   "sub": "rozdiel medzi podobnými slovami",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  He ...... the keys on the table and left the room.",
+   "opts": [
+    "lay",
+    "laid",
+    "lied",
+    "lain"
+   ],
+   "a": 1,
+   "why": "Sloveso s predmetom je 'lay – laid – laid' (položiť); 'lay' je minulý čas od 'lie' (ležať)."
+  },
+  {
+   "id": "en-vocab-b3-043",
+   "cat": "en",
+   "sub": "rozdiel medzi podobnými slovami",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  The price of fresh vegetables usually ...... in winter.",
+   "opts": [
+    "raises",
+    "arises",
+    "rises",
+    "rouses"
+   ],
+   "a": 2,
+   "why": "'Rise' (stúpať) nemá predmet, 'raise' (zvyšovať) predmet vyžaduje."
+  },
+  {
+   "id": "en-vocab-b3-044",
+   "cat": "en",
+   "sub": "falošní priatelia",
+   "lang": "en",
+   "diff": 3,
+   "q": "What does the word 'eventually' mean?",
+   "opts": [
+    "possibly",
+    "from time to time",
+    "at once",
+    "in the end"
+   ],
+   "a": 3,
+   "why": "'Eventually' znamená nakoniec, nie 'eventuálne'."
+  },
+  {
+   "id": "en-vocab-b3-045",
+   "cat": "en",
+   "sub": "idiómy",
+   "lang": "en",
+   "diff": 1,
+   "q": "Complete the proverb: 'Actions speak louder than ......'",
+   "opts": [
+    "words",
+    "voices",
+    "songs",
+    "shouts"
+   ],
+   "a": 0,
+   "why": "Príslovie 'Actions speak louder than words' hovorí, že skutky sú dôležitejšie ako slová."
+  },
+  {
+   "id": "en-vocab-b3-046",
+   "cat": "en",
+   "sub": "idiómy",
+   "lang": "en",
+   "diff": 2,
+   "q": "What does 'to feel under the weather' mean?",
+   "opts": [
+    "to feel slightly ill",
+    "to be afraid of storms",
+    "to be in a cheerful mood",
+    "to feel too hot outside"
+   ],
+   "a": 0,
+   "why": "'Under the weather' znamená necítiť sa dobre."
+  },
+  {
+   "id": "en-vocab-b3-047",
+   "cat": "en",
+   "sub": "idiómy",
+   "lang": "en",
+   "diff": 2,
+   "q": "If somebody is 'pulling your leg', they are ......",
+   "opts": [
+    "helping you",
+    "joking with you",
+    "hurrying you",
+    "copying you"
+   ],
+   "a": 1,
+   "why": "'Pull somebody's leg' znamená uťahovať si z niekoho."
+  },
+  {
+   "id": "en-vocab-b3-048",
+   "cat": "en",
+   "sub": "idiómy",
+   "lang": "en",
+   "diff": 3,
+   "q": "What does somebody mean by saying 'The ball is in your court'?",
+   "opts": [
+    "It is your turn to act or decide.",
+    "You have broken the rules of a game.",
+    "You are the most popular person here.",
+    "It is too late to change anything now."
+   ],
+   "a": 0,
+   "why": "Idióm znamená, že ďalší krok alebo rozhodnutie je na tebe."
+  },
+  {
+   "id": "en-vocab-b3-049",
+   "cat": "en",
+   "sub": "idiómy",
+   "lang": "en",
+   "diff": 3,
+   "q": "What does 'to beat about the bush' mean?",
+   "opts": [
+    "to avoid saying something directly",
+    "to search for something everywhere",
+    "to work very hard without any rest",
+    "to win a competition very easily"
+   ],
+   "a": 0,
+   "why": "'Beat about the bush' znamená chodiť okolo horúcej kaše."
+  },
+  {
+   "id": "en-vocab-b3-050",
+   "cat": "en",
+   "sub": "idiómy",
+   "lang": "en",
+   "diff": 3,
+   "q": "If two people 'see eye to eye', they ......",
+   "opts": [
+    "stare at each other",
+    "agree with each other",
+    "meet very often",
+    "compete with each other"
+   ],
+   "a": 1,
+   "why": "'See eye to eye' znamená zhodnúť sa v názore."
+  },
+  {
+   "id": "en-vocab-b3-051",
+   "cat": "en",
+   "sub": "idiómy",
+   "lang": "en",
+   "diff": 3,
+   "q": "What does 'to take something with a pinch of salt' mean?",
+   "opts": [
+    "to accept it with great pleasure",
+    "to make it sound more exciting",
+    "to remember it for a long time",
+    "not to believe it completely"
+   ],
+   "a": 3,
+   "why": "Idióm znamená brať niečo s rezervou."
+  },
+  {
+   "id": "en-vocab-b3-052",
+   "cat": "en",
+   "sub": "idiómy",
+   "lang": "en",
+   "diff": 2,
+   "q": "What does 'to burn the midnight oil' mean?",
+   "opts": [
+    "to study or work late into the night",
+    "to waste a lot of money on small things",
+    "to destroy something old and useless",
+    "to get up very early in the morning"
+   ],
+   "a": 0,
+   "why": "'Burn the midnight oil' znamená pracovať alebo učiť sa dlho do noci."
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+[
+ {
+  "kind": "blind",
+  "pack": "bio-b3-1",
+  "n": 2
+ },
+ {
+  "kind": "blind",
+  "pack": "civ-b3-1",
+  "n": 5
+ },
+ {
+  "kind": "blind",
+  "pack": "en-gram-b3-1",
+  "n": 3
+ },
+ {
+  "kind": "blind",
+  "pack": "en-reading-b3-1",
+  "n": 1
+ },
+ {
+  "kind": "blind",
+  "pack": "en-vocab-b3-1",
+  "n": 2
+ },
+ {
+  "kind": "blind",
+  "pack": "mat-b3-1",
+  "n": 1
+ },
+ {
+  "kind": "blind",
+  "pack": "real-b3-1",
+  "n": 3
+ },
+ {
+  "kind": "blind",
+  "pack": "sci-geo-b3-1",
+  "n": 1
+ },
+ {
+  "kind": "blind",
+  "pack": "sj-pravopis-b3-1",
+  "n": 7
+ },
+ {
+  "kind": "blind",
+  "pack": "sj-skladba-b3-1",
+  "n": 5
+ },
+ {
+  "kind": "adv",
+  "pack": "bio-b3-1",
+  "n": 2
+ },
+ {
+  "kind": "adv",
+  "pack": "civ-b3-1",
+  "n": 5
+ },
+ {
+  "kind": "adv",
+  "pack": "en-gram-b3-1",
+  "n": 3
+ },
+ {
+  "kind": "adv",
+  "pack": "en-reading-b3-1",
+  "n": 1
+ },
+ {
+  "kind": "adv",
+  "pack": "en-vocab-b3-1",
+  "n": 2
+ },
+ {
+  "kind": "adv",
+  "pack": "mat-b3-1",
+  "n": 1
+ },
+ {
+  "kind": "adv",
+  "pack": "real-b3-1",
+  "n": 3
+ },
+ {
+  "kind": "adv",
+  "pack": "sci-geo-b3-1",
+  "n": 1
+ },
+ {
+  "kind": "adv",
+  "pack": "sj-pravopis-b3-1",
+  "n": 7
+ },
+ {
+  "kind": "adv",
+  "pack": "sj-skladba-b3-1",
+  "n": 5
+ }
+]

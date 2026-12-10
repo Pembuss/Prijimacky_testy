@@ -1,0 +1,20 @@
+{
+ "pack": "en-reading-b3-1",
+ "cat": "en",
+ "passages": {
+  "en-reading-b3:p12": "Last Tuesday the electricity went off just after supper, and our whole street turned black. My first feeling was pure annoyance: I had a film half downloaded and my phone showed nine per cent. Mum found two candles and a pack of cards. Dad, who normally falls asleep in front of the news, started telling us about the winter when he and his brothers were cut off by snow for four days. I had never heard that story. My little sister, who is afraid of the dark, forgot to be scared and cheated at cards instead. When the lights came back at half past ten, the fridge began to hum and the television shouted at us. For a moment nobody moved. Then Mum reached over, switched off the big lamp and dealt another hand."
+ },
+ "questions": [
+  {
+   "id": "en-reading-b3-034",
+   "pid": "en-reading-b3:p12",
+   "q": "Which of these happened first?",
+   "opts": [
+    "Dad told a story about a snowy winter",
+    "The television suddenly came back on",
+    "Mum switched off the big lamp",
+    "The writer felt annoyed about the power cut"
+   ]
+  }
+ ]
+}

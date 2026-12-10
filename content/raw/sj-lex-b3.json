@@ -1,0 +1,664 @@
+{
+ "batch": "sj-lex-b3",
+ "passages": {
+  "p1": "Dedko každú jeseň slávnostne vyhlasoval, že so záhradou končí. „Kríže ma bolia, slimáky mi zožrali polovicu šalátu, na budúci rok tu bude len tráva,“ hundral a odkladal rýľ do kôlne. Babka iba prikyvovala a nič nenamietala. Vo februári sa na kuchynskom stole objavil katalóg semien, v ktorom boli niektoré paradajky zakrúžkované červenou ceruzkou. „To si len pozerám obrázky,“ vysvetlil dedko, hoci sa ho nikto nič nepýtal. Babka mu mlčky priniesla okuliare.",
+  "p2": "V našej triede sa dlho viedol spor, či si poznámky písať rukou, alebo do počítača. Zástancovia klávesnice tvrdia, že stihnú zapísať takmer každé učiteľovo slovo. Práve v tom však podľa mňa môže byť háčik. Kto píše rukou, nestíha všetko, a tak musí vyberať, skracovať a prerozprávať vlastnými slovami. Pri tom nad učivom premýšľa už počas hodiny. Počítač pritom nezatracujem: dlhší referát by som rukou prepisovať nechcel. Nejde o to, ktorý nástroj je modernejší, ale o to, či pri ňom pracuje aj hlava.",
+  "p3": "Mestá v noci svietia čoraz viac a mnohí to považujú za znak pokroku a bezpečia. Menej sa hovorí o tom, že umelé svetlo mätie mnohé živočíchy. Sťahovavé vtáky, ktoré sa orientujú aj podľa nočnej oblohy, môže silný jas zviesť z cesty. Hmyz krúži okolo lámp, kým sa nevyčerpá, a niektoré netopiere, ktoré sa svetlu vyhýbajú, prichádzajú o časť loviska. Riešením nie je zhasnúť všetko. Často stačí lampa, ktorá svieti iba nadol, teplejšia farba svetla a nižší výkon v hodinách, keď po ulici takmer nikto nechodí.",
+  "p4": "Ondrej sa pred výletom vyhlásil za najlepšieho orientačného bežca v okrese a mapu nám ani neukázal. Po hodine rezkého pochodu sme zastali pred tou istou drevenou lavičkou, na ktorej sme desiatovali. Ondrej si ju dlho obzeral a potom vážne poznamenal, že v tomto kraji majú zjavne veľmi radi rovnaké lavičky. Zuzka bez slova ukázala na ohryzok, ktorý tam pred hodinou nechala. „Chcel som len overiť, či si pamätáte cestu,“ povedal a podal jej mapu."
+ },
+ "questions": [
+  {
+   "id": "sj-lex-b3-001",
+   "cat": "sj",
+   "sub": "čítanie s porozumením",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p1",
+   "q": "Čo možno z textu usúdiť o dedkovom jesennom vyhlásení?",
+   "opts": [
+    "Naozaj plánuje záhradu zmeniť na trávnik.",
+    "Chce, aby sa o záhradu starala iba babka.",
+    "Hnevá sa, že mu babka odmieta pomáhať.",
+    "Na jar bude záhradu zrejme obrábať znova."
+   ],
+   "a": 3,
+   "why": "Zakrúžkované paradajky v katalógu prezrádzajú, že dedko už plánuje ďalšiu sezónu; vyhlásenie sa opakuje každú jeseň."
+  },
+  {
+   "id": "sj-lex-b3-002",
+   "cat": "sj",
+   "sub": "čítanie s porozumením",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "p1",
+   "q": "Prečo babka na dedkove jesenné reči nič nenamietala?",
+   "opts": [
+    "Súhlasila, že na záhradu už nestačí.",
+    "Bola urazená a nechcela sa s ním rozprávať.",
+    "Zo skúsenosti vedela, že ho to prejde.",
+    "Slimáky ju hnevali rovnako ako jeho."
+   ],
+   "a": 2,
+   "why": "Dedko končí so záhradou každú jeseň a babka mu vo februári bez slov prinesie okuliare, takže tento vývoj očakávala."
+  },
+  {
+   "id": "sj-lex-b3-003",
+   "cat": "sj",
+   "sub": "čítanie s porozumením",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "p1",
+   "q": "Čo na dedkovi prezrádza veta „vysvetlil dedko, hoci sa ho nikto nič nepýtal“?",
+   "opts": [
+    "Cíti sa pristihnutý a vopred sa bráni.",
+    "Chce sa s babkou poradiť o výbere semien.",
+    "Zle počuje, a preto odpovedá na vymyslené otázky.",
+    "Je hrdý na to, ako dobre sa vyzná v odrodách."
+   ],
+   "a": 0,
+   "why": "Nevyžiadané vysvetľovanie ukazuje, že dedko vie, že jeho záujem o semená odporuje tomu, čo tvrdil na jeseň."
+  },
+  {
+   "id": "sj-lex-b3-004",
+   "cat": "sj",
+   "sub": "čítanie s porozumením",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p2",
+   "q": "Aká je hlavná myšlienka textu o poznámkach?",
+   "opts": [
+    "Dôležité je, aby človek pri zapisovaní premýšľal.",
+    "Počítače by sa mali na hodinách úplne zakázať.",
+    "Najlepšie je zapísať každé učiteľovo slovo.",
+    "Písanie rukou je vhodné na každý druh práce."
+   ],
+   "a": 0,
+   "why": "Posledná veta hovorí, že nezáleží na modernosti nástroja, ale na tom, či pri ňom pracuje hlava."
+  },
+  {
+   "id": "sj-lex-b3-005",
+   "cat": "sj",
+   "sub": "čítanie s porozumením",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p2",
+   "q": "Čo znamená spojenie „v tom môže byť háčik“?",
+   "opts": [
+    "veľká prednosť",
+    "drobný preklep",
+    "skrytá nevýhoda",
+    "dobrá pomôcka"
+   ],
+   "a": 2,
+   "why": "Háčik tu znamená nenápadnú ťažkosť: zapisovanie každého slova nemusí viesť k premýšľaniu."
+  },
+  {
+   "id": "sj-lex-b3-006",
+   "cat": "sj",
+   "sub": "čítanie s porozumením",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "p2",
+   "q": "Prečo autor spomína dlhší referát?",
+   "opts": [
+    "Aby dokázal, že rukou sa píše rýchlejšie.",
+    "Aby sa posťažoval na množstvo domácich úloh.",
+    "Aby ukázal, že počítač celkom neodmieta.",
+    "Aby presvedčil triedu, že referáty sú zbytočné."
+   ],
+   "a": 2,
+   "why": "Príklad s referátom je ústupok: autor priznáva, že na niektoré práce je počítač vhodnejší."
+  },
+  {
+   "id": "sj-lex-b3-007",
+   "cat": "sj",
+   "sub": "čítanie s porozumením",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "p3",
+   "q": "Prečo sa podľa textu hmyz pri lampách ocitá v ohrození?",
+   "opts": [
+    "Teplé svetlo mu spáli všetky krídla.",
+    "Krúži okolo nich až do vyčerpania.",
+    "Netopiere ho tam lovia vo veľkom.",
+    "Mestské lampy mu berú potravu."
+   ],
+   "a": 1,
+   "why": "V texte sa píše, že hmyz krúži okolo lámp, kým sa nevyčerpá."
+  },
+  {
+   "id": "sj-lex-b3-008",
+   "cat": "sj",
+   "sub": "čítanie s porozumením",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p3",
+   "q": "Ktoré z uvedených opatrení text NEODPORÚČA?",
+   "opts": [
+    "nasmerovať svetlo z lámp len nadol",
+    "používať svetlo teplejšej farby",
+    "znížiť výkon lámp v tichých hodinách",
+    "vypnúť v noci všetky pouličné lampy"
+   ],
+   "a": 3,
+   "why": "Autor výslovne píše, že riešením nie je zhasnúť všetko."
+  },
+  {
+   "id": "sj-lex-b3-009",
+   "cat": "sj",
+   "sub": "čítanie s porozumením",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "p3",
+   "q": "Aký postoj má autor k nočnému osvetleniu miest?",
+   "opts": [
+    "Považuje ho za znak pokroku, ktorý netreba meniť.",
+    "Pokladá ho za zbytočný výmysel, ktorý treba zrušiť.",
+    "Nezavrhuje ho, no žiada rozumnejšie svietenie.",
+    "Je mu ľahostajné, lebo škodí iba hmyzu."
+   ],
+   "a": 2,
+   "why": "Autor upozorňuje na škody, ale navrhuje úpravy, nie úplné zhasnutie."
+  },
+  {
+   "id": "sj-lex-b3-010",
+   "cat": "sj",
+   "sub": "čítanie s porozumením",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "p3",
+   "q": "Čo znamená slovo „zviesť“ vo vete o sťahovavých vtákoch?",
+   "opts": [
+    "dopraviť z výšky nadol",
+    "odviesť nesprávnym smerom",
+    "prilákať na hniezdenie",
+    "odprevadiť až do cieľa"
+   ],
+   "a": 1,
+   "why": "Zviesť z cesty znamená spôsobiť, že niekto zablúdi; ide o jeden z významov viacvýznamového slovesa."
+  },
+  {
+   "id": "sj-lex-b3-011",
+   "cat": "sj",
+   "sub": "čítanie s porozumením",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p4",
+   "q": "Čo dokázal ohryzok, na ktorý ukázala Zuzka?",
+   "opts": [
+    "že Ondrej po sebe nechal neporiadok",
+    "že v lese rastie veľa ovocných stromov",
+    "že sa skupina vrátila na to isté miesto",
+    "že Zuzka bola počas pochodu hladná"
+   ],
+   "a": 2,
+   "why": "Ohryzok nechala na lavičke pred hodinou, takže ide o tú istú lavičku a skupina chodila dokola."
+  },
+  {
+   "id": "sj-lex-b3-012",
+   "cat": "sj",
+   "sub": "čítanie s porozumením",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "p4",
+   "q": "Ako treba chápať Ondrejovu poznámku, že v tomto kraji majú radi rovnaké lavičky?",
+   "opts": [
+    "Obdivuje, ako obec zariadila turistický chodník.",
+    "Naozaj si myslí, že lavička stojí na inom mieste, a teší sa z toho.",
+    "Vysmieva sa Zuzke, že si lavičky nevšíma.",
+    "Nechce priznať, že skupinu viedol dokola."
+   ],
+   "a": 3,
+   "why": "Poznámka je výhovorka; aj jeho ďalšie slová ukazujú, že sa snaží zakryť chybu."
+  },
+  {
+   "id": "sj-lex-b3-013",
+   "cat": "sj",
+   "sub": "čítanie s porozumením",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p4",
+   "q": "Čo vyjadruje to, že Ondrej nakoniec podal Zuzke mapu?",
+   "opts": [
+    "odmenil ju za dobrú pamäť na desiatu",
+    "nepriamo uznal, že cestu nezvládol",
+    "chcel, aby mapu odniesla domov",
+    "urazil sa a odmietol pokračovať v túre"
+   ],
+   "a": 1,
+   "why": "Hoci sa slovne vyhovára, odovzdaním mapy prenecháva vedenie inému."
+  },
+  {
+   "id": "sj-lex-b3-014",
+   "cat": "sj",
+   "sub": "frazeológia",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý frazeologizmus označuje víťazstvo dosiahnuté za cenu takých strát, že sa takmer rovná porážke?",
+   "opts": [
+    "Damoklov meč",
+    "Pyrrhovo víťazstvo",
+    "Sizyfova práca",
+    "gordický uzol"
+   ],
+   "a": 1,
+   "why": "Pyrrhos zvíťazil nad Rimanmi s veľmi veľkými stratami; odvtedy sa takto nazýva priveľmi draho zaplatený úspech."
+  },
+  {
+   "id": "sj-lex-b3-015",
+   "cat": "sj",
+   "sub": "frazeológia",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Mesto roky nevedelo vyriešiť zamotaný spor, až nová primátorka jedným ráznym rozhodnutím všetko ukončila. Čo urobila?",
+   "opts": [
+    "rozťala gordický uzol",
+    "otvorila Pandorinu skrinku",
+    "prekročila svoj tieň",
+    "nastavila druhé líce"
+   ],
+   "a": 0,
+   "why": "Rozťať gordický uzol znamená rázne a jednoducho vyriešiť veľmi zložitý problém."
+  },
+  {
+   "id": "sj-lex-b3-016",
+   "cat": "sj",
+   "sub": "frazeológia",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Čo znamená frazeologizmus „mať maslo na hlave“?",
+   "opts": [
+    "mať šťastie vo všetkom",
+    "byť veľmi roztržitý",
+    "ľahko sa dať oklamať",
+    "nebyť bez viny"
+   ],
+   "a": 3,
+   "why": "Kto má maslo na hlave, sám sa niečím previnil."
+  },
+  {
+   "id": "sj-lex-b3-017",
+   "cat": "sj",
+   "sub": "frazeológia",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Dvaja bratia sa hádali a sestra im ešte pripomenula starú krivdu, takže spor sa rozhorel naplno. Čo urobila sestra?",
+   "opts": [
+    "umyla si nad tým ruky",
+    "zahrala to do stratena",
+    "priliala olej do ohňa",
+    "hodila reč do vetra"
+   ],
+   "a": 2,
+   "why": "Priliať olej do ohňa znamená ešte viac vyostriť spor."
+  },
+  {
+   "id": "sj-lex-b3-018",
+   "cat": "sj",
+   "sub": "frazeológia",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Jano sa nahlas ozval, že on nikdy neodpisuje, hoci učiteľka hovorila o odpisovaní všeobecne a nikoho nemenovala. Ktoré príslovie sa k tomu hodí?",
+   "opts": [
+    "Tichá voda brehy myje.",
+    "Sýty hladnému neverí.",
+    "Trafená hus zagága.",
+    "Zvyk je železná košeľa."
+   ],
+   "a": 2,
+   "why": "Kto sa cíti dotknutý všeobecnou výčitkou, prezrádza, že sa ho zrejme týka."
+  },
+  {
+   "id": "sj-lex-b3-019",
+   "cat": "sj",
+   "sub": "frazeológia",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktoré príslovie varuje, aby sme veci neposudzovali iba podľa lákavého vzhľadu?",
+   "opts": [
+    "Darovanému koňovi na zuby nepozeraj.",
+    "Bez vetra sa ani lístok nepohne.",
+    "Kto neskoro chodí, sám sebe škodí.",
+    "Nie je všetko zlato, čo sa blyští."
+   ],
+   "a": 3,
+   "why": "Lesk alebo pekný vzhľad ešte neznamená skutočnú hodnotu."
+  },
+  {
+   "id": "sj-lex-b3-020",
+   "cat": "sj",
+   "sub": "frazeológia",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Čo znamená frazeologizmus „kúpiť mačku vo vreci“?",
+   "opts": [
+    "zaplatiť za vec oveľa viac, než koľko stojí",
+    "kúpiť niečo, čo vôbec nepotrebujeme",
+    "získať niečo bez toho, aby sme to preverili",
+    "nechať si darovať zviera od neznámeho"
+   ],
+   "a": 2,
+   "why": "Mačka vo vreci je skrytá vec, ktorej kvalitu kupujúci nevidel."
+  },
+  {
+   "id": "sj-lex-b3-021",
+   "cat": "sj",
+   "sub": "frazeológia",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Doplň frazeologizmus: Keď sa stratený pes konečne našiel, Eve padol ...... zo srdca.",
+   "opts": [
+    "balvan",
+    "meč",
+    "tieň",
+    "kameň"
+   ],
+   "a": 3,
+   "why": "Ustálená podoba frazeologizmu je „padol mi kameň zo srdca“, teda veľmi sa mi uľavilo."
+  },
+  {
+   "id": "sj-lex-b3-022",
+   "cat": "sj",
+   "sub": "frazeológia",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorá dvojica frazeologizmov má približne opačný význam?",
+   "opts": [
+    "žiť ako pes s mačkou – žiť ako dve hrdličky",
+    "mlátiť prázdnu slamu – hovoriť do vetra",
+    "byť z toho jeleň – nevedieť, kde je sever",
+    "mať hlboko do vrecka – obracať každý cent"
+   ],
+   "a": 0,
+   "why": "Prvá dvojica opisuje neustále hádky a láskyplné spolužitie; ostatné dvojice majú podobné alebo príbuzné významy."
+  },
+  {
+   "id": "sj-lex-b3-023",
+   "cat": "sj",
+   "sub": "frazeológia",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Čo znamená frazeologizmus „ťahať za kratší koniec“?",
+   "opts": [
+    "byť v spore v nevýhode",
+    "mať v hádke navrch",
+    "odbiť prácu narýchlo",
+    "robiť menej ako iní"
+   ],
+   "a": 0,
+   "why": "Kto ťahá za kratší koniec, má horšie postavenie a zvyčajne prehráva."
+  },
+  {
+   "id": "sj-lex-b3-024",
+   "cat": "sj",
+   "sub": "slovná zásoba",
+   "lang": "sk",
+   "diff": 1,
+   "q": "V ktorom slovníku by si hľadal pôvod slova?",
+   "opts": [
+    "v synonymickom",
+    "v etymologickom",
+    "v ortografickom",
+    "vo frazeologickom"
+   ],
+   "a": 1,
+   "why": "Etymológia skúma pôvod a vývin slov."
+  },
+  {
+   "id": "sj-lex-b3-025",
+   "cat": "sj",
+   "sub": "slovná zásoba",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý rad slov je usporiadaný od najvšeobecnejšieho po najkonkrétnejší význam?",
+   "opts": [
+    "cicavec – živočích – líška – šelma",
+    "živočích – cicavec – šelma – líška",
+    "líška – šelma – cicavec – živočích",
+    "živočích – šelma – cicavec – líška"
+   ],
+   "a": 1,
+   "why": "Každé ďalšie slovo v správnom rade je podradené predchádzajúcemu."
+  },
+  {
+   "id": "sj-lex-b3-026",
+   "cat": "sj",
+   "sub": "štylistické vrstvy",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktoré slovo je archaizmus, teda zastarané pomenovanie niečoho, čo existuje dodnes pod iným názvom?",
+   "opts": [
+    "tolár",
+    "drábik",
+    "kolovrat",
+    "silozpyt"
+   ],
+   "a": 3,
+   "why": "Silozpyt je starý názov fyziky; ostatné slová sú historizmy, lebo veci, ktoré pomenúvajú, zanikli."
+  },
+  {
+   "id": "sj-lex-b3-027",
+   "cat": "sj",
+   "sub": "štylistické vrstvy",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktoré slovo je poetizmus, teda slovo typické najmä pre básnický jazyk?",
+   "opts": [
+    "mesiac",
+    "luna",
+    "družica",
+    "spln"
+   ],
+   "a": 1,
+   "why": "Luna je básnické pomenovanie Mesiaca; ostatné slová sú štylisticky neutrálne alebo odborné."
+  },
+  {
+   "id": "sj-lex-b3-028",
+   "cat": "sj",
+   "sub": "štylistické vrstvy",
+   "lang": "sk",
+   "diff": 2,
+   "q": "V ktorej vete je pleonazmus, teda zbytočné hromadenie slov s rovnakým významom?",
+   "opts": [
+    "Po prázdninách sa neochotne vrátil do mesta.",
+    "Po prázdninách sa vrátil do rodného mesta.",
+    "Po prázdninách sa vrátil do mesta pešo.",
+    "Po prázdninách sa vrátil späť do mesta."
+   ],
+   "a": 3,
+   "why": "Sloveso vrátiť sa už obsahuje význam „späť“."
+  },
+  {
+   "id": "sj-lex-b3-029",
+   "cat": "sj",
+   "sub": "homonymá a polysémia",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorá dvojica slov sa vyslovuje rovnako, ale líši sa pravopisom aj významom?",
+   "opts": [
+    "pas – pás",
+    "rad – rád",
+    "sud – súd",
+    "výr – vír"
+   ],
+   "a": 3,
+   "why": "Slová výr a vír znejú rovnako (y a i sa vo výslovnosti nelíšia); v ostatných dvojiciach sa líši dĺžka samohlásky."
+  },
+  {
+   "id": "sj-lex-b3-030",
+   "cat": "sj",
+   "sub": "homonymá a polysémia",
+   "lang": "sk",
+   "diff": 2,
+   "q": "V ktorej dvojici spojení ide o homonymá, teda o rovnako znejúce slová bez významovej súvislosti?",
+   "opts": [
+    "koreň stromu – koreň zuba",
+    "zub dieťaťa – zub píly",
+    "krídlo vtáka – krídlo budovy",
+    "tenisová raketa – vesmírna raketa"
+   ],
+   "a": 3,
+   "why": "Raketa na tenis a raketa na lety do vesmíru sú dve samostatné slová; v ostatných dvojiciach sa význam preniesol na základe podobnosti."
+  },
+  {
+   "id": "sj-lex-b3-031",
+   "cat": "sj",
+   "sub": "cudzie slová",
+   "lang": "sk",
+   "diff": 3,
+   "q": "V ktorej vete je použité nesprávne slovo, lebo sa zamenilo s podobne znejúcim (paronymom)?",
+   "opts": [
+    "Na slávnosti tancovali v ľudských krojoch.",
+    "Na slávnosti zazneli známe ľudové piesne.",
+    "K starým rodičom sa správal veľmi ľudsky.",
+    "Chyba je prirodzenou ľudskou vlastnosťou."
+   ],
+   "a": 0,
+   "why": "Kroje sú ľudové (pochádzajú z tradície ľudu); ľudský znamená vlastný človeku alebo humánny."
+  },
+  {
+   "id": "sj-lex-b3-032",
+   "cat": "sj",
+   "sub": "cudzie slová",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Čo znamená slovo „empatia“?",
+   "opts": [
+    "silný odpor voči niekomu inému",
+    "nezáujem o to, čo prežívajú druhí",
+    "schopnosť vcítiť sa do iného človeka",
+    "túžba vyniknúť nad ostatnými ľuďmi"
+   ],
+   "a": 2,
+   "why": "Empatia je vcítenie sa do pocitov a situácie druhého."
+  },
+  {
+   "id": "sj-lex-b3-033",
+   "cat": "sj",
+   "sub": "cudzie slová",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Doplň vhodné slovo: Sľubom o výhre bez námahy neverím, som voči nim ......",
+   "opts": [
+    "skeptický",
+    "optimistický",
+    "lojálny",
+    "sentimentálny"
+   ],
+   "a": 0,
+   "why": "Skeptický znamená pochybujúci, nedôverčivý."
+  },
+  {
+   "id": "sj-lex-b3-034",
+   "cat": "sj",
+   "sub": "cudzie slová",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Slová autobiografia, autoportrét a autogram majú spoločnú prvú časť. Aký význam v nich má?",
+   "opts": [
+    "sám, vlastný",
+    "pohyb, jazda",
+    "život, príroda",
+    "obraz, kresba"
+   ],
+   "a": 0,
+   "why": "Grécke auto- znamená sám: vlastný životopis, vlastná podobizeň, vlastnoručný podpis."
+  },
+  {
+   "id": "sj-lex-b3-035",
+   "cat": "sj",
+   "sub": "synonymá",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktoré slovo je významovo najbližšie slovu „prezieravý“?",
+   "opts": [
+    "priehľadný",
+    "podozrievavý",
+    "predvídavý",
+    "prieberčivý"
+   ],
+   "a": 2,
+   "why": "Prezieravý človek vie odhadnúť, čo príde, a včas sa pripraví."
+  },
+  {
+   "id": "sj-lex-b3-036",
+   "cat": "sj",
+   "sub": "synonymá",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorým slovom možno nahradiť slovo „monotónny“ v spojení „monotónny výklad“?",
+   "opts": [
+    "jednoznačný",
+    "jednotvárny",
+    "jednoduchý",
+    "jednostranný"
+   ],
+   "a": 1,
+   "why": "Monotónny znamená bez zmeny, nudne rovnaký."
+  },
+  {
+   "id": "sj-lex-b3-037",
+   "cat": "sj",
+   "sub": "antonymá",
+   "lang": "sk",
+   "diff": 3,
+   "q": "V ktorom spojení nemožno ako antonymum slova „ľahký“ použiť slovo „ťažký“?",
+   "opts": [
+    "ľahký kufor",
+    "ľahký vánok",
+    "ľahký príklad",
+    "ľahké jedlo"
+   ],
+   "a": 1,
+   "why": "Opakom ľahkého vánku je silný vietor; v ostatných spojeniach je prirodzeným opakom ťažký."
+  },
+  {
+   "id": "sj-lex-b3-038",
+   "cat": "sj",
+   "sub": "antonymá",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktoré slovo je antonymom slova „príchod“?",
+   "opts": [
+    "odchod",
+    "návrat",
+    "vchod",
+    "pochod"
+   ],
+   "a": 0,
+   "why": "Príchod a odchod pomenúvajú opačné deje."
+  },
+  {
+   "id": "sj-lex-b3-039",
+   "cat": "sj",
+   "sub": "slovotvorba",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré slovo vzniklo z viacslovného pomenovania tak, že sa z neho stalo jedno slovo s príponou?",
+   "opts": [
+    "minerálka",
+    "mačička",
+    "učiteľka",
+    "hviezdička"
+   ],
+   "a": 0,
+   "why": "Minerálka vznikla zo spojenia minerálna voda; ostatné slová sú zdrobneniny alebo prechýlené mená."
+  },
+  {
+   "id": "sj-lex-b3-040",
+   "cat": "sj",
+   "sub": "slovotvorba",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktoré slovo vzniklo z priezviska konkrétneho človeka?",
+   "opts": [
+    "kontúra",
+    "silueta",
+    "figúra",
+    "skica"
+   ],
+   "a": 1,
+   "why": "Slovo silueta pochádza z mena francúzskeho ministra financií Étienna de Silhouette."
+  }
+ ]
+}

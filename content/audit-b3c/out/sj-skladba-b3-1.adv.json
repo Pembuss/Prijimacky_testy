@@ -1,0 +1,32 @@
+{
+ "sj-skladba-b3-003": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Zadanie nazýva všetky štyri celky „vetami“ a hneď sa pýta, koľko z nich je súvetí a koľko viet – pojem veta je použitý v dvoch významoch.",
+  "fix": "Text má štyri celky ukončené bodkou. Koľko z nich je súvetí a koľko jednoduchých viet?"
+ },
+ "sj-skladba-b3-019": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-023": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-030": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-031": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "pack": "sj-pravopis-b3-1",
+ "cat": "sj",
+ "passages": {},
+ "questions": [
+  {
+   "id": "sj-pravopis-b3-001",
+   "q": "Doplň i/y: Na starej veži sedel v..r a pod vežou sa krútil prachový v..r.",
+   "opts": [
+    "í – í",
+    "ý – ý",
+    "í – ý",
+    "ý – í"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b3-003",
+   "q": "Doplň i/y vo vete: Odvážn.. hasič.. zachránil.. dve mačk...",
+   "opts": [
+    "i, i, i, y",
+    "i, y, i, i",
+    "i, i, y, y",
+    "y, i, i, y"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b3-020",
+   "q": "V ktorom slove sa spoluhláska d pred e vyslovuje mäkko (ako [ď])?",
+   "opts": [
+    "deti",
+    "jeden",
+    "hnedej",
+    "model"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b3-021",
+   "q": "V ktorom slove sa spoluhláska „v“ spisovne vyslovuje ako obojperné [u̯], blízke krátkemu u?",
+   "opts": [
+    "krivda",
+    "slovo",
+    "voda",
+    "kvet"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b3-034",
+   "q": "Aký druh číslovky je slovo dvoje v spojení dvoje nožníc?",
+   "opts": [
+    "násobná",
+    "skupinová",
+    "radová",
+    "druhová"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b3-037",
+   "q": "Aký slovný druh je slovo „okolo“ vo vete „Chlapec prebehol okolo a ani nepozdravil“?",
+   "opts": [
+    "spojka",
+    "častica",
+    "príslovka",
+    "predložka"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b3-038",
+   "q": "Aký slovný druh je slovo „vďaka“ vo vete „Vďaka tvojej rade som to zvládol“?",
+   "opts": [
+    "podstatné meno",
+    "častica",
+    "predložka",
+    "príslovka"
+   ]
+  }
+ ]
+}

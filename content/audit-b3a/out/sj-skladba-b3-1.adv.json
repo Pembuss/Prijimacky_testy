@@ -1,0 +1,236 @@
+{
+ "sj-skladba-b3-001": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-002": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-003": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Vložka „(po bodku)“ je neobratná a nejasná.",
+  "fix": "q: „Text sa skladá zo štyroch viet (každá sa končí bodkou). Koľko z nich je súvetí a koľko jednoduchých viet?“"
+ },
+ "sj-skladba-b3-004": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-005": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-006": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-007": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-008": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-009": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-010": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-011": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-012": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-013": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-014": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-015": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-016": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-017": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-018": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-019": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Možnosť d „Keď sme dorazili, že“ nie je zmysluplná časť súvetia a pôsobí ako chyba; ako dištraktor nefunguje.",
+  "fix": "opts d: „zistili sme, že obchod je zatvorený“."
+ },
+ "sj-skladba-b3-020": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-021": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-022": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-023": {
+  "v": "bad_stem",
+  "sev": 2,
+  "note": "„Ktorým sa výklad najvýraznejšie líši od úvahy?“ je negramatické/neúplné (chýba podstatné meno).",
+  "fix": "q: „Ktoré tvrdenie najlepšie vystihuje, čím sa výklad líši od úvahy?“"
+ },
+ "sj-skladba-b3-024": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-025": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-026": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-027": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-028": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-029": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-030": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Vo vysvetlení je neobratné spojenie „spoluhláska k h“, ktoré sa číta ako dve hlásky.",
+  "fix": "why: „Neznelou dvojicou spoluhlásky h je ch; spoluhláska k tvorí pár s g.“"
+ },
+ "sj-skladba-b3-031": {
+  "v": "bad_stem",
+  "sev": 2,
+  "note": "Kľúč je správny, ale vysvetlenie je vecne nepresné: bratia pochádzali zo Solúna, na Veľkú Moravu ich však vyslal cisár Michal III. z Konštantínopolu.",
+  "fix": "why: „Bratov Konštantína (Cyrila) a Metoda, rodákov zo Solúna, vyslal na žiadosť kniežaťa Rastislava byzantský cisár Michal III.“"
+ },
+ "sj-skladba-b3-032": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-033": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-034": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-035": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-036": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-037": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-038": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b3-039": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

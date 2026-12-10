@@ -1,0 +1,184 @@
+{
+ "en-gram-b3-027": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "as + adjective/adverb + as",
+  "note": "Priamy zdroj sa nedohľadal: Cambridge a Oxford odmietli automatické načítanie (403) a vyhľadávanie nevrátilo citovateľné pravidlo."
+ },
+ "en-gram-b3-028": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "by = not later than (deadline); 'finish ... until' is wrong",
+  "note": "Priamy zdroj sa nedohľadal: Cambridge a Oxford odmietli automatické načítanie (403) a vyhľadávanie nevrátilo citovateľné pravidlo."
+ },
+ "en-gram-b3-029": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "none of them; no/nobody cannot be followed by of them, neither is for two",
+  "note": "Priamy zdroj sa nedohľadal: Cambridge a Oxford odmietli automatické načítanie (403) a vyhľadávanie nevrátilo citovateľné pravidlo."
+ },
+ "en-gram-b3-030": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "Frequency adverb goes after the verb be: She is always late",
+  "note": "Priamy zdroj sa nedohľadal: Cambridge a Oxford odmietli automatické načítanie (403) a vyhľadávanie nevrátilo citovateľné pravidlo."
+ },
+ "en-gram-b3-031": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "Past continuous passive: was still being cooked",
+  "note": "Priamy zdroj sa nedohľadal: Cambridge a Oxford odmietli automatické načítanie (403) a vyhľadávanie nevrátilo citovateľné pravidlo."
+ },
+ "en-gram-b3-032": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-after-negative-adverbials",
+  "evidence": "no sooner is followed by than",
+  "note": ""
+ },
+ "en-gram-b3-033": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-after-negative-adverbials",
+  "evidence": "Not until is listed among the phrases with 'no' and 'not' that trigger inversion",
+  "note": "Inverzia: did I notice."
+ },
+ "en-gram-b3-034": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-third-mixed",
+  "evidence": "If + past simple >> would have + past participle",
+  "note": "Zmiešaný kondicionál."
+ },
+ "en-gram-b3-035": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-conditionals",
+  "evidence": "we replace if with the auxiliary verb should and change the verb into the infinitive",
+  "note": ""
+ },
+ "en-gram-b3-036": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://sublearn.com/learn/en/grammar/en-subjunctive-its-time-that",
+  "evidence": "It's high time + subject + past simple",
+  "note": ""
+ },
+ "en-gram-b3-037": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/wishes-wish-if-only",
+  "evidence": "We can use wish + would(n't) to show that we are annoyed with what someone or something does or doesn't do.",
+  "note": ""
+ },
+ "en-gram-b3-038": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "Passive reporting structure with past reference: is believed to have been",
+  "note": "Priamy zdroj sa nedohľadal: Cambridge a Oxford odmietli automatické načítanie (403) a vyhľadávanie nevrátilo citovateľné pravidlo."
+ },
+ "en-gram-b3-039": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "Passive of make takes to-infinitive: were made to wait",
+  "note": "Priamy zdroj sa nedohľadal: Cambridge a Oxford odmietli automatické načítanie (403) a vyhľadávanie nevrátilo citovateľné pravidlo."
+ },
+ "en-gram-b3-040": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "get + object + past participle (causative): get my glasses repaired",
+  "note": "Priamy zdroj sa nedohľadal: Cambridge a Oxford odmietli automatické načítanie (403) a vyhľadávanie nevrátilo citovateľné pravidlo."
+ },
+ "en-gram-b3-041": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "need + -ing has passive meaning: needs cutting",
+  "note": "Priamy zdroj sa nedohľadal: Cambridge a Oxford odmietli automatické načítanie (403) a vyhľadávanie nevrátilo citovateľné pravidlo."
+ },
+ "en-gram-b3-042": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/verbs-followed-ing-or-infinitive-change-meaning",
+  "evidence": "Stop + to + infinitive means that someone or something stops an activity so that they can do something else.",
+  "note": ""
+ },
+ "en-gram-b3-043": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/verbs-followed-ing-or-infinitive-change-meaning",
+  "evidence": "Try + -ing means that you are trying something as an experiment, especially as a possible solution to a problem",
+  "note": ""
+ },
+ "en-gram-b3-044": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "warn somebody not to do something",
+  "note": "Priamy zdroj sa nedohľadal: Cambridge a Oxford odmietli automatické načítanie (403) a vyhľadávanie nevrátilo citovateľné pravidlo."
+ },
+ "en-gram-b3-045": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://www.italki.com/en/post/question-335518",
+  "evidence": "Not: He suggested me to apply",
+  "note": "Otázka sa pýta na NESPRÁVNU vetu."
+ },
+ "en-gram-b3-046": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "Past perfect continuous for activity before a past state",
+  "note": "Priamy zdroj sa nedohľadal: Cambridge a Oxford odmietli automatické načítanie (403) a vyhľadávanie nevrátilo citovateľné pravidlo."
+ },
+ "en-gram-b3-047": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "Future continuous for an action in progress at a future time",
+  "note": "Priamy zdroj sa nedohľadal: Cambridge a Oxford odmietli automatické načítanie (403) a vyhľadávanie nevrátilo citovateľné pravidlo."
+ },
+ "en-gram-b3-048": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-past",
+  "evidence": "We use can't have and couldn't have + past participle when we think it's not possible that something happened.",
+  "note": "mustn't have sa v dedukcii vyskytuje len okrajovo/nárečovo; kľúč can't."
+ },
+ "en-gram-b3-049": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/relative-clauses-non-defining-relative-clauses",
+  "evidence": "which can refer to the whole of the main clause; that is not used this way",
+  "note": ""
+ },
+ "en-gram-b3-050": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/articles-the-or-no-article",
+  "evidence": "We don't normally use an article for continents, most countries, cities, towns, lakes, mountains or universities.",
+  "note": "Rieky majú the, preto d je chybné."
+ },
+ "en-gram-b3-051": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://grammarerror.com/correctanswers/advanced-substitution/substitution-negative-transfer-1",
+  "evidence": "Verbs like hope keep the main verb affirmative and use 'not': I hope not",
+  "note": ""
+ },
+ "en-gram-b3-052": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://www.grammarbook.com/new-newsletters/2023/newsletters/071923.htm",
+  "evidence": "'the number of' takes a singular verb; 'a number of' a plural verb",
+  "note": "Otázka sa pýta na NESPRÁVNU vetu."
+ }
+}

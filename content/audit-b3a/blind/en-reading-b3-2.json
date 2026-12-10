@@ -1,0 +1,314 @@
+{
+ "pack": "en-reading-b3-2",
+ "cat": "en",
+ "passages": {
+  "en-reading-b3:p10": "Ben: Have you still got my sister's camera? She's asking for it.\nLeo: Yes... about that. I was going to tell you.\nBen: Tell me what?\nLeo: At the lake on Sunday I put it down on a rock to take my shoes off, and my dog bumped into it. It didn't fall in the water, but the screen has a crack.\nBen: Oh, Leo. She saved up for a year to buy that.\nLeo: I know. I've already taken it to a repair shop. They say they can fit a new screen by Friday.\nBen: And who's paying?\nLeo: I am. I've got some birthday money left. The thing is, could you tell her it's at the shop?\nBen: I'll come with you, but you're going to tell her yourself. She'll be less angry if she hears it from you.",
+  "en-reading-b3:p11": "I would like to say a word in defence of boredom. Whenever we have two free minutes, at a bus stop or in a queue, out comes the phone. I do it too, so I am hardly in a position to complain. Yet some of my best ideas have arrived when there was nothing else to do: staring out of a car window or washing a very large pile of plates. A mind with nothing to hold does not simply switch off. It wanders, returns to problems and makes odd connections. Psychologists are still arguing about how useful this is, and I do not claim that a dull afternoon will turn anyone into a genius. All I suggest is that we leave a few gaps in the day unfilled and see what walks into them.",
+  "en-reading-b3:p12": "Last Tuesday the electricity went off just after supper, and our whole street turned black. My first feeling was pure annoyance: I had a film half downloaded and my phone showed nine per cent. Mum found two candles and a pack of cards. Dad, who normally falls asleep in front of the news, started telling us about the winter when he and his brothers were cut off by snow for four days. I had never heard that story. My little sister, who is afraid of the dark, forgot to be scared and cheated at cards instead. When the lights came back at half past ten, the fridge began to hum and the television shouted at us. For a moment nobody moved. Then Mum reached over, switched off the big lamp and dealt another hand.",
+  "en-reading-b3:p13": "Dear Mrs Hudec,\nI saw your notice asking for helpers at the children's summer reading club, and I would like to apply. I am fifteen and have just finished the ninth year. I have no experience of teaching, but I often look after my two younger cousins, who are six and eight, and I have learnt that a funny voice works better than an order. I used to find reading difficult myself, so I understand how it feels when a page seems endless. I am free on weekday mornings in July. In August I will be away, which I hope is not a problem. If it would help, my class teacher has agreed to write a few words about me.\nI look forward to hearing from you.\nYours sincerely,\nAdam",
+  "en-reading-b3:p14": "Cities are usually warmer than the countryside around them, especially at night. Dark roads and roofs soak up sunshine all day and give out the heat after sunset, while tall buildings stop it from escaping. Trees help in two ways. Their shade keeps the ground from heating up in the first place, and water evaporating from their leaves cools the air, much as sweat cools our skin. One mature tree in the right place can make a noticeable difference to a small square. Planting is not a quick solution, though. A young tree gives hardly any shade for years and may die in its first hot summer if nobody waters it. A town that counts only the trees it has planted, and not those still alive five years later, is fooling itself.",
+  "en-reading-b3:p15": "For almost an hour, Viktor had been standing at the foot of the climbing wall, telling everyone that he was only waiting for the queue to get shorter. There was no queue. When the instructor, a quiet man called Rudo, finally walked over, Viktor expected to hear that there was nothing to be afraid of. Instead, Rudo said, 'Good. You've noticed it's high.' He suggested that Viktor climb just three holds and come down again. Three was so few that refusing would have looked silly. Viktor did three, then five. At about halfway his arms began to tremble and he asked to be lowered. He had not reached the bell at the top, where his friends had all been. Still, on the bus home, he asked what time the club met next week.",
+  "en-reading-b3:p16": "NOTICE TO ALL SWIMMERS\nThe small pool will be closed from 3 to 14 February while new tiles are laid. During this time, beginners' lessons will move to the shallow lane of the large pool and will start half an hour later than usual. Lessons for advanced swimmers are not affected. Because the large pool will be busier, only two lanes will be open to the public between 4 p.m. and 6 p.m. If you have a monthly ticket, ten days will be added to it automatically, so there is no need to ask at the desk. The sauna will stay open, but the entrance next to the small pool will be locked, so please use the main door. We are sorry for the inconvenience.",
+  "en-reading-b3:p17": "Many people believe that the best way to prepare for a test is to read their notes again and again. It feels productive, because the pages look more familiar each time. Familiarity, however, is not the same as knowledge. Researchers who study learning have repeatedly found that students remember more if they close the book and try to recall the material, for example by answering questions or explaining it to a friend. This is harder and less comfortable, and mistakes are unavoidable. But the effort of pulling something out of memory seems to strengthen it. Spreading the work over several days helps too. An hour on Monday, Wednesday and Friday is usually worth more than three hours on Sunday night, even though the total time is exactly the same.",
+  "en-reading-b3:p18": "The village of Lipka had one public bench that anybody cared about. It stood under a walnut tree opposite the bus stop, and for years old Mr Sabol sat on it every afternoon, greeting whoever got off the four o'clock bus. Children told him their marks. Newcomers asked him where to find a plumber. When the council announced that the bench was rotten and would be removed to make room for parking, nobody wrote a complaint at first; each person assumed that someone else would. Then, one morning, a kitchen chair appeared under the tree. By evening there were seven chairs, a stool and a garden swing seat that had clearly been carried a long way. The council meeting that week was unusually well attended. In May a new bench was put up in the same spot."
+ },
+ "questions": [
+  {
+   "id": "en-reading-b3-028",
+   "pid": "en-reading-b3:p10",
+   "q": "How was the camera damaged?",
+   "opts": [
+    "Someone at the repair shop dropped it on Sunday",
+    "Leo stepped on it while taking off his shoes",
+    "It slipped out of Leo's hand into the lake",
+    "Leo's dog knocked against it while it lay on a rock"
+   ]
+  },
+  {
+   "id": "en-reading-b3-029",
+   "pid": "en-reading-b3:p10",
+   "q": "What does Leo hope Ben will do?",
+   "opts": [
+    "Pay half of the money for the new screen",
+    "Collect the camera from the shop on Friday",
+    "Break the bad news to his sister instead of him",
+    "Tell his sister that the crack was there before"
+   ]
+  },
+  {
+   "id": "en-reading-b3-030",
+   "pid": "en-reading-b3:p10",
+   "q": "How does Ben react to the request?",
+   "opts": [
+    "He tells Leo that there is no need to apologise at all",
+    "He offers support but insists that Leo should be honest",
+    "He refuses to have anything more to do with his friend",
+    "He agrees to hide the accident from his sister for a week"
+   ]
+  },
+  {
+   "id": "en-reading-b3-031",
+   "pid": "en-reading-b3:p11",
+   "q": "What is the writer recommending?",
+   "opts": [
+    "Giving up mobile phones for the rest of our lives",
+    "Doing more housework in order to become cleverer",
+    "Asking psychologists how to avoid feeling bored",
+    "Allowing ourselves some time with nothing to do"
+   ]
+  },
+  {
+   "id": "en-reading-b3-032",
+   "pid": "en-reading-b3:p11",
+   "q": "Why does the writer say 'I do it too'?",
+   "opts": [
+    "To admit sharing the habit being discussed",
+    "To advise readers to copy this behaviour",
+    "To prove that all queues are very boring",
+    "To show that phones are extremely useful"
+   ]
+  },
+  {
+   "id": "en-reading-b3-033",
+   "pid": "en-reading-b3:p11",
+   "q": "Which claim does the writer deliberately avoid making?",
+   "opts": [
+    "That being bored is sure to make people brilliant",
+    "That ideas can come during simple everyday jobs",
+    "That an unoccupied mind may go back to problems",
+    "That people often reach for a phone while waiting"
+   ]
+  },
+  {
+   "id": "en-reading-b3-034",
+   "pid": "en-reading-b3:p12",
+   "q": "Which of these happened first?",
+   "opts": [
+    "Mum switched off the big lamp again",
+    "Dad told a story about a snowy winter",
+    "The writer felt annoyed about the power cut",
+    "The television suddenly came back on"
+   ]
+  },
+  {
+   "id": "en-reading-b3-035",
+   "pid": "en-reading-b3:p12",
+   "q": "What does Mum's action at the end show?",
+   "opts": [
+    "She wished to send the children to bed at once",
+    "She believed that the big lamp had been damaged",
+    "She was worried about the price of electricity",
+    "She wanted the pleasant evening to continue"
+   ]
+  },
+  {
+   "id": "en-reading-b3-036",
+   "pid": "en-reading-b3:p12",
+   "q": "How did the writer's feelings about the power cut change?",
+   "opts": [
+    "From fear of the dark to anger with both parents",
+    "From excitement to worry about the little sister",
+    "From irritation to enjoyment of the time together",
+    "From interest in the story to boredom with cards"
+   ]
+  },
+  {
+   "id": "en-reading-b3-037",
+   "pid": "en-reading-b3:p13",
+   "q": "When can Adam help at the club?",
+   "opts": [
+    "In July, in the mornings from Monday to Friday",
+    "At weekends during both July and August",
+    "On weekday afternoons at the end of August",
+    "Every morning of the whole summer holiday"
+   ]
+  },
+  {
+   "id": "en-reading-b3-038",
+   "pid": "en-reading-b3:p13",
+   "q": "Why does Adam mention that reading used to be hard for him?",
+   "opts": [
+    "To explain why he cannot help at the club in August",
+    "To warn that he may not be able to read very loudly",
+    "To ask whether the club could give him some lessons",
+    "To show that he can understand struggling readers"
+   ]
+  },
+  {
+   "id": "en-reading-b3-039",
+   "pid": "en-reading-b3:p13",
+   "q": "What does Adam mean by 'a funny voice works better than an order'?",
+   "opts": [
+    "Playfulness is more effective than commands",
+    "Small children prefer to be left on their own",
+    "Teachers should never speak to young children",
+    "His cousins like giving him funny instructions"
+   ]
+  },
+  {
+   "id": "en-reading-b3-040",
+   "pid": "en-reading-b3:p14",
+   "q": "Why do cities stay warm after the sun has gone down?",
+   "opts": [
+    "Trees give out warm water from their leaves at night",
+    "The countryside sends its warm air towards the town",
+    "Tall buildings produce heat of their own after sunset",
+    "Surfaces release the heat they stored during the day"
+   ]
+  },
+  {
+   "id": "en-reading-b3-041",
+   "pid": "en-reading-b3:p14",
+   "q": "In which two ways do trees cool a town?",
+   "opts": [
+    "By reflecting light and by making clouds over roofs",
+    "By giving shade and by letting water evaporate from leaves",
+    "By covering roads and by warming the air at night",
+    "By blocking the wind and by storing rain in roots"
+   ]
+  },
+  {
+   "id": "en-reading-b3-042",
+   "pid": "en-reading-b3:p14",
+   "q": "What would the writer most probably advise a town council to do?",
+   "opts": [
+    "Look after young trees and check that they survive",
+    "Replace all the old trees with young ones every five years",
+    "Plant as many trees as possible and report the number",
+    "Stop planting trees because they grow far too slowly"
+   ]
+  },
+  {
+   "id": "en-reading-b3-043",
+   "pid": "en-reading-b3:p15",
+   "q": "Why did Viktor say that he was waiting for the queue to get shorter?",
+   "opts": [
+    "He was too tired after climbing the wall once",
+    "He wished to let his friends have the first turn",
+    "He did not want to admit that he was feeling afraid",
+    "He had not understood the rules of the instructor"
+   ]
+  },
+  {
+   "id": "en-reading-b3-044",
+   "pid": "en-reading-b3:p15",
+   "q": "Why was Rudo's suggestion successful?",
+   "opts": [
+    "Rudo promised him that the wall was not really high",
+    "Viktor's friends laughed until he agreed to try it",
+    "The task was small enough for Viktor to agree to it",
+    "The bell at the top was moved down to the third hold"
+   ]
+  },
+  {
+   "id": "en-reading-b3-045",
+   "pid": "en-reading-b3:p15",
+   "q": "Which idea does the story illustrate best?",
+   "opts": [
+    "Friends are always better teachers than instructors",
+    "Progress can matter even if the goal is not reached",
+    "Fear disappears as soon as someone calls it foolish",
+    "Only people who get to the top can enjoy a sport"
+   ]
+  },
+  {
+   "id": "en-reading-b3-046",
+   "pid": "en-reading-b3:p16",
+   "q": "What will happen to lessons for beginners?",
+   "opts": [
+    "They will stay in the small pool but finish much earlier",
+    "They will be in the large pool and start later",
+    "They will be joined with the lessons for advanced swimmers",
+    "They will be cancelled until the middle of February"
+   ]
+  },
+  {
+   "id": "en-reading-b3-047",
+   "pid": "en-reading-b3:p16",
+   "q": "A woman has a monthly ticket. What does she need to do to get the extra days?",
+   "opts": [
+    "Buy a new ticket",
+    "Nothing at all",
+    "Ask at the desk",
+    "Show a receipt"
+   ]
+  },
+  {
+   "id": "en-reading-b3-048",
+   "pid": "en-reading-b3:p16",
+   "q": "Who is most likely to be affected by the changes on 10 February at 5 p.m.?",
+   "opts": [
+    "A person who is having a lesson for advanced swimmers",
+    "A person who is planning a first visit in early March",
+    "A person who comes to swim without taking a course",
+    "A person who goes through the main door to the sauna"
+   ]
+  },
+  {
+   "id": "en-reading-b3-049",
+   "pid": "en-reading-b3:p17",
+   "q": "Why can reading notes repeatedly be misleading?",
+   "opts": [
+    "School notes usually contain a lot of mistakes",
+    "It takes much more time than any other method",
+    "Recognising a page may feel like knowing it",
+    "Nobody can help you while you are reading them"
+   ]
+  },
+  {
+   "id": "en-reading-b3-050",
+   "pid": "en-reading-b3:p17",
+   "q": "Which pupil is following the advice given in the text?",
+   "opts": [
+    "Ema, who closes her book and tests herself on three days",
+    "Oto, who underlines key words while the book stays open",
+    "Zuza, who copies out the whole chapter with coloured pens",
+    "Filip, who reads through his notes five times on Sunday night"
+   ]
+  },
+  {
+   "id": "en-reading-b3-051",
+   "pid": "en-reading-b3:p17",
+   "q": "In the text, 'recall' means",
+   "opts": [
+    "send back to the shop",
+    "read through once more",
+    "telephone somebody again",
+    "bring back from memory"
+   ]
+  },
+  {
+   "id": "en-reading-b3-052",
+   "pid": "en-reading-b3:p18",
+   "q": "Why was there no written complaint at first?",
+   "opts": [
+    "People were glad to get more parking space",
+    "Everyone expected another person to do it",
+    "The council refused to accept any letters",
+    "Mr Sabol had asked them all to stay silent"
+   ]
+  },
+  {
+   "id": "en-reading-b3-053",
+   "pid": "en-reading-b3:p18",
+   "q": "What was the most likely purpose of the chairs under the tree?",
+   "opts": [
+    "To show that people wanted a place to sit there",
+    "To give the council extra seats for its meeting",
+    "To help Mr Sabol sell furniture to the newcomers",
+    "To get rid of old things before the parking was built"
+   ]
+  },
+  {
+   "id": "en-reading-b3-054",
+   "pid": "en-reading-b3:p18",
+   "q": "Which of these does the text say about Mr Sabol?",
+   "opts": [
+    "He planted the walnut tree many years ago",
+    "He greeted people who arrived on the bus",
+    "He worked as the only plumber in the village",
+    "He built the new bench with his own hands"
+   ]
+  }
+ ]
+}

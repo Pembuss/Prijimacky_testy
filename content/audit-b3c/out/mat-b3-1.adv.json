@@ -1,0 +1,8 @@
+{
+ "mat-b3-020": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Vo vysvetlení chýba, pri delení čím vychádza zvyšok 3; v angličtine sa navyše tisíce neoddeľujú medzerou („2 028“).",
+  "fix": "The block MATHS has 5 letters. 2028 divided by 5 leaves a remainder of 3, so it is the third letter, T."
+ }
+}

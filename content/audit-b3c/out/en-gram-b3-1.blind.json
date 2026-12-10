@@ -1,0 +1,23 @@
+{
+ "en-gram-b3-020": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://linguapress.com/grammar/points/both-either-neither",
+  "evidence": "\"both of them\" + plural verb for two; \"every of\" is not used",
+  "note": ""
+ },
+ "en-gram-b3-030": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/comment/183826",
+  "evidence": "Adverbs of frequency go after the verb \"be\": \"You are always late.\"",
+  "note": ""
+ },
+ "en-gram-b3-048": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-past",
+  "evidence": "We use can't have + past participle when we think it's not possible.",
+  "note": ""
+ }
+}

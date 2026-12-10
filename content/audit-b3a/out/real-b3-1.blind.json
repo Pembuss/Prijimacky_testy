@@ -1,0 +1,275 @@
+{
+ "real-b3-001": {
+  "ans": "a",
+  "how": "source",
+  "src": "passage:real-b3:p1",
+  "evidence": "Plavilo sa hlavne na jar a po výdatných dažďoch, keď bolo v rieke dosť vody.",
+  "note": ""
+ },
+ "real-b3-002": {
+  "ans": "b",
+  "how": "source",
+  "src": "passage:real-b3:p1",
+  "evidence": "Na konci cesty plte rozobrali, drevo predali a domov sa vracali po súši",
+  "note": ""
+ },
+ "real-b3-003": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage:real-b3:p1",
+  "evidence": "keď na rieke vyrástli priehrady a drevo prevzali železnica a cesty",
+  "note": ""
+ },
+ "real-b3-004": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage:real-b3:p2",
+  "evidence": "vznikala silne slaná soľanka",
+  "note": ""
+ },
+ "real-b3-005": {
+  "ans": "b",
+  "how": "source",
+  "src": "passage:real-b3:p2",
+  "evidence": "voda v zatopenej bani rozpúšťala soľ... Tú začali vyťahovať na povrch... zohrievali, kým sa voda neodparila",
+  "note": ""
+ },
+ "real-b3-006": {
+  "ans": "a",
+  "how": "source",
+  "src": "passage:real-b3:p2",
+  "evidence": "ako sa z nešťastia stal nový spôsob výroby",
+  "note": ""
+ },
+ "real-b3-007": {
+  "ans": "b",
+  "how": "source",
+  "src": "passage:real-b3:p3",
+  "evidence": "the permission was written in particular articles of law",
+  "note": ""
+ },
+ "real-b3-008": {
+  "ans": "c",
+  "how": "source",
+  "src": "passage:real-b3:p3",
+  "evidence": "The rules were strict... it had to be finished within a year.",
+  "note": ""
+ },
+ "real-b3-009": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage:real-b3:p3",
+  "evidence": "it could not have a tower",
+  "note": ""
+ },
+ "real-b3-010": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage:real-b3:p4",
+  "evidence": "The head shepherd, called the bača, was responsible for the flock and for making cheese.",
+  "note": ""
+ },
+ "real-b3-011": {
+  "ans": "b",
+  "how": "source",
+  "src": "passage:real-b3:p4",
+  "evidence": "warmed the fresh milk, added rennet and let it set",
+  "note": ""
+ },
+ "real-b3-012": {
+  "ans": "a",
+  "how": "source",
+  "src": "passage:real-b3:p4",
+  "evidence": "This liquid, known as žinčica after further heating, was a common drink.",
+  "note": ""
+ },
+ "real-b3-013": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://is.muni.cz/el/phil/podzim2016/HIA106/Text02_Industrie_tue.pdf",
+  "evidence": "Pápež Ján VIII. bulou Industriae tuae (880) schválil slovanskú liturgiu a potvrdil Metoda ako arcibiskupa.",
+  "note": "Evidence je zhrnutie z výsledkov vyhľadávania, nie overený doslovný citát."
+ },
+ "real-b3-014": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Saint_Gorazd",
+  "evidence": "Metod pred smrťou určil Gorazda za svojho nástupcu.",
+  "note": "Evidence je zhrnutie z výsledkov vyhľadávania, nie overený doslovný citát."
+ },
+ "real-b3-015": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Pribina",
+  "evidence": "Ľudovít Nemec daroval Pribinovi územie pri Balatone, kde vybudoval pevnosť Blatnohrad.",
+  "note": "Evidence je zhrnutie z výsledkov vyhľadávania, nie overený doslovný citát."
+ },
+ "real-b3-016": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://www.trencinregion.sk/en/16210/pan-vahu-a-tatier",
+  "evidence": "Matúš Čák Trenčiansky je známy ako „pán Váhu a Tatier“.",
+  "note": "Evidence je zhrnutie z výsledkov vyhľadávania, nie overený doslovný citát."
+ },
+ "real-b3-017": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://bratislava-city.sk/?p=73",
+  "evidence": "Po porážke pri Moháči sa Bratislava stala hlavným mestom Uhorska; snem to potvrdil v roku 1536.",
+  "note": "Evidence je zhrnutie z výsledkov vyhľadávania, nie overený doslovný citát."
+ },
+ "real-b3-018": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://iuridica.truni.sk/en/history",
+  "evidence": "Univerzitu v Trnave založil 12. mája 1635 arcibiskup Peter Pázmaň.",
+  "note": "Evidence je zhrnutie z výsledkov vyhľadávania, nie overený doslovný citát."
+ },
+ "real-b3-019": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Revolt_of_Horea,_Clo%C8%99ca,_and_Cri%C8%99an",
+  "evidence": "On 2 August 1785, Joseph II abolished the serfs' attachment to the soil",
+  "note": "Evidence je zhrnutie z výsledkov vyhľadávania, nie overený doslovný citát."
+ },
+ "real-b3-020": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://www.teraz.sk/kultura/prve-politicke-noviny-vyrocie-170/148596-clanok.html",
+  "evidence": "Slovenskje národňje novini začali vychádzať 1. augusta 1845, vydavateľom bol Ľudovít Štúr.",
+  "note": "Evidence je zhrnutie z výsledkov vyhľadávania, nie overený doslovný citát."
+ },
+ "real-b3-021": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://www.teraz.sk/slovensko/den-cernovskej-tragedie-je-pripomenut/916036-clanok.html",
+  "evidence": "V Černovej 27. októbra 1907 strieľali žandári do ľudí, ktorí chceli, aby kostol vysvätil Andrej Hlinka.",
+  "note": "Evidence je zhrnutie z výsledkov vyhľadávania, nie overený doslovný citát."
+ },
+ "real-b3-022": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://www.upn.gov.sk/data/files/SKL-SNP-SK-151211-web.pdf",
+  "evidence": "Slovenské národné povstanie sa začalo 29. augusta 1944.",
+  "note": "Evidence je zhrnutie z výsledkov vyhľadávania, nie overený doslovný citát."
+ },
+ "real-b3-023": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://www.wikipedia.org/wiki/Constitution_Day_(Slovakia)",
+  "evidence": "1. september pripomína prijatie Ústavy SR v roku 1992.",
+  "note": "Evidence je zhrnutie z výsledkov vyhľadávania, nie overený doslovný citát."
+ },
+ "real-b3-024": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Poprad_(river)",
+  "evidence": "Dunajec→ Vistula→ Baltic Sea (Poprad je prítok Dunajca).",
+  "note": "Evidence je zhrnutie z výsledkov vyhľadávania, nie overený doslovný citát."
+ },
+ "real-b3-025": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://wikiwand.com/en/Ve%C4%BEk%C3%BD_Kriv%C3%A1%C5%88",
+  "evidence": "Veľký Kriváň is the highest mountain in the Lesser Fatra mountain range",
+  "note": "Evidence je zhrnutie z výsledkov vyhľadávania, nie overený doslovný citát."
+ },
+ "real-b3-026": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Slovak_Ore_Mountains",
+  "evidence": "Slovenské rudohorie je najrozsiahlejšie pohorie na Slovensku.",
+  "note": "Evidence je zhrnutie z výsledkov vyhľadávania, nie overený doslovný citát."
+ },
+ "real-b3-027": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://www.slovensko.sk/sk/lokality/_81d11675-7a77-4aa9-8570-ebf5786c58b4",
+  "evidence": "Komárno leží pri sútoku Dunaja s Váhom",
+  "note": "Evidence je zhrnutie z výsledkov vyhľadávania, nie overený doslovný citát."
+ },
+ "real-b3-028": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://sita.sk/fotogaleria/restauratori-nasli-pri-obnove-oltara-podpis-majstra-pavla/",
+  "evidence": "Hlavný oltár sv. Jakuba v rovnomennom chráme v Levoči je dielom Majstra Pavla.",
+  "note": "Evidence je zhrnutie z výsledkov vyhľadávania, nie overený doslovný citát."
+ },
+ "real-b3-029": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://ich.unesco.org/en/RL/01365",
+  "evidence": "Printing a dye-resistant paste onto cloth before dyeing it with indigo.",
+  "note": "Evidence je zhrnutie z výsledkov vyhľadávania, nie overený doslovný citát."
+ },
+ "real-b3-030": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://spectator.sme.sk/c/20066343/witches-days-prepared-by-museum-hailing-old-traditions.html",
+  "evidence": "A wooden stool was built from St Lucy's Day until Christmas Eve, without metal nails.",
+  "note": "Evidence je zhrnutie z výsledkov vyhľadávania, nie overený doslovný citát."
+ },
+ "real-b3-031": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://slovakia.travel/en/putting-up-of-the-maypoles-1st-may",
+  "evidence": "Young men put up maypoles for girls on 1 May.",
+  "note": "Evidence je zhrnutie z výsledkov vyhľadávania, nie overený doslovný citát."
+ },
+ "real-b3-032": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://www.teraz.sk/magazin/kvetna-nedela-vyznam/389934-clanok.html",
+  "evidence": "Na Kvetnú nedeľu sa v kostoloch namiesto paliem svätia bahniatka.",
+  "note": "Evidence je zhrnutie z výsledkov vyhľadávania, nie overený doslovný citát."
+ },
+ "real-b3-033": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Johann_Andreas_Segner",
+  "evidence": "Segner, born in Pressburg in 1704, invented the Segner wheel, a reaction water turbine.",
+  "note": "Evidence je zhrnutie z výsledkov vyhľadávania, nie overený doslovný citát."
+ },
+ "real-b3-034": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Slovakia_at_the_2016_Summer_Olympics",
+  "evidence": "Matej Tóth won gold in the men's 50 km race walk at Rio 2016.",
+  "note": "Evidence je zhrnutie z výsledkov vyhľadávania, nie overený doslovný citát."
+ },
+ "real-b3-035": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://olympics.com/en/news/medals-update-petra-vlhova-wins-first-ever-olympic-medal",
+  "evidence": "Petra Vlhová won the women's slalom (alpine skiing) at Beijing 2022.",
+  "note": "Evidence je zhrnutie z výsledkov vyhľadávania, nie overený doslovný citát."
+ },
+ "real-b3-036": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Ivan_Bella",
+  "evidence": "Ivan Bella was the first Slovak citizen to fly in space (Soyuz TM-29, 1999).",
+  "note": "Evidence je zhrnutie z výsledkov vyhľadávania, nie overený doslovný citát."
+ },
+ "real-b3-037": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://www.foreign.gov.sk/web/en/slovakia/blog/the-last-man-to-walk-on-the-moon-had-slovak-ancestry",
+  "evidence": "Eugene Cernan, of Slovak ancestry, was the last man to walk on the Moon (Apollo 17).",
+  "note": "Evidence je zhrnutie z výsledkov vyhľadávania, nie overený doslovný citát."
+ },
+ "real-b3-038": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Her%C4%BEany_geyser",
+  "evidence": "Studený gejzír sa nachádza v Herľanoch.",
+  "note": "Evidence je zhrnutie z výsledkov vyhľadávania, nie overený doslovný citát."
+ },
+ "real-b3-039": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://www.olympedia.org/results/13272",
+  "evidence": "Ondrej Nepela vyhral mužskú súťaž v krasokorčuľovaní v Sappore 1972.",
+  "note": "Evidence je zhrnutie z výsledkov vyhľadávania, nie overený doslovný citát."
+ }
+}

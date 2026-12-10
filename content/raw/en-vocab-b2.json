@@ -424,7 +424,7 @@
       "sub": "idiómy",
       "lang": "en",
       "diff": 1,
-      "q": "Doplň.  What does the idiom 'to be over the moon' mean?",
+      "q": "What does the idiom 'to be over the moon' mean?",
       "opts": [
         "to be extremely happy",
         "to be extremely angry",
@@ -440,7 +440,7 @@
       "sub": "idiómy",
       "lang": "en",
       "diff": 2,
-      "q": "Doplň.  What does 'It is not my cup of tea' mean?",
+      "q": "What does 'It is not my cup of tea' mean?",
       "opts": [
         "I cannot afford to buy it.",
         "I do not really like it.",
@@ -456,7 +456,7 @@
       "sub": "idiómy",
       "lang": "en",
       "diff": 3,
-      "q": "Doplň.  What does the idiom 'to hit the nail on the head' mean?",
+      "q": "What does the idiom 'to hit the nail on the head' mean?",
       "opts": [
         "to hurt yourself with a tool",
         "to start your job too early",
@@ -472,7 +472,7 @@
       "sub": "idiómy",
       "lang": "en",
       "diff": 3,
-      "q": "Doplň.  What does 'Do not count your chickens before they hatch' mean?",
+      "q": "What does 'Do not count your chickens before they hatch' mean?",
       "opts": [
         "Do not be sure of success too early.",
         "Do not spend money on farm animals.",
@@ -488,7 +488,7 @@
       "sub": "idiómy",
       "lang": "en",
       "diff": 3,
-      "q": "Doplň.  What does 'to get cold feet' mean?",
+      "q": "What does 'to get cold feet' mean?",
       "opts": [
         "to feel very cold in the winter",
         "to become nervous before a planned action",
@@ -536,7 +536,7 @@
       "sub": "synonymá a antonymá",
       "lang": "en",
       "diff": 3,
-      "q": "Doplň.  Which word is closest in meaning to 'reluctant'?",
+      "q": "Which word is closest in meaning to 'reluctant'?",
       "opts": [
         "eager",
         "unwilling",
@@ -552,7 +552,7 @@
       "sub": "synonymá a antonymá",
       "lang": "en",
       "diff": 3,
-      "q": "Doplň.  Which word means the opposite of 'scarce'?",
+      "q": "Which word means the opposite of 'scarce'?",
       "opts": [
         "rare",
         "precious",
@@ -568,7 +568,7 @@
       "sub": "synonymá a antonymá",
       "lang": "en",
       "diff": 2,
-      "q": "Doplň.  Which word means the opposite of 'temporary'?",
+      "q": "Which word means the opposite of 'temporary'?",
       "opts": [
         "brief",
         "sudden",
@@ -584,7 +584,7 @@
       "sub": "synonymá a antonymá",
       "lang": "en",
       "diff": 3,
-      "q": "Doplň.  Which word is closest in meaning to the verb 'abandon'?",
+      "q": "Which word is closest in meaning to the verb 'abandon'?",
       "opts": [
         "rescue",
         "desert",
@@ -600,7 +600,7 @@
       "sub": "odd one out",
       "lang": "en",
       "diff": 2,
-      "q": "Doplň.  Which word is the odd one out?  (furious, delighted, irritated, annoyed)",
+      "q": "Which word is the odd one out?  (furious, delighted, irritated, annoyed)",
       "opts": [
         "furious",
         "irritated",
@@ -616,7 +616,7 @@
       "sub": "odd one out",
       "lang": "en",
       "diff": 3,
-      "q": "Doplň.  Which word is the odd one out?  (drizzle, shower, downpour, breeze)",
+      "q": "Which word is the odd one out?  (drizzle, shower, downpour, breeze)",
       "opts": [
         "drizzle",
         "shower",
@@ -632,7 +632,7 @@
       "sub": "odd one out",
       "lang": "en",
       "diff": 2,
-      "q": "Doplň.  Which word is the odd one out?  (bake, boil, fry, chop)",
+      "q": "Which word is the odd one out?  (bake, boil, fry, chop)",
       "opts": [
         "chop",
         "bake",
@@ -712,7 +712,7 @@
       "sub": "countable/uncountable",
       "lang": "en",
       "diff": 2,
-      "q": "Doplň.  Which sentence is correct?",
+      "q": "Which sentence is correct?",
       "opts": [
         "The news about the match were surprising.",
         "A news about the match was surprising.",

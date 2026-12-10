@@ -1,7 +1,6 @@
-# Existujúce otázky oblasti mat (100). NOVÉ otázky nesmú byť rovnaké ani takmer rovnaké (iné fakty, iné čísla, iné vety, iné témy v rámci podoblasti).
 mat-001 [text: cestovný poriadok] At what time does the return bus arrive in Žilina? => 17:20
 mat-002 [text: cestovný poriadok] What is the average speed of the morning bus? => 60 km/h
-mat-003 [text: cestovný poriadok] Tom needs 18 minutes to walk to the bus station and wants to be there 12 minutes before the morning bus leaves. At what time must he leave h => 7:45
+mat-003 [text: cestovný poriadok] Tom needs 18 minutes to walk to the bus station and wants to be there 12 minutes before the morning bus leaves. At what time must he leave home? => 7:45
 mat-004 [text: recept] How much flour is needed for pancakes for 10 people? => 500 g
 mat-005 [text: recept] How much milk is needed for pancakes for 6 people? => 750 ml
 mat-006 [text: recept] How many eggs are needed for pancakes for 12 people? => 9
@@ -39,8 +38,8 @@ mat-037 [Pytagorova veta] What is the perimeter of a right-angled triangle with 
 mat-038 [pravouhlý trojuholník] Pravouhlý trojuholník má preponu 10 cm a jednu odvesnu 6 cm. Aký je jeho obsah? => 24 cm²
 mat-039 [stredná priečka] In a triangle ABC, the sides are 14 cm, 10 cm and 16 cm. How long is the midsegment parallel to the side of length 16 cm? => 8 cm
 mat-040 [stredná priečka] A midsegment of a triangle is 7.5 cm long. How long is the side of the triangle parallel to it? => 15 cm
-mat-041 [počet obdĺžnikov] Koľko rôznych obdĺžnikov s celočíselnými rozmermi strán v cm má obsah 24 cm²? (Obdĺžnik so stranami 2 cm a 12 cm je rovnaký ako obdĺžnik s 1 => 4
-mat-042 [počet obdĺžnikov] How many different rectangles with whole-number side lengths (in cm) have an area of 36 cm²? A square counts as a rectangle and a 3 x 12 rec => 5
+mat-041 [počet obdĺžnikov] Koľko rôznych obdĺžnikov s celočíselnými rozmermi strán v cm má obsah 24 cm²? (Obdĺžnik so stranami 2 cm a 12 cm je rovnaký ako obdĺžnik s 12 cm a 2 cm.) => 4
+mat-042 [počet obdĺžnikov] How many different rectangles with whole-number side lengths (in cm) have an area of 36 cm²? A square counts as a rectangle and a 3 x 12 rectangle is the same as a 12 x 3 rectangle. => 5
 mat-043 [počet obdĺžnikov] Among all rectangles with whole-number sides (in cm) and area 24 cm², what is the smallest possible perimeter? => 20 cm
 mat-044 [percentá] What is 15% of 240? => 36
 mat-045 [percentá] A jacket costs €80. The price is raised by 25% and later lowered by 25%. What is the final price? => €75
@@ -61,7 +60,7 @@ mat-059 [rovnice] Vyrieš rovnicu: x/4 + 3 = 8 => x = 20
 mat-060 [nerovnice] How many positive integers x satisfy the inequality 2x - 5 < 9? => 6
 mat-061 [nerovnice] What is the largest integer x that satisfies 3x + 4 ≤ 25? => 7
 mat-062 [slovná úloha: pohyb] Two cars are 300 km apart. They drive towards each other at 70 km/h and 80 km/h at the same time. After how many hours do they meet? => 2 hours
-mat-063 [slovná úloha: pohyb] Nákladné auto ide rýchlosťou 45 km/h. Za ním je vo vzdialenosti 45 km osobné auto, ktoré ide rovnakým smerom rýchlosťou 60 km/h. Za koľko ho => 3 h
+mat-063 [slovná úloha: pohyb] Nákladné auto ide rýchlosťou 45 km/h. Za ním je vo vzdialenosti 45 km osobné auto, ktoré ide rovnakým smerom rýchlosťou 60 km/h. Za koľko hodín osobné auto nákladné dohoní? => 3 h
 mat-064 [slovná úloha: spoločná práca] Anna paints a fence in 6 hours and Ben paints the same fence in 3 hours. How long will they need if they work together? => 2 hours
 mat-065 [slovná úloha: spoločná práca] One pump fills a pool in 10 hours, another pump in 15 hours. How long do both pumps need together? => 6 hours
 mat-066 [slovná úloha: zmesi] Zmiešame 2 kg kávy za 12 €/kg a 3 kg kávy za 22 €/kg. Aká je cena 1 kg zmesi? => 18 €
@@ -71,7 +70,7 @@ mat-069 [slovná úloha: vek] Súčet veku mamy a dcéry je 50 rokov. Mama je o 
 mat-070 [NSD] What is the greatest common divisor of 48 and 36? => 12
 mat-071 [NSN] What is the lowest common multiple of 12 and 18? => 36
 mat-072 [prvočísla] Which of these numbers is a prime number? => 53
-mat-073 [NSN] Z autobusovej stanice odídu súčasne dva autobusy. Jeden odchádza každých 12 minút, druhý každých 20 minút. Po koľkých minútach odídu znova s => 60 minút
+mat-073 [NSN] Z autobusovej stanice odídu súčasne dva autobusy. Jeden odchádza každých 12 minút, druhý každých 20 minút. Po koľkých minútach odídu znova súčasne? => 60 minút
 mat-074 [deliteľnosť] Which digit can replace * so that the number 52* is divisible by 9? => 2
 mat-075 [súčet uhlov] The angles of a triangle are in the ratio 2 : 3 : 4. How large is the largest angle? => 80°
 mat-076 [súčet uhlov] Two interior angles of a triangle are 35° and 80°. How large is the exterior angle at the third vertex? => 115°
@@ -99,3 +98,42 @@ mat-097 [postupnosti] What is the next number in the sequence 2, 6, 18, 54, ...?
 mat-098 [aritmetický priemer] What is the arithmetic mean of the numbers 4, 7, 9 and 12? => 8
 mat-099 [aritmetický priemer] The mean of five numbers is 14. Four of them are 10, 12, 13 and 15. What is the fifth number? => 20
 mat-100 [logické úlohy] Four runners finished a race. A finished before B, C finished after B, and D finished before A. Who finished second? => A
+mat-b2-001 [priemer (text)] What was the mean weekly distance of the four runners? => 32 km
+mat-b2-002 [medián (text)] What is the median of the four weekly totals? => 32.5 km
+mat-b2-003 [priemer a percentá (text)] The coach wants the mean weekly distance per runner to be 12.5% higher next week. What total distance must the four runners run together? => 144 km
+mat-b2-004 [percentá a ceny (text)] How much does Pack A cost on Friday? => €14.40
+mat-b2-005 [percentá a ceny (text)] A customer buys Pack A and Pack B in a single purchase. How much does the final bill come to on Friday? => €26.00
+mat-b2-006 [percentá a ceny (text)] Tom has exactly €30 and wants to buy as many notebooks as possible on Friday (no pens). How many notebooks can he buy? => 10
+mat-b2-007 [slovná úloha: ceny (text)] Koľko eur celkom zaplatí jeden žiak z tých, ktorí pôjdu na výlet? => 69 €
+mat-b2-008 [slovná úloha: percentá (text)] Ubytovanie sa zlacní o 10 %. O koľko eur sa tým zníži celková suma, ktorú za ubytovanie zaplatia všetci žiaci, ktorí pôjdu? => 66 €
+mat-b2-009 [percentá] A T-shirt costs €60. During a sale its price is reduced by 35%. What is the new price? => €39.00
+mat-b2-010 [NSD] Aký je najväčší spoločný deliteľ čísel 84 a 126? => 42
+mat-b2-011 [štatistika: medián] What is the median of the numbers 12, 5, 9, 3, 7? => 7
+mat-b2-012 [lineárne rovnice] Vyrieš rovnicu: 5x − 12 = 2x + 9 => x = 7
+mat-b2-013 [mocniny] What is the value of 5² − 2³ · 3? => 1
+mat-b2-014 [výrazy] Simplify the expression: 2(3x − 4) − 3(x − 2) − 5 => 3x − 7
+mat-b2-015 [trojčlenka] Z 15 kg jabĺk sa vyrobí 9 litrov džúsu. Koľko kilogramov jabĺk treba na 21 litrov džúsu? => 35 kg
+mat-b2-016 [slovná úloha: vek] Anna is 3 years older than Boris. Five years ago Anna was twice as old as Boris. How old is Anna now? => 11 years
+mat-b2-017 [sústavy rovníc] The numbers x and y satisfy 2x + y = 11 and x − y = 1. What is the value of x · y? => 12
+mat-b2-018 [nerovnice] What is the sum of all integers x that satisfy −3 < 2x − 1 ≤ 7? => 10
+mat-b2-019 [Pytagorova veta] Rebrík dĺžky 6,5 m je opretený o zvislú stenu. Päta rebríka je 2,5 m od steny. V akej výške sa rebrík dotýka steny? => 6 m
+mat-b2-020 [Pytagorova veta] The diagonal of a rectangle is 17 cm long and one of its sides is 8 cm. What is the area of the rectangle? => 120 cm²
+mat-b2-021 [kruh] A circle is inscribed in a square with side 10 cm. Using π = 3.14, what is the area of the part of the square that lies outside the circle? => 21.5 cm²
+mat-b2-022 [valec] A cylinder has a base radius of 5 cm and a height of 12 cm. Using π = 3.14, what is its volume? => 942 cm³
+mat-b2-023 [logické úlohy] Anna, Bruno, Cyril and Dana sit in a row of four seats numbered 1 to 4 from left to right. Dana sits in seat 1. Anna does not sit at either end of the row. Bruno sits immediately to the left of Cyril. Who sits in seat 3? => Bruno
+mat-b2-024 [deliteľnosť] Which of the following numbers is divisible by 36? => 3 276
+mat-b2-025 [deliteľnosť] How many integers strictly between 100 and 200 are divisible by 6? => 17
+mat-b2-026 [percentá] After a 20% discount a bicycle costs €360. What was its original price? => €450.00
+mat-b2-027 [slovná úloha: spoločná práca] Three painters would paint a house alone in 6, 12 and 4 days respectively. How long will they need if they all work together at their usual speeds? => 2 days
+mat-b2-028 [slovná úloha: nepriama trojčlenka] Dvanásť robotníkov by dokončilo prácu za 10 dní. Po 4 dňoch štyria robotníci odídu a ostatní dokončia prácu. Za koľko dní od začiatku je práca hotová? => 13 dní
+mat-b2-029 [sústavy rovníc: slovná úloha] Tri zošity a dve perá stoja spolu 7,80 €. Jeden zošit a štyri perá stoja spolu 6,60 €. Koľko stojí jeden zošit? => 1,80 €
+mat-b2-030 [pravdepodobnosť] Vo vrecúšku sú 4 červené a 6 modrých guľôčok. Náhodne vytiahneme dve guľôčky naraz (bez vrátenia). Aká je pravdepodobnosť, že obe sú červené? => 2/15
+mat-b2-031 [logické úlohy] Jeden z troch kamarátov rozbil okno. Adam povedal: „Nebol som to ja.“ Boris povedal: „Bol to Cyril.“ Cyril povedal: „Boris klame.“ Práve jeden z nich hovorí pravdu. Kto rozbil okno? => Adam
+mat-b2-032 [objem kvádra] Obdĺžniková nádoba so základňou 40 cm × 25 cm je naplnená vodou do výšky 12 cm. Po ponorení kameňa sa hladina vody zvýšila o 2 cm (voda nepretiekla). Aký je objem kameňa? => 2 000 cm³
+mat-b2-033 [slovná úloha: zmesi] Zmiešame 30 %-ný a 10 %-ný roztok soli tak, aby sme dostali 20 litrov 25 %-ného roztoku. Koľko litrov 30 %-ného roztoku treba použiť? => 15 l
+mat-b2-034 [slovná úloha: pohyb] A train leaves a station at 8:00 and travels at 80 km/h. At 9:00 a faster train leaves the same station on the same track in the same direction at 120 km/h. At what time does the second train catch up with the first? => 11:00
+mat-b2-035 [podobnosť] Triangles ABC and DEF are similar. Side AB = 6 cm corresponds to side DE = 9 cm. The area of triangle ABC is 20 cm². What is the area of triangle DEF? => 45 cm²
+mat-b2-036 [kombinatorika] How many three-digit numbers can be written using the digits 0, 1, 2, 3, 4 if no digit is used more than once? => 48
+mat-b2-037 [zlomky: slovná úloha] Tom spent 1/3 of his money on a book and then 3/4 of the remaining money on a ticket. He had €6 left. How much money did he have at the start? => €36
+mat-b2-038 [slovná úloha: pohyb] A cyclist rides 30 km at 15 km/h and then another 30 km at 10 km/h. What is the average speed for the whole journey? => 12 km/h
+mat-b2-039 [desatinné čísla] Calculate: 1.5 · 0.4 + 2.4 ÷ 0.8 => 3.6

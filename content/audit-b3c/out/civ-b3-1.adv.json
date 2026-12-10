@@ -1,0 +1,32 @@
+{
+ "civ-b3-005": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-013": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-020": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-025": {
+  "v": "hint",
+  "sev": 1,
+  "note": "Správna možnosť je najdlhšia a jediná vyvážená; dva dištraktory sa dajú vylúčiť už pre absolútne slová „nikdy“ a „žiadneho“. Vo why je navyše „lebo ju priznala“ – text túto príčinnú súvislosť výslovne netvrdí.",
+  "fix": "Dištraktory bez absolútnych slov, napr. „Po zmazaní z profilu sa už video nemôže šíriť ďalej.“ a „Staré príspevky zamestnávateľov pri prijímaní zvyčajne nezaujímajú.“ Why: „Video sa objavilo znova, hoci ho Nina zmazala; nad zverejneným obsahom teda môžeme stratiť kontrolu.“"
+ },
+ "civ-b3-039": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

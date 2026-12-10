@@ -1,0 +1,275 @@
+{
+ "civ-b3-001": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://static.slov-lex.sk/static/SK/ZZ/1992/460/20251101.html",
+  "evidence": "Na platné uznesenie ... je potrebný súhlas nadpolovičnej väčšiny prítomných poslancov",
+  "note": "výpočet: floor(80/2)+1 = 41"
+ },
+ "civ-b3-002": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://static.slov-lex.sk/static/SK/ZZ/1992/460/20251101.html",
+  "evidence": "je potrebný súhlas aspoň trojpätinovej väčšiny všetkých poslancov",
+  "note": "3/5 zo 150 = 90"
+ },
+ "civ-b3-003": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://www.zakonypreludi.sk/print/zz/1992-460/znenie-20230701.htm",
+  "evidence": "Po opätovnom schválení vráteného zákona sa zákon musí vyhlásiť (čl. 87).",
+  "note": "parafráza zo zhrnutia vyhľadávania, nie doslovný citát"
+ },
+ "civ-b3-004": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://www.zakonypreludi.sk/print/zz/1992-460/znenie-20230701.htm",
+  "evidence": "Predmetom referenda nemôžu byť základné práva a slobody, dane, odvody a štátny rozpočet.",
+  "note": ""
+ },
+ "civ-b3-005": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://static.slov-lex.sk/static/SK/ZZ/1992/460/20251101.html",
+  "evidence": "Výsledky referenda sú platné, ak sa na ňom zúčastnila nadpolovičná väčšina oprávnených voličov",
+  "note": "výpočet: 1,9/4,0 = 47,5 % < 50 %"
+ },
+ "civ-b3-006": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://static.slov-lex.sk/static/SK/ZZ/1992/460/20251101.html",
+  "evidence": "Za poslanca možno zvoliť občana, ktorý má volebné právo, dosiahol vek 21 rokov",
+  "note": ""
+ },
+ "civ-b3-007": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://static.slov-lex.sk/static/SK/ZZ/1992/460/20251101.html",
+  "evidence": "Sudcov ústavného súdu vymenúva na návrh Národnej rady Slovenskej republiky prezident Slovenskej republiky.",
+  "note": ""
+ },
+ "civ-b3-008": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://static.slov-lex.sk/static/SK/ZZ/1992/460/20251101.html",
+  "evidence": "Vláda je za výkon svojej funkcie zodpovedná Národnej rade Slovenskej republiky.",
+  "note": ""
+ },
+ "civ-b3-009": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://static.slov-lex.sk/static/SK/ZZ/1992/460/20251101.html",
+  "evidence": "Verejný ochranca práv je nezávislý orgán Slovenskej republiky",
+  "note": "označenie ombudsman pre verejného ochrancu práv je ustálené"
+ },
+ "civ-b3-010": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://www.zakonypreludi.sk/print/zz/1992-460/znenie-20230701.htm",
+  "evidence": "Každý, proti komu sa vedie trestné konanie, považuje sa za nevinného",
+  "note": ""
+ },
+ "civ-b3-011": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://oll.libertyfund.org/pages/montesquieu-and-the-separation-of-powers",
+  "evidence": "Montesquieu je spájaný s učením o rozdelení moci na tri zložky.",
+  "note": "parafráza zo zhrnutia vyhľadávania, nie doslovný citát"
+ },
+ "civ-b3-012": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://static.slov-lex.sk/static/SK/ZZ/1992/460/20251101.html",
+  "evidence": "Referendom občania priamo rozhodujú o otázke (čl. 93 a nasl.).",
+  "note": "parafráza zo zhrnutia vyhľadávania, nie doslovný citát"
+ },
+ "civ-b3-013": {
+  "ans": "b",
+  "how": "source",
+  "src": "node",
+  "evidence": "1000*1.05*1.05 = 1102.50",
+  "note": ""
+ },
+ "civ-b3-014": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://europa.eu/youreurope/citizens/consumers/financial-products-and-services/consumer-credits-and-loans/index_sk.htm",
+  "evidence": "ročnú percentuálnu mieru nákladov (RPMN, celkové náklady vyjadrené ako ročné percento z celkovej výšky úveru",
+  "note": ""
+ },
+ "civ-b3-015": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://www.podnikajte.sk/vypocet-cistej-mzdy",
+  "evidence": "Čistá mzda = hrubá mzda – odvody – preddavok na daň (+ daňový bonus, – iné zrážky).",
+  "note": "parafráza zo zhrnutia vyhľadávania, nie doslovný citát"
+ },
+ "civ-b3-016": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://europa.eu/youreurope/citizens/consumers/shopping/shopping-consumer-rights/index_sk.htm",
+  "evidence": "odstúpiť od kúpnej zmluvy bez udania dôvodu do 14 kalendárnych dní odo dňa prevzatia tovaru",
+  "note": ""
+ },
+ "civ-b3-017": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://www.zakonypreludi.sk/zz/1994-154/znenie-20250101",
+  "evidence": "Rodný list vydáva matričný úrad (zákon o matrikách).",
+  "note": "parafráza zo zhrnutia vyhľadávania, nie doslovný citát"
+ },
+ "civ-b3-018": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://www.unicef.org/about-us/mission-statement",
+  "evidence": "mandated by the United Nations General Assembly to advocate for the protection of children's rights",
+  "note": ""
+ },
+ "civ-b3-019": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://www.techtarget.com/whatis/definition/filter-bubble",
+  "evidence": "Filter (social) bubble: personalizácia izoluje od iných názorov.",
+  "note": "parafráza zo zhrnutia vyhľadávania, nie doslovný citát"
+ },
+ "civ-b3-020": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://encyclopedia.kaspersky.com/glossary/deepfake/",
+  "evidence": "Deepfake je syntéza falošných videí a zvuku pomocou umelej inteligencie.",
+  "note": "parafráza zo zhrnutia vyhľadávania, nie doslovný citát"
+ },
+ "civ-b3-021": {
+  "ans": "a",
+  "how": "source",
+  "src": "passage",
+  "evidence": "petíciu môže podpísať aj ten, kto ešte nemá volebné právo",
+  "note": "odpoveď z priloženého textu"
+ },
+ "civ-b3-022": {
+  "ans": "c",
+  "how": "source",
+  "src": "passage",
+  "evidence": "priložili aj nákres priechodu a záznam o tom, koľko áut prejde",
+  "note": "odpoveď z priloženého textu; podloženie argumentmi"
+ },
+ "civ-b3-023": {
+  "ans": "c",
+  "how": "source",
+  "src": "passage",
+  "evidence": "obec sa ňou musí zaoberať a odpovedať ... úrad nie je povinný žiadosti vyhovieť",
+  "note": "odpoveď z priloženého textu"
+ },
+ "civ-b3-024": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage",
+  "evidence": "Video si však vtedy uložil spolužiak a zverejnil ho znova.",
+  "note": "odpoveď z priloženého textu"
+ },
+ "civ-b3-025": {
+  "ans": "c",
+  "how": "source",
+  "src": "passage",
+  "evidence": "Video si však vtedy uložil spolužiak a zverejnil ho znova.",
+  "note": "odpoveď z priloženého textu"
+ },
+ "civ-b3-026": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://www.coe.int/en/web/about-us/do-not-get-confused",
+  "evidence": "The Council of Europe is not an EU institution; je samostatná organizácia.",
+  "note": "parafráza zo zhrnutia vyhľadávania, nie doslovný citát"
+ },
+ "civ-b3-027": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://economy-finance.ec.europa.eu/euro/eu-countries-and-euro/sweden-and-euro_en",
+  "evidence": "Sweden is not yet a member of the euro area.",
+  "note": "parafráza zo zhrnutia vyhľadávania, nie doslovný citát"
+ },
+ "civ-b3-028": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Visegr%C3%A1d_Group",
+  "evidence": "alliance of four Central European countries: the Czech Republic, Hungary, Poland, and Slovakia",
+  "note": ""
+ },
+ "civ-b3-029": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://www.nato.int/cps/en/natohq/topics_110496.htm",
+  "evidence": "an armed attack against one NATO member shall be considered an attack against them all",
+  "note": ""
+ },
+ "civ-b3-030": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://www.economicshelp.org/blog/2177/economics/opportunity-cost-definition/",
+  "evidence": "opportunity cost specifically refers to the next best alternative",
+  "note": ""
+ },
+ "civ-b3-031": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://courses.lumenlearning.com/hccs-macroeconomics-3/chapter/changes-in-equilibrium-price-and-quantity/",
+  "evidence": "the decrease in supply causes a shortage, driving up the price to a new equilibrium price",
+  "note": ""
+ },
+ "civ-b3-032": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://um.dk/bulgarien/en/about-denmark/politics/",
+  "evidence": "Denmark is a constitutional monarchy.",
+  "note": "parafráza zo zhrnutia vyhľadávania, nie doslovný citát"
+ },
+ "civ-b3-033": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://britannica.com/topic/Magna-Carta/Introduction",
+  "evidence": "declaring the sovereign to be subject to the rule of law",
+  "note": ""
+ },
+ "civ-b3-034": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://www.nationalgeographic.com/history/article/red-cross-founder-jean-henri-dunant",
+  "evidence": "Dunant po bitke pri Solferine (1859) inicioval vznik Červeného kríža.",
+  "note": "parafráza zo zhrnutia vyhľadávania, nie doslovný citát"
+ },
+ "civ-b3-035": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://www.britannica.com/topic/Guernica-by-Picasso",
+  "evidence": "created in response to the bombing of the Basque town of Guernica during the Spanish Civil War",
+  "note": ""
+ },
+ "civ-b3-036": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Sistine_Chapel_ceiling",
+  "evidence": "Michelangelo painted the fresco between 1508 and 1512",
+  "note": ""
+ },
+ "civ-b3-037": {
+  "ans": "c",
+  "how": "source",
+  "src": "passage",
+  "evidence": "at least a minimum price, even if the price on the world market falls very low",
+  "note": "odpoveď z priloženého textu"
+ },
+ "civ-b3-038": {
+  "ans": "c",
+  "how": "source",
+  "src": "passage",
+  "evidence": "an extra sum, which their members decide how to spend",
+  "note": "odpoveď z priloženého textu"
+ },
+ "civ-b3-039": {
+  "ans": "c",
+  "how": "source",
+  "src": "passage",
+  "evidence": "the label does not mean that the whole difference goes to the farmers",
+  "note": "odpoveď z priloženého textu"
+ }
+}

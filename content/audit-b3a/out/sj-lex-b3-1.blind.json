@@ -1,0 +1,282 @@
+{
+ "sj-lex-b3-001": {
+  "ans": "d",
+  "how": "source",
+  "src": "priložený text sj-lex-b3:p1",
+  "evidence": "Vo februári sa objavil katalóg semien so zakrúžkovanými paradajkami.",
+  "note": ""
+ },
+ "sj-lex-b3-002": {
+  "ans": "b",
+  "how": "source",
+  "src": "priložený text sj-lex-b3:p1",
+  "evidence": "Dedko to vyhlasuje každú jeseň; babka iba prikyvovala a vo februári mu priniesla okuliare.",
+  "note": ""
+ },
+ "sj-lex-b3-003": {
+  "ans": "d",
+  "how": "source",
+  "src": "priložený text sj-lex-b3:p1",
+  "evidence": "„To si len pozerám obrázky,“ hoci sa ho nikto nič nepýtal.",
+  "note": ""
+ },
+ "sj-lex-b3-004": {
+  "ans": "b",
+  "how": "source",
+  "src": "priložený text sj-lex-b3:p2",
+  "evidence": "Ide o to, či pri nástroji pracuje aj hlava.",
+  "note": ""
+ },
+ "sj-lex-b3-005": {
+  "ans": "b",
+  "how": "source",
+  "src": "priložený text sj-lex-b3:p2",
+  "evidence": "Háčik: zapisovanie každého slova môže byť nevýhodou, lebo netreba premýšľať.",
+  "note": ""
+ },
+ "sj-lex-b3-006": {
+  "ans": "c",
+  "how": "source",
+  "src": "priložený text sj-lex-b3:p2",
+  "evidence": "Počítač pritom nezatracujem: dlhší referát by som rukou prepisovať nechcel.",
+  "note": ""
+ },
+ "sj-lex-b3-007": {
+  "ans": "c",
+  "how": "source",
+  "src": "priložený text sj-lex-b3:p3",
+  "evidence": "Hmyz krúži okolo lámp, kým sa nevyčerpá.",
+  "note": ""
+ },
+ "sj-lex-b3-008": {
+  "ans": "d",
+  "how": "source",
+  "src": "priložený text sj-lex-b3:p3",
+  "evidence": "Riešením nie je zhasnúť všetko.",
+  "note": ""
+ },
+ "sj-lex-b3-009": {
+  "ans": "d",
+  "how": "source",
+  "src": "priložený text sj-lex-b3:p3",
+  "evidence": "Navrhuje lampy nadol, teplejšiu farbu a nižší výkon, nie zrušenie osvetlenia.",
+  "note": ""
+ },
+ "sj-lex-b3-010": {
+  "ans": "b",
+  "how": "source",
+  "src": "priložený text sj-lex-b3:p3",
+  "evidence": "Silný jas môže vtáky zviesť z cesty, teda odviesť nesprávnym smerom.",
+  "note": ""
+ },
+ "sj-lex-b3-011": {
+  "ans": "d",
+  "how": "source",
+  "src": "priložený text sj-lex-b3:p4",
+  "evidence": "Ohryzok tam Zuzka nechala pred hodinou, sú teda na tom istom mieste.",
+  "note": ""
+ },
+ "sj-lex-b3-012": {
+  "ans": "d",
+  "how": "source",
+  "src": "priložený text sj-lex-b3:p4",
+  "evidence": "Po hodine stoja pred tou istou lavičkou a Ondrej to zahovára.",
+  "note": ""
+ },
+ "sj-lex-b3-013": {
+  "ans": "d",
+  "how": "source",
+  "src": "priložený text sj-lex-b3:p4",
+  "evidence": "Podal jej mapu po tom, čo sa ukázalo, že chodili dokola.",
+  "note": ""
+ },
+ "sj-lex-b3-014": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://www.britannica.com/topic/Pyrrhic-victory",
+  "evidence": "Pyrrhic victory: víťazstvo so stratami, ktoré sa rovnajú porážke.",
+  "note": ""
+ },
+ "sj-lex-b3-015": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "vlastná znalosť",
+  "evidence": "Rozťať gordický uzol = rázne vyriešiť zamotaný problém.",
+  "note": "Neoverené v slovníku (slovníkový portál JÚĽŠ začal vyžadovať CAPTCHA, resp. zdroj sa nenašiel)."
+ },
+ "sj-lex-b3-016": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "vlastná znalosť",
+  "evidence": "Mať maslo na hlave = mať na niečom vinu.",
+  "note": "Neoverené v slovníku (slovníkový portál JÚĽŠ začal vyžadovať CAPTCHA, resp. zdroj sa nenašiel)."
+ },
+ "sj-lex-b3-017": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "vlastná znalosť",
+  "evidence": "Priliať olej do ohňa = ešte viac rozdúchať spor.",
+  "note": "Neoverené v slovníku (slovníkový portál JÚĽŠ začal vyžadovať CAPTCHA, resp. zdroj sa nenašiel)."
+ },
+ "sj-lex-b3-018": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "vlastná znalosť",
+  "evidence": "Trafená hus zagága = kto sa ozve, toho sa vec týka.",
+  "note": "Neoverené v slovníku (slovníkový portál JÚĽŠ začal vyžadovať CAPTCHA, resp. zdroj sa nenašiel)."
+ },
+ "sj-lex-b3-019": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "vlastná znalosť",
+  "evidence": "Nie je všetko zlato, čo sa blyští: nesúdiť podľa vzhľadu.",
+  "note": "Neoverené v slovníku (slovníkový portál JÚĽŠ začal vyžadovať CAPTCHA, resp. zdroj sa nenašiel)."
+ },
+ "sj-lex-b3-020": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "vlastná znalosť",
+  "evidence": "Kúpiť mačku vo vreci = kúpiť niečo bez overenia.",
+  "note": "Neoverené v slovníku (slovníkový portál JÚĽŠ začal vyžadovať CAPTCHA, resp. zdroj sa nenašiel)."
+ },
+ "sj-lex-b3-021": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "vlastná znalosť",
+  "evidence": "Ustálené spojenie: padol jej kameň zo srdca.",
+  "note": "Neoverené v slovníku (slovníkový portál JÚĽŠ začal vyžadovať CAPTCHA, resp. zdroj sa nenašiel)."
+ },
+ "sj-lex-b3-022": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "vlastná znalosť",
+  "evidence": "Žiť ako pes s mačkou (hádky) a ako dve hrdličky (láska) sú opaky.",
+  "note": "Neoverené v slovníku (slovníkový portál JÚĽŠ začal vyžadovať CAPTCHA, resp. zdroj sa nenašiel)."
+ },
+ "sj-lex-b3-023": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "vlastná znalosť",
+  "evidence": "Ťahať za kratší koniec = byť v nevýhode.",
+  "note": "Neoverené v slovníku (slovníkový portál JÚĽŠ začal vyžadovať CAPTCHA, resp. zdroj sa nenašiel)."
+ },
+ "sj-lex-b3-024": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "vlastná znalosť",
+  "evidence": "Etymologický slovník vysvetľuje pôvod slov.",
+  "note": "Neoverené v slovníku (slovníkový portál JÚĽŠ začal vyžadovať CAPTCHA, resp. zdroj sa nenašiel)."
+ },
+ "sj-lex-b3-025": {
+  "ans": "a",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Hierarchia nadradenosti: živočích > cicavec > šelma > líška.",
+  "note": ""
+ },
+ "sj-lex-b3-026": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "vlastná znalosť",
+  "evidence": "Silozpyt je zastaraný názov fyziky; kolovrat, tolár, drábik pomenúvajú zaniknuté či historické skutočnosti.",
+  "note": "Neoverené v slovníku (slovníkový portál JÚĽŠ začal vyžadovať CAPTCHA, resp. zdroj sa nenašiel)."
+ },
+ "sj-lex-b3-027": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "vlastná znalosť",
+  "evidence": "Luna je knižný/básnický názov Mesiaca.",
+  "note": "Neoverené v slovníku (slovníkový portál JÚĽŠ začal vyžadovať CAPTCHA, resp. zdroj sa nenašiel)."
+ },
+ "sj-lex-b3-028": {
+  "ans": "d",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Vrátiť sa už znamená ísť späť; spojenie „vrátiť sa späť“ je pleonazmus.",
+  "note": ""
+ },
+ "sj-lex-b3-029": {
+  "ans": "d",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "výr a vír sa vyslovujú rovnako; v ostatných dvojiciach sa líši dĺžka samohlásky.",
+  "note": ""
+ },
+ "sj-lex-b3-030": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://slovnik.juls.savba.sk/?w=raketa",
+  "evidence": "KSSJ: raketa1 (náboj, lietajúca konštrukcia) a raketa2 (športové náčinie).",
+  "note": ""
+ },
+ "sj-lex-b3-031": {
+  "ans": "b",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Kroje sú ľudové, nie ľudské.",
+  "note": ""
+ },
+ "sj-lex-b3-032": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "vlastná znalosť",
+  "evidence": "Empatia = schopnosť vcítiť sa do iného.",
+  "note": "Neoverené v slovníku (slovníkový portál JÚĽŠ začal vyžadovať CAPTCHA, resp. zdroj sa nenašiel)."
+ },
+ "sj-lex-b3-033": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "vlastná znalosť",
+  "evidence": "Neveriaci sľubom je skeptický.",
+  "note": "Neoverené v slovníku (slovníkový portál JÚĽŠ začal vyžadovať CAPTCHA, resp. zdroj sa nenašiel)."
+ },
+ "sj-lex-b3-034": {
+  "ans": "c",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Grécke auto- znamená sám, vlastný.",
+  "note": ""
+ },
+ "sj-lex-b3-035": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "vlastná znalosť",
+  "evidence": "Prezieravý = predvídavý.",
+  "note": "Neoverené v slovníku (slovníkový portál JÚĽŠ začal vyžadovať CAPTCHA, resp. zdroj sa nenašiel)."
+ },
+ "sj-lex-b3-036": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "vlastná znalosť",
+  "evidence": "Monotónny = jednotvárny.",
+  "note": "Neoverené v slovníku (slovníkový portál JÚĽŠ začal vyžadovať CAPTCHA, resp. zdroj sa nenašiel)."
+ },
+ "sj-lex-b3-037": {
+  "ans": "c",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Opakom ľahkého vánku je silný vietor, nie „ťažký vánok“.",
+  "note": ""
+ },
+ "sj-lex-b3-038": {
+  "ans": "a",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Antonymum slova príchod je odchod.",
+  "note": ""
+ },
+ "sj-lex-b3-039": {
+  "ans": "b",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Minerálna voda -> minerálka (univerbizácia s príponou).",
+  "note": ""
+ },
+ "sj-lex-b3-040": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://slovnik.juls.savba.sk/?w=silueta",
+  "evidence": "SCS: podľa francúzskeho ministra financií É. de Silhouetta.",
+  "note": ""
+ }
+}

@@ -1,5 +1,14 @@
 # Zmeny
 
+## 1.7.0
+- **Banka rozšírená o 549 otázok** (spolu 2 206). Nová dávka: ľahké 15 %, stredné 43 %, ťažké 42 %.
+- **Nový test uprednostňuje nové otázky** (tie, na ktoré si ešte neodpovedal, z celej histórie). Nesprávne zodpovedané môžu tvoriť najviac pätinu testu; preskočené sa vrátia ako nové.
+- **Denný graf testovania a prejdená časť banky** pre žiaka aj pre administrátora (za každého žiaka zvlášť).
+- Administrácia: **pozvánka pre žiaka** s odkazom na aplikáciu a prihlasovacími údajmi (zdieľať, SMS, kopírovať).
+- Opravené: administrátorovi sa do vlastných štatistík miešali testy iných; neodoslaný výsledok sa na zdieľanom zariadení mohol pripísať inému používateľovi.
+- Zapracovaná revízia banky: opravené preklepy a nepresnosti (výslovnosť, rok úpravy štúrovčiny, nejednoznačná možnosť, nadbytočné „Doplň.“) a takmer rovnaké otázky dostali spoločnú skupinu, aby sa nestretli v jednom teste.
+- Nové otázky prešli riešením naslepo, adverzárnou kontrolou, opakovanou kontrolou opravených otázok a automatickými kontrolami.
+
 ## 1.6.0
 - **Banka rozšírená o 549 otázok** (spolu 1 657), s väčším podielom náročných: ľahké 16 %, stredné 49 %, ťažké 35 % v novej dávke.
 - Nové otázky prešli dvoma kolami riešenia naslepo, adverzárnou kontrolou, kontrolou opravených otázok a automatickými kontrolami.

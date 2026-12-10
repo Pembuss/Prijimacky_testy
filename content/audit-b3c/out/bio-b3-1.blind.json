@@ -1,0 +1,16 @@
+{
+ "bio-b3-009": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://my.clevelandclinic.org/health/body/24278-epiglottis",
+  "evidence": "Epiglottis bráni tomu, aby sa jedlo a voda dostali do priedušnice (parafráza zdroja).",
+  "note": ""
+ },
+ "bio-b3-016": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://www.britannica.com/science/ear/The-physiology-of-balance-vestibular-function",
+  "evidence": "Semicircular canals reagujú na rotáciu, utricle a saccule (vačky) na polohu hlavy.",
+  "note": ""
+ }
+}

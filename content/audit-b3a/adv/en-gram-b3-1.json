@@ -1,0 +1,786 @@
+{
+ "pack": "en-gram-b3-1",
+ "passages": {},
+ "questions": [
+  {
+   "id": "en-gram-b3-001",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Complete: We waited for the bus for half ...... hour.",
+   "opts": [
+    "the",
+    "an",
+    "one",
+    "a"
+   ],
+   "correct": "b",
+   "why": "\"Hour\" begins with a vowel sound (the h is silent), so we say \"half an hour\"."
+  },
+  {
+   "id": "en-gram-b3-002",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Complete: Our neighbours are very kind. We often visit ...... .",
+   "opts": [
+    "them",
+    "their",
+    "theirs",
+    "they"
+   ],
+   "correct": "a",
+   "why": "After the verb \"visit\" we need the object pronoun \"them\"."
+  },
+  {
+   "id": "en-gram-b3-003",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Complete: The dentist says I must brush my ...... twice a day.",
+   "opts": [
+    "teeth",
+    "teeths",
+    "tooth",
+    "tooths"
+   ],
+   "correct": "a",
+   "why": "The plural of \"tooth\" is irregular: \"teeth\"."
+  },
+  {
+   "id": "en-gram-b3-004",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Complete: ...... any shops near your house?",
+   "opts": [
+    "Are they",
+    "Is there",
+    "Are there",
+    "There are"
+   ],
+   "correct": "c",
+   "why": "A question about plural \"shops\" starts with \"Are there\"."
+  },
+  {
+   "id": "en-gram-b3-005",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which sentence tells someone not to make noise?",
+   "opts": [
+    "Doesn't be noisy!",
+    "Don't be noisy!",
+    "Not be noisy!",
+    "You don't noisy!"
+   ],
+   "correct": "b",
+   "why": "The negative imperative is formed with \"Don't\" + infinitive."
+  },
+  {
+   "id": "en-gram-b3-006",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Complete: We usually have a lot of snow here ...... winter.",
+   "opts": [
+    "to",
+    "at",
+    "on",
+    "in"
+   ],
+   "correct": "d",
+   "why": "We use \"in\" with seasons."
+  },
+  {
+   "id": "en-gram-b3-007",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which phrase means \"the room that two boys share\"?",
+   "opts": [
+    "the boy room's",
+    "the boy's room",
+    "the boys' room",
+    "the boys room's"
+   ],
+   "correct": "c",
+   "why": "For a plural noun ending in -s we add only an apostrophe after the s."
+  },
+  {
+   "id": "en-gram-b3-008",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Complete: ' ...... is your school from here?' 'About two kilometres.'",
+   "opts": [
+    "How far",
+    "How long",
+    "How often",
+    "How much"
+   ],
+   "correct": "a",
+   "why": "The answer gives a distance, so the question is \"How far\"."
+  },
+  {
+   "id": "en-gram-b3-009",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: I ...... to this song three times since breakfast.",
+   "opts": [
+    "listen",
+    "was listening",
+    "have listened",
+    "am listening"
+   ],
+   "correct": "c",
+   "why": "A number of repetitions in a period up to now takes the present perfect."
+  },
+  {
+   "id": "en-gram-b3-010",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which sentence is correct?",
+   "opts": [
+    "She is wanting a new bike.",
+    "I am knowing the answer now.",
+    "I understand what you mean.",
+    "I am understanding what you mean."
+   ],
+   "correct": "c",
+   "why": "Stative verbs such as \"understand\", \"know\" and \"want\" are not normally used in continuous forms."
+  },
+  {
+   "id": "en-gram-b3-011",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: My grandfather ...... smoke, but he stopped ten years ago.",
+   "opts": [
+    "used to",
+    "was used to",
+    "is used to",
+    "use to"
+   ],
+   "correct": "a",
+   "why": "\"Used to\" + infinitive describes a past habit that has ended."
+  },
+  {
+   "id": "en-gram-b3-012",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: If you heat ice, it ...... .",
+   "opts": [
+    "would melt",
+    "melted",
+    "melts",
+    "would have melted"
+   ],
+   "correct": "c",
+   "why": "A general truth is expressed with the zero conditional: present simple in both clauses."
+  },
+  {
+   "id": "en-gram-b3-013",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: We will miss the start of the match ...... we hurry up.",
+   "opts": [
+    "unless",
+    "if",
+    "until",
+    "when"
+   ],
+   "correct": "a",
+   "why": "\"Unless\" means \"if ... not\": we will miss it if we do not hurry."
+  },
+  {
+   "id": "en-gram-b3-014",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: You ...... see a doctor. That cough sounds bad.",
+   "opts": [
+    "must to",
+    "ought",
+    "should to",
+    "ought to"
+   ],
+   "correct": "d",
+   "why": "Advice is expressed by \"ought to\"; \"must\" and \"should\" are never followed by \"to\"."
+  },
+  {
+   "id": "en-gram-b3-015",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: Would you mind ...... the window?",
+   "opts": [
+    "closed",
+    "close",
+    "to close",
+    "closing"
+   ],
+   "correct": "d",
+   "why": "The verb \"mind\" is followed by the -ing form."
+  },
+  {
+   "id": "en-gram-b3-016",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: We decided ...... at home because of the storm.",
+   "opts": [
+    "staying",
+    "to stay",
+    "stay",
+    "stayed"
+   ],
+   "correct": "b",
+   "why": "The verb \"decide\" is followed by the to-infinitive."
+  },
+  {
+   "id": "en-gram-b3-017",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: My little brother is too short ...... the top shelf.",
+   "opts": [
+    "that he reaches",
+    "reaching",
+    "for reaching",
+    "to reach"
+   ],
+   "correct": "d",
+   "why": "The pattern is \"too + adjective + to-infinitive\"."
+  },
+  {
+   "id": "en-gram-b3-018",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: That is the boy ...... bike was stolen last week.",
+   "opts": [
+    "who",
+    "whose",
+    "who's",
+    "which"
+   ],
+   "correct": "b",
+   "why": "\"Whose\" expresses possession: the boy's bike."
+  },
+  {
+   "id": "en-gram-b3-019",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: This is the village ...... my mother grew up.",
+   "opts": [
+    "where",
+    "that",
+    "what",
+    "which"
+   ],
+   "correct": "a",
+   "why": "\"Where\" means \"in which\"; \"which\" or \"that\" would need the preposition \"in\"."
+  },
+  {
+   "id": "en-gram-b3-020",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: I have two brothers, and ...... of them play basketball.",
+   "opts": [
+    "both",
+    "each",
+    "either",
+    "every"
+   ],
+   "correct": "a",
+   "why": "\"Both of them\" refers to two people and takes a plural verb (\"play\")."
+  },
+  {
+   "id": "en-gram-b3-021",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: This cup is dirty. Could I have ...... one, please?",
+   "opts": [
+    "others",
+    "the others",
+    "another",
+    "other"
+   ],
+   "correct": "c",
+   "why": "\"Another\" + singular noun (or \"one\") means a different or additional one."
+  },
+  {
+   "id": "en-gram-b3-022",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: Do you know what time ...... ?",
+   "opts": [
+    "the shop opens",
+    "opens the shop",
+    "does the shop open",
+    "does open the shop"
+   ],
+   "correct": "a",
+   "why": "In an indirect question we use statement word order without \"do/does\"."
+  },
+  {
+   "id": "en-gram-b3-023",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: Your parents have never been to Japan, ......?",
+   "opts": [
+    "haven't they",
+    "have they",
+    "haven't been they",
+    "do they"
+   ],
+   "correct": "b",
+   "why": "\"Never\" makes the sentence negative, so the tag is positive."
+  },
+  {
+   "id": "en-gram-b3-024",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: 'Who ...... you that lovely present?' 'My aunt did.'",
+   "opts": [
+    "did give",
+    "gave",
+    "did gave",
+    "did she give"
+   ],
+   "correct": "b",
+   "why": "When \"who\" is the subject, we do not use the auxiliary \"did\"."
+  },
+  {
+   "id": "en-gram-b3-025",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "'......?' 'He is friendly and very funny.' Which question fits?",
+   "opts": [
+    "How is your new teacher liking",
+    "How does your new teacher look like",
+    "What does your new teacher like",
+    "What is your new teacher like"
+   ],
+   "correct": "d",
+   "why": "\"What is he like?\" asks for a description of a person's character."
+  },
+  {
+   "id": "en-gram-b3-026",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: This year the exam was ...... easier than last year.",
+   "opts": [
+    "too",
+    "more",
+    "very",
+    "much"
+   ],
+   "correct": "d",
+   "why": "A comparative can be strengthened with \"much\", not with \"very\" or a second \"more\"."
+  },
+  {
+   "id": "en-gram-b3-027",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: Peter does not run as fast ...... his sister.",
+   "opts": [
+    "than",
+    "so",
+    "like",
+    "as"
+   ],
+   "correct": "d",
+   "why": "The comparison of equality is \"(not) as ... as\"."
+  },
+  {
+   "id": "en-gram-b3-028",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: You must finish the test ...... 11 o'clock; after that, nobody may write.",
+   "opts": [
+    "since",
+    "by",
+    "during",
+    "until"
+   ],
+   "correct": "b",
+   "why": "\"By\" means \"not later than\"; \"until\" describes an action continuing up to a time."
+  },
+  {
+   "id": "en-gram-b3-029",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: I invited five friends, but ...... of them could come.",
+   "opts": [
+    "none",
+    "no",
+    "nobody",
+    "neither"
+   ],
+   "correct": "a",
+   "why": "\"None of\" is used for three or more; \"neither\" refers to only two."
+  },
+  {
+   "id": "en-gram-b3-030",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which sentence has the correct word order?",
+   "opts": [
+    "Always she is late for school.",
+    "She is late always for school.",
+    "She is always late for school.",
+    "She always is late for school."
+   ],
+   "correct": "c",
+   "why": "Adverbs of frequency usually go after the verb \"to be\"."
+  },
+  {
+   "id": "en-gram-b3-031",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: Dinner ...... when we arrived, so we had to wait.",
+   "opts": [
+    "is still being cooked",
+    "was still cooking by",
+    "was still being cooked",
+    "has still been cooked"
+   ],
+   "correct": "c",
+   "why": "An action in progress at a past moment takes the past continuous passive."
+  },
+  {
+   "id": "en-gram-b3-032",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: No sooner had we left the house ...... it started to pour.",
+   "opts": [
+    "that",
+    "then",
+    "than",
+    "when"
+   ],
+   "correct": "c",
+   "why": "The fixed pattern is \"No sooner ... than\"; \"when\" goes with \"hardly\"."
+  },
+  {
+   "id": "en-gram-b3-033",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: Not until I got home ...... that I had lost my wallet.",
+   "opts": [
+    "I did notice",
+    "did I notice",
+    "noticed I",
+    "I noticed"
+   ],
+   "correct": "b",
+   "why": "After \"Not until ...\" at the start, the main clause has question word order."
+  },
+  {
+   "id": "en-gram-b3-034",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: If I ...... afraid of heights, I would have climbed the tower with you yesterday.",
+   "opts": [
+    "wouldn't be",
+    "am not",
+    "weren't",
+    "will not be"
+   ],
+   "correct": "c",
+   "why": "A mixed conditional: a permanent present quality (\"weren't\") explains a past result."
+  },
+  {
+   "id": "en-gram-b3-035",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: ...... you need any help, please do not hesitate to call me.",
+   "opts": [
+    "Might",
+    "Should",
+    "Would",
+    "Will"
+   ],
+   "correct": "b",
+   "why": "\"Should you need\" is a formal inverted form of \"If you should need\"."
+  },
+  {
+   "id": "en-gram-b3-036",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: It is nearly midnight. It's high time you ...... to bed.",
+   "opts": [
+    "went",
+    "would go",
+    "have gone",
+    "will go"
+   ],
+   "correct": "a",
+   "why": "\"It's (high) time\" + subject takes the past simple, although the meaning is present."
+  },
+  {
+   "id": "en-gram-b3-037",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: My neighbour practises the drums every night. I wish he ...... that.",
+   "opts": [
+    "will not do",
+    "wouldn't do",
+    "doesn't do",
+    "won't do"
+   ],
+   "correct": "b",
+   "why": "\"Wish ... would\" expresses annoyance at someone's habit that we want to change."
+  },
+  {
+   "id": "en-gram-b3-038",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: The old man is believed ...... a famous footballer in his youth.",
+   "opts": [
+    "that he was",
+    "to have been",
+    "to be being",
+    "having been"
+   ],
+   "correct": "b",
+   "why": "\"Be believed\" + perfect infinitive refers to an earlier time."
+  },
+  {
+   "id": "en-gram-b3-039",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: We were made ...... in the rain for an hour.",
+   "opts": [
+    "waited",
+    "to wait",
+    "waiting",
+    "wait"
+   ],
+   "correct": "b",
+   "why": "Although \"make sb do\" has no \"to\" in the active, the passive \"be made\" takes \"to\"."
+  },
+  {
+   "id": "en-gram-b3-040",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: I must get my glasses ...... before the trip.",
+   "opts": [
+    "repairing",
+    "to repair",
+    "repair",
+    "repaired"
+   ],
+   "correct": "d",
+   "why": "\"Get something done\" uses the past participle: someone else repairs them."
+  },
+  {
+   "id": "en-gram-b3-041",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: The grass in our garden is very long. It needs ...... .",
+   "opts": [
+    "being cut",
+    "to cut",
+    "cut",
+    "cutting"
+   ],
+   "correct": "d",
+   "why": "\"Need\" + -ing has a passive meaning: the grass needs to be cut."
+  },
+  {
+   "id": "en-gram-b3-042",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Anna was running. Then she paused because she wanted a drink of water. Which sentence says this?",
+   "opts": [
+    "She stopped for drink some water.",
+    "She stopped from drinking some water.",
+    "She stopped to drink some water.",
+    "She stopped drinking some water."
+   ],
+   "correct": "c",
+   "why": "\"Stop to do\" gives the purpose of stopping; \"stop doing\" means to end that activity."
+  },
+  {
+   "id": "en-gram-b3-043",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: The computer will not start. Have you tried ...... it off and on again?",
+   "opts": [
+    "turning",
+    "turn",
+    "to have turned",
+    "turned"
+   ],
+   "correct": "a",
+   "why": "\"Try doing\" means to do something as an experiment to solve a problem."
+  },
+  {
+   "id": "en-gram-b3-044",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: The guide warned the children ...... too close to the edge.",
+   "opts": [
+    "not to go",
+    "against not to go",
+    "to not going",
+    "that don't go"
+   ],
+   "correct": "a",
+   "why": "The pattern is \"warn somebody not to do something\"."
+  },
+  {
+   "id": "en-gram-b3-045",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Which sentence is NOT correct?",
+   "opts": [
+    "My friend advised me to join the club.",
+    "My friend suggested joining the club.",
+    "My friend suggested that I join the club.",
+    "My friend suggested me to join the club."
+   ],
+   "correct": "d",
+   "why": "\"Suggest\" cannot be followed by an object + to-infinitive."
+  },
+  {
+   "id": "en-gram-b3-046",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: Her eyes were red because she ...... for an hour.",
+   "opts": [
+    "is crying",
+    "has cried",
+    "has been crying",
+    "had been crying"
+   ],
+   "correct": "d",
+   "why": "An activity continuing up to a past moment, with a visible result then, takes the past perfect continuous."
+  },
+  {
+   "id": "en-gram-b3-047",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: This time next week we ...... on a beach in Greece.",
+   "opts": [
+    "will to lie",
+    "will have lain",
+    "are lie",
+    "will be lying"
+   ],
+   "correct": "d",
+   "why": "An action in progress at a certain future time takes the future continuous."
+  },
+  {
+   "id": "en-gram-b3-048",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: Lucy ...... have taken my keys; she was in London all week.",
+   "opts": [
+    "shouldn't",
+    "can't",
+    "needn't",
+    "mustn't"
+   ],
+   "correct": "b",
+   "why": "\"Can't have\" + past participle expresses certainty that something did not happen."
+  },
+  {
+   "id": "en-gram-b3-049",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: He failed his driving test, ...... surprised everyone.",
+   "opts": [
+    "what",
+    "that",
+    "who",
+    "which"
+   ],
+   "correct": "d",
+   "why": "\"Which\" can refer to the whole previous clause; \"that\" and \"what\" cannot."
+  },
+  {
+   "id": "en-gram-b3-050",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Which sentence uses articles correctly?",
+   "opts": [
+    "She has never visited the Slovakia.",
+    "We swam in Danube last summer.",
+    "My uncle has climbed Mont Blanc.",
+    "They flew over the Lake Balaton."
+   ],
+   "correct": "c",
+   "why": "Names of single mountains take no article, rivers take \"the\", and lakes with \"Lake\" and most countries take none."
+  },
+  {
+   "id": "en-gram-b3-051",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "'Do you think it will rain at the weekend?' 'I ...... . We want to go hiking.'",
+   "opts": [
+    "don't hope so",
+    "hope no",
+    "hope not",
+    "don't hope"
+   ],
+   "correct": "c",
+   "why": "The negative short answer with \"hope\" is \"I hope not\"."
+  },
+  {
+   "id": "en-gram-b3-052",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Which sentence is NOT correct? (agreement)",
+   "opts": [
+    "The number of tourists are growing.",
+    "Mathematics is my favourite subject.",
+    "Neither of the answers is right.",
+    "The police are looking for him."
+   ],
+   "correct": "a",
+   "why": "\"The number of ...\" is the singular subject, so it takes \"is\"."
+  }
+ ]
+}

@@ -731,7 +731,8 @@
     "hydrogen"
    ],
    "a": 2,
-   "why": "Plants use carbon dioxide and water to make glucose and release oxygen."
+   "why": "Plants use carbon dioxide and water to make glucose and release oxygen.",
+   "grp": "rev-bio-064"
   },
   {
    "id": "sci-chemfyz-046",

@@ -1,0 +1,236 @@
+{
+ "civ-b3-001": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-002": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-003": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-004": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-005": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Na otázku „Aký je výsledok?“ nadväzujú možnosti „platné/neplatné“ v strednom rode, takže sa nezhodujú so slovom „výsledok“.",
+  "fix": "q: posledná veta „Ako treba toto referendum vyhodnotiť?“; možnosti „je platné, lebo…“ / „je neplatné, lebo…“"
+ },
+ "civ-b3-006": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-007": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-008": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-009": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-010": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-011": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-012": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-013": {
+  "v": "hint",
+  "sev": 1,
+  "note": "Správna možnosť je jediná v tvare „eura“ (ostatné „eur“) a jediná s nenulovými desatinnými miestami; tvar ju zbytočne vyčleňuje.",
+  "fix": "opts: „1 100,00 eura“, „1 105,00 eura“, „1 050,00 eura“, „1 102,50 eura“"
+ },
+ "civ-b3-014": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-015": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-016": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-017": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-018": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-019": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-020": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Vo vete „…takže zdanlivo robí alebo hovorí niečo“ chýba podmet; gramaticky sa vzťahuje na umelú inteligenciu, nie na napodobneného človeka.",
+  "fix": "q: „…napodobní tvár či hlas skutočného človeka, takže ten zdanlivo robí alebo hovorí niečo, čo sa nestalo?“"
+ },
+ "civ-b3-021": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-022": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-023": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-024": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-025": {
+  "v": "bad_stem",
+  "sev": 2,
+  "note": "Správna možnosť „Nad zverejneným obsahom nemusíme mať kontrolu ani po jeho zmazaní“ je nelogická: „nemusíme mať“ znamená „nie sme povinní mať“, a „ani po zmazaní“ obracia zmysel.",
+  "fix": "opts[2]: „Nad zverejneným obsahom môžeme stratiť kontrolu, a to aj vtedy, keď ho zmažeme.“"
+ },
+ "civ-b3-026": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-027": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-028": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-029": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-030": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-031": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-032": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-033": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-034": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-035": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-036": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-037": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-038": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b3-039": {
+  "v": "hint",
+  "sev": 1,
+  "note": "Správna možnosť je jediná opatrne formulovaná („not necessarily all“), ostatné sú absolútne („exactly“, „the whole“, „not allowed … any“).",
+  "fix": "Distraktory zmierniť, napr. „The farmers probably receive most of the 50 cents.“, „The extra money is mainly meant for a school or a well.“, „The shop usually keeps none of the extra money.“"
+ }
+}

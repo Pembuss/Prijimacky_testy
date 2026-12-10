@@ -1,0 +1,275 @@
+{
+ "mat-b3-001": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "3+2.5*4+1.5 = 14.5 (3 h 20 min = 4 začaté hodiny)",
+  "note": ""
+ },
+ "mat-b3-002": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "3+2.5h > 18 pre h=7: 20.5; h=6: 18 (nie je lacnejší)",
+  "note": ""
+ },
+ "mat-b3-003": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "4*(3+2*2.5+1.5)*0.9 = 34.2",
+  "note": ""
+ },
+ "mat-b3-004": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "30-(18+15-7) = 4",
+  "note": ""
+ },
+ "mat-b3-005": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "(18-7)+(15-7) = 19",
+  "note": ""
+ },
+ "mat-b3-006": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "(15-7)/30 = 8/30 = 4/15",
+  "note": ""
+ },
+ "mat-b3-007": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "(12*0.5 m)*(8*0.5 m) = 6*4 = 24 m2",
+  "note": ""
+ },
+ "mat-b3-008": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "24*1.1/2.5 = 10.56 -> 11 balení",
+  "note": ""
+ },
+ "mat-b3-009": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "180*4/9 = 80",
+  "note": ""
+ },
+ "mat-b3-010": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "3k+4 : 5k = 5:7 -> k=7, dievčat 35",
+  "note": ""
+ },
+ "mat-b3-011": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "8*25000 cm = 2000 m = 2 km",
+  "note": ""
+ },
+ "mat-b3-012": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "6*10000^2 cm2 = 60000 m2",
+  "note": ""
+ },
+ "mat-b3-013": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "1.2*0.8 = 0.96, pokles 4 %",
+  "note": ""
+ },
+ "mat-b3-014": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "(50-40)/50 = 20 %",
+  "note": ""
+ },
+ "mat-b3-015": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "600*0.03 = 18",
+  "note": ""
+ },
+ "mat-b3-016": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "(12*75+8*65)/20 = 71",
+  "note": ""
+ },
+ "mat-b3-017": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "(n-2)+n+(n+2)=78 -> najväčšie 28",
+  "note": ""
+ },
+ "mat-b3-018": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "najmenšie n>1 s n mod 4,5,6 = 1: 61",
+  "note": ""
+ },
+ "mat-b3-019": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "gcd(36,60)=12 kytíc; 96/12 = 8",
+  "note": ""
+ },
+ "mat-b3-020": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "'MATHS'[(2028-1) mod 5] = T",
+  "note": ""
+ },
+ "mat-b3-021": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "3^22 mod 10 = 9",
+  "note": ""
+ },
+ "mat-b3-022": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "5-(-7) = 12",
+  "note": ""
+ },
+ "mat-b3-023": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "18-6*(5-3)+4 = 10",
+  "note": ""
+ },
+ "mat-b3-024": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "(9/4)/(3/20) = 15",
+  "note": ""
+ },
+ "mat-b3-025": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "(24-9)/1.5 = 10",
+  "note": ""
+ },
+ "mat-b3-026": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "2.4*60 = 144",
+  "note": ""
+ },
+ "mat-b3-027": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "(150+250) m / 20 m/s = 20 s",
+  "note": ""
+ },
+ "mat-b3-028": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "(18-12)/2 = 3",
+  "note": ""
+ },
+ "mat-b3-029": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "180-68 = 112",
+  "note": ""
+ },
+ "mat-b3-030": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "|3.5*30 - 30*6| = 75",
+  "note": ""
+ },
+ "mat-b3-031": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "8*(8-3)/2 = 20",
+  "note": ""
+ },
+ "mat-b3-032": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "výška sqrt(100-64)=6; 16*6/2 = 48",
+  "note": ""
+ },
+ "mat-b3-033": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "22/7*14/2 + 14 = 36",
+  "note": ""
+ },
+ "mat-b3-034": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "2^3 = 8",
+  "note": ""
+ },
+ "mat-b3-035": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "hrany: 12*(4-2) = 24",
+  "note": ""
+ },
+ "mat-b3-036": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "5 priaznivých z 36",
+  "note": ""
+ },
+ "mat-b3-037": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "196 = 14^2; 150, 200, 188 nie sú štvorce",
+  "note": ""
+ },
+ "mat-b3-038": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "5/6=0.833 > 0.8 > 0.75 > 0.7",
+  "note": ""
+ },
+ "mat-b3-039": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "2*(3*4/2)+(3+4+5)*10 = 132",
+  "note": ""
+ }
+}

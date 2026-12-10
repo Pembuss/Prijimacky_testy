@@ -1,0 +1,21 @@
+{
+ "pack": "mat-b3-1",
+ "passages": {},
+ "questions": [
+  {
+   "id": "mat-b3-020",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 2,
+   "q": "The pattern of letters MATHSMATHSMATHS... keeps repeating. Which letter is in the 2028th position?",
+   "opts": [
+    "M",
+    "T",
+    "A",
+    "H"
+   ],
+   "correct": "b",
+   "why": "The block MATHS has 5 letters and 2 028 leaves a remainder of 3, so it is the third letter, T."
+  }
+ ]
+}

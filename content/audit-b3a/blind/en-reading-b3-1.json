@@ -1,0 +1,314 @@
+{
+ "pack": "en-reading-b3-1",
+ "cat": "en",
+ "passages": {
+  "en-reading-b3:p1": "In 1901, divers working on an ancient shipwreck near the Greek island of Antikythera brought up a lump of badly corroded bronze. At first it attracted little attention, since the statues found nearby seemed far more exciting. Months later, someone noticed a gear wheel inside the lump. Decades of study, helped by X-ray scans, have since shown that it was a hand-operated machine with at least thirty gears, built about two thousand years ago. By turning it, a user could follow the movements of the Sun and the Moon and predict eclipses. What puzzles historians is not that the Greeks studied astronomy, which was already well known, but that they could make something so precise. No device of similar complexity is known from the following thousand years.",
+  "en-reading-b3:p2": "Tardigrades are animals so small that you need a microscope to see them properly. They have eight short legs and live in damp places such as moss. When their home dries out, many species pull in their legs, lose almost all the water in their bodies and curl into a tiny ball. In this state they hardly use any energy and can wait for years. A drop of water is often enough to bring them back to normal life within hours. In 2007, scientists sent some dried tardigrades into space, where a number of them survived exposure to the vacuum. This does not mean that they are impossible to kill. An active tardigrade, busy feeding in its patch of moss, is far more fragile than a dried one and can easily be eaten or damaged by heat.",
+  "en-reading-b3:p3": "Deep inside a frozen mountain on a Norwegian island far north of the mainland lies a store that its keepers hope will rarely be needed. The Svalbard Global Seed Vault, opened in 2008, holds copies of seeds sent by collections from all over the world. If a collection is destroyed by war, flood or simple lack of money, its seeds are not lost for ever. The location was chosen carefully. The ground there stays frozen all year, so even if the cooling machines stopped working, the seeds would remain cold for a long time. The first withdrawal came in 2015, when scientists whose seed bank in Syria could no longer work normally because of the war asked for some of their boxes back. They grew the plants in other countries and later returned new seeds to the vault.",
+  "en-reading-b3:p4": "The 'lead' in a pencil is not lead at all. It is made from graphite, a soft form of carbon that leaves a grey mark on paper. The confusion began centuries ago, when people took this shiny mineral for a kind of lead. Early pencils were simply sticks of pure graphite wrapped in string or held in wood, and the best graphite came from England. In the 1790s, France was at war and could no longer buy it. A Frenchman, Nicolas-Jacques Conté, solved the problem by mixing powdered graphite of poorer quality with clay and baking the mixture. His method had an unexpected advantage: the more clay he added, the harder and paler the line became. Pencils are still made in a similar way today, which is why you can choose between hard and soft ones.",
+  "en-reading-b3:p5": "When you are cold or suddenly frightened, small bumps may appear on your skin. Each one is caused by a tiny muscle at the bottom of a hair. When the muscle tightens, the hair stands up and the skin around it is pulled into a little hill. In furry animals this is very useful. Raised fur traps a thicker layer of air, which keeps the animal warm, and it also makes the animal look bigger, so an enemy may think twice before attacking. A cat facing a strange dog is a good example. Humans, however, have too little body hair for either effect to work. We have kept the reaction although it no longer does much for us, a bit like an old doorbell that still rings in an empty house.",
+  "en-reading-b3:p6": "Take a walk through almost any park and you will find narrow tracks of bare earth cutting across the grass. Planners call them 'desire paths'. They appear when enough people decide that the official route is too long, too awkward or simply in the wrong place. Some park managers react by putting up fences or signs, which people often walk around. Others see the tracks as free advice. It is said that certain universities waited a whole year before paving the ground between new buildings, so that students' feet could show where the paths should go. This does not mean that walkers are always right. A shortcut across a wet meadow may destroy rare plants, and a path that suits fit young people may be too steep for someone in a wheelchair.",
+  "en-reading-b3:p7": "Speakers in ancient Greece and Rome often had to talk for a long time without any notes. One trick they used is still popular with people who take part in memory competitions. First, you picture a place you know extremely well, such as your own flat, and decide on a fixed route through it. Then you 'put' each thing you want to remember at a different point along the way, imagining it as vividly and strangely as possible. To remember a shopping list, you might see a giant egg sitting in your armchair and a river of milk flowing down the stairs. Later, you take the same walk in your head and collect the items one by one. The method works because our brains are much better at remembering places and unusual pictures than bare lists of words.",
+  "en-reading-b3:p8": "On the first morning at her aunt's market stall, Nadia was sure that selling cheese would be easy. You just handed over the cheese and took the money. By nine o'clock she had given one man the wrong change and wrapped a soft cheese so badly that it leaked into a woman's basket. Her aunt did not shout. She merely said, 'Watch what I do before I say a word.' Nadia watched. Her aunt looked at each customer's bag, remembered who had bought what the week before and offered a small taste before anyone asked. 'You're not selling cheese,' she said later, while they packed up. 'You're giving people a reason to come back.' On the way home, Nadia took out her phone, wrote down the names of three regular customers and, next to each, what they liked.",
+  "en-reading-b3:p9": "PHOTO COMPETITION: 'MY STREET, UNNOTICED'\nWe are looking for pictures of things that people pass every day without really seeing them. The competition is open to anyone aged 11 to 16. Each entrant may send up to three photographs, taken with any camera, including a phone. You may brighten a picture or cut off its edges, but adding or removing objects is not allowed. Please do not send photographs in which a stranger's face can be recognised unless that person has agreed. Send your entries by e-mail before 30 April, with a title and no more than two sentences about each one. The twenty best pictures will be shown in the town hall in June. The winner will receive a one-day course with a professional photographer, who is also one of the judges."
+ },
+ "questions": [
+  {
+   "id": "en-reading-b3-001",
+   "pid": "en-reading-b3:p1",
+   "q": "Why did the bronze lump receive little attention at first?",
+   "opts": [
+    "It was far too heavy to be examined in any museum",
+    "The divers had left it lying at the bottom of the sea",
+    "Experts were sure that it was a quite modern object",
+    "The statues from the wreck seemed more interesting"
+   ]
+  },
+  {
+   "id": "en-reading-b3-002",
+   "pid": "en-reading-b3:p1",
+   "q": "What do historians find most surprising about the machine?",
+   "opts": [
+    "The discovery of bronze objects in a shipwreck",
+    "The fact that the Greeks studied the sky at all",
+    "The level of technical skill needed to build it",
+    "The use of X-rays to look inside ancient metal"
+   ]
+  },
+  {
+   "id": "en-reading-b3-003",
+   "pid": "en-reading-b3:p1",
+   "q": "In the first sentence, 'corroded' is closest in meaning to",
+   "opts": [
+    "shaped carefully by a skilled worker",
+    "gradually damaged by a chemical process",
+    "broken apart by a sudden heavy blow",
+    "covered with a layer of precious metal"
+   ]
+  },
+  {
+   "id": "en-reading-b3-004",
+   "pid": "en-reading-b3:p2",
+   "q": "Which sentence best sums up the text?",
+   "opts": [
+    "Tardigrades are the only animals that can live in space",
+    "Scientists have found a way to stop tardigrades from dying",
+    "Drying out lets these tiny animals survive hard conditions",
+    "A patch of moss is a very dangerous home for small animals"
+   ]
+  },
+  {
+   "id": "en-reading-b3-005",
+   "pid": "en-reading-b3:p2",
+   "q": "Which statement is NOT supported by the text?",
+   "opts": [
+    "Every tardigrade sent into space came back to life",
+    "An active tardigrade is easier to harm than a dried one",
+    "Dried tardigrades need very little energy to survive",
+    "Water can wake a dried tardigrade within a few hours"
+   ]
+  },
+  {
+   "id": "en-reading-b3-006",
+   "pid": "en-reading-b3:p2",
+   "q": "In the sentence 'In this state they hardly use any energy', 'this state' means being",
+   "opts": [
+    "floating in a single drop of water",
+    "dried out and curled up into a ball",
+    "carried through space by scientists",
+    "fed and active in a patch of moss"
+   ]
+  },
+  {
+   "id": "en-reading-b3-007",
+   "pid": "en-reading-b3:p3",
+   "q": "What is the main purpose of the vault?",
+   "opts": [
+    "To sell seeds to farmers who have lost their harvest",
+    "To keep spare copies in case other collections are lost",
+    "To show visitors how plants have changed over time",
+    "To grow rare plants in the cold climate of the far north"
+   ]
+  },
+  {
+   "id": "en-reading-b3-008",
+   "pid": "en-reading-b3:p3",
+   "q": "Why is the frozen ground an advantage?",
+   "opts": [
+    "It allows the stored seeds to start growing faster",
+    "It stops scientists from visiting the vault too often",
+    "It makes cooling machines completely unnecessary",
+    "It protects the seeds even if the equipment fails"
+   ]
+  },
+  {
+   "id": "en-reading-b3-009",
+   "pid": "en-reading-b3:p3",
+   "q": "What did the scientists from Syria do after taking back their boxes?",
+   "opts": [
+    "They closed the vault until the war was over",
+    "They grew new plants and sent fresh seeds back",
+    "They asked other collections to replace them",
+    "They kept all the seeds in a new Syrian store"
+   ]
+  },
+  {
+   "id": "en-reading-b3-010",
+   "pid": "en-reading-b3:p4",
+   "q": "According to the text, what is the 'lead' in a pencil made from?",
+   "opts": [
+    "A soft form of carbon",
+    "A grey sort of paint",
+    "A dark type of wood",
+    "A soft kind of metal"
+   ]
+  },
+  {
+   "id": "en-reading-b3-011",
+   "pid": "en-reading-b3:p4",
+   "q": "What led Conté to look for a new method?",
+   "opts": [
+    "English pencils were far too hard to write with",
+    "People complained that lead was poisonous to use",
+    "Clay had become cheaper than wooden pencil holders",
+    "France could no longer obtain English graphite"
+   ]
+  },
+  {
+   "id": "en-reading-b3-012",
+   "pid": "en-reading-b3:p4",
+   "q": "A pencil that makes a very dark, soft line probably contains",
+   "opts": [
+    "relatively little clay compared with graphite",
+    "real lead mixed with a small amount of carbon",
+    "a lot of clay mixed with very little graphite",
+    "graphite and clay that have never been baked"
+   ]
+  },
+  {
+   "id": "en-reading-b3-013",
+   "pid": "en-reading-b3:p5",
+   "q": "What makes a hair stand up?",
+   "opts": [
+    "A sudden flow of warm blood",
+    "A small hill of loose skin",
+    "A tiny muscle that tightens",
+    "A layer of warm trapped air"
+   ]
+  },
+  {
+   "id": "en-reading-b3-014",
+   "pid": "en-reading-b3:p5",
+   "q": "Why does the writer mention an old doorbell in an empty house?",
+   "opts": [
+    "To prove that human skin has changed a great deal recently",
+    "To suggest that sudden noises are what frighten people most",
+    "To explain that people often get these bumps while at home",
+    "To show that the reaction still happens but is of little use"
+   ]
+  },
+  {
+   "id": "en-reading-b3-015",
+   "pid": "en-reading-b3:p5",
+   "q": "Why would a frightened cat raise its fur?",
+   "opts": [
+    "To seem larger to a possible attacker",
+    "To cool its body before it has to run",
+    "To get rid of loose hair on its back",
+    "To hide its shape from a strange dog"
+   ]
+  },
+  {
+   "id": "en-reading-b3-016",
+   "pid": "en-reading-b3:p6",
+   "q": "When the writer says some managers see the tracks as 'free advice', this means that these managers",
+   "opts": [
+    "let people complain without any charge",
+    "learn from them what walkers really need",
+    "give walkers leaflets about the best route",
+    "pay experts nothing to repair the grass"
+   ]
+  },
+  {
+   "id": "en-reading-b3-017",
+   "pid": "en-reading-b3:p6",
+   "q": "What is the writer's view of desire paths?",
+   "opts": [
+    "They are informative but should not always be followed",
+    "They are mainly a problem for universities and students",
+    "They should be paved wherever walkers have created them",
+    "They are a sign that people do not respect public parks"
+   ]
+  },
+  {
+   "id": "en-reading-b3-018",
+   "pid": "en-reading-b3:p6",
+   "q": "According to the text, why did certain universities delay paving?",
+   "opts": [
+    "To find out which routes the students would choose",
+    "To make sure that the new buildings were finished",
+    "To save enough money for better building materials",
+    "To protect rare plants growing between buildings"
+   ]
+  },
+  {
+   "id": "en-reading-b3-019",
+   "pid": "en-reading-b3:p7",
+   "q": "What should you do first when you use this method?",
+   "opts": [
+    "Put the items in your list in order of size",
+    "Imagine a giant object in a strange country",
+    "Write down the words and read them aloud",
+    "Think of a place that you know very well"
+   ]
+  },
+  {
+   "id": "en-reading-b3-020",
+   "pid": "en-reading-b3:p7",
+   "q": "Which picture would probably help most, according to the text?",
+   "opts": [
+    "The word BREAD written neatly on a sheet of paper",
+    "A short sentence saying that you need some bread",
+    "A huge loaf of bread dancing on your kitchen table",
+    "A loaf of bread lying in an ordinary bread bin"
+   ]
+  },
+  {
+   "id": "en-reading-b3-021",
+   "pid": "en-reading-b3:p7",
+   "q": "Why is it important that the route through the place is fixed?",
+   "opts": [
+    "It lets you find the items again in the right order",
+    "It makes the place easier for other people to find",
+    "It means that you only need to use very short lists",
+    "It stops you from imagining anything too unusual"
+   ]
+  },
+  {
+   "id": "en-reading-b3-022",
+   "pid": "en-reading-b3:p8",
+   "q": "What did Nadia think of the job before she started?",
+   "opts": [
+    "She thought that it required very little skill",
+    "She hoped to earn a lot of money very quickly",
+    "She expected that it would be extremely boring",
+    "She feared that the customers would be rude"
+   ]
+  },
+  {
+   "id": "en-reading-b3-023",
+   "pid": "en-reading-b3:p8",
+   "q": "What does the last sentence suggest about Nadia?",
+   "opts": [
+    "She is worried that some customers still owe her money",
+    "She wants to prove that her aunt has a very poor memory",
+    "She has taken the advice seriously and wants to improve",
+    "She has decided to look for a different job next week"
+   ]
+  },
+  {
+   "id": "en-reading-b3-024",
+   "pid": "en-reading-b3:p8",
+   "q": "What does the aunt mean by 'You're not selling cheese'?",
+   "opts": [
+    "The job is mainly about building good relationships",
+    "The stall will soon offer a different kind of food",
+    "Nadia has not managed to sell anything all morning",
+    "Customers receive the cheese as a present from her"
+   ]
+  },
+  {
+   "id": "en-reading-b3-025",
+   "pid": "en-reading-b3:p9",
+   "q": "Which of these entries would break the rules?",
+   "opts": [
+    "A picture which was taken with an ordinary mobile phone",
+    "A picture whose edges have been cut off to improve it",
+    "A picture which has been made brighter on a computer",
+    "A picture from which a rubbish bin has been erased"
+   ]
+  },
+  {
+   "id": "en-reading-b3-026",
+   "pid": "en-reading-b3:p9",
+   "q": "What will the winner get?",
+   "opts": [
+    "A new camera for taking photos",
+    "A place among next year's judges",
+    "A ticket to an exhibition abroad",
+    "A course led by a photographer"
+   ]
+  },
+  {
+   "id": "en-reading-b3-027",
+   "pid": "en-reading-b3:p9",
+   "q": "Which photograph would best fit the title of the competition?",
+   "opts": [
+    "A famous castle surrounded by crowds of tourists",
+    "A firework display over the main square at midnight",
+    "An old drain cover decorated with a pattern",
+    "A footballer lifting a cup after the final match"
+   ]
+  }
+ ]
+}

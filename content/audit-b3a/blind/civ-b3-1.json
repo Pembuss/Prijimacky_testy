@@ -1,0 +1,409 @@
+{
+ "pack": "civ-b3-1",
+ "cat": "civ",
+ "passages": {
+  "civ-b3:p1": "Žiaci deviateho ročníka chceli, aby bola pred školou bezpečnejšia cesta cez ulicu. Spísali preto petíciu starostovi a vyzbierali pod ňu podpisy spolužiakov, rodičov aj susedov. Pani učiteľka im vysvetlila, že petíciu môže podpísať aj ten, kto ešte nemá volebné právo, a že obec sa ňou musí zaoberať a odpovedať na ňu. Upozornila ich však, že úrad nie je povinný žiadosti vyhovieť. Žiaci preto k podpisom priložili aj nákres priechodu a záznam o tom, koľko áut prejde popred školu počas rannej špičky.",
+  "civ-b3:p3": "Nina chcela ísť na letnú brigádu do kaviarne. Majiteľ si pred pohovorom vyhľadal jej meno na internete a našiel dva roky staré video, na ktorom sa posmieva zákazníčke v obchode. Nina ho medzitým zo svojho profilu zmazala a myslela si, že tým je vec vybavená. Video si však vtedy uložil spolužiak a zverejnil ho znova. Nina majiteľovi úprimne povedala, že sa za video hanbí. Miesto nakoniec dostala, no odvtedy si pred každým zverejnením položí otázku, či by jej príspevok nevadil ani o päť rokov.",
+  "civ-b3:p2": "Some chocolate bars carry a Fair Trade label. It means that the farmers who grew the cocoa were promised at least a minimum price, even if the price on the world market falls very low. Farmers' organisations also receive an extra sum, which their members decide how to spend, for example on a school or a well. Fair Trade chocolate often costs more in the shop. However, the label does not mean that the whole difference goes to the farmers, because shops, factories and transport companies take their share too."
+ },
+ "questions": [
+  {
+   "id": "civ-b3-001",
+   "q": "V rokovacej sále Národnej rady SR je prítomných 80 poslancov. Koľko z nich najmenej musí hlasovať za, aby bol schválený bežný zákon?",
+   "opts": [
+    "76",
+    "41",
+    "40",
+    "48"
+   ]
+  },
+  {
+   "id": "civ-b3-002",
+   "q": "Koľko hlasov poslancov Národnej rady SR je najmenej potrebných na prijatie ústavného zákona?",
+   "opts": [
+    "90",
+    "120",
+    "100",
+    "76"
+   ]
+  },
+  {
+   "id": "civ-b3-003",
+   "q": "Prezident vrátil zákon Národnej rade a tá ho opätovne schválila nadpolovičnou väčšinou všetkých poslancov. Čo nasleduje?",
+   "opts": [
+    "O zákone musia rozhodnúť občania v referende.",
+    "Zákon posúdi vláda, ktorá ho môže zamietnuť.",
+    "Prezident môže zákon vrátiť parlamentu ešte raz.",
+    "Zákon sa vyhlási aj bez podpisu prezidenta."
+   ]
+  },
+  {
+   "id": "civ-b3-004",
+   "q": "O ktorej z týchto otázok nemôže byť podľa Ústavy SR vyhlásené referendum?",
+   "opts": [
+    "o znížení sadzby dane z príjmov",
+    "o vstupe do štátneho zväzku s iným štátom",
+    "o skrátení volebného obdobia parlamentu",
+    "o zákaze fajčenia vo všetkých reštauráciách"
+   ]
+  },
+  {
+   "id": "civ-b3-005",
+   "q": "V štáte platia rovnaké pravidlá referenda ako v SR. Zo 4 000 000 oprávnených voličov hlasovalo 1 900 000 a z nich 1 800 000 odpovedalo „áno“. Aký je výsledok?",
+   "opts": [
+    "platné, lebo sa zúčastnilo viac ako 40 percent voličov",
+    "platné, lebo veľmi výrazná väčšina hlasujúcich odpovedala „áno“",
+    "neplatné, lebo sa nezúčastnila nadpolovičná väčšina voličov",
+    "neplatné, lebo „áno“ neodpovedali všetci hlasujúci"
+   ]
+  },
+  {
+   "id": "civ-b3-006",
+   "q": "Aký najnižší vek musí dosiahnuť občan SR, aby mohol byť zvolený za poslanca Národnej rady SR?",
+   "opts": [
+    "25 rokov",
+    "21 rokov",
+    "18 rokov",
+    "30 rokov"
+   ]
+  },
+  {
+   "id": "civ-b3-007",
+   "q": "Kto vymenúva sudcov Ústavného súdu SR?",
+   "opts": [
+    "Najvyšší súd z kandidátov, ktorých navrhne prezident",
+    "Národná rada z kandidátov, ktorých navrhne vláda",
+    "prezident z kandidátov, ktorých navrhne Národná rada",
+    "predseda vlády z kandidátov, ktorých navrhne minister"
+   ]
+  },
+  {
+   "id": "civ-b3-008",
+   "q": "Komu sa za výkon svojej funkcie zodpovedá vláda Slovenskej republiky?",
+   "opts": [
+    "Národnej rade",
+    "Najvyššiemu súdu",
+    "Súdnej rade",
+    "Ústavnému súdu"
+   ]
+  },
+  {
+   "id": "civ-b3-009",
+   "q": "Ktorú funkciu v Slovenskej republike označujeme aj slovom ombudsman?",
+   "opts": [
+    "predseda Súdnej rady",
+    "verejný ochranca práv",
+    "generálny prokurátor",
+    "predseda Ústavného súdu"
+   ]
+  },
+  {
+   "id": "civ-b3-010",
+   "q": "Čo znamená zásada prezumpcie neviny?",
+   "opts": [
+    "Obvinený nemôže byť potrestaný, ak svoj čin úprimne oľutuje.",
+    "Obvinený je pre políciu vinný, kým sa nenájde iný páchateľ.",
+    "Obvinený musí pred súdom sám presvedčivo dokázať, že trestný čin nespáchal.",
+    "Obvinený sa pokladá za nevinného, kým súd právoplatne nerozhodne o vine."
+   ]
+  },
+  {
+   "id": "civ-b3-011",
+   "q": "Ktorý osvietenský mysliteľ je známy najmä učením o rozdelení štátnej moci na zákonodarnú, výkonnú a súdnu?",
+   "opts": [
+    "Niccolò Machiavelli",
+    "Charles Montesquieu",
+    "Jean-Jacques Rousseau",
+    "Voltaire"
+   ]
+  },
+  {
+   "id": "civ-b3-012",
+   "q": "Ktorá z uvedených situácií je príkladom priamej demokracie?",
+   "opts": [
+    "Občania v referende sami rozhodnú o konkrétnej otázke.",
+    "Poslanci v parlamente hlasujú o návrhu nového zákona.",
+    "Vláda na zasadnutí schváli nariadenie pre celý štát.",
+    "Súd po viacerých pojednávaniach rozhodne spor susedov o pozemok."
+   ]
+  },
+  {
+   "id": "civ-b3-013",
+   "q": "Eva si uloží 1 000 eur s ročným úrokom 5 %. Úrok sa na konci každého roka pripíše k vkladu. Koľko bude mať po dvoch rokoch, ak neberieme do úvahy dane ani poplatky?",
+   "opts": [
+    "1 050,00 eur",
+    "1 102,50 eura",
+    "1 105,00 eur",
+    "1 100,00 eur"
+   ]
+  },
+  {
+   "id": "civ-b3-014",
+   "q": "Ktorý údaj je najvhodnejší na porovnanie, ktorá z dvoch pôžičiek s rovnakou sumou a splatnosťou je celkovo drahšia?",
+   "opts": [
+    "výška úrokovej sadzby za mesiac",
+    "suma prvej mesačnej splátky",
+    "poplatok za poskytnutie pôžičky",
+    "ročná percentuálna miera nákladov"
+   ]
+  },
+  {
+   "id": "civ-b3-015",
+   "q": "Čo je čistá mzda zamestnanca?",
+   "opts": [
+    "mzda pred odpočítaním dane a odvodov",
+    "mzda bez príplatkov a mimoriadnych odmien",
+    "mzda po odpočítaní dane a odvodov",
+    "celkové náklady firmy na zamestnanca"
+   ]
+  },
+  {
+   "id": "civ-b3-016",
+   "q": "Marek si kúpil slúchadlá v internetovom obchode a po doručení zistil, že ich nechce. Do koľkých dní od prevzatia môže spravidla odstúpiť od zmluvy bez udania dôvodu?",
+   "opts": [
+    "do 7 dní",
+    "do 60 dní",
+    "do 30 dní",
+    "do 14 dní"
+   ]
+  },
+  {
+   "id": "civ-b3-017",
+   "q": "Na ktorom úrade rodičom vydajú rodný list dieťaťa?",
+   "opts": [
+    "na úrade práce",
+    "na matričnom úrade",
+    "na katastrálnom úrade",
+    "na daňovom úrade"
+   ]
+  },
+  {
+   "id": "civ-b3-018",
+   "q": "Ktorá organizácia OSN sa zameriava predovšetkým na pomoc deťom a ochranu ich práv?",
+   "opts": [
+    "UNICEF",
+    "UNESCO",
+    "WHO",
+    "FAO"
+   ]
+  },
+  {
+   "id": "civ-b3-019",
+   "q": "Sociálna sieť ti ukazuje najmä príspevky ľudí, ktorí si myslia to isté čo ty, a iné názory takmer nevidíš. Ako sa tento jav nazýva?",
+   "opts": [
+    "digitálna stopa",
+    "verejná mienka",
+    "autorské právo",
+    "sociálna bublina"
+   ]
+  },
+  {
+   "id": "civ-b3-020",
+   "q": "Ako sa nazýva video, v ktorom umelá inteligencia presvedčivo napodobní tvár či hlas skutočného človeka, takže zdanlivo robí alebo hovorí niečo, čo sa nestalo?",
+   "opts": [
+    "spam",
+    "cookies",
+    "deepfake",
+    "firewall"
+   ]
+  },
+  {
+   "id": "civ-b3-021",
+   "pid": "civ-b3:p1",
+   "q": "Čo je podľa textu pravda o podpisovaní petície?",
+   "opts": [
+    "Môže ju podpísať aj človek bez volebného práva.",
+    "Podpísať ju smú len tí, ktorých sa vec priamo týka.",
+    "Rodičia musia podpísať petíciu namiesto detí.",
+    "Podpisovať ju môžu iba plnoletí obyvatelia obce."
+   ]
+  },
+  {
+   "id": "civ-b3-022",
+   "pid": "civ-b3:p1",
+   "q": "Prečo žiaci priložili k petícii nákres a záznam o počte áut?",
+   "opts": [
+    "aby obec už nemusela na ich petíciu odpovedať",
+    "aby nahradili chýbajúce podpisy rodičov a susedov",
+    "aby svoju žiadosť podložili presvedčivými argumentmi",
+    "aby získali volebné právo v komunálnych voľbách"
+   ]
+  },
+  {
+   "id": "civ-b3-023",
+   "pid": "civ-b3:p1",
+   "q": "Obec po preskúmaní petície odpovie, že priechod nezriadi, a uvedie dôvody. Ako túto situáciu hodnotiť podľa textu?",
+   "opts": [
+    "Obec porušila pravidlá, lebo petícii s podpismi musí vyhovieť.",
+    "Obec môže odmietnuť len petíciu, ktorú podpísali iba dospelí.",
+    "Obec môže žiadosť odmietnuť, ak sa ňou zaoberala a odpovedala.",
+    "Obec porušila pravidlá, lebo na petíciu detí nemala odpovedať."
+   ]
+  },
+  {
+   "id": "civ-b3-024",
+   "pid": "civ-b3:p3",
+   "q": "Prečo zmazanie videa Nine nepomohlo?",
+   "opts": [
+    "Majiteľ ho natočil sám priamo v obchode.",
+    "Zmazala ho až po pohovore s majiteľom.",
+    "Video ostalo viditeľné na jej profile.",
+    "Iný človek si ho uložil a zverejnil znova."
+   ]
+  },
+  {
+   "id": "civ-b3-025",
+   "pid": "civ-b3:p3",
+   "q": "Ktoré ponaučenie vyplýva z textu najlepšie?",
+   "opts": [
+    "Najlepšie je pri pohovore tvrdiť, že video nahral niekto iný.",
+    "Zamestnávateľ nikdy neprijme človeka, ktorý raz urobil chybu.",
+    "Nad zverejneným obsahom nemusíme mať kontrolu ani po jeho zmazaní.",
+    "Staré príspevky po dvoch rokoch už nemôžu žiadneho človeka zaujímať."
+   ]
+  },
+  {
+   "id": "civ-b3-026",
+   "q": "Which of these institutions is NOT part of the European Union?",
+   "opts": [
+    "the Court of Auditors",
+    "the European Council",
+    "the Council of Europe",
+    "the Council of the EU"
+   ]
+  },
+  {
+   "id": "civ-b3-027",
+   "q": "Which of these EU member states does NOT use the euro as its currency?",
+   "opts": [
+    "Slovenia",
+    "Greece",
+    "Estonia",
+    "Sweden"
+   ]
+  },
+  {
+   "id": "civ-b3-028",
+   "q": "Which group of countries forms the Visegrad Group (V4)?",
+   "opts": [
+    "Slovakia, Poland, Ukraine and Hungary",
+    "Slovakia, Czechia, Poland and Slovenia",
+    "Slovakia, Czechia, Poland and Hungary",
+    "Slovakia, Czechia, Austria and Hungary"
+   ]
+  },
+  {
+   "id": "civ-b3-029",
+   "q": "What is the basic idea of Article 5 of the North Atlantic Treaty?",
+   "opts": [
+    "each member has a right of veto in the UN",
+    "members may cross borders without passports",
+    "an attack on one member is an attack on all",
+    "every member must use one and the same currency"
+   ]
+  },
+  {
+   "id": "civ-b3-030",
+   "q": "Lucy has 10 euros, enough for either a book or a cinema ticket. She chooses the cinema. In economics, what is the opportunity cost of her choice?",
+   "opts": [
+    "the book that she did not buy",
+    "the price of the bus to town",
+    "the 10 euros she had before",
+    "the film that she has watched"
+   ]
+  },
+  {
+   "id": "civ-b3-031",
+   "q": "A bad harvest means far fewer strawberries are on sale, but people want just as many as before. What is most likely to happen to their price?",
+   "opts": [
+    "It will drop to zero.",
+    "It will fall.",
+    "It will not change.",
+    "It will rise."
+   ]
+  },
+  {
+   "id": "civ-b3-032",
+   "q": "Which of these countries is a monarchy?",
+   "opts": [
+    "Denmark",
+    "Finland",
+    "Austria",
+    "Portugal"
+   ]
+  },
+  {
+   "id": "civ-b3-033",
+   "q": "What was the main importance of Magna Carta, sealed in England in 1215?",
+   "opts": [
+    "It abolished the monarchy in England.",
+    "It united England and Scotland.",
+    "It gave every adult the right to vote.",
+    "It limited the power of the king by law."
+   ]
+  },
+  {
+   "id": "civ-b3-034",
+   "q": "Which man, shocked by the suffering of wounded soldiers after the Battle of Solferino, inspired the founding of the Red Cross?",
+   "opts": [
+    "Louis Pasteur",
+    "Albert Schweitzer",
+    "Alfred Nobel",
+    "Henry Dunant"
+   ]
+  },
+  {
+   "id": "civ-b3-035",
+   "q": "Picasso's painting Guernica was created as a reaction to which event?",
+   "opts": [
+    "the destruction of a city by a volcano in Italy",
+    "the bombing of a town in the Spanish Civil War",
+    "the storming of a prison in the French Revolution",
+    "the sinking of a large passenger ship in the Atlantic Ocean"
+   ]
+  },
+  {
+   "id": "civ-b3-036",
+   "q": "Which artist painted the ceiling of the Sistine Chapel in the Vatican?",
+   "opts": [
+    "Claude Monet",
+    "Salvador Dalí",
+    "Rembrandt",
+    "Michelangelo"
+   ]
+  },
+  {
+   "id": "civ-b3-037",
+   "pid": "civ-b3:p2",
+   "q": "According to the text, what does the minimum price do for cocoa farmers?",
+   "opts": [
+    "It stops the world market price from changing.",
+    "It makes sure they earn more than shop owners.",
+    "It protects them when world prices fall very low.",
+    "It pays for the transport of their cocoa abroad."
+   ]
+  },
+  {
+   "id": "civ-b3-038",
+   "pid": "civ-b3:p2",
+   "q": "Who decides how the extra sum is spent?",
+   "opts": [
+    "the owners of the chocolate factories",
+    "the shops that sell the chocolate bars",
+    "the members of the farmers' organisations",
+    "the government of the buying country"
+   ]
+  },
+  {
+   "id": "civ-b3-039",
+   "pid": "civ-b3:p2",
+   "q": "Anna pays 50 cents more for a Fair Trade bar than for another bar. What can she conclude from the text?",
+   "opts": [
+    "The shop is not allowed to keep any of the 50 cents.",
+    "The farmers receive exactly 50 cents more for the bar.",
+    "The farmers do not necessarily get all of the 50 cents.",
+    "The whole 50 cents will be used to build a school or a well."
+   ]
+  }
+ ]
+}

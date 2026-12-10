@@ -1,0 +1,409 @@
+{
+ "pack": "sj-skladba-b3-1",
+ "cat": "sj",
+ "passages": {
+  "sj-skladba-b3:p1": "Keď Hanka otvorila starú truhlicu na povale, ovanula ju vôňa levandule. Navrchu ležal denník, ktorý si písala jej prababička. Hanka ho opatrne vzala do rúk. Čítala až do súmraku, hoci ju mama už dvakrát volala na večeru.",
+  "sj-skladba-b3:p2": "Milí spolužiaci, o týždeň sa naša trieda stane na jeden deň záchrancom lesoparku. Viete, koľko fliaš a obalov tam po lete zostalo? Ja som ich v sobotu videl a neveril som vlastným očiam. Nečakajme, že to za nás urobí niekto iný. Vezmite si rukavice, dobrú náladu a príďte!",
+  "sj-skladba-b3:p3": "Pred Bernolákovou kodifikáciou používali vzdelaní Slováci v písomnom styku najmä latinčinu a češtinu, evanjelici predovšetkým češtinu Kralickej biblie. Bernolákovu spisovnú slovenčinu prijali hlavne katolícki vzdelanci, a tak ňou celý národ nepísal. Až štúrovská slovenčina po úprave z roku 1851 spojila obe konfesie."
+ },
+ "questions": [
+  {
+   "id": "sj-skladba-b3-001",
+   "pid": "sj-skladba-b3:p1",
+   "q": "Aký druh vedľajšej vety je „hoci ju mama už dvakrát volala na večeru“?",
+   "opts": [
+    "podmienková",
+    "časová",
+    "prípustková",
+    "príčinná"
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-002",
+   "pid": "sj-skladba-b3:p1",
+   "q": "Ktoré slovo je podmetom vedľajšej vety „ktorý si písala jej prababička“?",
+   "opts": [
+    "ktorý",
+    "jej",
+    "denník",
+    "prababička"
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-003",
+   "pid": "sj-skladba-b3:p1",
+   "q": "Text sa skladá zo štyroch viet (po bodku). Koľko z nich je súvetí a koľko jednoduchých viet?",
+   "opts": [
+    "dve súvetia a dve jednoduché vety",
+    "tri súvetia a jedna jednoduchá veta",
+    "štyri súvetia, ani jedna jednoduchá veta",
+    "jedno súvetie a tri jednoduché vety"
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-004",
+   "pid": "sj-skladba-b3:p2",
+   "q": "Ktorý útvar predstavuje ukážka?",
+   "opts": [
+    "reportáž",
+    "oznámenie",
+    "príhovor",
+    "úvahu"
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-005",
+   "pid": "sj-skladba-b3:p2",
+   "q": "Akú úlohu má v texte otázka „Viete, koľko fliaš a obalov tam po lete zostalo?“",
+   "opts": [
+    "preveriť, kto zo spolužiakov bol v sobotu v lesoparku",
+    "vyjadriť pochybnosť rečníka, či tam odpad naozaj je",
+    "upútať pozornosť, odpoveď sa od poslucháčov nečaká",
+    "získať od spolužiakov presný údaj o počte odpadkov"
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-006",
+   "pid": "sj-skladba-b3:p2",
+   "q": "Aká veta podľa obsahu a zámeru je „Vezmite si rukavice, dobrú náladu a príďte!“?",
+   "opts": [
+    "želacia",
+    "oznamovacia",
+    "rozkazovacia",
+    "opytovacia"
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-007",
+   "pid": "sj-skladba-b3:p3",
+   "q": "Aký jazyk podľa textu používali slovenskí evanjelici pred Bernolákovou kodifikáciou predovšetkým?",
+   "opts": [
+    "nemčinu Lutherovej biblie",
+    "Bernolákovu slovenčinu",
+    "štúrovskú slovenčinu",
+    "češtinu Kralickej biblie"
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-008",
+   "pid": "sj-skladba-b3:p3",
+   "q": "Ktoré tvrdenie vyplýva z textu?",
+   "opts": [
+    "Bernolákova slovenčina nezjednotila Slovákov oboch vierovyznaní.",
+    "Katolícki vzdelanci odmietli Bernolákovu kodifikáciu jazyka.",
+    "Štúrovská slovenčina zjednotila Slovákov už pred rokom 1843.",
+    "Latinčinu začali Slováci v písomnom styku používať až po Bernolákovi."
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-009",
+   "q": "Koľko zhodných prívlastkov je vo vete „Naša malá sestra nosí červenú čiapku s brmbolcom“?",
+   "opts": [
+    "dva",
+    "tri",
+    "štyri",
+    "päť"
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-010",
+   "q": "V ktorej vete je spojenie „do lesa“ nezhodným prívlastkom?",
+   "opts": [
+    "Turisti vošli do lesa úzkym chodníkom.",
+    "Otec každé ráno chodí do lesa na huby.",
+    "Do lesa sme sa vybrali hneď po daždi.",
+    "Cesta do lesa bola po daždi blatistá."
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-011",
+   "q": "Ktorým slovom je vyjadrený podmet vo vete „Fajčiť škodí zdraviu“?",
+   "opts": [
+    "podstatným menom zdraviu",
+    "zamlčaným zámenom ono",
+    "neurčitkom fajčiť",
+    "určitým slovesom škodí"
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-012",
+   "q": "Ktorá veta obsahuje slovesno-menný prísudok?",
+   "opts": [
+    "Náš sused píše dlhý list starostovi.",
+    "Náš sused sa stal starostom.",
+    "Náš sused navštívil starostu.",
+    "Náš sused býva neďaleko starostu."
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-013",
+   "q": "V ktorej vete je zložený slovesný prísudok (pomocné alebo fázové sloveso a neurčitok)?",
+   "opts": [
+    "Po obede sme sa tešili zo snehu.",
+    "Po obede začalo husto snežiť.",
+    "Po obede husto snežilo celé dve hodiny.",
+    "Po obede bolo vonku biele ticho."
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-014",
+   "q": "Čím je vo vete „Dunaj, druhá najdlhšia rieka Európy, preteká Bratislavou“ časť medzi čiarkami?",
+   "opts": [
+    "oslovením",
+    "vsuvkou",
+    "doplnkom",
+    "prístavkom"
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-015",
+   "q": "Ktorá veta je dvojčlenná?",
+   "opts": [
+    "Slnko pomaly zapadá.",
+    "Večer mi býva zima.",
+    "Na horách už svitá.",
+    "V noci silno hrmelo."
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-016",
+   "q": "Aký vzťah je medzi vetami v súvetí „Nielenže prišiel načas, ale aj pomohol s prípravou“?",
+   "opts": [
+    "odporovací",
+    "vylučovací",
+    "dôsledkový",
+    "stupňovací"
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-017",
+   "q": "Koľko vedľajších viet je v súvetí „Viem, že cesta, ktorou chodíme do školy, je klzká, keď mrzne“?",
+   "opts": [
+    "jedna",
+    "štyri",
+    "tri",
+    "dve"
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-018",
+   "q": "Aký druh vedľajšej vety je „kde kedysi vyrástol“ vo vete „Po rokoch sa vrátil tam, kde kedysi vyrástol“?",
+   "opts": [
+    "časová",
+    "predmetová",
+    "miestna",
+    "spôsobová"
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-019",
+   "q": "Ktorá časť súvetia „Keď sme dorazili, zistili sme, že obchod je zatvorený“ je hlavnou vetou?",
+   "opts": [
+    "že obchod je zatvorený",
+    "zistili sme",
+    "Keď sme dorazili, že",
+    "Keď sme dorazili"
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-020",
+   "q": "Ktorá veta správne vyjadruje nepriamou rečou výpoveď: Mama mi povedala: „Prines čerstvý chlieb.“?",
+   "opts": [
+    "Mama mi povedala, aby som priniesol čerstvý chlieb.",
+    "Mama mi povedala, či prinesiem čerstvý chlieb.",
+    "Mama mi povedala, že prines mi čerstvý chlieb.",
+    "Mama mi povedala, aby priniesla čerstvý chlieb."
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-021",
+   "q": "Ako sa nazýva písomnosť, ktorou oprávňujete inú osobu konať vo vašom mene?",
+   "opts": [
+    "objednávka",
+    "čestné vyhlásenie",
+    "splnomocnenie",
+    "sťažnosť"
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-022",
+   "q": "Ako sa nazýva stručná charakteristika obsahu knihy, ktorá má čitateľovi pomôcť rozhodnúť sa, či si ju prečíta?",
+   "opts": [
+    "objednávka",
+    "anotácia",
+    "životopis",
+    "zápisnica"
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-023",
+   "q": "Ktorým sa výklad najvýraznejšie líši od úvahy?",
+   "opts": [
+    "Vyjadruje najmä osobné pocity a dojmy autora z javu.",
+    "Objektívne vysvetľuje podstatu javu a jeho súvislosti.",
+    "Rozpráva príbeh so zápletkou v časovej postupnosti.",
+    "Podáva len stručné údaje o mieste a čase udalosti."
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-024",
+   "q": "Ktorý útvar je vtipne alebo satiricky ladená novinová úvaha o bežnej, zdanlivo drobnej téme?",
+   "opts": [
+    "správa",
+    "fejtón",
+    "reportáž",
+    "interview"
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-025",
+   "q": "V ktorom spojení sa spoluhláska k na konci slova „vlak“ pri plynulej spisovnej výslovnosti vysloví ako [g]?",
+   "opts": [
+    "vlak stojí",
+    "vlak odchádza",
+    "vlak prichádza",
+    "vlak pokračuje"
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-026",
+   "q": "V ktorom slove sa znelá spoluhláska vnútri slova vyslovuje neznelo?",
+   "opts": [
+    "mlyn",
+    "ťažko",
+    "kde",
+    "prosba"
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-027",
+   "q": "Ktoré slovo neobsahuje dvojhlásku?",
+   "opts": [
+    "miera",
+    "piatok",
+    "kôň",
+    "diagram"
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-028",
+   "q": "Koľko hlások má slovo „chochol“?",
+   "opts": [
+    "šesť",
+    "štyri",
+    "sedem",
+    "päť"
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-029",
+   "q": "Koľko slabík má slovo „neprekonateľný“?",
+   "opts": [
+    "sedem",
+    "šesť",
+    "päť",
+    "štyri"
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-030",
+   "q": "Ktorá spoluhláska tvorí so spoluhláskou h pár znelá – neznelá?",
+   "opts": [
+    "g",
+    "f",
+    "ch",
+    "k"
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-031",
+   "q": "Ktorí dvaja vierozvestcovia prišli v roku 863 na Veľkú Moravu?",
+   "opts": [
+    "Metod a Kliment",
+    "Konštantín a Metod",
+    "Cyril a Gorazd",
+    "Gorazd a Kliment"
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-032",
+   "q": "Ako sa nazýva veršovaný predslov k staroslovienskemu prekladu evanjelií, pripisovaný Konštantínovi?",
+   "opts": [
+    "Proglas",
+    "Otčenáš",
+    "Zakon sudnyj",
+    "Nomokánon"
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-033",
+   "q": "Z reči Slovanov z okolia ktorého mesta vychádzal Konštantín pri tvorbe staroslovienčiny?",
+   "opts": [
+    "Solúna",
+    "Krakova",
+    "Ríma",
+    "Nitry"
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-034",
+   "q": "Ktorý básnik písal svoje eposy v bernolákovskej spisovnej slovenčine?",
+   "opts": [
+    "Andrej Sládkovič",
+    "Ján Hollý",
+    "Samo Chalupka",
+    "Janko Kráľ"
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-035",
+   "q": "Ktorú zmenu priniesla úprava štúrovskej spisovnej slovenčiny z roku 1851?",
+   "opts": [
+    "za základ sa vzalo západné nárečie",
+    "zrušilo sa označovanie dĺžky",
+    "zaviedlo sa písanie ypsilonu",
+    "latinku nahradila cyrilika"
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-036",
+   "q": "Do ktorej jazykovej rodiny patrí slovenčina?",
+   "opts": [
+    "turkickej",
+    "semitskej",
+    "indoeurópskej",
+    "ugrofínskej"
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-037",
+   "q": "Pre ktorú skupinu slovenských nárečí je typické, že nemá dlhé samohlásky a prízvuk býva na predposlednej slabike?",
+   "opts": [
+    "východoslovenskú",
+    "stredoslovenskú",
+    "záhorskú",
+    "západoslovenskú"
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-038",
+   "q": "Ktorý útvar stručne zachytáva priebeh rokovania, prítomných a prijaté závery?",
+   "opts": [
+    "oznámenie",
+    "žiadosť",
+    "zápisnica",
+    "objednávka"
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-039",
+   "q": "Na otázku „Kedy odchádzate?“ zaznie odpoveď „Zajtra.“ O akú vetu ide?",
+   "opts": [
+    "zvolaciu vetu, ktorá vyjadruje silný cit hovoriaceho",
+    "jednočlennú slovesnú vetu bez vyjadreného podmetu",
+    "holú dvojčlennú vetu so zamlčaným prísudkom",
+    "neúplnú vetu, vynechané časti vyplývajú z otázky"
+   ]
+  }
+ ]
+}

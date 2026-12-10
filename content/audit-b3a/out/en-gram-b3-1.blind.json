@@ -1,0 +1,184 @@
+{
+ "en-gram-b3-001": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/English_articles",
+  "evidence": "an is used before words starting with a vowel sound; an hour (the h is silent)",
+  "note": ""
+ },
+ "en-gram-b3-002": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "visit + object pronoun: them",
+  "note": "Priamy zdroj sa nedohľadal: Cambridge a Oxford odmietli automatické načítanie (403) a vyhľadávanie nevrátilo citovateľné pravidlo."
+ },
+ "en-gram-b3-003": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/English_plurals",
+  "evidence": "tooth → teeth; plural formed by changing the vowel sound",
+  "note": ""
+ },
+ "en-gram-b3-004": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "Question with plural noun: Are there any shops?",
+  "note": "Priamy zdroj sa nedohľadal: Cambridge a Oxford odmietli automatické načítanie (403) a vyhľadávanie nevrátilo citovateľné pravidlo."
+ },
+ "en-gram-b3-005": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "Negative imperative: Don't + base form",
+  "note": "Priamy zdroj sa nedohľadal: Cambridge a Oxford odmietli automatické načítanie (403) a vyhľadávanie nevrátilo citovateľné pravidlo."
+ },
+ "en-gram-b3-006": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "in + season: in winter",
+  "note": "Priamy zdroj sa nedohľadal: Cambridge a Oxford odmietli automatické načítanie (403) a vyhľadávanie nevrátilo citovateľné pravidlo."
+ },
+ "en-gram-b3-007": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "Plural possessive: the boys' room",
+  "note": "Priamy zdroj sa nedohľadal: Cambridge a Oxford odmietli automatické načítanie (403) a vyhľadávanie nevrátilo citovateľné pravidlo."
+ },
+ "en-gram-b3-008": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "Distance is asked with How far",
+  "note": "Priamy zdroj sa nedohľadal: Cambridge a Oxford odmietli automatické načítanie (403) a vyhľadávanie nevrátilo citovateľné pravidlo."
+ },
+ "en-gram-b3-009": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "Present perfect for repeated actions in a period up to now (since breakfast)",
+  "note": "Priamy zdroj sa nedohľadal: Cambridge a Oxford odmietli automatické načítanie (403) a vyhľadávanie nevrátilo citovateľné pravidlo."
+ },
+ "en-gram-b3-010": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "understand is a stative verb, normally not used in the continuous",
+  "note": "Priamy zdroj sa nedohľadal: Cambridge a Oxford odmietli automatické načítanie (403) a vyhľadávanie nevrátilo citovateľné pravidlo."
+ },
+ "en-gram-b3-011": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2-grammar/past-habits-used-to-would-past-simple",
+  "evidence": "past habits (repeated past actions) that don't happen any more",
+  "note": ""
+ },
+ "en-gram-b3-012": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-zero-first-second",
+  "evidence": "We use the zero conditional to talk about things that are generally true, especially for laws and rules.",
+  "note": ""
+ },
+ "en-gram-b3-013": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-zero-first-second",
+  "evidence": "It is also common to use this structure with unless, as long as, as soon as or in case instead of if.",
+  "note": ""
+ },
+ "en-gram-b3-014": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "ought is followed by to + infinitive; must/should take no to",
+  "note": "Priamy zdroj sa nedohľadal: Cambridge a Oxford odmietli automatické načítanie (403) a vyhľadávanie nevrátilo citovateľné pravidlo."
+ },
+ "en-gram-b3-015": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/verbs-followed-ing-or-infinitive",
+  "evidence": "mind is followed by the -ing form",
+  "note": ""
+ },
+ "en-gram-b3-016": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/verbs-followed-infinitive",
+  "evidence": "She decided to stay at home.",
+  "note": ""
+ },
+ "en-gram-b3-017": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "too + adjective + to-infinitive",
+  "note": "Priamy zdroj sa nedohľadal: Cambridge a Oxford odmietli automatické načítanie (403) a vyhľadávanie nevrátilo citovateľné pravidlo."
+ },
+ "en-gram-b3-018": {
+  "ans": "b",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/english-grammar-reference/relative-pronouns-and-relative-clauses",
+  "evidence": "whose refers to the person that something belongs to",
+  "note": ""
+ },
+ "en-gram-b3-019": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/english-grammar-reference/relative-pronouns-and-relative-clauses",
+  "evidence": "where can refer to a place",
+  "note": "which/that by vyžadovali predložku 'in'."
+ },
+ "en-gram-b3-020": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://www.grammarphobia.com/blog/2017/08/each-2.html",
+  "evidence": "each of + plural can take a singular or plural verb; singular is much more common",
+  "note": "Zamýšľané 'both of them play'. Pozn.: 'each of them play' je menej bežné/neformálne, ale niektoré referencie ho pripúšťajú."
+ },
+ "en-gram-b3-021": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "another + one (singular, one more/different)",
+  "note": "Priamy zdroj sa nedohľadal: Cambridge a Oxford odmietli automatické načítanie (403) a vyhľadávanie nevrátilo citovateľné pravidlo."
+ },
+ "en-gram-b3-022": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "Indirect question uses statement word order: what time the shop opens",
+  "note": "Priamy zdroj sa nedohľadal: Cambridge a Oxford odmietli automatické načítanie (403) a vyhľadávanie nevrátilo citovateľné pravidlo."
+ },
+ "en-gram-b3-023": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/question-tags",
+  "evidence": "If the statement is negative, we use a positive question tag.",
+  "note": "never robí vetu zápornou."
+ },
+ "en-gram-b3-024": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "Subject question without do: Who gave you...?",
+  "note": "Priamy zdroj sa nedohľadal: Cambridge a Oxford odmietli automatické načítanie (403) a vyhľadávanie nevrátilo citovateľné pravidlo."
+ },
+ "en-gram-b3-025": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "What is X like? asks for a description of character",
+  "note": "Priamy zdroj sa nedohľadal: Cambridge a Oxford odmietli automatické načítanie (403) a vyhľadávanie nevrátilo citovateľné pravidlo."
+ },
+ "en-gram-b3-026": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "much + comparative: much easier",
+  "note": "Priamy zdroj sa nedohľadal: Cambridge a Oxford odmietli automatické načítanie (403) a vyhľadávanie nevrátilo citovateľné pravidlo."
+ }
+}

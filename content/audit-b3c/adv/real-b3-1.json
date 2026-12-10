@@ -1,0 +1,51 @@
+{
+ "pack": "real-b3-1",
+ "passages": {},
+ "questions": [
+  {
+   "id": "real-b3-017",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Po ktorej bitke začali Turci obsadzovať Uhorsko, v dôsledku čoho sa Bratislava stala jeho hlavným mestom?",
+   "opts": [
+    "Pri Varne",
+    "Pri Moháči",
+    "Pri Viedni",
+    "Pri Zente"
+   ],
+   "correct": "b",
+   "why": "Po bitke pri Moháči (1526) a obsadzovaní Uhorska Turkami sa Bratislava stala hlavným mestom (1536)."
+  },
+  {
+   "id": "real-b3-020",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ako sa nazývali noviny, ktoré začal Ľudovít Štúr vydávať v roku 1845 v štúrovskej slovenčine?",
+   "opts": [
+    "Slovenské národné noviny",
+    "Prešpurské noviny",
+    "Pešťbudínske vedomosti",
+    "Cirilometodské noviny"
+   ],
+   "correct": "a",
+   "why": "Štúr od roku 1845 vydával Slovenské národné noviny (v pôvodnom pravopise Slovenskje národňje novini) s prílohou Orol tatranský."
+  },
+  {
+   "id": "real-b3-027",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "q": "V ktorom meste sa Váh stretáva s Dunajom?",
+   "opts": [
+    "V Komárne",
+    "V Štúrove",
+    "V Šamoríne",
+    "V Piešťanoch"
+   ],
+   "correct": "a",
+   "why": "Váh sa v Komárne vlieva do Dunaja."
+  }
+ ]
+}

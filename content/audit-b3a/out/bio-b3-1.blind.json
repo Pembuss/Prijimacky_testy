@@ -1,0 +1,275 @@
+{
+ "bio-b3-001": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://simple.wikipedia.com/wiki/Cell_wall",
+  "evidence": "Rastlinné a bakteriálne bunky majú bunkovú stenu, živočíšne nie.",
+  "note": "parafráza zo zhrnutia vyhľadávania, nie doslovný citát"
+ },
+ "bio-b3-002": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://www.genomicseducation.hee.nhs.uk/genotes/knowledge-hub/x-linked-recessive-inheritance/",
+  "evidence": "All his daughters receive his one and only X chromosome and will be healthy 'carriers'.",
+  "note": ""
+ },
+ "bio-b3-003": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://lancaster.ac.uk/fas/psych/glossary/?p=8305",
+  "evidence": "Kyselina mliečna sa tvorí vo svaloch pri nedostatku kyslíka.",
+  "note": "parafráza zo zhrnutia vyhľadávania, nie doslovný citát"
+ },
+ "bio-b3-004": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://www.thetech.org/ask-a-geneticist/ab-and-o-blood-type-parents-having-and-b-children",
+  "evidence": "AB father and an OO mother will produce children who are either blood type A or blood type B",
+  "note": "okrem vzácnej cis-AB"
+ },
+ "bio-b3-005": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Antivenom",
+  "evidence": "Hotové protilátky získané zo zvieraťa sa podávajú pacientovi (pasívna imunizácia umelá).",
+  "note": "parafráza zo zhrnutia vyhľadávania, nie doslovný citát"
+ },
+ "bio-b3-006": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9191173",
+  "evidence": "Nedostatok kyslíka vo výške vedie cez erytropoetín k vyššej tvorbe červených krviniek.",
+  "note": "parafráza zo zhrnutia vyhľadávania, nie doslovný citát"
+ },
+ "bio-b3-007": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://is.muni.cz/el/sci/jaro2009/Bi4340/um/KREVOB.pdf",
+  "evidence": "Z ľavej komory vystupuje srdečnica (aorta).",
+  "note": "parafráza zo zhrnutia vyhľadávania, nie doslovný citát"
+ },
+ "bio-b3-008": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://moodle.lfp.cuni.cz/pluginfile.php/121181/mod_resource/content/1/SLEZINA_2023.pdf",
+  "evidence": "Slezina je lymfatický orgán, ktorý rozkladá opotrebované červené krvinky.",
+  "note": "parafráza zo zhrnutia vyhľadávania, nie doslovný citát"
+ },
+ "bio-b3-009": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://my.clevelandclinic.org/health/body/24278-epiglottis",
+  "evidence": "Pri prehĺtaní hrtanová príchlopka prekryje vstup do hrtana.",
+  "note": "parafráza zo zhrnutia vyhľadávania, nie doslovný citát"
+ },
+ "bio-b3-010": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://ebsco.com/research-starters/health-and-medicine/bile",
+  "evidence": "Bile has an important role in digestion, but it is not an enzyme",
+  "note": ""
+ },
+ "bio-b3-011": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://www.startitup.sk/?p=1253854",
+  "evidence": "Dospelý človek má 32 trvalých zubov, zatiaľ čo dieťa má 20 mliečnych zubov.",
+  "note": ""
+ },
+ "bio-b3-012": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://www.msdmanuals.com/home/kidney-disorders/disorders-of-kidney-tubules/renal-glucosuria",
+  "evidence": "U zdravých ľudí sa filtrovaná glukóza úplne vstrebáva späť do krvi.",
+  "note": "parafráza zo zhrnutia vyhľadávania, nie doslovný citát"
+ },
+ "bio-b3-013": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://pressbooks-dev.oer.hawaii.edu/anatomyandphysiology2021/chapter/12-nervous-tissue/",
+  "evidence": "a single axon - a long straight process that conducts impulses away from the cell body",
+  "note": ""
+ },
+ "bio-b3-014": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://vivo.colostate.edu/hbooks/pathphys/endocrine/pancreas/insulin_phys.html",
+  "evidence": "Insulin stimulates the liver to store glucose in the form of glycogen.",
+  "note": ""
+ },
+ "bio-b3-015": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://webvision.med.utah.edu/?p=163",
+  "evidence": "Zrenica sa rozšíri a v tyčinkách sa regeneruje pigment, citlivosť sietnice rastie.",
+  "note": "parafráza zo zhrnutia vyhľadávania, nie doslovný citát"
+ },
+ "bio-b3-016": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://www.britannica.com/science/ear/The-physiology-of-balance-vestibular-function",
+  "evidence": "semicircular canals, which respond to rotational movements (angular acceleration); and the utricle and saccule within the vestibule",
+  "note": ""
+ },
+ "bio-b3-017": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Clavicle",
+  "evidence": "a strut between the shoulder blade and the sternum (breastbone)",
+  "note": ""
+ },
+ "bio-b3-018": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://ftvs.cuni.cz/FTVS-1395-version1.pdf",
+  "evidence": "Minerální látky dodávají kosti tvrdost a křehkost.",
+  "note": "učebnicová odpoveď: v starobe ubúda organickej zložky; ostatné možnosti sú zjavne nesprávne; odborná literatúra uvádza zložitejší mechanizmus"
+ },
+ "bio-b3-019": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://is.muni.cz/el/sci/jaro2012/Bi2030/08B_basal_monocots_liliids.pdf",
+  "evidence": "Tulipán (Liliaceae) je jednoklíčnolistová rastlina: trojpočetné kvety, súbežná žilnatina, adventívne korene.",
+  "note": "parafráza zo zhrnutia vyhľadávania, nie doslovný citát"
+ },
+ "bio-b3-020": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://www.wikipedia.org/wiki/Tuber",
+  "evidence": "Potatoes are stem tubers",
+  "note": ""
+ },
+ "bio-b3-021": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://botit.botany.wisc.edu/toms_fungi/fungi3/tsld014.htm",
+  "evidence": "Huby nie sú fotosyntetické, živia sa heterotrofne.",
+  "note": "parafráza zo zhrnutia vyhľadávania, nie doslovný citát"
+ },
+ "bio-b3-022": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Slowworm",
+  "evidence": "Slepúch je beznohý jašter, teda plaz.",
+  "note": "parafráza zo zhrnutia vyhľadávania, nie doslovný citát"
+ },
+ "bio-b3-023": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://is.muni.cz/el/sci/jaro2011/Bi2000/22755914/7_Hexapoda.pdf",
+  "evidence": "3 článková hruď (thorax) se 3 páry končetin",
+  "note": ""
+ },
+ "bio-b3-024": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://medlineplus.gov/ency/article/002214.htm",
+  "evidence": "Enamel is the outer covering of the visible part of the tooth.",
+  "note": "parafráza zo zhrnutia vyhľadávania, nie doslovný citát"
+ },
+ "bio-b3-025": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://ncbi.nlm.nih.gov/books/NBK572055",
+  "evidence": "tendons are what connect your muscles to your bones",
+  "note": ""
+ },
+ "bio-b3-026": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://med.libretexts.org/Courses/Las_Positas_College/BIO_50%3A_Anatomy_and_Physiology_(Zingg)/11%3A_Respiratory_Systems/11.04%3A_A_Closer_Look_at_the_Air_We_Breathe",
+  "evidence": "Exhaled air: about 16-17% oxygen and 4% carbon dioxide (inhaled 21% and 0.04%).",
+  "note": "parafráza zo zhrnutia vyhľadávania, nie doslovný citát"
+ },
+ "bio-b3-027": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage",
+  "evidence": "na fľaši A bol balónik výrazne nafúknutý (cukor, 35 °C)",
+  "note": "odpoveď z priloženého textu; kvasením vzniká CO2"
+ },
+ "bio-b3-028": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage",
+  "evidence": "A: cukor, 35 °C; C: 35 °C bez cukru",
+  "note": "líšia sa iba cukrom"
+ },
+ "bio-b3-029": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage",
+  "evidence": "Do fľaše D dala lyžicu cukru a vriacu vodu.",
+  "note": "odpoveď z priloženého textu; var kvasinky usmrtí"
+ },
+ "bio-b3-030": {
+  "ans": "b",
+  "how": "source",
+  "src": "passage",
+  "evidence": "kobylky spásajú trávu, žaby lovia kobylky, užovky sa živia žabami a myšiak loví užovky",
+  "note": "5 článkov, konzument 2. rádu = žaba"
+ },
+ "bio-b3-031": {
+  "ans": "b",
+  "how": "source",
+  "src": "passage",
+  "evidence": "uloží len približne desatina energie z predchádzajúcej úrovne",
+  "note": "výpočet: 10000 -> kobylky 1000 -> žaby 100"
+ },
+ "bio-b3-032": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage",
+  "evidence": "žaby lovia kobylky",
+  "note": "bez žiab pribudnú kobylky, ubudne trávy"
+ },
+ "bio-b3-033": {
+  "ans": "c",
+  "how": "source",
+  "src": "passage",
+  "evidence": "less blood returns to the heart and less reaches the brain",
+  "note": "odpoveď z priloženého textu"
+ },
+ "bio-b3-034": {
+  "ans": "b",
+  "how": "source",
+  "src": "passage",
+  "evidence": "Gravity pulls some of your blood down into your legs",
+  "note": "odpoveď z priloženého textu"
+ },
+ "bio-b3-035": {
+  "ans": "b",
+  "how": "source",
+  "src": "passage",
+  "evidence": "Sensors ... notice the drop in blood pressure.",
+  "note": "odpoveď z priloženého textu; drop = pokles"
+ },
+ "bio-b3-036": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_sluzby-poskytovane-prostrednic/",
+  "evidence": "155 - záchranná zdravotná služba",
+  "note": ""
+ },
+ "bio-b3-037": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://www.solen.sk/storage/file/article/2168342775cd1f31c84846eeab7417d2.pdf",
+  "evidence": "Spoločným terapeutickým postupom je imobilizácia a analgézia.",
+  "note": "znehybnenie susedných kĺbov je štandardná zásada prvej pomoci"
+ },
+ "bio-b3-038": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://uvzsr.sk/documents/d/ruvzbj/epidemiologicka-situacia-2_2024_2-pdf",
+  "evidence": "Chrípka je vírusová; salmonelóza, borelióza a tetanus sú bakteriálne.",
+  "note": "parafráza zo zhrnutia vyhľadávania, nie doslovný citát"
+ },
+ "bio-b3-039": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional",
+  "evidence": "Iron is an essential component of hemoglobin",
+  "note": ""
+ }
+}

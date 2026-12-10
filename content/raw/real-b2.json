@@ -173,7 +173,8 @@
         "Kriváň"
       ],
       "a": 1,
-      "why": "Gerlachovský štít (2 655 m n. m.) vo Vysokých Tatrách je najvyšším vrchom Slovenska aj Karpát."
+      "why": "Gerlachovský štít (2 655 m n. m.) vo Vysokých Tatrách je najvyšším vrchom Slovenska aj Karpát.",
+      "grp": "rev-real-b2-010"
     },
     {
       "id": "real-b2-011",
@@ -189,7 +190,8 @@
         "Laborec"
       ],
       "a": 2,
-      "why": "Košicami preteká Hornád. Torysa preteká Prešovom, Ondava Svidníkom a Laborec Humenným."
+      "why": "Košicami preteká Hornád. Torysa preteká Prešovom, Ondava Svidníkom a Laborec Humenným.",
+      "grp": "rev-real-b2-011"
     },
     {
       "id": "real-b2-012",
@@ -397,7 +399,8 @@
         "Pavol Országh Hviezdoslav"
       ],
       "a": 3,
-      "why": "Hájnikovu ženu napísal Hviezdoslav. Sládkovič je autorom Maríny, Kollár Slávy dcéry a Botto Smrti Jánošíkovej."
+      "why": "Hájnikovu ženu napísal Hviezdoslav. Sládkovič je autorom Maríny, Kollár Slávy dcéry a Botto Smrti Jánošíkovej.",
+      "grp": "g-autori"
     },
     {
       "id": "real-b2-025",
@@ -456,7 +459,7 @@
       "q": "Ktoré z uvedených jazier nevzniklo činnosťou ľadovca, ale zosuvom pôdy, ktorý zahradil dolinu?",
       "opts": [
         "Hincovo pleso",
-        "Morské oko",
+        "Morské oko vo Vihorlatských vrchoch",
         "Popradské pleso",
         "Štrbské pleso"
       ],
@@ -493,7 +496,8 @@
         "Jozef Maximilián Petzval"
       ],
       "a": 1,
-      "why": "Štefan Banič, born in Neštich (now part of Smolenice), received a US patent for his parachute in 1914. Murgaš worked on wireless telegraphy, Stodola on steam turbines and Petzval on photographic lenses."
+      "why": "Štefan Banič, born in Neštich (now part of Smolenice), received a US patent for his parachute in 1914. Murgaš worked on wireless telegraphy, Stodola on steam turbines and Petzval on photographic lenses.",
+      "grp": "rev-civ-027"
     },
     {
       "id": "real-b2-031",
@@ -509,7 +513,8 @@
         "White, red, blue"
       ],
       "a": 0,
-      "why": "The Slovak flag has three horizontal stripes: white, blue and red, with the coat of arms on the left."
+      "why": "The Slovak flag has three horizontal stripes: white, blue and red, with the coat of arms on the left.",
+      "grp": "rev-civ-018"
     },
     {
       "id": "real-b2-032",
@@ -541,7 +546,8 @@
         "Eight"
       ],
       "a": 3,
-      "why": "Slovakia is divided into eight self-governing regions."
+      "why": "Slovakia is divided into eight self-governing regions.",
+      "grp": "rev-civ-005"
     },
     {
       "id": "real-b2-034",
@@ -573,7 +579,8 @@
         "2009"
       ],
       "a": 3,
-      "why": "Slovakia joined the EU in 2004, the Schengen area in 2007 and adopted the euro on 1 January 2009."
+      "why": "Slovakia joined the EU in 2004, the Schengen area in 2007 and adopted the euro on 1 January 2009.",
+      "grp": "rev-civ-022"
     },
     {
       "id": "real-b2-036",

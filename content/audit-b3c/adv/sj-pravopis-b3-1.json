@@ -1,0 +1,111 @@
+{
+ "pack": "sj-pravopis-b3-1",
+ "passages": {},
+ "questions": [
+  {
+   "id": "sj-pravopis-b3-001",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Doplň i/y: Na starej veži sedel v..r a pod vežou sa krútil prachový v..r.",
+   "opts": [
+    "í – ý",
+    "ý – í",
+    "ý – ý",
+    "í – í"
+   ],
+   "correct": "b",
+   "why": "Slovo výr (druh sovy) patrí medzi vybrané slová, kým vír (krútivý pohyb) sa píše s mäkkým i."
+  },
+  {
+   "id": "sj-pravopis-b3-003",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Doplň i/y vo vete: Odvážn.. hasič.. zachránil.. dve mačk...",
+   "opts": [
+    "y, i, i, y",
+    "i, i, i, y",
+    "i, i, y, y",
+    "i, y, i, i"
+   ],
+   "correct": "b",
+   "why": "Správne je: Odvážni hasiči zachránili dve mačky."
+  },
+  {
+   "id": "sj-pravopis-b3-020",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 1,
+   "q": "V ktorom slove sa spoluhláska d pred e vyslovuje mäkko (ako [ď])?",
+   "opts": [
+    "jeden",
+    "deti",
+    "hnedej",
+    "model"
+   ],
+   "correct": "b",
+   "why": "V slove deti sa vyslovuje [ďeťi]; slová jeden, hnedej a model majú pred e tvrdé d."
+  },
+  {
+   "id": "sj-pravopis-b3-021",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "V ktorom slove sa spoluhláska „v“ spisovne vyslovuje ako obojperné [u̯], blízke krátkemu u?",
+   "opts": [
+    "krivda",
+    "voda",
+    "kvet",
+    "slovo"
+   ],
+   "correct": "a",
+   "why": "Na konci slabiky (kriv-da) sa v vyslovuje ako [u̯]; na začiatku slabiky znie ako [v]."
+  },
+  {
+   "id": "sj-pravopis-b3-034",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Aký druh číslovky je slovo dvoje v spojení dvoje nožníc?",
+   "opts": [
+    "skupinová",
+    "radová",
+    "násobná",
+    "druhová"
+   ],
+   "correct": "a",
+   "why": "Číslovky dvoje, troje sú skupinové a používajú sa napríklad pri pomnožných podstatných menách."
+  },
+  {
+   "id": "sj-pravopis-b3-037",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Aký slovný druh je slovo „okolo“ vo vete „Chlapec prebehol okolo a ani nepozdravil“?",
+   "opts": [
+    "príslovka",
+    "predložka",
+    "častica",
+    "spojka"
+   ],
+   "correct": "a",
+   "why": "Slovo okolo sa tu neviaže s podstatným menom, ale určuje sloveso, preto je príslovkou."
+  },
+  {
+   "id": "sj-pravopis-b3-038",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Aký slovný druh je slovo „vďaka“ vo vete „Vďaka tvojej rade som to zvládol“?",
+   "opts": [
+    "podstatné meno",
+    "častica",
+    "príslovka",
+    "predložka"
+   ],
+   "correct": "d",
+   "why": "Slovo vďaka sa tu spája s datívom (tvojej rade) a plní úlohu predložky."
+  }
+ ]
+}

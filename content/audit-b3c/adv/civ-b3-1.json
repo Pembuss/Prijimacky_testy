@@ -1,0 +1,86 @@
+{
+ "pack": "civ-b3-1",
+ "passages": {
+  "civ-b3:p3": "Nina chcela ísť na letnú brigádu do kaviarne. Majiteľ si pred pohovorom vyhľadal jej meno na internete a našiel dva roky staré video, na ktorom sa posmieva zákazníčke v obchode. Nina ho medzitým zo svojho profilu zmazala a myslela si, že tým je vec vybavená. Video si však vtedy uložil spolužiak a zverejnil ho znova. Nina majiteľovi úprimne povedala, že sa za video hanbí. Miesto nakoniec dostala, no odvtedy si pred každým zverejnením položí otázku, či by jej príspevok nevadil ani o päť rokov.",
+  "civ-b3:p2": "Some chocolate bars carry a Fair Trade label. It means that the farmers who grew the cocoa were promised at least a minimum price, even if the price on the world market falls very low. Farmers' organisations also receive an extra sum, which their members decide how to spend, for example on a school or a well. Fair Trade chocolate often costs more in the shop. However, the label does not mean that the whole difference goes to the farmers, because shops, factories and transport companies take their share too."
+ },
+ "questions": [
+  {
+   "id": "civ-b3-005",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 3,
+   "q": "V štáte platia rovnaké pravidlá referenda ako v SR. Zo 4 000 000 oprávnených voličov hlasovalo 1 900 000 a z nich 1 800 000 odpovedalo „áno“. Ako treba toto referendum vyhodnotiť?",
+   "opts": [
+    "je platné, lebo veľmi výrazná väčšina hlasujúcich odpovedala „áno“",
+    "je platné, lebo sa zúčastnilo viac ako 40 percent voličov",
+    "je neplatné, lebo „áno“ neodpovedali všetci hlasujúci",
+    "je neplatné, lebo sa nezúčastnila nadpolovičná väčšina voličov"
+   ],
+   "correct": "d",
+   "why": "Referendum je platné, len ak sa ho zúčastní nadpolovičná väčšina oprávnených voličov, tu viac ako 2 000 000."
+  },
+  {
+   "id": "civ-b3-013",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Eva si uloží 1 000 eur s ročným úrokom 5 %. Úrok sa na konci každého roka pripíše k vkladu. Koľko bude mať po dvoch rokoch, ak neberieme do úvahy dane ani poplatky?",
+   "opts": [
+    "1 100,00 eura",
+    "1 105,00 eura",
+    "1 050,00 eura",
+    "1 102,50 eura"
+   ],
+   "correct": "d",
+   "why": "Po prvom roku má 1 050 eur, po druhom 1 050 · 1,05 = 1 102,50 eura."
+  },
+  {
+   "id": "civ-b3-020",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ako sa nazýva video, v ktorom umelá inteligencia presvedčivo napodobní tvár či hlas skutočného človeka, takže ten zdanlivo robí alebo hovorí niečo, čo sa nestalo?",
+   "opts": [
+    "deepfake",
+    "spam",
+    "firewall",
+    "cookies"
+   ],
+   "correct": "a",
+   "why": "Deepfake je umelo vytvorený alebo upravený obraz či zvuk, ktorý vyzerá ako skutočný."
+  },
+  {
+   "id": "civ-b3-025",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "civ-b3:p3",
+   "q": "Ktoré ponaučenie vyplýva z textu najlepšie?",
+   "opts": [
+    "Staré príspevky po dvoch rokoch už nemôžu žiadneho človeka zaujímať.",
+    "Zamestnávateľ nikdy neprijme človeka, ktorý raz urobil chybu.",
+    "Nad zverejneným obsahom môžeme stratiť kontrolu, a to aj vtedy, keď ho zmažeme.",
+    "Najlepšie je pri pohovore tvrdiť, že video nahral niekto iný."
+   ],
+   "correct": "c",
+   "why": "Video sa vrátilo napriek zmazaniu; Nina napriek chybe miesto dostala, lebo ju priznala."
+  },
+  {
+   "id": "civ-b3-039",
+   "cat": "civ",
+   "lang": "en",
+   "diff": 3,
+   "pid": "civ-b3:p2",
+   "q": "Anna pays 50 cents more for a Fair Trade bar than for another bar. What can she conclude from the text?",
+   "opts": [
+    "The farmers do not necessarily get all of the 50 cents.",
+    "The farmers probably receive most of the 50 cents.",
+    "The extra money is mainly meant for a school or a well.",
+    "The shop usually keeps none of the extra money."
+   ],
+   "correct": "a",
+   "why": "The text says the whole difference does not go to the farmers; others take their share too."
+  }
+ ]
+}

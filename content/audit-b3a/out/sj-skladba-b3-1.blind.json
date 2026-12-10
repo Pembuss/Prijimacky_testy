@@ -1,0 +1,275 @@
+{
+ "sj-skladba-b3-001": {
+  "ans": "c",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Spojka hoci uvádza prípustkovú vetu.",
+  "note": ""
+ },
+ "sj-skladba-b3-002": {
+  "ans": "d",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Kto písal: prababička; ktorý je predmet (denník, ktorý si písala).",
+  "note": ""
+ },
+ "sj-skladba-b3-003": {
+  "ans": "b",
+  "how": "source",
+  "src": "priložený text sj-skladba-b3:p1",
+  "evidence": "Prvá, druhá a štvrtá veta sú súvetia; „Hanka ho opatrne vzala do rúk.“ je jednoduchá.",
+  "note": ""
+ },
+ "sj-skladba-b3-004": {
+  "ans": "c",
+  "how": "source",
+  "src": "priložený text sj-skladba-b3:p2",
+  "evidence": "Oslovenie „Milí spolužiaci“ a výzva „príďte“: príhovor.",
+  "note": ""
+ },
+ "sj-skladba-b3-005": {
+  "ans": "c",
+  "how": "source",
+  "src": "priložený text sj-skladba-b3:p2",
+  "evidence": "Rečnícka otázka; autor na ňu odpoveď od poslucháčov nečaká.",
+  "note": ""
+ },
+ "sj-skladba-b3-006": {
+  "ans": "c",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Vyjadruje výzvu, sloveso v rozkazovacom spôsobe (aj keď má výkričník).",
+  "note": ""
+ },
+ "sj-skladba-b3-007": {
+  "ans": "d",
+  "how": "source",
+  "src": "priložený text sj-skladba-b3:p3",
+  "evidence": "evanjelici predovšetkým češtinu Kralickej biblie",
+  "note": ""
+ },
+ "sj-skladba-b3-008": {
+  "ans": "a",
+  "how": "source",
+  "src": "priložený text sj-skladba-b3:p3",
+  "evidence": "Bernolákovu slovenčinu prijali hlavne katolíci; až štúrovská spojila obe konfesie.",
+  "note": ""
+ },
+ "sj-skladba-b3-009": {
+  "ans": "b",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Zhodné prívlastky: Naša, malá, červenú (3); s brmbolcom je nezhodný.",
+  "note": ""
+ },
+ "sj-skladba-b3-010": {
+  "ans": "d",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "V „Cesta do lesa“ závisí spojenie od podstatného mena cesta.",
+  "note": ""
+ },
+ "sj-skladba-b3-011": {
+  "ans": "c",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Podmet je neurčitok fajčiť.",
+  "note": ""
+ },
+ "sj-skladba-b3-012": {
+  "ans": "b",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "sa stal starostom: sponové sloveso a menná časť.",
+  "note": ""
+ },
+ "sj-skladba-b3-013": {
+  "ans": "b",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "začalo snežiť: fázové sloveso a neurčitok.",
+  "note": ""
+ },
+ "sj-skladba-b3-014": {
+  "ans": "d",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Prístavok bližšie pomenúva Dunaj.",
+  "note": ""
+ },
+ "sj-skladba-b3-015": {
+  "ans": "a",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Slnko (podmet) zapadá (prísudok); ostatné sú jednočlenné.",
+  "note": ""
+ },
+ "sj-skladba-b3-016": {
+  "ans": "d",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Nielenže..., ale aj: stupňovací vzťah.",
+  "note": ""
+ },
+ "sj-skladba-b3-017": {
+  "ans": "c",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Vedľajšie: že cesta je klzká; ktorou chodíme do školy; keď mrzne (3).",
+  "note": ""
+ },
+ "sj-skladba-b3-018": {
+  "ans": "c",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Odpovedá na otázku kde/kam: miestna.",
+  "note": ""
+ },
+ "sj-skladba-b3-019": {
+  "ans": "b",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "zistili sme nezávisí od inej vety.",
+  "note": ""
+ },
+ "sj-skladba-b3-020": {
+  "ans": "a",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Rozkaz sa v nepriamej reči vyjadrí vetou s aby: aby som priniesol.",
+  "note": ""
+ },
+ "sj-skladba-b3-021": {
+  "ans": "c",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Splnomocnením sa oprávňuje iná osoba konať v mene splnomocniteľa.",
+  "note": ""
+ },
+ "sj-skladba-b3-022": {
+  "ans": "b",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Anotácia stručne charakterizuje knihu.",
+  "note": ""
+ },
+ "sj-skladba-b3-023": {
+  "ans": "b",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Výklad objektívne vysvetľuje javy a súvislosti; úvaha obsahuje subjektívne hodnotenie.",
+  "note": ""
+ },
+ "sj-skladba-b3-024": {
+  "ans": "b",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Fejtón.",
+  "note": ""
+ },
+ "sj-skladba-b3-025": {
+  "ans": "b",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Pred samohláskou na hranici slov sa k vysloví [g]: [vlag odchádza].",
+  "note": ""
+ },
+ "sj-skladba-b3-026": {
+  "ans": "b",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "ťažko [ťaško]: ž pred k stráca znelosť.",
+  "note": ""
+ },
+ "sj-skladba-b3-027": {
+  "ans": "d",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "diagram: di-a v dvoch slabikách, nie dvojhláska; miera, piatok, kôň majú ie/ia/ô.",
+  "note": ""
+ },
+ "sj-skladba-b3-028": {
+  "ans": "d",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "ch, o, ch, o, l = 5 hlások.",
+  "note": ""
+ },
+ "sj-skladba-b3-029": {
+  "ans": "b",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "ne-pre-ko-na-teľ-ný = 6 slabík.",
+  "note": ""
+ },
+ "sj-skladba-b3-030": {
+  "ans": "c",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Znelostný pár h – ch.",
+  "note": ""
+ },
+ "sj-skladba-b3-031": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://fhv.uniza.sk/mkd_revue/02_2017/02_2017_grupac.pdf",
+  "evidence": "Z vyhľadávania: Konštantín a Metod v roku 863 prišli na Veľkú Moravu.",
+  "note": ""
+ },
+ "sj-skladba-b3-032": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://fhv.uniza.sk/mkd_revue/02_2017/02_2017_grupac.pdf",
+  "evidence": "Proglas, autorom je Konštantín Filozof, predslov k staroslovienskemu prekladu.",
+  "note": ""
+ },
+ "sj-skladba-b3-033": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "vlastná znalosť",
+  "evidence": "Staroslovienčina vychádza z nárečia Slovanov z okolia Solúna.",
+  "note": "Neoverené v slovníku (slovníkový portál JÚĽŠ začal vyžadovať CAPTCHA, resp. zdroj sa nenašiel)."
+ },
+ "sj-skladba-b3-034": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "vlastná znalosť",
+  "evidence": "Ján Hollý písal eposy v bernolákovčine.",
+  "note": "Neoverené v slovníku (slovníkový portál JÚĽŠ začal vyžadovať CAPTCHA, resp. zdroj sa nenašiel)."
+ },
+ "sj-skladba-b3-035": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "vlastná znalosť",
+  "evidence": "Hodžovsko-hattalovská reforma zaviedla y, ä, ľ a dvojhlásky ia, ie, iu.",
+  "note": "Neoverené v slovníku (slovníkový portál JÚĽŠ začal vyžadovať CAPTCHA, resp. zdroj sa nenašiel)."
+ },
+ "sj-skladba-b3-036": {
+  "ans": "c",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Slovenčina je slovanský, teda indoeurópsky jazyk.",
+  "note": ""
+ },
+ "sj-skladba-b3-037": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "vlastná znalosť",
+  "evidence": "Východoslovenské nárečia: bez dĺžok, prízvuk na predposlednej slabike.",
+  "note": "Neoverené v slovníku (slovníkový portál JÚĽŠ začal vyžadovať CAPTCHA, resp. zdroj sa nenašiel)."
+ },
+ "sj-skladba-b3-038": {
+  "ans": "c",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Zápisnica.",
+  "note": ""
+ },
+ "sj-skladba-b3-039": {
+  "ans": "d",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Neúplná veta; chýbajúce časti vyplývajú z kontextu otázky.",
+  "note": ""
+ }
+}

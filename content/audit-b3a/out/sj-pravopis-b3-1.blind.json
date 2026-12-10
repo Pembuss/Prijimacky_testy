@@ -1,0 +1,282 @@
+{
+ "sj-pravopis-b3-001": {
+  "ans": "c",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "výr (vták) s ý, vír (krútivý pohyb) s í.",
+  "note": ""
+ },
+ "sj-pravopis-b3-002": {
+  "ans": "a",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Správne je mlyn, teda „do mlyna“.",
+  "note": ""
+ },
+ "sj-pravopis-b3-003": {
+  "ans": "?",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Správne: Odvážni hasiči zachránili dve mačky, teda i, i, i, y. Po dlhej slabike „váž“ sa prípona kráti (odvážni, nie odvážní).",
+  "note": "Žiadna možnosť neobsahuje „i, i, i, y“; všetky štyri začínajú dlhou samohláskou (í alebo ý) v slove Odvážn-."
+ },
+ "sj-pravopis-b3-004": {
+  "ans": "a",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "systém s y; kilometer, diplom, cirkus s i.",
+  "note": ""
+ },
+ "sj-pravopis-b3-005": {
+  "ans": "d",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Nové Mesto nad Váhom; v ostatných chýbajú veľké písmená (Štiavnica, Nové, Nová).",
+  "note": ""
+ },
+ "sj-pravopis-b3-006": {
+  "ans": "b",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Slovenské rudohorie, Liptovský Mikuláš; vrchy a nížina sa píšu malým, Dolný Kubín veľkým K.",
+  "note": ""
+ },
+ "sj-pravopis-b3-007": {
+  "ans": "c",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "štúrovská generácia malým (vzťahové prídavné meno); Štúrova báseň veľkým.",
+  "note": ""
+ },
+ "sj-pravopis-b3-008": {
+  "ans": "d",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Správne „by som“ sa píše oddelene.",
+  "note": ""
+ },
+ "sj-pravopis-b3-009": {
+  "ans": "c",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Zápor slovesa byť v 3. os.: nie je.",
+  "note": ""
+ },
+ "sj-pravopis-b3-010": {
+  "ans": "a",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "z kopca (genitív), s košom (inštrumentál).",
+  "note": ""
+ },
+ "sj-pravopis-b3-011": {
+  "ans": "d",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Skratka to jest: t. j.",
+  "note": ""
+ },
+ "sj-pravopis-b3-012": {
+  "ans": "d",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Áno, pani učiteľka, úlohu som urobil, ale zošit som nechal doma: tri čiarky.",
+  "note": ""
+ },
+ "sj-pravopis-b3-013": {
+  "ans": "d",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "inteligencia, atmosféra, repertoár.",
+  "note": ""
+ },
+ "sj-pravopis-b3-014": {
+  "ans": "c",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Správne je skontrolovať.",
+  "note": ""
+ },
+ "sj-pravopis-b3-015": {
+  "ans": "b",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Výnimka z rytmického krátenia: vtáčí (vzor páví). Správne by bolo chválim, krásny, biela.",
+  "note": ""
+ },
+ "sj-pravopis-b3-016": {
+  "ans": "d",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Spodobovanie: [pretpoklat] (d pred p, d na konci slova).",
+  "note": ""
+ },
+ "sj-pravopis-b3-017": {
+  "ans": "c",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Na hranici slov pred samohláskou sa neznelá vyslovuje znelo: [pez a mačka].",
+  "note": ""
+ },
+ "sj-pravopis-b3-018": {
+  "ans": "b",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Pred znelou b sa k vyslovuje ako [g].",
+  "note": ""
+ },
+ "sj-pravopis-b3-019": {
+  "ans": "a",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "V cudzom slove univerzita sa n pred i vyslovuje tvrdo.",
+  "note": ""
+ },
+ "sj-pravopis-b3-020": {
+  "ans": "?",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "V domácich slovách sa de vyslovuje mäkko; platí to pre deti [ďeťi] a podľa môjho úsudku aj pre odev [oďeu̯]; jeden a vtedy sú tvrdé výnimky.",
+  "note": "Pravdepodobne dve správne možnosti (a: odev, d: deti). Výslovnosť slova odev som nenašiel doloženú v zdroji, treba preveriť v Pravidlách slovenskej výslovnosti."
+ },
+ "sj-pravopis-b3-021": {
+  "ans": "b",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "v na konci slabiky pred spoluhláskou: [kriu̯da].",
+  "note": ""
+ },
+ "sj-pravopis-b3-022": {
+  "ans": "b",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "hrádza = h, r, á, dz, a (5 hlások); džem 3, chyba 4, chata 4.",
+  "note": ""
+ },
+ "sj-pravopis-b3-023": {
+  "ans": "c",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "ne-u-ve-ri-teľ-ný = 6 slabík.",
+  "note": ""
+ },
+ "sj-pravopis-b3-024": {
+  "ans": "d",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Delenie po slabikách: bryn-dza (dz sa nerozdeľuje).",
+  "note": ""
+ },
+ "sj-pravopis-b3-025": {
+  "ans": "d",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "lúka, lokál množného čísla po dlhej slabike: lúkach.",
+  "note": ""
+ },
+ "sj-pravopis-b3-026": {
+  "ans": "d",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "pani, genitív množného čísla: paní.",
+  "note": ""
+ },
+ "sj-pravopis-b3-027": {
+  "ans": "d",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Mastné oká na polievke (oko -> oká); oči sú orgán zraku.",
+  "note": ""
+ },
+ "sj-pravopis-b3-028": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://slovnik.juls.savba.sk/?w=re%C4%8D",
+  "evidence": "OGS: reč reči rečí ž. (vzor kosť); pieseň piesne a posteľ -le idú podľa dlaň.",
+  "note": ""
+ },
+ "sj-pravopis-b3-029": {
+  "ans": "d",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "hotel sa skloňuje podľa vzoru dub (hotely), hoci lokál je v hoteli; kľúč, dážď, meč sú vzor stroj.",
+  "note": ""
+ },
+ "sj-pravopis-b3-030": {
+  "ans": "a",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "svieži: mäkké zakončenie kmeňa, vzor cudzí (po dlhej slabike krátené).",
+  "note": ""
+ },
+ "sj-pravopis-b3-031": {
+  "ans": "b",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Privlastňovacie prídavné meno, mužský životný plurál: matkini.",
+  "note": ""
+ },
+ "sj-pravopis-b3-032": {
+  "ans": "a",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Dôrazný akuzatív na začiatku vety: Mňa to nezaujíma.",
+  "note": ""
+ },
+ "sj-pravopis-b3-033": {
+  "ans": "a",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "medzi + akuzatív mužských osobných: troch chlapcov.",
+  "note": ""
+ },
+ "sj-pravopis-b3-034": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://slovnik.juls.savba.sk/?w=dvoje",
+  "evidence": "SSSJ: dvoje čísl. skupinová.",
+  "note": ""
+ },
+ "sj-pravopis-b3-035": {
+  "ans": "d",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "svitá je neosobné sloveso.",
+  "note": ""
+ },
+ "sj-pravopis-b3-036": {
+  "ans": "d",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Predminulý čas: bol som napísal.",
+  "note": ""
+ },
+ "sj-pravopis-b3-037": {
+  "ans": "d",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "okolo bez väzby s menom je príslovka.",
+  "note": ""
+ },
+ "sj-pravopis-b3-038": {
+  "ans": "d",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "vďaka + datív je predložka.",
+  "note": ""
+ },
+ "sj-pravopis-b3-039": {
+  "ans": "d",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "Vzťahové prídavné meno drevený sa nestupňuje.",
+  "note": ""
+ },
+ "sj-pravopis-b3-040": {
+  "ans": "c",
+  "how": "rule",
+  "src": "pravidlá spisovnej slovenčiny (PSP/výslovnosť), bez online citácie",
+  "evidence": "ďaleko – ďalej – najďalej.",
+  "note": ""
+ }
+}

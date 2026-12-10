@@ -1,0 +1,36 @@
+{
+ "pack": "en-vocab-b3-1",
+ "passages": {},
+ "questions": [
+  {
+   "id": "en-vocab-b3-026",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "The opposite of 'regular' is ......",
+   "opts": [
+    "unregular",
+    "inregular",
+    "irregular",
+    "disregular"
+   ],
+   "correct": "c",
+   "why": "Zápor od 'regular' sa tvorí predponou ir-: 'irregular'. Neplatí to však pre všetky slová na r- (napr. 'unreal')."
+  },
+  {
+   "id": "en-vocab-b3-045",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Complete the proverb: 'Actions speak louder than ......'",
+   "opts": [
+    "words",
+    "voices",
+    "songs",
+    "shouts"
+   ],
+   "correct": "a",
+   "why": "Príslovie 'Actions speak louder than words' hovorí, že skutky sú dôležitejšie ako slová."
+  }
+ ]
+}

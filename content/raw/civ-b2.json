@@ -164,7 +164,8 @@
     "tlačová správa"
    ],
    "a": 0,
-   "why": "Dezinformácia je úmyselne šírená nepravdivá informácia; ostatné sú bežné novinárske žánre."
+   "why": "Dezinformácia je úmyselne šírená nepravdivá informácia; ostatné sú bežné novinárske žánre.",
+   "grp": "rev-civ-023"
   },
   {
    "id": "civ-b2-011",
@@ -228,7 +229,8 @@
     "Luxembursko"
    ],
    "a": 0,
-   "why": "Zakladateľmi boli Belgicko, Francúzsko, Taliansko, Luxembursko, Nemecko a Nizozemsko; Dánsko vstúpilo roku 1973."
+   "why": "Zakladateľmi boli Belgicko, Francúzsko, Taliansko, Luxembursko, Nemecko a Nizozemsko; Dánsko vstúpilo roku 1973.",
+   "grp": "rev-civ-b2-014"
   },
   {
    "id": "civ-b2-015",
@@ -292,7 +294,8 @@
     "Aurel Stodola"
    ],
    "a": 1,
-   "why": "Šachový automat Turek zostrojil v roku 1770 Wolfgang Kempelen, rodák z Bratislavy."
+   "why": "Šachový automat Turek zostrojil v roku 1770 Wolfgang Kempelen, rodák z Bratislavy.",
+   "grp": "rev-civ-b2-018"
   },
   {
    "id": "civ-b2-019",

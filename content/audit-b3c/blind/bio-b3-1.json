@@ -1,0 +1,27 @@
+{
+ "pack": "bio-b3-1",
+ "cat": "bio",
+ "passages": {},
+ "questions": [
+  {
+   "id": "bio-b3-009",
+   "q": "Čo pri prehĺtaní zabraňuje tomu, aby sa potrava dostala do hrtana a priedušnice?",
+   "opts": [
+    "mäkké podnebie",
+    "hlasivková štrbina",
+    "štítna chrupka",
+    "hrtanová príchlopka"
+   ]
+  },
+  {
+   "id": "bio-b3-016",
+   "q": "Ktorá časť vnútorného ucha je spolu s predsieňovými vačkami dôležitá pre udržiavanie rovnováhy?",
+   "opts": [
+    "ušný bubienok",
+    "polkruhovité kanáliky",
+    "Eustachova trubica",
+    "slimák"
+   ]
+  }
+ ]
+}

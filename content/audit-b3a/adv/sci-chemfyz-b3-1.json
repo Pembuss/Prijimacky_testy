@@ -1,0 +1,600 @@
+{
+ "pack": "sci-chemfyz-b3-1",
+ "passages": {
+  "sci-chemfyz-b3:p1": "Žiačka zavesila kovový valček na silomer. Vo vzduchu silomer ukázal 4,5 N. Keď bol valček celý ponorený vo vode (a nedotýkal sa dna), silomer ukázal 3,5 N. Hustota vody je 1 000 kg/m³ a počítame s g = 10 N/kg.",
+  "sci-chemfyz-b3:p2": "At 20 °C, at most 36 g of salt A or 32 g of salt B can dissolve in 100 g of water. At 60 °C, at most 37 g of salt A or 110 g of salt B can dissolve in 100 g of water."
+ },
+ "questions": [
+  {
+   "id": "sci-chemfyz-b3-001",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "sci-chemfyz-b3:p1",
+   "q": "Aká veľká vztlaková sila pôsobí na ponorený valček?",
+   "opts": [
+    "3,5 N",
+    "4,5 N",
+    "1 N",
+    "8 N"
+   ],
+   "correct": "c",
+   "why": "Vztlaková sila je rozdiel údajov silomera: 4,5 N − 3,5 N = 1 N."
+  },
+  {
+   "id": "sci-chemfyz-b3-002",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "sci-chemfyz-b3:p1",
+   "q": "Aký je objem valčeka?",
+   "opts": [
+    "100 cm³",
+    "350 cm³",
+    "450 cm³",
+    "1 000 cm³"
+   ],
+   "correct": "a",
+   "why": "Fvz = V · ρ · g, teda V = 1 N : (1 000 kg/m³ · 10 N/kg) = 0,0001 m³ = 100 cm³."
+  },
+  {
+   "id": "sci-chemfyz-b3-003",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "sci-chemfyz-b3:p1",
+   "q": "Aká je hustota kovu, z ktorého je valček?",
+   "opts": [
+    "3,5 g/cm³",
+    "1 g/cm³",
+    "8 g/cm³",
+    "4,5 g/cm³"
+   ],
+   "correct": "d",
+   "why": "Hmotnosť valčeka je 0,45 kg = 450 g a objem 100 cm³, hustota je 4,5 g/cm³."
+  },
+  {
+   "id": "sci-chemfyz-b3-004",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "pid": "sci-chemfyz-b3:p2",
+   "q": "A pupil stirs 50 g of salt A into 100 g of water at 20 °C. How much of the salt remains undissolved?",
+   "opts": [
+    "36 g",
+    "14 g",
+    "18 g",
+    "13 g"
+   ],
+   "correct": "b",
+   "why": "Only 36 g of salt A can dissolve, so 50 g − 36 g = 14 g remains."
+  },
+  {
+   "id": "sci-chemfyz-b3-005",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 3,
+   "pid": "sci-chemfyz-b3:p2",
+   "q": "A saturated solution of salt B in 100 g of water is cooled from 60 °C to 20 °C. What mass of salt B crystallises?",
+   "opts": [
+    "110 g",
+    "78 g",
+    "32 g",
+    "74 g"
+   ],
+   "correct": "b",
+   "why": "At 20 °C only 32 g stays dissolved, so 110 g − 32 g = 78 g crystallises."
+  },
+  {
+   "id": "sci-chemfyz-b3-006",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 3,
+   "pid": "sci-chemfyz-b3:p2",
+   "q": "What is the largest mass of salt B that can dissolve in 250 g of water at 60 °C?",
+   "opts": [
+    "260 g",
+    "80 g",
+    "220 g",
+    "275 g"
+   ],
+   "correct": "d",
+   "why": "The mass is proportional to the amount of water: 2.5 × 110 g = 275 g."
+  },
+  {
+   "id": "sci-chemfyz-b3-007",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "q": "V 170 g vody sme rozpustili 30 g cukru. Koľko percent cukru (hmotnostných) obsahuje roztok?",
+   "opts": [
+    "15 %",
+    "17,6 %",
+    "30 %",
+    "85 %"
+   ],
+   "correct": "a",
+   "why": "Hmotnosť roztoku je 200 g, 30 g : 200 g = 15 %."
+  },
+  {
+   "id": "sci-chemfyz-b3-008",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "K 200 g 10 % roztoku soli prilejeme 300 g vody. Koľkopercentný roztok vznikne?",
+   "opts": [
+    "5 %",
+    "6,7 %",
+    "4 %",
+    "2 %"
+   ],
+   "correct": "c",
+   "why": "Soli je stále 20 g a roztok má 500 g, teda 20 : 500 = 4 %."
+  },
+  {
+   "id": "sci-chemfyz-b3-009",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Aká je relatívna molekulová hmotnosť kyseliny sírovej H₂SO₄? (Ar: H = 1, O = 16, S = 32)",
+   "opts": [
+    "49",
+    "66",
+    "50",
+    "98"
+   ],
+   "correct": "d",
+   "why": "Mr = 2 · 1 + 32 + 4 · 16 = 98."
+  },
+  {
+   "id": "sci-chemfyz-b3-010",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Atóm horčíka má protónové číslo 12. Koľko elektrónov má horečnatý katión Mg²⁺?",
+   "opts": [
+    "12",
+    "10",
+    "14",
+    "2"
+   ],
+   "correct": "b",
+   "why": "Katión s nábojom 2+ vznikol odovzdaním dvoch elektrónov: 12 − 2 = 10."
+  },
+  {
+   "id": "sci-chemfyz-b3-011",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Čím sa navzájom líšia atómy dvoch izotopov toho istého prvku?",
+   "opts": [
+    "počtom protónov v jadre",
+    "počtom elektrónov v obale",
+    "počtom neutrónov v jadre",
+    "nábojom atómového jadra"
+   ],
+   "correct": "c",
+   "why": "Izotopy majú rovnaké protónové číslo, ale rozdielny počet neutrónov."
+  },
+  {
+   "id": "sci-chemfyz-b3-012",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorá z uvedených látok je zložená z iónov, a nie z molekúl s kovalentnou väzbou?",
+   "opts": [
+    "fluorid draselný",
+    "oxid uhličitý",
+    "amoniak",
+    "chlór"
+   ],
+   "correct": "a",
+   "why": "Fluorid draselný je zlúčenina alkalického kovu s halogénom, ktorú tvoria ióny K⁺ a F⁻."
+  },
+  {
+   "id": "sci-chemfyz-b3-013",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Hliník má v oxide oxidačné číslo III a kyslík −II. Ktorý vzorec patrí oxidu hlinitému?",
+   "opts": [
+    "Al₂O₃",
+    "Al₃O₂",
+    "AlO₃",
+    "Al₂O"
+   ],
+   "correct": "a",
+   "why": "Súčet oxidačných čísel musí byť nula: 2 · (+3) + 3 · (−2) = 0."
+  },
+  {
+   "id": "sci-chemfyz-b3-014",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Po úprave rovnice Fe + O₂ → Fe₂O₃ na najmenšie celé čísla je súčet všetkých troch koeficientov:",
+   "opts": [
+    "6",
+    "7",
+    "9",
+    "11"
+   ],
+   "correct": "c",
+   "why": "Upravená rovnica je 4 Fe + 3 O₂ → 2 Fe₂O₃, súčet je 4 + 3 + 2 = 9."
+  },
+  {
+   "id": "sci-chemfyz-b3-015",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Pri výrobe železa prebieha reakcia Fe₂O₃ + 3 CO → 2 Fe + 3 CO₂. Ktorá látka sa pri nej oxiduje?",
+   "opts": [
+    "oxid železitý",
+    "oxid uhoľnatý",
+    "vznikajúce železo",
+    "oxid uhličitý"
+   ],
+   "correct": "b",
+   "why": "Uhlík v CO zvyšuje oxidačné číslo z II na IV, preto sa CO oxiduje (a oxid železitý sa redukuje)."
+  },
+  {
+   "id": "sci-chemfyz-b3-016",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré tvrdenie o katalyzátore chemickej reakcie je správne?",
+   "opts": [
+    "Zrýchľuje reakciu a celý sa pri nej spotrebuje.",
+    "Zvyšuje hmotnosť produktov, ktoré pri nej vznikajú.",
+    "Je vždy jednou z východiskových látok reakcie.",
+    "Zrýchľuje reakciu a sám sa v nej nespotrebuje."
+   ],
+   "correct": "d",
+   "why": "Katalyzátor mení rýchlosť reakcie a po reakcii ostáva chemicky nezmenený."
+  },
+  {
+   "id": "sci-chemfyz-b3-017",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý plyn spôsobí, že sa číra vápenná voda zakalí?",
+   "opts": [
+    "kyslík",
+    "vodík",
+    "oxid uhličitý",
+    "dusík"
+   ],
+   "correct": "c",
+   "why": "Oxid uhličitý reaguje s vápennou vodou a vzniká nerozpustný uhličitan vápenatý."
+  },
+  {
+   "id": "sci-chemfyz-b3-018",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý z uvedených kovov zo zriedenej kyseliny chlorovodíkovej nevytesní vodík?",
+   "opts": [
+    "zinok",
+    "meď",
+    "horčík",
+    "železo"
+   ],
+   "correct": "b",
+   "why": "Meď je ušľachtilejší kov ako vodík, preto ho z kyseliny nevytesní."
+  },
+  {
+   "id": "sci-chemfyz-b3-019",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý uhľovodík má v molekule dvojitú väzbu medzi atómami uhlíka?",
+   "opts": [
+    "etán",
+    "etín",
+    "metán",
+    "etén"
+   ],
+   "correct": "d",
+   "why": "Etén C₂H₄ patrí medzi alkény; etán má jednoduchú a etín trojitú väzbu."
+  },
+  {
+   "id": "sci-chemfyz-b3-020",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorým činidlom dokážeme prítomnosť škrobu v zemiaku?",
+   "opts": [
+    "jódovým roztokom",
+    "vápennou vodou",
+    "fenolftaleínom",
+    "destilovanou vodou"
+   ],
+   "correct": "a",
+   "why": "Škrob sa jódovým roztokom farbí na tmavomodro."
+  },
+  {
+   "id": "sci-chemfyz-b3-021",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Tvrdosť vody spôsobujú najmä rozpustené zlúčeniny:",
+   "opts": [
+    "sodíka a draslíka",
+    "vápnika a horčíka",
+    "medi a zinku",
+    "uhlíka a dusíka"
+   ],
+   "correct": "b",
+   "why": "Tvrdú vodu tvoria najmä rozpustené vápenaté a horečnaté soli."
+  },
+  {
+   "id": "sci-chemfyz-b3-022",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Na hojdačke sedí dieťa s tiažou 300 N vo vzdialenosti 1,5 m od osi. Ako ďaleko od osi na opačnej strane si musí sadnúť dospelý s tiažou 750 N, aby bola hojdačka v rovnováhe?",
+   "opts": [
+    "0,6 m",
+    "3,75 m",
+    "0,5 m",
+    "0,9 m"
+   ],
+   "correct": "a",
+   "why": "Momenty síl sa rovnajú: 300 · 1,5 = 750 · d, teda d = 0,6 m."
+  },
+  {
+   "id": "sci-chemfyz-b3-023",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Aký hydrostatický tlak je vo vode v hĺbke 2,5 m? (hustota vody 1 000 kg/m³, g = 10 N/kg)",
+   "opts": [
+    "2,5 kPa",
+    "250 kPa",
+    "25 kPa",
+    "4 kPa"
+   ],
+   "correct": "c",
+   "why": "p = h · ρ · g = 2,5 · 1 000 · 10 = 25 000 Pa."
+  },
+  {
+   "id": "sci-chemfyz-b3-024",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Drevený hranol s hustotou 600 kg/m³ pláva na vode s hustotou 1 000 kg/m³. Aká časť jeho objemu je ponorená?",
+   "opts": [
+    "dve pätiny",
+    "jedna šestina",
+    "päť šestín",
+    "tri pätiny"
+   ],
+   "correct": "d",
+   "why": "Pri plávaní je ponorená časť objemu rovná pomeru hustôt: 600 : 1 000 = 3/5."
+  },
+  {
+   "id": "sci-chemfyz-b3-025",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Koľko tepla prijmú 2 kg vody, keď sa zohrejú z 20 °C na 70 °C? (c = 4 200 J/(kg·°C))",
+   "opts": [
+    "588 kJ",
+    "210 kJ",
+    "168 kJ",
+    "420 kJ"
+   ],
+   "correct": "d",
+   "why": "Q = m · c · Δt = 2 · 4 200 · 50 = 420 000 J."
+  },
+  {
+   "id": "sci-chemfyz-b3-026",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ako sa dostáva teplo zo Slnka na Zem cez vesmírny priestor?",
+   "opts": [
+    "vedením",
+    "prúdením",
+    "žiarením",
+    "vyparovaním"
+   ],
+   "correct": "c",
+   "why": "Vo vákuu sa teplo nemôže šíriť vedením ani prúdením, len žiarením."
+  },
+  {
+   "id": "sci-chemfyz-b3-027",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Loptička voľne padá z výšky 10 m bez odporu vzduchu. V ktorej výške nad zemou je jej pohybová energia trikrát väčšia ako polohová?",
+   "opts": [
+    "2,5 m",
+    "3,3 m",
+    "5 m",
+    "7,5 m"
+   ],
+   "correct": "a",
+   "why": "Celková energia sa zachováva; ak Ek = 3Ep, polohová tvorí štvrtinu, teda výška je 10 : 4 = 2,5 m."
+  },
+  {
+   "id": "sci-chemfyz-b3-028",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 1,
+   "q": "A car is moving at 72 km/h. What is this speed in metres per second?",
+   "opts": [
+    "12 m/s",
+    "20 m/s",
+    "36 m/s",
+    "72 m/s"
+   ],
+   "correct": "b",
+   "why": "72 km/h = 72 000 m : 3 600 s = 20 m/s."
+  },
+  {
+   "id": "sci-chemfyz-b3-029",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 3,
+   "q": "Two trains are 210 km apart and move towards each other, one at 60 km/h and the other at 80 km/h. After what time do they meet?",
+   "opts": [
+    "1.5 hours",
+    "2.5 hours",
+    "3 hours",
+    "3.5 hours"
+   ],
+   "correct": "a",
+   "why": "The distance between them decreases by 140 km every hour: 210 : 140 = 1.5 h."
+  },
+  {
+   "id": "sci-chemfyz-b3-030",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "q": "A parcel is pulled along a straight floor at a constant speed. What is the resultant force on the parcel?",
+   "opts": [
+    "It acts forwards.",
+    "It acts backwards.",
+    "It equals its weight.",
+    "It is zero."
+   ],
+   "correct": "d",
+   "why": "With constant velocity the forces are balanced, so the resultant force is zero."
+  },
+  {
+   "id": "sci-chemfyz-b3-031",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 3,
+   "q": "Resistors of 6 Ω and 3 Ω are connected in parallel. What is their total resistance?",
+   "opts": [
+    "9 Ω",
+    "2 Ω",
+    "4.5 Ω",
+    "0.5 Ω"
+   ],
+   "correct": "b",
+   "why": "1/R = 1/6 + 1/3 = 1/2, so R = 2 Ω."
+  },
+  {
+   "id": "sci-chemfyz-b3-032",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "q": "A 2 kW electric kettle is switched on for 15 minutes. How much electrical energy does it use?",
+   "opts": [
+    "30 kWh",
+    "7.5 kWh",
+    "0.5 kWh",
+    "0.13 kWh"
+   ],
+   "correct": "c",
+   "why": "E = P · t = 2 kW · 0.25 h = 0.5 kWh."
+  },
+  {
+   "id": "sci-chemfyz-b3-033",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 3,
+   "q": "You clap in front of a high wall and hear the echo 2 s later. Sound travels at 340 m/s. How far away is the wall?",
+   "opts": [
+    "680 m",
+    "170 m",
+    "340 m",
+    "1 360 m"
+   ],
+   "correct": "c",
+   "why": "The sound travels to the wall and back, so the distance is 340 × 2 : 2 = 340 m."
+  },
+  {
+   "id": "sci-chemfyz-b3-034",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "q": "A short-sighted person cannot see distant objects clearly. Which lenses help to correct this?",
+   "opts": [
+    "converging (convex) lenses",
+    "diverging (concave) lenses",
+    "flat glass plates",
+    "triangular glass prisms"
+   ],
+   "correct": "b",
+   "why": "Concave lenses spread the rays slightly so that the image forms on the retina."
+  },
+  {
+   "id": "sci-chemfyz-b3-035",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "q": "During an eclipse of the Moon (a lunar eclipse), how are the three bodies arranged?",
+   "opts": [
+    "The Moon is between the Sun and the Earth.",
+    "The Sun is between the Earth and the Moon.",
+    "The Moon, Earth and Sun form a right angle.",
+    "The Earth is between the Sun and the Moon."
+   ],
+   "correct": "d",
+   "why": "The Earth is between the Sun and the Moon and its shadow falls on the Moon."
+  },
+  {
+   "id": "sci-chemfyz-b3-036",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which change makes an electromagnet stronger?",
+   "opts": [
+    "increasing the current in the coil",
+    "removing the iron core from the coil",
+    "using fewer turns of wire",
+    "switching off the power supply"
+   ],
+   "correct": "a",
+   "why": "A larger current in the coil produces a stronger magnetic field."
+  },
+  {
+   "id": "sci-chemfyz-b3-037",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 1,
+   "q": "A reaction that gives out heat to the surroundings is called:",
+   "opts": [
+    "endothermic",
+    "exothermic",
+    "neutral",
+    "physical"
+   ],
+   "correct": "b",
+   "why": "Exothermic reactions release heat."
+  },
+  {
+   "id": "sci-chemfyz-b3-038",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 3,
+   "q": "A clean iron nail is left in blue copper(II) sulfate solution. What can be observed after some time?",
+   "opts": [
+    "A white layer of salt forms on the nail.",
+    "The solution turns a darker shade of blue.",
+    "The nail dissolves and nothing else forms.",
+    "A reddish-brown layer forms on the nail."
+   ],
+   "correct": "d",
+   "why": "Iron is more reactive than copper, so copper is displaced and deposited on the nail."
+  },
+  {
+   "id": "sci-chemfyz-b3-039",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "q": "Yeast turns glucose into carbon dioxide and which other substance during alcoholic fermentation?",
+   "opts": [
+    "methane",
+    "starch",
+    "ethanol",
+    "acetic acid"
+   ],
+   "correct": "c",
+   "why": "Alcoholic fermentation of glucose produces ethanol and carbon dioxide."
+  }
+ ]
+}

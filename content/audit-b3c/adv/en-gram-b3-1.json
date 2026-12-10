@@ -1,0 +1,51 @@
+{
+ "pack": "en-gram-b3-1",
+ "passages": {},
+ "questions": [
+  {
+   "id": "en-gram-b3-020",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: I have two brothers, and ...... of them play basketball.",
+   "opts": [
+    "both",
+    "all",
+    "either",
+    "every"
+   ],
+   "correct": "a",
+   "why": "\"Both of them\" refers to two people and takes a plural verb (\"play\")."
+  },
+  {
+   "id": "en-gram-b3-030",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which sentence has the correct word order?",
+   "opts": [
+    "Always she is late for school.",
+    "She is late always for school.",
+    "She is always late for school.",
+    "She late is always for school."
+   ],
+   "correct": "c",
+   "why": "Adverbs of frequency usually go after the verb \"to be\"."
+  },
+  {
+   "id": "en-gram-b3-048",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: Lucy ...... have taken my keys; she was in London all week.",
+   "opts": [
+    "shouldn't",
+    "can't",
+    "needn't",
+    "must"
+   ],
+   "correct": "b",
+   "why": "\"Can't have\" + past participle expresses certainty that something did not happen."
+  }
+ ]
+}

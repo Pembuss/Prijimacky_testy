@@ -29,44 +29,75 @@ export function quotas(n: number, weights: Record<Cat, number> = CAT_WEIGHTS): R
   return out;
 }
 
+/** Aký podiel nového testu smú tvoriť otázky, na ktoré bola posledná odpoveď nesprávna. */
+export const WRONG_SHARE = 0.2;
+
+/** Posledná zodpovedaná odpoveď na každú otázku. Nezodpovedané sa nerátajú – ostávajú „nové“. */
+export type Answered = Map<string, { ok: boolean; at: string }>;
+
+/** `attempts` musia byť zoradené od najnovších. */
+export function answeredMap(bank: Map<string, Q>, attempts: { started_at: string; items?: TestItem[]; answers?: (number | null)[] }[]): Answered {
+  const m: Answered = new Map();
+  for (const a of attempts) {
+    a.items?.forEach((it, i) => {
+      const q = bank.get(it.id);
+      const ans = a.answers?.[i] ?? null;
+      if (!q || ans === null || m.has(it.id)) return;
+      m.set(it.id, { ok: isCorrect(q, it, ans), at: a.started_at });
+    });
+  }
+  return m;
+}
+
 /**
- * Zostaví test. Preferuje otázky, ktoré používateľ ešte nevidel (`seen`).
+ * Zostaví test. Poradie výberu v každej oblasti:
+ * 1. časť nesprávne zodpovedaných (spolu najviac WRONG_SHARE testu),
+ * 2. nové otázky (ešte nezodpovedané),
+ * 3. ak nové nestačia: ďalšie nesprávne a potom správne zodpovedané od najdávnejších.
  * Otázky viazané na jeden text držíme pri sebe.
  */
-export function buildTest(bank: Bank, mode: number, seen: Set<string>, weights?: Record<Cat, number>, forceCount?: number): TestItem[] {
+export function buildTest(bank: Bank, mode: number, hist: Answered, weights?: Record<Cat, number>, forceCount?: number): TestItem[] {
   const n = forceCount ?? questionCount(mode);
   const q = quotas(n, weights ?? CAT_WEIGHTS);
   const items: TestItem[] = [];
   const usedGrp = new Map<string, string>(); // skupina -> pid (otázky k rovnakému textu môžu ísť spolu)
   const grpOk = (x: Q) => !x.grp || !usedGrp.has(x.grp) || (!!x.pid && usedGrp.get(x.grp) === x.pid);
   const markGrp = (x: Q) => { if (x.grp && !usedGrp.has(x.grp)) usedGrp.set(x.grp, x.pid ?? ''); };
+
+  // opakované chyby sa rozdelia náhodne medzi oblasti, ktoré sú v teste
+  const repeat = new Set<string>();
+  const taken: Partial<Record<Cat, number>> = {};
+  let budget = Math.floor(n * WRONG_SHARE);
+  for (const x of shuffle(bank.questions.filter((x) => hist.get(x.id)?.ok === false && q[x.cat]))) {
+    if (!budget) break;
+    if ((taken[x.cat] ?? 0) >= q[x.cat]) continue;
+    repeat.add(x.id);
+    taken[x.cat] = (taken[x.cat] ?? 0) + 1;
+    budget--;
+  }
+
   for (const cat of CAT_ORDER) {
     const need = q[cat];
     if (!need) continue;
     const pool = bank.questions.filter((x) => x.cat === cat);
-    const unseen = shuffle(pool.filter((x) => !seen.has(x.id)));
-    const old = shuffle(pool.filter((x) => seen.has(x.id)));
+    const fresh = shuffle(pool.filter((x) => !hist.has(x.id)));
+    const wrong = shuffle(pool.filter((x) => hist.get(x.id)?.ok === false && !repeat.has(x.id)));
+    const known = shuffle(pool.filter((x) => hist.get(x.id)?.ok === true)).sort((a, b) => hist.get(a.id)!.at.localeCompare(hist.get(b.id)!.at));
     const chosen: Q[] = [];
     const used = new Set<string>();
-    for (const cand of [...unseen, ...old]) {
+    const add = (x: Q) => {
+      if (chosen.length >= need || used.has(x.id) || !grpOk(x)) return false;
+      chosen.push(x);
+      used.add(x.id);
+      markGrp(x);
+      return true;
+    };
+    pool.filter((x) => repeat.has(x.id)).forEach(add);
+    for (const cand of [...fresh, ...wrong, ...known]) {
       if (chosen.length >= need) break;
-      if (used.has(cand.id) || !grpOk(cand)) continue;
-      chosen.push(cand);
-      used.add(cand.id);
-      markGrp(cand);
-      if (cand.pid) {
-        // priťahujeme spolutextové otázky, aby text nebol len pre jednu otázku
-        const mates = shuffle(pool.filter((x) => x.pid === cand.pid && !used.has(x.id)));
-        for (const m of mates) {
-          if (chosen.length >= need) break;
-          if (!grpOk(m)) continue;
-          if (Math.random() < 0.8) {
-            chosen.push(m);
-            used.add(m.id);
-            markGrp(m);
-          }
-        }
-      }
+      if (!add(cand) || !cand.pid || hist.has(cand.id)) continue;
+      // priťahujeme spolutextové nové otázky, aby text nebol len pre jednu otázku
+      for (const m of shuffle(fresh.filter((x) => x.pid === cand.pid))) if (Math.random() < 0.8) add(m);
     }
     // zoradenie: najprv samostatné, potom texty pokope (zachová sa poradie skupín)
     const byPid = new Map<string, Q[]>();
@@ -113,9 +144,9 @@ export function fmtDate(iso: string): string {
 }
 
 /** Cvičenie z jednej oblasti (nezáleží na pomere predlohy). */
-export function buildArea(bank: Bank, area: Cat, count: number, seen: Set<string>): TestItem[] {
+export function buildArea(bank: Bank, area: Cat, count: number, hist: Answered): TestItem[] {
   const w = Object.fromEntries(CAT_ORDER.map((c) => [c, c === area ? 1 : 0])) as Record<Cat, number>;
-  return buildTest(bank, 0, seen, w, count);
+  return buildTest(bank, 0, hist, w, count);
 }
 
 /** Test zložený z otázok, ktoré používateľ naposledy zodpovedal zle. */
@@ -126,18 +157,9 @@ export function buildFromIds(bank: Bank, ids: string[], count: number): TestItem
     .map((id) => ({ id, order: shuffle([0, 1, 2, 3]) }));
 }
 
-/** ID otázok, na ktoré používateľ odpovedal zle a neskôr už nie správne. */
-export function wrongIds(bank: Map<string, Q>, attempts: { items?: TestItem[]; answers?: (number | null)[] }[]): string[] {
-  // attempts sú zoradené od najnovších; rozhoduje posledná odpoveď na otázku
-  const last = new Map<string, boolean>();
-  for (const a of attempts) {
-    a.items?.forEach((it, i) => {
-      const q = bank.get(it.id);
-      if (!q || last.has(it.id)) return;
-      last.set(it.id, isCorrect(q, it, a.answers?.[i] ?? null));
-    });
-  }
-  return [...last].filter(([, ok]) => !ok).map(([id]) => id);
+/** ID otázok, na ktoré bola posledná zodpovedaná odpoveď nesprávna. */
+export function wrongIds(bank: Map<string, Q>, attempts: Parameters<typeof answeredMap>[1]): string[] {
+  return [...answeredMap(bank, attempts)].filter(([, v]) => !v.ok).map(([id]) => id);
 }
 
 /** Úspešnosť podľa oblastí zo všetkých pokusov (0–1), alebo null ak je málo dát. */

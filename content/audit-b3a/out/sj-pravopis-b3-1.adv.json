@@ -1,0 +1,242 @@
+{
+ "sj-pravopis-b3-001": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Vo vysvetlení „Sova výr patrí medzi vybrané slová“ je nepresná formulácia: vybraným slovom je slovo „výr“, nie sova.",
+  "fix": "why: „Slovo výr (druh sovy) patrí medzi vybrané slová, kým vír (krútivý pohyb) sa píše s mäkkým i.“"
+ },
+ "sj-pravopis-b3-002": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b3-003": {
+  "v": "wrong_key",
+  "sev": 3,
+  "note": "Žiadna možnosť nie je správna: po dlhom á platí rytmický zákon, správne je „Odvážni“ (krátke i), ale kľúč b ponúka í (a ostatné ý/í). Kľúč je v rozpore aj s vlastným vysvetlením.",
+  "fix": "opts: „i, i, i, y“ (správna, namiesto „í, i, i, y“); dištraktory napr. „y, i, i, y“, „i, i, y, y“, „i, y, i, i“."
+ },
+ "sj-pravopis-b3-004": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b3-005": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b3-006": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b3-007": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b3-008": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b3-009": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b3-010": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b3-011": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b3-012": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b3-013": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b3-014": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b3-015": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b3-016": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b3-017": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b3-018": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b3-019": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b3-020": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b3-021": {
+  "v": "bad_stem",
+  "sev": 2,
+  "note": "Zadanie „V ktorom slove sa v spisovne vyslovuje ako…“ je nezrozumiteľné: hláska „v“ nie je označená a číta sa ako predložka.",
+  "fix": "q: „V ktorom slove sa spoluhláska „v“ spisovne vyslovuje ako obojperné [u̯], blízke krátkemu u?“"
+ },
+ "sj-pravopis-b3-022": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b3-023": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b3-024": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b3-025": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b3-026": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b3-027": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b3-028": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b3-029": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b3-030": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b3-031": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b3-032": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b3-033": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b3-034": {
+  "v": "ambiguous",
+  "sev": 2,
+  "note": "„Dvoje“ pri pomnožných (dvoje nožníc) plní funkciu základnej číslovky a skupinové číslovky sa v časti klasifikácií radia pod základné, preto je obhájiteľné aj d) „základná“.",
+  "fix": "Dištraktor „základná“ nahradiť slovom „druhová“."
+ },
+ "sj-pravopis-b3-035": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b3-036": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b3-037": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Skúmané slovo ani citovaná veta nie sú v úvodzovkách a otázka nemá otáznik.",
+  "fix": "q: „Aký slovný druh je slovo „okolo“ vo vete „Chlapec prebehol okolo a ani nepozdravil“?“"
+ },
+ "sj-pravopis-b3-038": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Skúmané slovo ani citovaná veta nie sú v úvodzovkách a otázka nemá otáznik.",
+  "fix": "q: „Aký slovný druh je slovo „vďaka“ vo vete „Vďaka tvojej rade som to zvládol“?“"
+ },
+ "sj-pravopis-b3-039": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b3-040": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

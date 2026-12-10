@@ -1,0 +1,606 @@
+{
+ "pack": "sj-pravopis-b3-1",
+ "passages": {},
+ "questions": [
+  {
+   "id": "sj-pravopis-b3-001",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Doplň i/y: Na starej veži sedel v..r a pod vežou sa krútil prachový v..r.",
+   "opts": [
+    "í – ý",
+    "ý – í",
+    "ý – ý",
+    "í – í"
+   ],
+   "correct": "b",
+   "why": "Sova výr patrí medzi vybrané slová, kým vír (krútivý pohyb) sa píše s mäkkým í."
+  },
+  {
+   "id": "sj-pravopis-b3-002",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "V ktorej vete je chyba v písaní i/y?",
+   "opts": [
+    "Starý otec nosil obilie do mlina.",
+    "Babka vila z kvetov pestrý veniec.",
+    "Vlk v noci vyl na okraji lesa.",
+    "Chlapec si umyl ruky mydlom."
+   ],
+   "correct": "a",
+   "why": "Mlyn je vybrané slovo, preto sa píše do mlyna. Viť veniec sa píše s i, výť (zavýjať) s y."
+  },
+  {
+   "id": "sj-pravopis-b3-003",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Doplň i/y vo vete: Odvážn.. hasič.. zachránil.. dve mačk...",
+   "opts": [
+    "ý, i, i, y",
+    "í, i, i, y",
+    "í, i, y, y",
+    "í, y, i, i"
+   ],
+   "correct": "b",
+   "why": "Správne je: Odvážni hasiči zachránili dve mačky."
+  },
+  {
+   "id": "sj-pravopis-b3-004",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 1,
+   "q": "V ktorom z týchto slov sa píše y?",
+   "opts": [
+    "c..rkus",
+    "k..lometer",
+    "s..stém",
+    "d..plom"
+   ],
+   "correct": "c",
+   "why": "Píše sa systém, ale cirkus, kilometer a diplom."
+  },
+  {
+   "id": "sj-pravopis-b3-005",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý názov mesta je napísaný správne?",
+   "opts": [
+    "Spišská nová Ves",
+    "Nové Mesto nad Váhom",
+    "Banská štiavnica",
+    "Kysucké nové Mesto"
+   ],
+   "correct": "b",
+   "why": "V názvoch obcí sa veľké písmeno píše vo všetkých slovách okrem predložiek."
+  },
+  {
+   "id": "sj-pravopis-b3-006",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "V ktorej možnosti sú oba zemepisné názvy napísané správne?",
+   "opts": [
+    "Štiavnické Vrchy, Spišská Nová Ves",
+    "Podunajská Nížina, Banská Štiavnica",
+    "Slovenské rudohorie, Liptovský Mikuláš",
+    "Východoslovenská nížina, Dolný kubín"
+   ],
+   "correct": "c",
+   "why": "V názvoch pohorí a nížin sa všeobecné slovo píše s malým písmenom, v názvoch miest sa všetky slová píšu s veľkým."
+  },
+  {
+   "id": "sj-pravopis-b3-007",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktoré spojenie je uprostred vety napísané správne?",
+   "opts": [
+    "Bernolákovská slovenčina",
+    "štúrova báseň",
+    "štúrovská generácia",
+    "Slovenská literatúra"
+   ],
+   "correct": "c",
+   "why": "Prídavné mená na -ský sa píšu s malým písmenom, privlastňovacie (Štúrova báseň) s veľkým."
+  },
+  {
+   "id": "sj-pravopis-b3-008",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "V ktorej vete je chyba v písaní slov spolu alebo zvlášť?",
+   "opts": [
+    "Nebol by som to nikomu povedal.",
+    "Prišiel, aby nám pomohol s prácou.",
+    "Keby si chcel, pomohol by si mi.",
+    "Rád bysom ti s tou úlohou pomohol."
+   ],
+   "correct": "d",
+   "why": "Tvary by som, by si sa píšu oddelene; spolu sa píše iba aby, keby a podobné spojky."
+  },
+  {
+   "id": "sj-pravopis-b3-009",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorý je správny záporný tvar slovesa byť v 3. osobe jednotného čísla?",
+   "opts": [
+    "nie je",
+    "nieje",
+    "neje",
+    "nie-je"
+   ],
+   "correct": "a",
+   "why": "Zápor slovesa byť v prítomnom čase sa tvorí časticou nie, ktorá sa píše osobitne."
+  },
+  {
+   "id": "sj-pravopis-b3-010",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Doplň správne predložky: Dedko zišiel ...... kopca ...... košom plným húb.",
+   "opts": [
+    "s – z",
+    "z – s",
+    "z – z",
+    "s – s"
+   ],
+   "correct": "b",
+   "why": "Z kopca je genitív (predložka z), s košom je inštrumentál (predložka s)."
+  },
+  {
+   "id": "sj-pravopis-b3-011",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá skratka spojenia to jest je napísaná správne?",
+   "opts": [
+    "t. j.",
+    "tj.",
+    "t.j",
+    "t. j"
+   ],
+   "correct": "a",
+   "why": "Skratka sa píše s bodkou za každým skráteným slovom a s medzerou: t. j."
+  },
+  {
+   "id": "sj-pravopis-b3-012",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Koľko čiarok treba doplniť do vety: Áno pani učiteľka úlohu som urobil ale zošit som nechal doma.",
+   "opts": [
+    "dve",
+    "štyri",
+    "jednu",
+    "tri"
+   ],
+   "correct": "d",
+   "why": "Áno, pani učiteľka, úlohu som urobil, ale zošit som nechal doma. Čiarkou sa oddeľuje častica, oslovenie a veta so spojkou ale."
+  },
+  {
+   "id": "sj-pravopis-b3-013",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "V ktorej možnosti sú všetky cudzie slová napísané správne?",
+   "opts": [
+    "inteligencia, atmosféra, repertoar",
+    "intelygencia, atmosféra, repertoár",
+    "inteligencia, atmosfera, repertoár",
+    "inteligencia, atmosféra, repertoár"
+   ],
+   "correct": "d",
+   "why": "Správne podoby sú inteligencia, atmosféra a repertoár."
+  },
+  {
+   "id": "sj-pravopis-b3-014",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré slovo je napísané nesprávne?",
+   "opts": [
+    "zhltnúť",
+    "stratiť",
+    "zbadať",
+    "zkontrolovať"
+   ],
+   "correct": "d",
+   "why": "Správne je skontrolovať, pred neznelou spoluhláskou k sa píše predpona s-."
+  },
+  {
+   "id": "sj-pravopis-b3-015",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Rytmický zákon má výnimky. V ktorom spojení sú dve dlhé slabiky za sebou napísané správne?",
+   "opts": [
+    "krásný deň",
+    "bielá stena",
+    "vtáčí spev",
+    "chválím ťa"
+   ],
+   "correct": "c",
+   "why": "Prídavné mená odvodené od názvov živočíchov (vzor páví) sa rytmickým zákonom neskracujú. Správne je krásny, biela, chválim."
+  },
+  {
+   "id": "sj-pravopis-b3-016",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ako sa spisovne vyslovuje slovo predpoklad?",
+   "opts": [
+    "[pretpoklat]",
+    "[predpoklad]",
+    "[pretpoklad]",
+    "[predpoklat]"
+   ],
+   "correct": "a",
+   "why": "Pred neznelou p sa d vyslovuje ako t a znelá spoluhláska na konci slova sa tiež mení na neznelú."
+  },
+  {
+   "id": "sj-pravopis-b3-017",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "V ktorom spojení sa posledná spoluhláska prvého slova spisovne vyslovuje znelo, hoci sa píše neznelá?",
+   "opts": [
+    "les pri ceste",
+    "pes a mačka",
+    "nos starého otca",
+    "hlas kukučky"
+   ],
+   "correct": "b",
+   "why": "Na hranici slov sa pred samohláskou neznelá spoluhláska mení na znelú: [pez a mačka]."
+  },
+  {
+   "id": "sj-pravopis-b3-018",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "V ktorom spojení sa predložka k vyslovuje ako [g]?",
+   "opts": [
+    "k stolu",
+    "k bráne",
+    "k potoku",
+    "k chate"
+   ],
+   "correct": "b",
+   "why": "Pred znelou spoluhláskou b sa k vyslovuje znelo; pred s, p a ch ostáva neznelé."
+  },
+  {
+   "id": "sj-pravopis-b3-019",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "V ktorom slove sa spoluhláska n pred i vyslovuje tvrdo?",
+   "opts": [
+    "univerzita",
+    "nitka",
+    "nízky",
+    "nikdy"
+   ],
+   "correct": "a",
+   "why": "V cudzích slovách, ako univerzita, sa n pred i vyslovuje tvrdo, v domácich slovách mäkko."
+  },
+  {
+   "id": "sj-pravopis-b3-020",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 1,
+   "q": "V ktorom slove sa spoluhláska d pred e vyslovuje mäkko (ako [ď])?",
+   "opts": [
+    "jeden",
+    "deti",
+    "vtedy",
+    "odev"
+   ],
+   "correct": "b",
+   "why": "V slove deti sa vyslovuje [ďeťi]; slová jeden, vtedy a odev majú tvrdé d."
+  },
+  {
+   "id": "sj-pravopis-b3-021",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "V ktorom slove sa v spisovne vyslovuje ako obojperná hláska [u̯], blízka krátkemu u?",
+   "opts": [
+    "krivda",
+    "voda",
+    "kvet",
+    "slovo"
+   ],
+   "correct": "a",
+   "why": "Na konci slabiky (kriv-da) sa v vyslovuje ako [u̯]; na začiatku slabiky znie ako [v]."
+  },
+  {
+   "id": "sj-pravopis-b3-022",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktoré slovo má presne päť hlások?",
+   "opts": [
+    "chata",
+    "hrádza",
+    "džem",
+    "chyba"
+   ],
+   "correct": "b",
+   "why": "Hrádza má hlásky h, r, á, dz, a. Spojenia ch, dz a dž označujú vždy jednu hlásku."
+  },
+  {
+   "id": "sj-pravopis-b3-023",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Koľko slabík má slovo neuveriteľný?",
+   "opts": [
+    "päť",
+    "štyri",
+    "šesť",
+    "sedem"
+   ],
+   "correct": "c",
+   "why": "Slabiky sú ne-u-ve-ri-teľ-ný."
+  },
+  {
+   "id": "sj-pravopis-b3-024",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré rozdelenie slova na konci riadka je správne?",
+   "opts": [
+    "bryn-dza",
+    "brynd-za",
+    "br-yndza",
+    "bryndz-a"
+   ],
+   "correct": "a",
+   "why": "Dz je jedna hláska, preto sa pri rozdeľovaní neoddeľuje d od z."
+  },
+  {
+   "id": "sj-pravopis-b3-025",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Doplň správny tvar: Na horských ...... (lúka) kvitli horce.",
+   "opts": [
+    "lúkách",
+    "lúkoch",
+    "lúkach",
+    "lúkam"
+   ],
+   "correct": "c",
+   "why": "Lokál množného čísla má pre rytmický zákon po dlhom ú krátku koncovku -ach."
+  },
+  {
+   "id": "sj-pravopis-b3-026",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Aký je genitív množného čísla slova pani?",
+   "opts": [
+    "pánov",
+    "paň",
+    "paniam",
+    "paní"
+   ],
+   "correct": "d",
+   "why": "Slovo pani sa v množnom čísle skloňuje: panie, paní, paniam."
+  },
+  {
+   "id": "sj-pravopis-b3-027",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Doplň správny tvar: Na hladine slepačej polievky sa ligotali mastné ......",
+   "opts": [
+    "oči",
+    "oká",
+    "očí",
+    "oka"
+   ],
+   "correct": "b",
+   "why": "Oká (na polievke, na sieti) sa skloňuje inak ako oči, ktorými vidíme."
+  },
+  {
+   "id": "sj-pravopis-b3-028",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktoré podstatné meno sa skloňuje podľa vzoru kosť?",
+   "opts": [
+    "pieseň",
+    "garáž",
+    "reč",
+    "posteľ"
+   ],
+   "correct": "c",
+   "why": "Reč má v genitíve a v nominatíve množného čísla tvar reči (vzor kosť); ostatné majú koncovku -e (vzor dlaň)."
+  },
+  {
+   "id": "sj-pravopis-b3-029",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré podstatné meno sa neskloňuje podľa vzoru stroj?",
+   "opts": [
+    "dážď",
+    "meč",
+    "kľúč",
+    "hotel"
+   ],
+   "correct": "d",
+   "why": "Hotel sa skloňuje podľa vzoru dub (v množnom čísle hotely)."
+  },
+  {
+   "id": "sj-pravopis-b3-030",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktoré prídavné meno sa skloňuje podľa vzoru cudzí?",
+   "opts": [
+    "svetlý",
+    "strýkov",
+    "svieži",
+    "smelý"
+   ],
+   "correct": "c",
+   "why": "Svieži má mäkké zakončenie (svieži, sviežeho) a skloňuje sa podľa vzoru cudzí."
+  },
+  {
+   "id": "sj-pravopis-b3-031",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorá veta je napísaná správne?",
+   "opts": [
+    "Matkiny bratia prišli na oslavu.",
+    "Matkine bratia prišli na oslavu.",
+    "Matkini bratia prišli na oslavu.",
+    "Matkiní bratia prišli na oslavu."
+   ],
+   "correct": "c",
+   "why": "Pri mužských osobách má privlastňovacie prídavné meno v nominatíve množného čísla koncovku -i."
+  },
+  {
+   "id": "sj-pravopis-b3-032",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Doplň správny tvar zámena ja: ...... to vôbec nezaujíma.",
+   "opts": [
+    "Ma",
+    "Mne",
+    "Mňa",
+    "Mi"
+   ],
+   "correct": "c",
+   "why": "Na začiatku vety sa v akuzatíve používa dlhý tvar mňa, príklonka ma tam stáť nemôže."
+  },
+  {
+   "id": "sj-pravopis-b3-033",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Doplň správny tvar číslovky: Odmenu rozdelili medzi ...... chlapcov.",
+   "opts": [
+    "traja",
+    "troch",
+    "tri",
+    "trom"
+   ],
+   "correct": "b",
+   "why": "Pri mužských osobách má číslovka tri v akuzatíve tvar troch."
+  },
+  {
+   "id": "sj-pravopis-b3-034",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Aký druh číslovky je slovo dvoje v spojení dvoje nožníc?",
+   "opts": [
+    "skupinová",
+    "radová",
+    "násobná",
+    "základná"
+   ],
+   "correct": "a",
+   "why": "Číslovky dvoje, troje sú skupinové a používajú sa napríklad pri pomnožných podstatných menách."
+  },
+  {
+   "id": "sj-pravopis-b3-035",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré sloveso je neosobné, teda nemôže mať pri sebe podmet vyjadrený osobou?",
+   "opts": [
+    "drieme",
+    "kráča",
+    "maľuje",
+    "svitá"
+   ],
+   "correct": "d",
+   "why": "Sloveso svitá pomenúva prírodný dej bez pôvodcu."
+  },
+  {
+   "id": "sj-pravopis-b3-036",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý slovesný tvar vyjadruje predminulý čas?",
+   "opts": [
+    "bol by som napísal",
+    "som bol napísaný",
+    "budem písať",
+    "bol som napísal"
+   ],
+   "correct": "d",
+   "why": "Predminulý čas sa tvorí z tvaru bol som a minulého príčastia; vyjadruje dej, ktorý predchádzal inému minulému deju."
+  },
+  {
+   "id": "sj-pravopis-b3-037",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Aký slovný druh je slovo okolo vo vete: Chlapec prebehol okolo a ani nepozdravil.",
+   "opts": [
+    "príslovka",
+    "predložka",
+    "častica",
+    "spojka"
+   ],
+   "correct": "a",
+   "why": "Slovo okolo sa tu neviaže s podstatným menom, ale určuje sloveso, preto je príslovkou."
+  },
+  {
+   "id": "sj-pravopis-b3-038",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Aký slovný druh je slovo vďaka vo vete: Vďaka tvojej rade som to zvládol.",
+   "opts": [
+    "podstatné meno",
+    "častica",
+    "príslovka",
+    "predložka"
+   ],
+   "correct": "d",
+   "why": "Slovo vďaka sa tu spája s datívom (tvojej rade) a plní úlohu predložky."
+  },
+  {
+   "id": "sj-pravopis-b3-039",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktoré prídavné meno sa nedá stupňovať?",
+   "opts": [
+    "tvrdý",
+    "tichý",
+    "mladý",
+    "drevený"
+   ],
+   "correct": "d",
+   "why": "Vzťahové prídavné meno drevený pomenúva materiál, ktorý nemá rozličnú mieru."
+  },
+  {
+   "id": "sj-pravopis-b3-040",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Aký je druhý stupeň príslovky ďaleko?",
+   "opts": [
+    "ďalej",
+    "ďalekejšie",
+    "ďalší",
+    "najďalej"
+   ],
+   "correct": "a",
+   "why": "Príslovka ďaleko sa stupňuje: ďaleko, ďalej, najďalej."
+  }
+ ]
+}

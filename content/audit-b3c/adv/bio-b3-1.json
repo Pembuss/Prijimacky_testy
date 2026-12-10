@@ -1,0 +1,36 @@
+{
+ "pack": "bio-b3-1",
+ "passages": {},
+ "questions": [
+  {
+   "id": "bio-b3-009",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Čo pri prehĺtaní zabraňuje tomu, aby sa potrava dostala do hrtana a priedušnice?",
+   "opts": [
+    "mäkké podnebie",
+    "štítna chrupka",
+    "hlasivková štrbina",
+    "hrtanová príchlopka"
+   ],
+   "correct": "d",
+   "why": "Hrtanová príchlopka (epiglottis) pri prehĺtaní zakryje vchod do hrtana."
+  },
+  {
+   "id": "bio-b3-016",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá časť vnútorného ucha je spolu s predsieňovými vačkami dôležitá pre udržiavanie rovnováhy?",
+   "opts": [
+    "polkruhovité kanáliky",
+    "Eustachova trubica",
+    "ušný bubienok",
+    "slimák"
+   ],
+   "correct": "a",
+   "why": "Polkruhovité kanáliky vnímajú otáčavé pohyby hlavy; slimák slúži na sluch."
+  }
+ ]
+}

@@ -1,0 +1,410 @@
+{
+ "pack": "bio-b3-1",
+ "cat": "bio",
+ "passages": {
+  "bio-b3:p1": "Žiačka skúmala, od čoho závisí, ako rýchlo kvasinky kvasia. Do štyroch rovnakých fliaš dala rovnaké množstvo kvasníc a vody a na hrdlo každej nasadila balónik. Do fľaše A pridala lyžicu cukru a použila vodu s teplotou 35 °C. Do fľaše B pridala lyžicu cukru a vodu s teplotou 5 °C. Do fľaše C dala vodu s teplotou 35 °C bez cukru. Do fľaše D dala lyžicu cukru a vriacu vodu. Po pol hodine bol balónik na fľaši A výrazne nafúknutý, na fľaši B len nepatrne a balóniky na fľašiach C a D ostali spľasnuté.",
+  "bio-b3:p2": "Na lúke žijú trávy, kobylky, žaby, užovky a myšiak. Kobylky spásajú trávu, žaby lovia kobylky, užovky sa živia žabami a myšiak loví užovky. Pri každom prechode na vyššiu úroveň potravového reťazca sa do tiel organizmov uloží len približne desatina energie z predchádzajúcej úrovne. Zvyšok sa väčšinou spotrebuje na životné procesy, unikne ako teplo alebo ostane v nestrávených zvyškoch.",
+  "bio-b3:p3": "When you stand up quickly after lying down for a long time, you may feel dizzy for a few seconds. Gravity pulls some of your blood down into your legs, so for a moment less blood returns to the heart and less reaches the brain. Sensors in the walls of some large arteries notice the drop in blood pressure. The nervous system then makes the heart beat faster and narrows some blood vessels, and the pressure soon returns to normal."
+ },
+ "questions": [
+  {
+   "id": "bio-b3-001",
+   "q": "Ktorá z uvedených štruktúr sa nachádza v rastlinnej aj v bakteriálnej bunke, ale v živočíšnej chýba?",
+   "opts": [
+    "chloroplast",
+    "bunkové jadro",
+    "bunková stena",
+    "mitochondria"
+   ]
+  },
+  {
+   "id": "bio-b3-002",
+   "q": "Muž s poruchou farebného videnia (recesívna alela na chromozóme X) a zdravá žena, ktorá túto alelu nemá, budú mať deti. Ktoré tvrdenie platí?",
+   "opts": [
+    "Synovia zdedia poruchu a dcéry budú vidieť farby normálne.",
+    "Polovica synov zdedí poruchu a dcéry nebudú prenášačky.",
+    "Dcéry budú prenášačky a synovia budú vidieť farby normálne.",
+    "Synovia aj dcéry budú mať poruchu farebného videnia."
+   ]
+  },
+  {
+   "id": "bio-b3-003",
+   "q": "Ktorá látka sa hromadí vo svaloch pri intenzívnej námahe, keď im nestačí prísun kyslíka?",
+   "opts": [
+    "kyselina mliečna",
+    "kyselina citrónová",
+    "kyselina chlorovodíková",
+    "kyselina močová"
+   ]
+  },
+  {
+   "id": "bio-b3-004",
+   "q": "Jeden rodič má krvnú skupinu AB a druhý krvnú skupinu 0. Aké krvné skupiny môžu mať ich deti?",
+   "opts": [
+    "iba A alebo B",
+    "iba AB alebo 0",
+    "A, B, AB alebo 0",
+    "iba AB"
+   ]
+  },
+  {
+   "id": "bio-b3-005",
+   "q": "Pacient po uštipnutí jedovatým hadom dostane sérum s hotovými protilátkami. O aký druh imunizácie ide?",
+   "opts": [
+    "pasívnu umelú",
+    "aktívnu prirodzenú",
+    "aktívnu umelú",
+    "pasívnu prirodzenú"
+   ]
+  },
+  {
+   "id": "bio-b3-006",
+   "q": "Prečo má človek žijúci dlhší čas vo vysokých horách v krvi viac červených krviniek než v nížine?",
+   "opts": [
+    "V chladnom vzduchu telo stráca teplo, preto ho musí krv rýchlejšie rozvádzať.",
+    "V horskom vzduchu je viac choroboplodných zárodkov, preto krv posilňuje obranu.",
+    "V nižšom tlaku sa rany hoja pomalšie, preto sa krv musí rýchlejšie zrážať.",
+    "V redšom vzduchu telo ťažšie získava kyslík, preto ho musí krv lepšie viazať."
+   ]
+  },
+  {
+   "id": "bio-b3-007",
+   "q": "Ktorá cieva vychádza z ľavej komory srdca?",
+   "opts": [
+    "pľúcnica",
+    "pľúcna žila",
+    "horná dutá žila",
+    "aorta"
+   ]
+  },
+  {
+   "id": "bio-b3-008",
+   "q": "Ktorý orgán patrí k miazgovej (lymfatickej) sústave a odstraňuje z krvi staré červené krvinky?",
+   "opts": [
+    "žlčník",
+    "slezina",
+    "pankreas",
+    "nadoblička"
+   ]
+  },
+  {
+   "id": "bio-b3-009",
+   "q": "Čo pri prehĺtaní zabraňuje tomu, aby sa potrava dostala do dýchacích ciest?",
+   "opts": [
+    "hlasivková štrbina",
+    "hrtanová príchlopka",
+    "mäkké podnebie",
+    "štítna chrupka"
+   ]
+  },
+  {
+   "id": "bio-b3-010",
+   "q": "Aká je úloha žlče pri trávení tukov?",
+   "opts": [
+    "prenáša vstrebané tuky z tenkého čreva krvou priamo do tukového tkaniva",
+    "okysľuje natrávenú potravu, aby v nej mohli pôsobiť enzýmy zo žalúdka",
+    "štiepi tuky na mastné kyseliny a glycerol pomocou vlastných enzýmov",
+    "rozptyľuje tuky na drobné kvapôčky, hoci neobsahuje tráviace enzýmy"
+   ]
+  },
+  {
+   "id": "bio-b3-011",
+   "q": "Ktoré tvrdenie o zuboch dospelého človeka je správne?",
+   "opts": [
+    "Úplný trvalý chrup má 20 zubov rovnako ako mliečny chrup.",
+    "Úplný trvalý chrup má 32 zubov vrátane zubov múdrosti.",
+    "Zubná korunka je ukrytá v zubnom lôžku čeľuste.",
+    "Zubná sklovina po poškodení postupne sama dorastá."
+   ]
+  },
+  {
+   "id": "bio-b3-012",
+   "q": "Ktorá látka sa v moči zdravého človeka za normálnych okolností prakticky nevyskytuje, pretože sa v obličkách vracia späť do krvi?",
+   "opts": [
+    "chlorid sodný",
+    "močovina",
+    "glukóza",
+    "voda"
+   ]
+  },
+  {
+   "id": "bio-b3-013",
+   "q": "Ktorá časť neurónu zvyčajne vedie vzruch smerom od tela bunky k ďalšej bunke?",
+   "opts": [
+    "jadro",
+    "receptor",
+    "dendrit",
+    "axón"
+   ]
+  },
+  {
+   "id": "bio-b3-014",
+   "q": "Po sladkom jedle stúpne hladina cukru v krvi. Ako na to zareaguje organizmus zdravého človeka?",
+   "opts": [
+    "Vylúči sa glukagón a z glykogénu v pečeni sa uvoľní ďalšia glukóza do krvi.",
+    "Vylúči sa adrenalín a glukóza sa v obličkách premení na zásobný škrob.",
+    "Vylúči sa inzulín a časť glukózy sa uloží v pečeni a svaloch ako glykogén.",
+    "Vylúči sa tyroxín a nadbytočná glukóza sa v pľúcach premení na bielkoviny."
+   ]
+  },
+  {
+   "id": "bio-b3-015",
+   "q": "Človek prejde z jasného slnka do tmavej pivnice a po chvíli začne rozoznávať obrysy predmetov. Čo k tomu prispieva?",
+   "opts": [
+    "Zrenice sa rozšíria a obraz sa začne tvoriť na slepej škvrne.",
+    "Zrenice sa rozšíria a v sietnici sa zvýši citlivosť tyčiniek.",
+    "Zrenice sa zúžia a v sietnici sa zvýši citlivosť čapíkov.",
+    "Zrenice sa zúžia a šošovka začne vyrábať vlastné svetlo."
+   ]
+  },
+  {
+   "id": "bio-b3-016",
+   "q": "Ktorý orgán vnútorného ucha je spolu s predsieňovými vačkami dôležitý pre udržiavanie rovnováhy?",
+   "opts": [
+    "slimák",
+    "Eustachova trubica",
+    "ušný bubienok",
+    "polkruhovité kanáliky"
+   ]
+  },
+  {
+   "id": "bio-b3-017",
+   "q": "Ako sa nazýva kosť, ktorá spája hrudnú kosť s lopatkou?",
+   "opts": [
+    "krížová kosť",
+    "vretenná kosť",
+    "kľúčna kosť",
+    "ramenná kosť"
+   ]
+  },
+  {
+   "id": "bio-b3-018",
+   "q": "Prečo sa kosti starých ľudí ľahšie lámu než kosti detí?",
+   "opts": [
+    "Obsahujú pomerne menej minerálnych látok, a preto sú ohybnejšie.",
+    "Obsahujú pomerne menej organických látok, a preto sú krehkejšie.",
+    "Obsahujú viac chrupkového tkaniva, a preto sú mäkšie a slabšie.",
+    "Obsahujú viac červenej kostnej drene, a preto sú vo vnútri duté."
+   ]
+  },
+  {
+   "id": "bio-b3-019",
+   "q": "Rastlina má kvety s tromi alebo šiestimi okvetnými lístkami, listy s rovnobežnou žilnatinou a zväzkovité korene. Ktorá rastlina zodpovedá tomuto opisu?",
+   "opts": [
+    "jabloň",
+    "slnečnica",
+    "fazuľa",
+    "tulipán"
+   ]
+  },
+  {
+   "id": "bio-b3-020",
+   "q": "Ktorá z uvedených častí rastliny je v skutočnosti premenená stonka?",
+   "opts": [
+    "hrachový úponok",
+    "zemiaková hľuza",
+    "cibuľová šupina",
+    "mrkvový koreň"
+   ]
+  },
+  {
+   "id": "bio-b3-021",
+   "q": "Čím sa huby zásadne líšia od zelených rastlín?",
+   "opts": [
+    "Nemajú bunkovú stenu a vedia sa aktívne pohybovať.",
+    "Nevykonávajú fotosyntézu a živiny prijímajú z okolia.",
+    "Vyrábajú si organické látky bez potreby svetla a vody.",
+    "Nemajú bunkové jadro a množia sa len delením buniek."
+   ]
+  },
+  {
+   "id": "bio-b3-022",
+   "q": "Ktorý z uvedených živočíchov patrí medzi plazy?",
+   "opts": [
+    "slepúch",
+    "salamandra",
+    "rosnička",
+    "mlok"
+   ]
+  },
+  {
+   "id": "bio-b3-023",
+   "q": "Ktorý znak je spoločný pre všetok dospelý hmyz?",
+   "opts": [
+    "dýchanie pomocou pľúcnych vačkov",
+    "dva páry blanitých krídel",
+    "telo zložené z hlavohrude a bruška",
+    "tri páry článkovaných nôh"
+   ]
+  },
+  {
+   "id": "bio-b3-024",
+   "q": "What is the hard outer layer that covers the crown of a tooth called?",
+   "opts": [
+    "tendon",
+    "enamel",
+    "cartilage",
+    "marrow"
+   ]
+  },
+  {
+   "id": "bio-b3-025",
+   "q": "What do we call the strong cords that attach muscles to bones?",
+   "opts": [
+    "arteries",
+    "ligaments",
+    "tendons",
+    "nerves"
+   ]
+  },
+  {
+   "id": "bio-b3-026",
+   "q": "Compared with the air we breathe in, the air we breathe out contains:",
+   "opts": [
+    "less oxygen and more carbon dioxide",
+    "no oxygen and only carbon dioxide",
+    "more oxygen and more carbon dioxide",
+    "less oxygen and less carbon dioxide"
+   ]
+  },
+  {
+   "id": "bio-b3-027",
+   "pid": "bio-b3:p1",
+   "q": "Prečo sa balónik na fľaši A nafúkol?",
+   "opts": [
+    "cukor pri rozpúšťaní vo vode uvoľnil rozpustený dusík",
+    "teplá voda sa postupne celá premenila na vodnú paru",
+    "kvasinky pri fotosyntéze uvoľňovali do fľaše kyslík",
+    "kvasinky pri kvasení cukru uvoľňovali oxid uhličitý"
+   ]
+  },
+  {
+   "id": "bio-b3-028",
+   "pid": "bio-b3:p1",
+   "q": "Porovnaním ktorých dvoch fliaš žiačka správne zistí vplyv cukru na kvasenie?",
+   "opts": [
+    "A a B",
+    "B a C",
+    "C a D",
+    "A a C"
+   ]
+  },
+  {
+   "id": "bio-b3-029",
+   "pid": "bio-b3:p1",
+   "q": "Čo je najpravdepodobnejším vysvetlením výsledku vo fľaši D?",
+   "opts": [
+    "kvasinky potrebovali viac než pol hodiny",
+    "vo vriacej vode sa cukor nerozpustí",
+    "plyn z fľaše D sa rozpustil v balóniku",
+    "vysoká teplota kvasinky usmrtila"
+   ]
+  },
+  {
+   "id": "bio-b3-030",
+   "pid": "bio-b3:p2",
+   "q": "Koľko článkov má potravový reťazec opísaný v texte a ktorý organizmus je v ňom konzumentom druhého rádu?",
+   "opts": [
+    "štyri články; kobylka",
+    "päť článkov; žaba",
+    "štyri články; žaba",
+    "päť článkov; užovka"
+   ]
+  },
+  {
+   "id": "bio-b3-031",
+   "pid": "bio-b3:p2",
+   "q": "Ak trávy obsahujú 10 000 jednotiek energie, koľko z nich sa podľa pravidla v texte uloží v telách žiab?",
+   "opts": [
+    "približne 1 000 jednotiek",
+    "približne 100 jednotiek",
+    "približne 3 000 jednotiek",
+    "približne 10 jednotiek"
+   ]
+  },
+  {
+   "id": "bio-b3-032",
+   "pid": "bio-b3:p2",
+   "q": "Čo by sa na lúke najpravdepodobnejšie stalo krátko po vyhynutí väčšiny žiab, ak by sa nič iné nezmenilo?",
+   "opts": [
+    "Ubudlo by trávy aj kobyliek a pribudlo by užoviek.",
+    "Ubudlo by kobyliek a trávy by začalo pribúdať.",
+    "Pribudlo by užoviek a kobyliek by začalo ubúdať.",
+    "Pribudlo by kobyliek a trávy by začalo ubúdať."
+   ]
+  },
+  {
+   "id": "bio-b3-033",
+   "pid": "bio-b3:p3",
+   "q": "According to the text, why may a person feel dizzy after standing up quickly?",
+   "opts": [
+    "For a moment the heart stops beating.",
+    "The lungs take in less oxygen than usual.",
+    "For a moment the brain receives less blood.",
+    "The legs send too much blood to the brain."
+   ]
+  },
+  {
+   "id": "bio-b3-034",
+   "pid": "bio-b3:p3",
+   "q": "Which of these happens FIRST after a person stands up, according to the text?",
+   "opts": [
+    "Some blood vessels become narrower.",
+    "Blood collects in the legs.",
+    "Sensors detect a fall in blood pressure.",
+    "The heart begins to beat faster."
+   ]
+  },
+  {
+   "id": "bio-b3-035",
+   "pid": "bio-b3:p3",
+   "q": "The word “drop” in the sentence about the sensors means:",
+   "opts": [
+    "an accidental fall to the ground",
+    "a decrease",
+    "a small amount of liquid",
+    "a sudden increase"
+   ]
+  },
+  {
+   "id": "bio-b3-036",
+   "q": "Na aké číslo tiesňového volania sa na Slovensku volá priamo záchranná zdravotná služba?",
+   "opts": [
+    "158",
+    "155",
+    "159",
+    "150"
+   ]
+  },
+  {
+   "id": "bio-b3-037",
+   "q": "Spolužiak si pri páde pravdepodobne zlomil predlaktie. Ako mu správne pomôžeš?",
+   "opts": [
+    "znehybníš ruku vrátane susedných kĺbov a zabezpečíš ošetrenie",
+    "miesto zlomeniny rozmasíruješ a necháš ho rukou pohybovať",
+    "opatrne ťahom narovnáš kosť do pôvodnej polohy a obviažeš ju",
+    "priložíš na rameno škrtidlo a necháš ho ruku zavesiť voľne"
+   ]
+  },
+  {
+   "id": "bio-b3-038",
+   "q": "Ktoré z uvedených ochorení spôsobuje vírus?",
+   "opts": [
+    "chrípka",
+    "salmonelóza",
+    "lymská borelióza",
+    "tetanus"
+   ]
+  },
+  {
+   "id": "bio-b3-039",
+   "q": "Ktorý minerálny prvok je súčasťou hemoglobínu a jeho nedostatok môže viesť k chudokrvnosti?",
+   "opts": [
+    "fluór",
+    "draslík",
+    "jód",
+    "železo"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "pack": "sj-skladba-b3-1",
+ "cat": "sj",
+ "passages": {
+  "sj-skladba-b3:p1": "Keď Hanka otvorila starú truhlicu na povale, ovanula ju vôňa levandule. Navrchu ležal denník, ktorý si písala jej prababička. Hanka ho opatrne vzala do rúk. Čítala až do súmraku, hoci ju mama už dvakrát volala na večeru."
+ },
+ "questions": [
+  {
+   "id": "sj-skladba-b3-003",
+   "pid": "sj-skladba-b3:p1",
+   "q": "Text sa skladá zo štyroch viet (každá sa končí bodkou). Koľko z nich je súvetí a koľko jednoduchých viet?",
+   "opts": [
+    "tri súvetia a jedna jednoduchá veta",
+    "štyri súvetia, ani jedna jednoduchá veta",
+    "jedno súvetie a tri jednoduché vety",
+    "dve súvetia a dve jednoduché vety"
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-019",
+   "q": "Ktorá časť súvetia „Keď sme dorazili, zistili sme, že obchod je zatvorený“ je hlavnou vetou?",
+   "opts": [
+    "zistili sme, že obchod je zatvorený",
+    "zistili sme",
+    "Keď sme dorazili",
+    "že obchod je zatvorený"
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-023",
+   "q": "Ktoré tvrdenie najlepšie vystihuje, čím sa výklad líši od úvahy?",
+   "opts": [
+    "Vyjadruje najmä osobné pocity a dojmy autora z javu.",
+    "Objektívne vysvetľuje podstatu javu a jeho súvislosti.",
+    "Rozpráva príbeh so zápletkou v časovej postupnosti.",
+    "Podáva len stručné údaje o mieste a čase udalosti."
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-030",
+   "q": "Ktorá spoluhláska tvorí so spoluhláskou h pár znelá – neznelá?",
+   "opts": [
+    "g",
+    "ch",
+    "k",
+    "f"
+   ]
+  },
+  {
+   "id": "sj-skladba-b3-031",
+   "q": "Ktorí dvaja vierozvestcovia prišli v roku 863 na Veľkú Moravu?",
+   "opts": [
+    "Konštantín a Metod",
+    "Gorazd a Kliment",
+    "Cyril a Gorazd",
+    "Metod a Kliment"
+   ]
+  }
+ ]
+}

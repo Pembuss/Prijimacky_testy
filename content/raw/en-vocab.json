@@ -528,7 +528,8 @@
     "boringly"
    ],
    "a": 0,
-   "why": "-ing opisuje vlastnosť veci (nudný film); -ed pocit osoby."
+   "why": "-ing opisuje vlastnosť veci (nudný film); -ed pocit osoby.",
+   "grp": "rev-en-gram-011"
   },
   {
    "id": "en-vocab-034",
@@ -544,7 +545,8 @@
     "for"
    ],
    "a": 1,
-   "why": "good at = dobrý v."
+   "why": "good at = dobrý v.",
+   "grp": "rev-en-gram-069"
   },
   {
    "id": "en-vocab-035",
@@ -560,7 +562,8 @@
     "about"
    ],
    "a": 2,
-   "why": "interested in = zaujímať sa o."
+   "why": "interested in = zaujímať sa o.",
+   "grp": "rev-en-gram-068"
   },
   {
    "id": "en-vocab-036",
@@ -576,7 +579,8 @@
     "of"
    ],
    "a": 3,
-   "why": "afraid of = báť sa niečoho."
+   "why": "afraid of = báť sa niečoho.",
+   "grp": "rev-en-gram-067"
   },
   {
    "id": "en-vocab-037",
@@ -656,7 +660,8 @@
     "on"
    ],
    "a": 0,
-   "why": "look forward to + -ing = tešiť sa na."
+   "why": "look forward to + -ing = tešiť sa na.",
+   "grp": "rev-en-gram-b2-025"
   },
   {
    "id": "en-vocab-042",

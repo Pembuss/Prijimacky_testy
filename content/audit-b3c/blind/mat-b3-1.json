@@ -1,0 +1,17 @@
+{
+ "pack": "mat-b3-1",
+ "cat": "mat",
+ "passages": {},
+ "questions": [
+  {
+   "id": "mat-b3-020",
+   "q": "The pattern of letters MATHSMATHSMATHS... keeps repeating. Which letter is in the 2028th position?",
+   "opts": [
+    "A",
+    "M",
+    "T",
+    "H"
+   ]
+  }
+ ]
+}

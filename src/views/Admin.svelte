@@ -5,6 +5,8 @@
   import { CAT_NAMES, CAT_ORDER, KIND_NAMES } from '../lib/types';
   import { exportProgress } from '../lib/export';
   import type { Attempt, Cat, Profile } from '../lib/types';
+  import Progress from '../lib/Progress.svelte';
+  import Invite from '../lib/Invite.svelte';
 
   let tab = $state<'progress' | 'users' | 'questions'>('progress');
   let reports = $state<api.Report[]>([]);
@@ -39,6 +41,27 @@
     return { u, all, at, avg, counts, cats, totalSec, last: at[0]?.started_at };
   }));
   const current = $derived(byUser.find((x) => x.u.id === sel));
+  // otázky a odpovede vybraného žiaka (pre graf a pokrytie)
+  let hist = $state<{ uid: string; rows: Attempt[] } | null>(null);
+  $effect(() => {
+    const uid = sel;
+    if (!uid) return;
+    api.adminUserHistory(uid).then((rows) => { if (sel === uid) hist = { uid, rows }; }).catch((e) => (err = 'Načítanie histórie zlyhalo: ' + (e as Error).message));
+  });
+  const validHist = $derived.by(() => {
+    if (!current || hist?.uid !== current.u.id) return null;
+    const ok = new Set(current.at.map((a) => a.id));
+    return hist.rows.filter((a) => ok.has(a.id));
+  });
+  let invite = $state<{ username: string; name: string; password: string } | null>(null);
+  async function sendInvite(u: Profile) {
+    if (!confirm(`Pre ${u.username} sa vygeneruje NOVÉ heslo a doterajšie prestane platiť. Pokračovať?`)) return;
+    const password = randomPw();
+    try {
+      await api.adminResetPassword(u.id, password);
+      invite = { username: u.username, name: u.display_name || u.username, password }; err = '';
+    } catch (e) { err = (e as Error).message; }
+  }
   const fmtTotal = (sec: number) => {
     const m = Math.round(sec / 60);
     return m < 60 ? `${m} min` : `${Math.floor(m / 60)} h ${String(m % 60).padStart(2, '0')} min`;
@@ -77,15 +100,18 @@
     } catch (e2) { err = (e2 as Error).message; }
   }
 
-  function genPw() {
+  function randomPw() {
     const w = 'abcdefghjkmnpqrstuvwxyz23456789';
-    nu.password = Array.from(crypto.getRandomValues(new Uint8Array(8)), (b) => w[b % w.length]).join('');
+    return Array.from(crypto.getRandomValues(new Uint8Array(8)), (b) => w[b % w.length]).join('');
   }
+  const genPw = () => (nu.password = randomPw());
   async function create(e: Event) {
     e.preventDefault(); busy = true; msg = ''; err = '';
     try {
       await api.adminCreateUser(nu.username, nu.password, nu.display_name);
-      msg = `Účet „${nu.username}“ vytvorený. Heslo: ${nu.password} (zapíš si ho – znova sa už nezobrazí).`;
+      const username = nu.username.trim().toLowerCase();
+      msg = `Účet „${username}“ vytvorený.`;
+      invite = { username, name: nu.display_name || username, password: nu.password };
       nu = { username: '', display_name: '', password: '' };
       await load();
     } catch (e2) { err = (e2 as Error).message; }
@@ -165,6 +191,8 @@
           {#each Object.entries(current.counts).sort((a, b) => +a[0] - +b[0]) as [m, n]}<span class="pill" style="margin-right:4px">{m} min × {n}</span>{/each}
         </div>
       </div>
+      {#if !validHist}<div class="card muted">Načítavam priebeh…</div>
+      {:else if validHist.length}<Progress attempts={validHist} />{/if}
       <div class="card">
         <h3 style="margin-top:0">Úspešnosť podľa oblastí (spolu)</h3>
         {#each CAT_ORDER as c}
@@ -241,13 +269,15 @@
         <tbody>
           {#each users as u}
             <tr><td>{u.username}</td><td>{u.display_name ?? ''}</td><td>{u.role}</td><td>{u.created_at ? fmtDate(u.created_at) : ''}</td>
-              <td class="row">{#if u.role !== 'admin'}<button class="btn alt sm" onclick={() => reset(u)}>Zmeniť heslo</button><button class="btn danger sm" onclick={() => del(u)}>Zmazať</button>{/if}</td></tr>
+              <td class="row">{#if u.role !== 'admin'}<button class="btn sm" onclick={() => sendInvite(u)}>Poslať pozvánku</button><button class="btn alt sm" onclick={() => reset(u)}>Zmeniť heslo</button><button class="btn danger sm" onclick={() => del(u)}>Zmazať</button>{/if}</td></tr>
           {/each}
         </tbody>
       </table>
     </div>
   {/if}
 </div>
+
+{#if invite}<Invite {...invite} onclose={() => (invite = null)} />{/if}
 
 {#if pending}
   {@const a = pending.a}

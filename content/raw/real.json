@@ -487,7 +487,8 @@
     "Váh"
    ],
    "a": 3,
-   "why": "Váh meria okolo 400 km a je najdlhšou riekou na území Slovenska."
+   "why": "Váh meria okolo 400 km a je najdlhšou riekou na území Slovenska.",
+   "grp": "rev-real-028"
   },
   {
    "id": "real-029",
@@ -519,7 +520,8 @@
     "Ukrajina"
    ],
    "a": 1,
-   "why": "Slovensko hraničí s Českom, Poľskom, Ukrajinou, Maďarskom a Rakúskom."
+   "why": "Slovensko hraničí s Českom, Poľskom, Ukrajinou, Maďarskom a Rakúskom.",
+   "grp": "rev-real-030"
   },
   {
    "id": "real-031",
@@ -535,7 +537,8 @@
     "Slovenské rudohorie"
    ],
    "a": 1,
-   "why": "Najvyššie hory Slovenska patria do Vysokých Tatier."
+   "why": "Najvyššie hory Slovenska patria do Vysokých Tatier.",
+   "grp": "rev-real-031"
   },
   {
    "id": "real-032",
@@ -695,7 +698,7 @@
     "Belianska jaskyňa"
    ],
    "a": 1,
-   "why": "Dobšinská ľadová jaskyňa je súčasťou lokality svetového dedičstva UNESCO Jaskyne Aggteleckého krasu a Slovenského krasu."
+   "why": "Dobšinská ľadová jaskyňa je súčasťou lokality svetového dedičstva UNESCO Jaskyne Aggtelekského krasu a Slovenského krasu."
   },
   {
    "id": "real-042",
@@ -903,7 +906,8 @@
     "Ján Kollár"
    ],
    "a": 1,
-   "why": "Prvú kodifikáciu vypracoval Anton Bernolák."
+   "why": "Prvú kodifikáciu vypracoval Anton Bernolák.",
+   "grp": "rev-real-054"
   },
   {
    "id": "real-055",
@@ -1065,7 +1069,8 @@
     "Wolfgang Kempelen"
    ],
    "a": 3,
-   "why": "Šachový automat zostrojil Wolfgang Kempelen."
+   "why": "Šachový automat zostrojil Wolfgang Kempelen.",
+   "grp": "rev-civ-b2-018"
   },
   {
    "id": "real-065",
@@ -1113,7 +1118,8 @@
     "Heligónka"
    ],
    "a": 2,
-   "why": "Fujara a jej hudba sú v zozname nehmotného dedičstva UNESCO."
+   "why": "Fujara a jej hudba sú v zozname nehmotného dedičstva UNESCO.",
+   "grp": "rev-real-067"
   },
   {
    "id": "real-068",
@@ -1162,7 +1168,8 @@
     "Zber hrozna na jeseň"
    ],
    "a": 0,
-   "why": "Dožinky sú sviatkom ukončenia žatvy."
+   "why": "Dožinky sú sviatkom ukončenia žatvy.",
+   "grp": "rev-real-070"
   },
   {
    "id": "real-071",
@@ -1195,7 +1202,8 @@
     "Bryndza"
    ],
    "a": 1,
-   "why": "Parenica je parený syr zvinutý do tvaru špirály."
+   "why": "Parenica je parený syr zvinutý do tvaru špirály.",
+   "grp": "rev-real-072"
   },
   {
    "id": "real-073",
@@ -1227,7 +1235,8 @@
     "Janko Matúška"
    ],
    "a": 3,
-   "why": "Text hymny napísal Janko Matúška (1844)."
+   "why": "Text hymny napísal Janko Matúška (1844).",
+   "grp": "rev-real-074"
   },
   {
    "id": "real-075",
@@ -1275,7 +1284,8 @@
     "Záhorácke, gemerské, zemplínske"
    ],
    "a": 1,
-   "why": "Slovenské nárečia sa delia na západoslovenské, stredoslovenské a východoslovenské."
+   "why": "Slovenské nárečia sa delia na západoslovenské, stredoslovenské a východoslovenské.",
+   "grp": "rev-real-077"
   },
   {
    "id": "real-078",
@@ -1323,7 +1333,8 @@
     "The Slovak Ore Mountains"
    ],
    "a": 2,
-   "why": "The highest peaks are in the High Tatras."
+   "why": "The highest peaks are in the High Tatras.",
+   "grp": "rev-real-031"
   },
   {
    "id": "real-081",
@@ -1339,7 +1350,8 @@
     "Hungary"
    ],
    "a": 1,
-   "why": "Slovakia borders the Czech Republic, Poland, Ukraine, Hungary and Austria."
+   "why": "Slovakia borders the Czech Republic, Poland, Ukraine, Hungary and Austria.",
+   "grp": "rev-real-030"
   },
   {
    "id": "real-082",
@@ -1484,7 +1496,8 @@
     "A drink made from juniper"
    ],
    "a": 2,
-   "why": "Parenica is a steamed, smoked cheese rolled into a spiral."
+   "why": "Parenica is a steamed, smoked cheese rolled into a spiral.",
+   "grp": "rev-real-072"
   },
   {
    "id": "real-091",
@@ -1549,7 +1562,8 @@
     "A flower festival in spring"
    ],
    "a": 1,
-   "why": "Dožinky celebrate the end of the harvest."
+   "why": "Dožinky celebrate the end of the harvest.",
+   "grp": "rev-real-070"
   },
   {
    "id": "real-095",
@@ -1614,7 +1628,8 @@
     "A fast dance for couples"
    ],
    "a": 0,
-   "why": "The fujara is a large traditional pipe played by shepherds."
+   "why": "The fujara is a large traditional pipe played by shepherds.",
+   "grp": "rev-real-067"
   },
   {
    "id": "real-099",

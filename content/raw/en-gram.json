@@ -176,7 +176,8 @@
     "boringly"
    ],
    "a": 0,
-   "why": "Tvar -ing opisuje, čo vyvoláva pocit (film), -ed opisuje, kto ho cíti."
+   "why": "Tvar -ing opisuje, čo vyvoláva pocit (film), -ed opisuje, kto ho cíti.",
+   "grp": "rev-en-gram-011"
   },
   {
    "id": "en-gram-012",
@@ -1072,7 +1073,8 @@
     "about"
    ],
    "a": 2,
-   "why": "Závislá predložka: afraid of."
+   "why": "Závislá predložka: afraid of.",
+   "grp": "rev-en-gram-067"
   },
   {
    "id": "en-gram-068",
@@ -1088,7 +1090,8 @@
     "in"
    ],
    "a": 3,
-   "why": "Závislá predložka: interested in."
+   "why": "Závislá predložka: interested in.",
+   "grp": "rev-en-gram-068"
   },
   {
    "id": "en-gram-069",
@@ -1104,7 +1107,8 @@
     "with"
    ],
    "a": 1,
-   "why": "Závislá predložka: good at."
+   "why": "Závislá predložka: good at.",
+   "grp": "rev-en-gram-069"
   },
   {
    "id": "en-gram-070",

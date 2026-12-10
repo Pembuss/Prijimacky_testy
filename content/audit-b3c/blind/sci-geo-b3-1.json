@@ -1,0 +1,17 @@
+{
+ "pack": "sci-geo-b3-1",
+ "cat": "sci",
+ "passages": {},
+ "questions": [
+  {
+   "id": "sci-geo-b3-009",
+   "q": "Ktorá z týchto vodných nádrží zadržiava najväčší objem vody?",
+   "opts": [
+    "Veľká Domaša",
+    "Zemplínska šírava",
+    "Liptovská Mara",
+    "Ružín"
+   ]
+  }
+ ]
+}

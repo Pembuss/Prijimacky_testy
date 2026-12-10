@@ -173,7 +173,8 @@
     "Váh"
    ],
    "a": 3,
-   "why": "Váh (viac ako 400 km) je najdlhšia rieka na Slovensku."
+   "why": "Váh (viac ako 400 km) je najdlhšia rieka na Slovensku.",
+   "grp": "rev-real-028"
   },
   {
    "id": "sci-geo-b2-011",
@@ -365,7 +366,8 @@
     "Taliansko"
    ],
    "a": 3,
-   "why": "Zakladajúcimi štátmi boli Belgicko, Francúzsko, Nemecko, Taliansko, Luxembursko a Nizozemsko. Dánsko a Írsko vstúpili 1973, Španielsko 1986."
+   "why": "Zakladajúcimi štátmi boli Belgicko, Francúzsko, Nemecko, Taliansko, Luxembursko a Nizozemsko. Dánsko a Írsko vstúpili 1973, Španielsko 1986.",
+   "grp": "rev-civ-b2-014"
   },
   {
    "id": "sci-geo-b2-023",

@@ -1,0 +1,37 @@
+{
+ "civ-b3-005": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://sk.wikisource.org/wiki/Ústava_Slovenskej_republiky",
+  "evidence": "Výsledky referenda sú platné, ak sa na ňom zúčastnila nadpolovičná väčšina oprávnených voličov",
+  "note": "1 900 000 / 4 000 000 = 47,5 %"
+ },
+ "civ-b3-013": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "1000*1.05^2 = 1102.5",
+  "note": ""
+ },
+ "civ-b3-020": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://www.dictionary.com/browse/deepfake",
+  "evidence": "Video, v ktorom je tvár či hlas upravený pomocou AI tak, aby pôsobil autenticky (parafráza).",
+  "note": ""
+ },
+ "civ-b3-025": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage civ-b3:p3",
+  "evidence": "spolužiak video uložil a zverejnil znova, hoci ho Nina zmazala",
+  "note": ""
+ },
+ "civ-b3-039": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage civ-b3:p2",
+  "evidence": "the label does not mean that the whole difference goes to the farmers",
+  "note": ""
+ }
+}

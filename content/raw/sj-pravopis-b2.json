@@ -229,11 +229,11 @@
    "opts": [
     "[odťiaľ]",
     "[otďiaľ]",
-    "[otťiaľ]",
+    "[oťťiaľ]",
     "[oďiaľ]"
    ],
    "a": 2,
-   "why": "Znelá hláska d sa pred neznelou ť vyslovuje neznelo, preto [otťiaľ]."
+   "why": "Znelé d sa pred neznelým ť mení na neznelé ť (spodobovanie znelosti aj mäkkosti), preto [oťťiaľ]."
   },
   {
    "id": "sj-pravopis-b2-015",

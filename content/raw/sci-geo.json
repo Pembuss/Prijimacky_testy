@@ -638,7 +638,8 @@
     "Kráľova hoľa"
    ],
    "a": 1,
-   "why": "Najvyšším vrchom Slovenska je Gerlachovský štít vo Vysokých Tatrách."
+   "why": "Najvyšším vrchom Slovenska je Gerlachovský štít vo Vysokých Tatrách.",
+   "grp": "rev-real-b2-010"
   },
   {
    "id": "sci-geo-039",
@@ -670,7 +671,8 @@
     "Poprad"
    ],
    "a": 1,
-   "why": "Košicami preteká rieka Hornád."
+   "why": "Košicami preteká rieka Hornád.",
+   "grp": "rev-real-b2-011"
   },
   {
    "id": "sci-geo-041",
@@ -1182,7 +1184,8 @@
     "Brussels"
    ],
    "a": 3,
-   "why": "The European Commission is based in Brussels."
+   "why": "The European Commission is based in Brussels.",
+   "grp": "rev-civ-042"
   },
   {
    "id": "sci-geo-073",

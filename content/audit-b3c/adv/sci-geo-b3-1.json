@@ -1,0 +1,21 @@
+{
+ "pack": "sci-geo-b3-1",
+ "passages": {},
+ "questions": [
+  {
+   "id": "sci-geo-b3-009",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá z týchto vodných nádrží zadržiava najväčší objem vody?",
+   "opts": [
+    "Liptovská Mara",
+    "Zemplínska šírava",
+    "Veľká Domaša",
+    "Ružín"
+   ],
+   "correct": "a",
+   "why": "Liptovská Mara na Váhu má objem asi 360 miliónov m³, oveľa viac ako ostatné tri uvedené nádrže."
+  }
+ ]
+}

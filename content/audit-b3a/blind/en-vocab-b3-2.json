@@ -1,0 +1,267 @@
+{
+ "pack": "en-vocab-b3-2",
+ "cat": "en",
+ "passages": {},
+ "questions": [
+  {
+   "id": "en-vocab-b3-027",
+   "q": "Doplň.  He ...... the instructions and pressed the wrong button. (understand)",
+   "opts": [
+    "disunderstood",
+    "misunderstanded",
+    "ununderstood",
+    "misunderstood"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-028",
+   "q": "Doplň.  It was very ...... of you to bring me my homework when I was ill. (think)",
+   "opts": [
+    "thoughtless",
+    "thinkable",
+    "thoughtful",
+    "thinking"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-029",
+   "q": "Doplň.  The factory pays its ...... on the last day of each month. (employ)",
+   "opts": [
+    "employings",
+    "employers",
+    "employments",
+    "employees"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-030",
+   "q": "Doplň.  Our results look poor in ...... with theirs. (compare)",
+   "opts": [
+    "comparing",
+    "comparation",
+    "comparison",
+    "comparative"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-031",
+   "q": "Doplň.  The accident was ......; nobody could have prevented it. (avoid)",
+   "opts": [
+    "unavoidable",
+    "avoidance",
+    "unavoided",
+    "avoidable"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-032",
+   "q": "Doplň.  My sister is so ...... that it takes her an hour to choose a T-shirt. (decide)",
+   "opts": [
+    "indecisive",
+    "decisive",
+    "decided",
+    "undecisive"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-033",
+   "q": "Which word is closest in meaning to 'purchase'?",
+   "opts": [
+    "order",
+    "buy",
+    "sell",
+    "borrow"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-034",
+   "q": "Which word means the opposite of 'expand'?",
+   "opts": [
+    "spread",
+    "shrink",
+    "stretch",
+    "swell"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-035",
+   "q": "Which word means the opposite of 'arrogant'?",
+   "opts": [
+    "confident",
+    "humble",
+    "proud",
+    "rude"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-036",
+   "q": "Which word is closest in meaning to 'obstinate'?",
+   "opts": [
+    "forgetful",
+    "stubborn",
+    "curious",
+    "obedient"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-037",
+   "q": "Which word means the opposite of 'accidental'?",
+   "opts": [
+    "careless",
+    "sudden",
+    "unexpected",
+    "deliberate"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-038",
+   "q": "Doplň.  Everybody came to the party ...... Peter, who was ill.",
+   "opts": [
+    "excerpt",
+    "accept",
+    "expect",
+    "except"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-039",
+   "q": "Doplň.  The twins look so alike that I can hardly ...... them apart.",
+   "opts": [
+    "say",
+    "talk",
+    "speak",
+    "tell"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-040",
+   "q": "Doplň.  Keep the ...... in case you want to return the shoes.",
+   "opts": [
+    "reception",
+    "recipe",
+    "record",
+    "receipt"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-041",
+   "q": "Doplň.  Julia is a very ...... girl and often cries when she hears a sad song.",
+   "opts": [
+    "sensible",
+    "sensational",
+    "senseless",
+    "sensitive"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-042",
+   "q": "Doplň.  He ...... the keys on the table and left the room.",
+   "opts": [
+    "lay",
+    "laid",
+    "lain",
+    "lied"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-043",
+   "q": "Doplň.  The price of fresh vegetables usually ...... in winter.",
+   "opts": [
+    "rouses",
+    "raises",
+    "arises",
+    "rises"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-044",
+   "q": "What does the word 'eventually' mean?",
+   "opts": [
+    "from time to time",
+    "in the end",
+    "at once",
+    "possibly"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-045",
+   "q": "Doplň.  Complete the proverb: 'Actions speak louder than ......'",
+   "opts": [
+    "shouts",
+    "songs",
+    "voices",
+    "words"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-046",
+   "q": "What does 'to feel under the weather' mean?",
+   "opts": [
+    "to feel slightly ill",
+    "to be in a cheerful mood",
+    "to be afraid of storms",
+    "to feel too hot outside"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-047",
+   "q": "If somebody is 'pulling your leg', they are ......",
+   "opts": [
+    "helping you",
+    "joking with you",
+    "copying you",
+    "hurrying you"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-048",
+   "q": "What does somebody mean by saying 'The ball is in your court'?",
+   "opts": [
+    "It is too late to change anything now.",
+    "You are the most popular person here.",
+    "It is your turn to act or decide.",
+    "You have broken the rules of a game."
+   ]
+  },
+  {
+   "id": "en-vocab-b3-049",
+   "q": "What does 'to beat about the bush' mean?",
+   "opts": [
+    "to search for something everywhere",
+    "to win a competition very easily",
+    "to avoid saying something directly",
+    "to work very hard without any rest"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-050",
+   "q": "If two people 'see eye to eye', they ......",
+   "opts": [
+    "stare at each other",
+    "compete with each other",
+    "meet very often",
+    "agree with each other"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-051",
+   "q": "What does 'to take something with a pinch of salt' mean?",
+   "opts": [
+    "to make it sound more exciting",
+    "to remember it for a long time",
+    "not to believe it completely",
+    "to accept it with great pleasure"
+   ]
+  },
+  {
+   "id": "en-vocab-b3-052",
+   "q": "What does 'to burn the midnight oil' mean?",
+   "opts": [
+    "to waste a lot of money on small things",
+    "to study or work late into the night",
+    "to destroy something old and useless",
+    "to get up very early in the morning"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "pack": "en-gram-b3-1",
+ "cat": "en",
+ "passages": {},
+ "questions": [
+  {
+   "id": "en-gram-b3-020",
+   "q": "Complete: I have two brothers, and ...... of them play basketball.",
+   "opts": [
+    "every",
+    "all",
+    "either",
+    "both"
+   ]
+  },
+  {
+   "id": "en-gram-b3-030",
+   "q": "Which sentence has the correct word order?",
+   "opts": [
+    "She is late always for school.",
+    "She is always late for school.",
+    "Always she is late for school.",
+    "She late is always for school."
+   ]
+  },
+  {
+   "id": "en-gram-b3-048",
+   "q": "Complete: Lucy ...... have taken my keys; she was in London all week.",
+   "opts": [
+    "must",
+    "can't",
+    "shouldn't",
+    "needn't"
+   ]
+  }
+ ]
+}

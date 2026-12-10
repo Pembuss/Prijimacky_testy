@@ -175,7 +175,7 @@
         "slnko"
       ],
       "a": 2,
-      "why": "Podmet je „uhol“ (kto, čo prezrádza?); „tanca“ je k nemu neshodný prívlastok."
+      "why": "Podmet je „uhol“ (kto, čo prezrádza?); „tanca“ je k nemu nezhodný prívlastok."
     },
     {
       "id": "sj-skladba-b2-011",
@@ -220,7 +220,7 @@
       "q": "Vo vete „Starám sa o mladšieho brata.“ je spojenie „o mladšieho brata“:",
       "opts": [
         "predmet",
-        "neshodný prívlastok",
+        "nezhodný prívlastok",
         "doplnok",
         "príslovkové určenie príčiny"
       ],
@@ -609,7 +609,8 @@
         "Martin Hattala"
       ],
       "a": 2,
-      "why": "Prvú kodifikáciu (bernolákovčinu) vypracoval Anton Bernolák, jej základy položil v roku 1787."
+      "why": "Prvú kodifikáciu (bernolákovčinu) vypracoval Anton Bernolák, jej základy položil v roku 1787.",
+      "grp": "rev-real-054"
     },
     {
       "id": "sj-skladba-b2-038",
@@ -617,7 +618,7 @@
       "sub": "vývin spisovnej slovenčiny",
       "lang": "sk",
       "diff": 2,
-      "q": "Ako sa nazýva úprava štúrovskej spisovnej slovenčiny z roku 1851?",
+      "q": "Ako sa nazýva úprava štúrovskej spisovnej slovenčiny z rokov 1851 – 1852?",
       "opts": [
         "Bernolákova kodifikácia",
         "Hodžovo-Hattalova reforma",
@@ -625,7 +626,8 @@
         "Šafárikova reforma"
       ],
       "a": 1,
-      "why": "Úpravu štúrovskej slovenčiny z roku 1851 vypracovali Michal Miloslav Hodža a Martin Hattala."
+      "why": "Úpravu štúrovskej slovenčiny z rokov 1851 – 1852 vypracovali Michal Miloslav Hodža a Martin Hattala.",
+      "grp": "rev-sj-skladba-b2-038"
     },
     {
       "id": "sj-skladba-b2-039",

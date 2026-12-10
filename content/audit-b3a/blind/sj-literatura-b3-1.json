@@ -1,0 +1,404 @@
+{
+ "pack": "sj-literatura-b3-1",
+ "cat": "sj",
+ "passages": {
+  "sj-literatura-b3:p1": "Ty tichá studnička\nna okraji lúky,\nchladila si v lete\nmojej mamy ruky.\nKeď raz ustatý\nzídem z diaľnej púte,\nčakaj ma, studnička,\npri tom vŕbovom prúte.",
+  "sj-literatura-b3:p2": "Starý Ondrej sedel na lavičke a v dlani prevracal hrdzavý kľúč. Pred šiestimi desaťročiami ním ako chlapec zamykal holubník, ktorý mu postavil otec. Raz zabudol dvierka otvorené a holuby uleteli. Celý deň ich volal a večer si od hanby netrúfal prísť k stolu. Otec mu vtedy nevynadal, len mu podal krajec chleba a povedal, že na dvierka už určite nezabudne. Ondrej sa usmial, vstal a šiel sa pozrieť, či vnúčik zavrel králikáreň.",
+  "sj-literatura-b3:p3": "12. marca\nDnes som po prvý raz stála na javisku. Kolená sa mi triasli a prvú vetu som zo seba skôr vydýchla než povedala. Potom mi Zuzka z hľadiska ukázala zdvihnutý palec a zrazu to išlo. Večer sa mama pýtala, či som sa bála. Povedala som, že vôbec nie. Tebe však klamať nemusím.",
+  "sj-literatura-b3:p4": "Pán Kmeť celý týždeň hundral, že mu susedov chlapec chodí po záhrade. V sobotu si naňho počkal za šopou s pripravenou prísnou rečou. Chlapec preliezol plot, vytiahol z tašky fľašu s vodou a opatrne polial vädnúce priesady, na ktoré pán Kmeť pre boľavý chrbát nestačil. Starý pán chvíľu stál, potom si odkašľal a šiel postaviť vodu na čaj."
+ },
+ "questions": [
+  {
+   "id": "sj-literatura-b3-001",
+   "pid": "sj-literatura-b3:p1",
+   "q": "Ako sa nazýva básnický prostriedok, ktorým sa lyrický subjekt v texte obracia na studničku?",
+   "opts": [
+    "apostrofa",
+    "zvukomaľba",
+    "prirovnanie",
+    "epifora"
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-002",
+   "pid": "sj-literatura-b3:p1",
+   "q": "Aký rým majú verše básne?",
+   "opts": [
+    "striedavý (abab)",
+    "prerušovaný (abcb)",
+    "obkročný (abba)",
+    "združený (aabb)"
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-003",
+   "pid": "sj-literatura-b3:p1",
+   "q": "Čo sa dá z básne vyvodiť o lyrickom subjekte?",
+   "opts": [
+    "Práve sa vrátil domov z dlhej a únavnej cesty.",
+    "Spomína, ako mame sám nosieval vodu zo studne.",
+    "Chce navždy odísť z kraja, kde ho nič nedrží.",
+    "Predstavuje si návrat na miesto späté s mamou."
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-004",
+   "pid": "sj-literatura-b3:p2",
+   "q": "Ktorý kompozičný postup autor v ukážke využíva, keď sa od prítomnosti vracia k udalosti z detstva?",
+   "opts": [
+    "retrospektívny",
+    "paralelný",
+    "chronologický",
+    "rámcový dialóg"
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-005",
+   "pid": "sj-literatura-b3:p2",
+   "q": "Ktorá vec v ukážke spája Ondrejovu prítomnosť so spomienkou na detstvo?",
+   "opts": [
+    "stará lavička",
+    "otvorená králikáreň",
+    "hrdzavý kľúč",
+    "krajec chleba"
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-006",
+   "pid": "sj-literatura-b3:p2",
+   "q": "Ako možno na základe ukážky charakterizovať Ondrejovho otca?",
+   "opts": [
+    "prísny a výbušný",
+    "úzkostlivý a nedôverčivý",
+    "ľahostajný a zaneprázdnený",
+    "trpezlivý a chápavý"
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-007",
+   "pid": "sj-literatura-b3:p2",
+   "q": "Čo najskôr naznačuje posledná veta ukážky?",
+   "opts": [
+    "Ondrej sa chystá znova začať chovať holuby.",
+    "Ondrej chce vnúčika potrestať za neporiadok.",
+    "Skúsenosť z detstva v Ondrejovi stále žije.",
+    "Ondrej vnúčikovi v ničom celkom nedôveruje."
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-008",
+   "pid": "sj-literatura-b3:p3",
+   "q": "O aký útvar ide v ukážke?",
+   "opts": [
+    "denníkový zápis",
+    "cestopisná reportáž",
+    "úradný list",
+    "divadelný dialóg"
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-009",
+   "pid": "sj-literatura-b3:p3",
+   "q": "Koho oslovuje pisateľka v poslednej vete ukážky?",
+   "opts": [
+    "svoj denník",
+    "kamarátku Zuzku",
+    "svoju mamu",
+    "režiséra hry"
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-010",
+   "pid": "sj-literatura-b3:p3",
+   "q": "Čo vyplýva z ukážky o pocitoch dievčaťa pri vystúpení?",
+   "opts": [
+    "Bála sa, hoci to pred mamou poprela.",
+    "Nebála sa, ako povedala aj svojej mame.",
+    "Strach mala až večer po predstavení.",
+    "Bála sa o Zuzku, ktorá sedela v hľadisku."
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-011",
+   "pid": "sj-literatura-b3:p4",
+   "q": "Ktorá časť ukážky tvorí jej pointu, teda nečakané rozuzlenie?",
+   "opts": [
+    "chvíľa, keď pán Kmeť čakal za šopou",
+    "príprava prísnej reči na sobotňajšie ráno",
+    "týždňové hundranie pána Kmeťa na suseda",
+    "odhalenie, prečo chlapec chodí do záhrady"
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-012",
+   "pid": "sj-literatura-b3:p4",
+   "q": "Prečo šiel pán Kmeť na konci postaviť vodu na čaj?",
+   "opts": [
+    "Hnev vystriedala vďačnosť a chcel chlapca pohostiť.",
+    "Po dlhom čakaní za šopou mu bolo veľmi zima.",
+    "Chcel získať čas a svoju prísnu reč si doplniť.",
+    "Potreboval teplú vodu na poliatie vädnúcich priesad."
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-013",
+   "q": "Ktoré tvrdenie o diele Mor ho! je správne?",
+   "opts": [
+    "Je to hrdinská báseň Sama Chalupku.",
+    "Je to zbierka sonetov Jána Kollára.",
+    "Je to historický román Jána Kalinčiaka.",
+    "Je to veselohra od Jána Chalupku."
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-014",
+   "q": "Kto je autorom humoristickej prózy Reštavrácia o zemianskych voľbách?",
+   "opts": [
+    "Ján Kalinčiak",
+    "Martin Kukučín",
+    "Jonáš Záborský",
+    "Ján Chalupka"
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-015",
+   "q": "Kto napísal veselohru Kocúrkovo, ktorá zosmiešňuje malomeštiakov?",
+   "opts": [
+    "Jonáš Záborský",
+    "Ján Palárik",
+    "Ján Chalupka",
+    "Samo Chalupka"
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-016",
+   "q": "Ktorý spisovateľ je autorom divadelnej hry Statky-zmätky?",
+   "opts": [
+    "Jozef Gregor Tajovský",
+    "Ferko Urbánek",
+    "Pavol Országh Hviezdoslav",
+    "Božena Slančíková-Timrava"
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-017",
+   "q": "Kto je autorom slov slovenskej štátnej hymny Nad Tatrou sa blýska?",
+   "opts": [
+    "Janko Kráľ",
+    "Ľudovít Štúr",
+    "Samo Tomášik",
+    "Janko Matúška"
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-018",
+   "q": "Do ktorého žánru patrí Svätopluk od Jána Hollého, rozsiahla veršovaná skladba o hrdinských činoch panovníka?",
+   "opts": [
+    "epos",
+    "elégia",
+    "novela",
+    "balada"
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-019",
+   "q": "Kto je autorom básnickej skladby Slávy dcera?",
+   "opts": [
+    "Ján Kollár",
+    "Anton Bernolák",
+    "Ján Hollý",
+    "Andrej Sládkovič"
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-020",
+   "q": "Ktorý spisovateľ napísal knihu Smelý Zajko?",
+   "opts": [
+    "Pavol Dobšinský",
+    "Jozef Cíger-Hronský",
+    "Martin Kukučín",
+    "Rudo Moric"
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-021",
+   "q": "Kto je autorkou románu pre mládež Brat mlčanlivého Vlka?",
+   "opts": [
+    "Elena Čepčeková",
+    "Jaroslava Blažková",
+    "Klára Jarunková",
+    "Mária Ďuríčková"
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-022",
+   "q": "Kto je autorom diela Zbojnícka mladosť, ktorého hrdinom je chlapec Jerguš Lapin?",
+   "opts": [
+    "František Hečko",
+    "Ľudo Ondrejov",
+    "Vincent Šikula",
+    "Jozef Cíger-Hronský"
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-023",
+   "q": "Čo platí o diele Čachtická pani?",
+   "opts": [
+    "Je to krátka novela Františka Švantnera.",
+    "Je to veršovaná povesť od Janka Kráľa.",
+    "Je to historický román Joža Nižnánskeho.",
+    "Je to divadelná tragédia Jána Palárika."
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-024",
+   "q": "Ktorá z dvojíc autor – dielo je priradená nesprávne?",
+   "opts": [
+    "Astrid Lindgrenová – Pippi Dlhá pančucha",
+    "Ferenc Molnár – Chlapci z Pavlovskej ulice",
+    "Jules Verne – Biely tesák",
+    "Erich Kästner – Emil a detektívi"
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-025",
+   "q": "Kto napísal knihu pre deti Danka a Janka?",
+   "opts": [
+    "Mária Ďuríčková",
+    "Božena Němcová",
+    "Ľudmila Podjavorinská",
+    "Klára Jarunková"
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-026",
+   "q": "Ktorý autor napísal knihu poviedok Z poľovníckej kapsy?",
+   "opts": [
+    "Ľudo Ondrejov",
+    "Jozef Cíger-Hronský",
+    "Vincent Šikula",
+    "Rudo Moric"
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-027",
+   "q": "V ktorej vete je použitá synekdocha (pomenovanie časti namiesto celku)?",
+   "opts": [
+    "Odvtedy k nám nevkročila ani noha.",
+    "Noc kráčala po tichých uliciach mesta.",
+    "Bežal domov rýchlo ako jarný vietor.",
+    "Noha starého stola sa celkom rozkývala."
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-028",
+   "q": "Ako sa nazýva opakovanie rovnakého slova na konci po sebe nasledujúcich veršov?",
+   "opts": [
+    "epifora",
+    "inverzia",
+    "aliterácia",
+    "anafora"
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-029",
+   "q": "Vo verši „Hora šumí tmavá, potok spieva bystrý“ stoja prídavné mená až za slovesami. Ako sa nazýva takýto neobvyklý slovosled?",
+   "opts": [
+    "gradácia",
+    "inverzia",
+    "epifora",
+    "elipsa"
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-030",
+   "q": "Ako sa nazýva krátka japonská báseň, ktorá má zvyčajne tri verše s rozložením 5 – 7 – 5 slabík?",
+   "opts": [
+    "epigram",
+    "sonet",
+    "elégia",
+    "haiku"
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-031",
+   "q": "Ako sa nazýva krátka veršovaná skladba satirického alebo vtipného obsahu, ktorá sa končí pointou?",
+   "opts": [
+    "hymna",
+    "elégia",
+    "aforizmus",
+    "epigram"
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-032",
+   "q": "Ako sa nazýva textová predloha opery alebo operety?",
+   "opts": [
+    "scenár",
+    "libreto",
+    "repertoár",
+    "partitúra"
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-033",
+   "q": "Ktorý veršový systém, typický pre poéziu štúrovcov, je založený na pravidelnom počte slabík vo veršoch?",
+   "opts": [
+    "voľný",
+    "prozaický",
+    "časomerný",
+    "sylabický"
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-034",
+   "q": "Na čom je založený časomerný veršový systém?",
+   "opts": [
+    "na striedaní dlhých a krátkych slabík",
+    "na zhode hlások na konci každého verša",
+    "na rovnakom počte slov v každom verši",
+    "na rovnakom počte veršov v každej strofe"
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-035",
+   "q": "Ako sa nazýva rozprávanie o živote, skutkoch a zázrakoch svätca?",
+   "opts": [
+    "legenda",
+    "povesť",
+    "bájka",
+    "báj"
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-036",
+   "q": "Ako sa nazýva dielo, v ktorom autor sám rozpráva príbeh vlastného života?",
+   "opts": [
+    "kronika",
+    "cestopis",
+    "autobiografia",
+    "poviedka"
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-037",
+   "q": "Ako sa nazýva najmenšia obsahová jednotka literárneho diela, napríklad stratený prsteň alebo návrat domov?",
+   "opts": [
+    "téma",
+    "idea",
+    "motív",
+    "kompozícia"
+   ]
+  },
+  {
+   "id": "sj-literatura-b3-038",
+   "q": "Výrok „Katarína na blate, Vianoce na ľade“ je príkladom útvaru ľudovej slovesnosti. Ktorého?",
+   "opts": [
+    "hádanka",
+    "pranostika",
+    "riekanka",
+    "porekadlo"
+   ]
+  }
+ ]
+}

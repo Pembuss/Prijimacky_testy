@@ -1,0 +1,37 @@
+{
+ "pack": "real-b3-1",
+ "cat": "real",
+ "passages": {},
+ "questions": [
+  {
+   "id": "real-b3-017",
+   "q": "Po ktorej bitke začali Turci obsadzovať Uhorsko, v dôsledku čoho sa Bratislava stala jeho hlavným mestom?",
+   "opts": [
+    "Pri Moháči",
+    "Pri Varne",
+    "Pri Viedni",
+    "Pri Zente"
+   ]
+  },
+  {
+   "id": "real-b3-020",
+   "q": "Ako sa nazývali noviny, ktoré začal Ľudovít Štúr vydávať v roku 1845 v štúrovskej slovenčine?",
+   "opts": [
+    "Cirilometodské noviny",
+    "Prešpurské noviny",
+    "Pešťbudínske vedomosti",
+    "Slovenské národné noviny"
+   ]
+  },
+  {
+   "id": "real-b3-027",
+   "q": "V ktorom meste sa Váh stretáva s Dunajom?",
+   "opts": [
+    "V Šamoríne",
+    "V Komárne",
+    "V Štúrove",
+    "V Piešťanoch"
+   ]
+  }
+ ]
+}

@@ -1,8 +1,9 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { app, mistakeCount, startArea, startMistakes, startTest } from '../lib/state.svelte';
-  import { flushPending, listMyAttempts, pendingCount } from '../lib/api';
-  import { catAccuracy, fmtDate, questionCount } from '../lib/test';
+  import { app, startArea, startMistakes, startTest } from '../lib/state.svelte';
+  import { flushPending, listMyAttempts, myHistory, pendingCount } from '../lib/api';
+  import Progress from '../lib/Progress.svelte';
+  import { catAccuracy, fmtDate, questionCount, wrongIds } from '../lib/test';
   import { computeBadges, streaks } from '../lib/badges';
   import InstallCard from '../lib/InstallCard.svelte';
   import { CAT_NAMES, CAT_ORDER, KIND_NAMES, MODES } from '../lib/types';
@@ -13,13 +14,15 @@
   let weak = $state(false);
   let area = $state<Cat>('sj');
   let count = $state(10);
-  let mistakes = $state(0);
+  let history = $state<Attempt[]>([]);
+  const mistakes = $derived(wrongIds(app.qmap, history).length);
   let msg = $state('');
-  let pending = $state(pendingCount());
+  let pending = $state(0);
   onMount(async () => {
-    if (pending) { await flushPending(); pending = pendingCount(); }
+    await flushPending();
+    pending = await pendingCount();
     attempts = await listMyAttempts().catch(() => []);
-    mistakes = await mistakeCount();
+    history = await myHistory().catch(() => []);
   });
   async function go(m: number) { busy = true; await startTest(m, weak); location.hash = '#/test'; busy = false; }
   async function train() { busy = true; await startArea(area, count); location.hash = '#/test'; busy = false; }
@@ -84,6 +87,7 @@
 
   {#if attempts.length}
     <h2>Tvoj pokrok</h2>
+    {#if history.length}<Progress attempts={history} />{/if}
     <div class="card">
       <h3 style="margin-top:0">Úspešnosť podľa oblastí</h3>
       {#each CAT_ORDER as c}

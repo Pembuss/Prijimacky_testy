@@ -1,0 +1,643 @@
+{
+ "batch": "mat-b3",
+ "passages": {
+  "p1": "A bike rental shop charges for each bike a fixed fee of €3 plus €2.50 for every started hour. A helmet costs €1.50 per rental. A whole-day ticket costs €18 per bike and replaces both the fixed fee and the hourly charge. When at least four bikes are rented together, 10% is taken off the total bill.",
+  "p2": "V triede je 30 žiakov. V ankete mali napísať, o ktorý nepovinný jazyk majú záujem. Nemčinu uviedlo 18 žiakov a španielčinu 15 žiakov, pričom 7 z nich uviedlo oba jazyky.",
+  "p3": "A plan of a flat is drawn to a scale of 1 : 50. On the plan, the living room is a rectangle 12 cm long and 8 cm wide. The family wants to cover its whole floor with new flooring, which is sold only in full packs of 2.5 m² each."
+ },
+ "questions": [
+  {
+   "id": "mat-b3-001",
+   "cat": "mat",
+   "sub": "sadzby (text)",
+   "lang": "en",
+   "diff": 2,
+   "pid": "p1",
+   "q": "Eva rents one bike and a helmet for 3 hours and 20 minutes, paying by the hour. How much does she pay?",
+   "opts": [
+    "€12.00",
+    "€13.00",
+    "€14.50",
+    "€16.00"
+   ],
+   "a": 2,
+   "why": "There are 4 started hours: 3 + 4 · 2.50 + 1.50 = €14.50."
+  },
+  {
+   "id": "mat-b3-002",
+   "cat": "mat",
+   "sub": "sadzby (text)",
+   "lang": "en",
+   "diff": 3,
+   "pid": "p1",
+   "q": "What is the smallest number of started hours for which the whole-day ticket is cheaper than paying by the hour for one bike?",
+   "opts": [
+    "7",
+    "5",
+    "6",
+    "8"
+   ],
+   "a": 0,
+   "why": "By the hour: 3 + 2.50n. For n = 6 it is exactly €18, so the day ticket is cheaper only from n = 7."
+  },
+  {
+   "id": "mat-b3-003",
+   "cat": "mat",
+   "sub": "sadzby a zľava (text)",
+   "lang": "en",
+   "diff": 3,
+   "pid": "p1",
+   "q": "Four friends rent four bikes together. Each of them also takes a helmet and rides for exactly 2 hours. What is the total bill after the discount?",
+   "opts": [
+    "€38.00",
+    "€36.50",
+    "€28.80",
+    "€34.20"
+   ],
+   "a": 3,
+   "why": "One bike with helmet costs 3 + 5 + 1.50 = €9.50, four cost €38; after 10% off it is €34.20."
+  },
+  {
+   "id": "mat-b3-004",
+   "cat": "mat",
+   "sub": "množiny (text)",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p2",
+   "q": "Koľko žiakov triedy neuviedlo ani jeden z týchto dvoch jazykov?",
+   "opts": [
+    "3",
+    "4",
+    "7",
+    "11"
+   ],
+   "a": 1,
+   "why": "Aspoň jeden jazyk uviedlo 18 + 15 − 7 = 26 žiakov, teda ani jeden 30 − 26 = 4."
+  },
+  {
+   "id": "mat-b3-005",
+   "cat": "mat",
+   "sub": "množiny (text)",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p2",
+   "q": "Koľko žiakov uviedlo práve jeden z týchto dvoch jazykov?",
+   "opts": [
+    "26",
+    "33",
+    "12",
+    "19"
+   ],
+   "a": 3,
+   "why": "Iba nemčinu 18 − 7 = 11, iba španielčinu 15 − 7 = 8, spolu 19."
+  },
+  {
+   "id": "mat-b3-006",
+   "cat": "mat",
+   "sub": "pravdepodobnosť (text)",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "p2",
+   "q": "Z triedy náhodne vyberieme jedného žiaka. Aká je pravdepodobnosť, že uviedol španielčinu, ale nie nemčinu?",
+   "opts": [
+    "1/2",
+    "4/15",
+    "7/30",
+    "11/30"
+   ],
+   "a": 1,
+   "why": "Iba španielčinu uviedlo 15 − 7 = 8 žiakov, pravdepodobnosť je 8/30 = 4/15."
+  },
+  {
+   "id": "mat-b3-007",
+   "cat": "mat",
+   "sub": "mierka (text)",
+   "lang": "en",
+   "diff": 2,
+   "pid": "p3",
+   "q": "What is the real floor area of the living room?",
+   "opts": [
+    "24 m²",
+    "48 m²",
+    "12 m²",
+    "96 m²"
+   ],
+   "a": 0,
+   "why": "The real dimensions are 12 · 50 = 600 cm = 6 m and 8 · 50 = 400 cm = 4 m, so the area is 24 m²."
+  },
+  {
+   "id": "mat-b3-008",
+   "cat": "mat",
+   "sub": "mierka a spotreba (text)",
+   "lang": "en",
+   "diff": 3,
+   "pid": "p3",
+   "q": "The family buys 10% more flooring than the floor area to allow for waste. How many packs must they buy?",
+   "opts": [
+    "10",
+    "12",
+    "11",
+    "9"
+   ],
+   "a": 2,
+   "why": "They need 24 · 1.1 = 26.4 m²; 26.4 ÷ 2.5 = 10.56, so 11 full packs."
+  },
+  {
+   "id": "mat-b3-009",
+   "cat": "mat",
+   "sub": "delenie v pomere",
+   "lang": "en",
+   "diff": 1,
+   "q": "Three siblings share €180 in the ratio 2 : 3 : 4. How much does the one with the largest share receive?",
+   "opts": [
+    "€60",
+    "€80",
+    "€40",
+    "€90"
+   ],
+   "a": 1,
+   "why": "There are 9 equal parts of €20 each; the largest share is 4 · 20 = €80."
+  },
+  {
+   "id": "mat-b3-010",
+   "cat": "mat",
+   "sub": "pomer",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Pomer počtu chlapcov a dievčat v krúžku je 3 : 5. Keď do krúžku pribudnú 4 chlapci, pomer sa zmení na 5 : 7. Koľko dievčat je v krúžku?",
+   "opts": [
+    "21",
+    "30",
+    "49",
+    "35"
+   ],
+   "a": 3,
+   "why": "Chlapcov je 3k, dievčat 5k: (3k + 4) : 5k = 5 : 7, teda 21k + 28 = 25k, k = 7 a dievčat je 35."
+  },
+  {
+   "id": "mat-b3-011",
+   "cat": "mat",
+   "sub": "mierka mapy",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Na mape s mierkou 1 : 25 000 majú dve chaty vzdialenosť 8 cm. Aká je ich skutočná vzdušná vzdialenosť?",
+   "opts": [
+    "20 km",
+    "200 m",
+    "2 km",
+    "3,2 km"
+   ],
+   "a": 2,
+   "why": "8 cm · 25 000 = 200 000 cm = 2 km.",
+   "grp": "rev-mat-b3-011"
+  },
+  {
+   "id": "mat-b3-012",
+   "cat": "mat",
+   "sub": "mierka a obsah",
+   "lang": "en",
+   "diff": 3,
+   "q": "On a map with a scale of 1 : 10 000, a park has an area of 6 cm². What is its real area?",
+   "opts": [
+    "60 000 m²",
+    "6 000 m²",
+    "600 m²",
+    "600 000 m²"
+   ],
+   "a": 0,
+   "why": "1 cm on the map is 100 m, so 1 cm² is 10 000 m²; 6 cm² is 60 000 m²."
+  },
+  {
+   "id": "mat-b3-013",
+   "cat": "mat",
+   "sub": "percentá a obsah",
+   "lang": "en",
+   "diff": 3,
+   "q": "The length of a rectangle is increased by 20% and its width is decreased by 20%. How does its area change?",
+   "opts": [
+    "It stays the same",
+    "It increases by 4%",
+    "It decreases by 40%",
+    "It decreases by 4%"
+   ],
+   "a": 3,
+   "why": "1.2 · 0.8 = 0.96, so the new area is 96% of the original one."
+  },
+  {
+   "id": "mat-b3-014",
+   "cat": "mat",
+   "sub": "percentá",
+   "lang": "en",
+   "diff": 2,
+   "q": "The price of a game rose from €40 to €50. By what percentage would the new price have to be reduced to return to €40?",
+   "opts": [
+    "20%",
+    "25%",
+    "10%",
+    "80%"
+   ],
+   "a": 0,
+   "why": "The reduction of €10 is measured from the new price: 10 ÷ 50 = 20%."
+  },
+  {
+   "id": "mat-b3-015",
+   "cat": "mat",
+   "sub": "jednoduché úročenie",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Peter vložil do banky 600 € na účet s ročnou úrokovou mierou 3 %. Koľko eur úroku získa za jeden rok? (Daň z úroku neuvažuj.)",
+   "opts": [
+    "1,80 €",
+    "180 €",
+    "18 €",
+    "618 €"
+   ],
+   "a": 2,
+   "why": "3 % zo 600 € je 0,03 · 600 = 18 €."
+  },
+  {
+   "id": "mat-b3-016",
+   "cat": "mat",
+   "sub": "vážený priemer",
+   "lang": "en",
+   "diff": 3,
+   "q": "In a test, 12 girls had a mean score of 75 points and 8 boys had a mean score of 65 points. What was the mean score of all 20 students?",
+   "opts": [
+    "70",
+    "71",
+    "69",
+    "72"
+   ],
+   "a": 1,
+   "why": "(12 · 75 + 8 · 65) ÷ 20 = 1420 ÷ 20 = 71."
+  },
+  {
+   "id": "mat-b3-017",
+   "cat": "mat",
+   "sub": "po sebe idúce čísla",
+   "lang": "en",
+   "diff": 2,
+   "q": "The sum of three consecutive even numbers is 78. What is the largest of them?",
+   "opts": [
+    "28",
+    "26",
+    "30",
+    "24"
+   ],
+   "a": 0,
+   "why": "The middle number is 78 ÷ 3 = 26, so the numbers are 24, 26 and 28."
+  },
+  {
+   "id": "mat-b3-018",
+   "cat": "mat",
+   "sub": "zvyšky pri delení",
+   "lang": "en",
+   "diff": 3,
+   "q": "What is the smallest number greater than 1 that gives a remainder of 1 when divided by 4, by 5 and by 6?",
+   "opts": [
+    "31",
+    "121",
+    "61",
+    "41"
+   ],
+   "a": 2,
+   "why": "The number minus 1 must be a common multiple of 4, 5 and 6; the lowest one is 60."
+  },
+  {
+   "id": "mat-b3-019",
+   "cat": "mat",
+   "sub": "NSD: slovná úloha",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Z 36 červených a 60 bielych ruží treba uviazať čo najviac rovnakých kytíc tak, aby sa použili všetky ruže. Koľko ruží bude v jednej kytici?",
+   "opts": [
+    "12",
+    "6",
+    "16",
+    "8"
+   ],
+   "a": 3,
+   "why": "Najväčší počet kytíc je NSD(36, 60) = 12; v každej sú 3 červené a 5 bielych, spolu 8 ruží."
+  },
+  {
+   "id": "mat-b3-020",
+   "cat": "mat",
+   "sub": "periodicita",
+   "lang": "en",
+   "diff": 2,
+   "q": "The pattern of letters MATHSMATHSMATHS... keeps repeating. Which letter is in the 2028th position?",
+   "opts": [
+    "M",
+    "T",
+    "A",
+    "H"
+   ],
+   "a": 1,
+   "why": "The block MATHS has 5 letters. 2028 divided by 5 leaves a remainder of 3, so it is the third letter, T."
+  },
+  {
+   "id": "mat-b3-021",
+   "cat": "mat",
+   "sub": "mocniny",
+   "lang": "en",
+   "diff": 3,
+   "q": "What is the last digit of the number 3 to the power of 22?",
+   "opts": [
+    "3",
+    "7",
+    "9",
+    "1"
+   ],
+   "a": 2,
+   "why": "The last digits of powers of 3 repeat as 3, 9, 7, 1; 22 leaves a remainder of 2 when divided by 4, so the digit is 9."
+  },
+  {
+   "id": "mat-b3-022",
+   "cat": "mat",
+   "sub": "záporné čísla",
+   "lang": "en",
+   "diff": 1,
+   "q": "The temperature was −7 °C in the morning and 5 °C at noon. By how many degrees did it rise?",
+   "opts": [
+    "2 °C",
+    "13 °C",
+    "35 °C",
+    "12 °C"
+   ],
+   "a": 3,
+   "why": "5 − (−7) = 12."
+  },
+  {
+   "id": "mat-b3-023",
+   "cat": "mat",
+   "sub": "poradie operácií",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Vypočítaj: 18 − 6 · (5 − 3) + 4",
+   "opts": [
+    "28",
+    "10",
+    "−2",
+    "2"
+   ],
+   "a": 1,
+   "why": "Najprv zátvorka, potom násobenie: 18 − 12 + 4 = 10."
+  },
+  {
+   "id": "mat-b3-024",
+   "cat": "mat",
+   "sub": "zlomky: delenie",
+   "lang": "en",
+   "diff": 2,
+   "q": "How many glasses, each holding 3/20 of a litre, can be filled completely from 2 1/4 litres of juice?",
+   "opts": [
+    "15",
+    "12",
+    "17",
+    "18"
+   ],
+   "a": 0,
+   "why": "9/4 ÷ 3/20 = 9/4 · 20/3 = 15."
+  },
+  {
+   "id": "mat-b3-025",
+   "cat": "mat",
+   "sub": "lineárna funkcia",
+   "lang": "en",
+   "diff": 2,
+   "q": "A candle is 24 cm long and burns down by 1.5 cm every hour. After how many hours of burning will it be 9 cm long?",
+   "opts": [
+    "6",
+    "10",
+    "16",
+    "9"
+   ],
+   "a": 1,
+   "why": "It must lose 24 − 9 = 15 cm, which takes 15 ÷ 1.5 = 10 hours."
+  },
+  {
+   "id": "mat-b3-026",
+   "cat": "mat",
+   "sub": "premena času",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Koľko minút je 2,4 hodiny?",
+   "opts": [
+    "160",
+    "240",
+    "124",
+    "144"
+   ],
+   "a": 3,
+   "why": "2,4 · 60 = 144 minút."
+  },
+  {
+   "id": "mat-b3-027",
+   "cat": "mat",
+   "sub": "pohyb: vlak a most",
+   "lang": "en",
+   "diff": 3,
+   "q": "A train 150 m long travels at 72 km/h. How long does it take to cross a bridge 250 m long, from the moment the front enters it until the last carriage leaves it?",
+   "opts": [
+    "20 seconds",
+    "12.5 seconds",
+    "5 seconds",
+    "7.5 seconds"
+   ],
+   "a": 0,
+   "why": "The train travels 250 + 150 = 400 m at 20 m/s, which takes 20 seconds."
+  },
+  {
+   "id": "mat-b3-028",
+   "cat": "mat",
+   "sub": "pohyb: loď a prúd",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Loď ide po prúde rýchlosťou 18 km/h a proti prúdu rýchlosťou 12 km/h. Aká je rýchlosť prúdu rieky?",
+   "opts": [
+    "6 km/h",
+    "15 km/h",
+    "3 km/h",
+    "2 km/h"
+   ],
+   "a": 2,
+   "why": "Rýchlosť po prúde je v + p a proti prúdu v − p, preto p = (18 − 12) ÷ 2 = 3 km/h."
+  },
+  {
+   "id": "mat-b3-029",
+   "cat": "mat",
+   "sub": "uhly pri rovnobežkách",
+   "lang": "en",
+   "diff": 2,
+   "q": "A straight line crosses two parallel lines. One of the two interior angles on the same side of the line is 68°. How large is the other one?",
+   "opts": [
+    "112°",
+    "68°",
+    "22°",
+    "122°"
+   ],
+   "a": 0,
+   "why": "Interior angles on the same side of a transversal add up to 180°, so 180° − 68° = 112°."
+  },
+  {
+   "id": "mat-b3-030",
+   "cat": "mat",
+   "sub": "uhly na ciferníku",
+   "lang": "en",
+   "diff": 3,
+   "q": "What is the smaller angle between the hour hand and the minute hand of a clock at 3:30?",
+   "opts": [
+    "90°",
+    "75°",
+    "105°",
+    "60°"
+   ],
+   "a": 1,
+   "why": "The minute hand is at 180°, the hour hand at 3 · 30° + 15° = 105°; the difference is 75°."
+  },
+  {
+   "id": "mat-b3-031",
+   "cat": "mat",
+   "sub": "uhlopriečky mnohouholníka",
+   "lang": "en",
+   "diff": 2,
+   "q": "How many diagonals does a regular octagon have?",
+   "opts": [
+    "16",
+    "40",
+    "20",
+    "28"
+   ],
+   "a": 2,
+   "why": "Each of the 8 vertices has 5 diagonals and each diagonal is counted twice: 8 · 5 ÷ 2 = 20."
+  },
+  {
+   "id": "mat-b3-032",
+   "cat": "mat",
+   "sub": "Pytagorova veta",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Rovnoramenný trojuholník má základňu 16 cm a ramená dlhé po 10 cm. Aký je jeho obsah?",
+   "opts": [
+    "80 cm²",
+    "96 cm²",
+    "60 cm²",
+    "48 cm²"
+   ],
+   "a": 3,
+   "why": "Výška na základňu je √(10² − 8²) = 6 cm, obsah je 16 · 6 ÷ 2 = 48 cm²."
+  },
+  {
+   "id": "mat-b3-033",
+   "cat": "mat",
+   "sub": "kruh: polkruh",
+   "lang": "en",
+   "diff": 3,
+   "q": "A shape is a semicircle with a diameter of 14 cm. Using π = 22/7, what is the perimeter of this semicircle, including its straight side?",
+   "opts": [
+    "22 cm",
+    "58 cm",
+    "29 cm",
+    "36 cm"
+   ],
+   "a": 3,
+   "why": "The curved part is 22/7 · 14 ÷ 2 = 22 cm; adding the diameter gives 36 cm."
+  },
+  {
+   "id": "mat-b3-034",
+   "cat": "mat",
+   "sub": "objem: zmena rozmerov",
+   "lang": "en",
+   "diff": 2,
+   "q": "The length of each edge of a cube is doubled. How many times larger does its volume become?",
+   "opts": [
+    "2 times",
+    "4 times",
+    "8 times",
+    "6 times"
+   ],
+   "a": 2,
+   "why": "(2a)³ = 8a³."
+  },
+  {
+   "id": "mat-b3-035",
+   "cat": "mat",
+   "sub": "rozrezaná kocka",
+   "lang": "en",
+   "diff": 3,
+   "q": "A wooden cube with an edge of 4 cm is painted red all over and then cut into 1 cm cubes. How many small cubes have exactly two red faces?",
+   "opts": [
+    "24",
+    "12",
+    "8",
+    "36"
+   ],
+   "a": 0,
+   "why": "They lie along the 12 edges, excluding the corners: 2 on each edge, so 12 · 2 = 24."
+  },
+  {
+   "id": "mat-b3-036",
+   "cat": "mat",
+   "sub": "pravdepodobnosť: dve kocky",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Hodíme naraz dvoma hracími kockami. Aká je pravdepodobnosť, že súčet padnutých čísel bude 8?",
+   "opts": [
+    "1/6",
+    "5/36",
+    "1/12",
+    "1/9"
+   ],
+   "a": 1,
+   "why": "Priaznivé sú dvojice 2+6, 3+5, 4+4, 5+3 a 6+2, teda 5 z 36 možností."
+  },
+  {
+   "id": "mat-b3-037",
+   "cat": "mat",
+   "sub": "vlastnosti čísel",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which of these numbers is a perfect square (the square of a whole number)?",
+   "opts": [
+    "200",
+    "188",
+    "196",
+    "150"
+   ],
+   "a": 2,
+   "why": "196 = 14²."
+  },
+  {
+   "id": "mat-b3-038",
+   "cat": "mat",
+   "sub": "porovnávanie zlomkov",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which of these fractions is the largest?",
+   "opts": [
+    "5/6",
+    "3/4",
+    "7/10",
+    "4/5"
+   ],
+   "a": 0,
+   "why": "As decimals: 5/6 ≈ 0.83, 4/5 = 0.8, 3/4 = 0.75, 7/10 = 0.7."
+  },
+  {
+   "id": "mat-b3-039",
+   "cat": "mat",
+   "sub": "povrch hranola",
+   "lang": "en",
+   "diff": 3,
+   "q": "The base of a right prism is a right-angled triangle with sides 3 cm, 4 cm and 5 cm. The prism is 10 cm long. What is its total surface area?",
+   "opts": [
+    "126 cm²",
+    "132 cm²",
+    "120 cm²",
+    "60 cm²"
+   ],
+   "a": 1,
+   "why": "Two triangular bases have 2 · 6 = 12 cm² and the three side faces (3 + 4 + 5) · 10 = 120 cm², together 132 cm²."
+  }
+ ]
+}

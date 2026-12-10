@@ -1,0 +1,414 @@
+{
+ "pack": "real-b3-1",
+ "cat": "real",
+ "passages": {
+  "real-b3:p1": "Plte boli v minulosti dôležitým dopravným prostriedkom na Váhu. Zhotovovali ich zo zviazaných kmeňov stromov, ktoré sa v horách Oravy a Liptova ťažili najmä v zime. Plavilo sa hlavne na jar a po výdatných dažďoch, keď bolo v rieke dosť vody. Pltníci dopravovali po prúde nielen samotné drevo, ale na pltiach aj iný tovar. Na konci cesty plte rozobrali, drevo predali a domov sa vracali po súši, často pešo. V 20. storočí toto remeslo zaniklo, keď na rieke vyrástli priehrady a drevo prevzali železnica a cesty.",
+  "real-b3:p2": "V Solivare, ktorý je dnes súčasťou Prešova, sa soľ spočiatku dobývala v bani. V roku 1752 však baňu zaplavila voda. Ťažba sa tým neskončila: voda v zatopenej bani rozpúšťala soľ a vznikala silne slaná soľanka. Tú začali vyťahovať na povrch pomocou zariadenia poháňaného koňmi a vo veľkých panviciach ju zohrievali, kým sa voda neodparila a nezostala soľ. Zachované budovy sú dnes technickou pamiatkou, ktorá ukazuje, ako sa z nešťastia stal nový spôsob výroby.",
+  "real-b3:p3": "In the late seventeenth century, Protestants in the Kingdom of Hungary, which then included Slovakia, were allowed to build only a limited number of churches. These are known as articular churches, because the permission was written in particular articles of law. The rules were strict: a church had to stand in a place chosen by the authorities, often outside the town, it could not have a tower, and it had to be finished within a year. Builders therefore used wood, a cheap material that was easy to find. Although the churches look plain from the outside, several of them are richly decorated inside and can hold hundreds of people.",
+  "real-b3:p4": "From spring to autumn, many shepherds in the Slovak mountains used to live at a salaš, a simple farm high above the village. The head shepherd, called the bača, was responsible for the flock and for making cheese. His helpers, the valasi, grazed the sheep and milked them several times a day. The bača warmed the fresh milk, added rennet and let it set. The lump of cheese was then hung in a cloth so that the liquid could drip out. This liquid, known as žinčica after further heating, was a common drink. The cheese was later taken down to the village, where it could be made into bryndza."
+ },
+ "questions": [
+  {
+   "id": "real-b3-001",
+   "pid": "real-b3:p1",
+   "q": "Prečo sa podľa textu plavilo najmä na jar a po dažďoch?",
+   "opts": [
+    "Rieka vtedy mala dostatok vody",
+    "Cesty po súši boli vtedy neschodné",
+    "Drevo sa vtedy v horách ľahšie ťažilo",
+    "Priehrady boli vtedy dočasne otvorené"
+   ]
+  },
+  {
+   "id": "real-b3-002",
+   "pid": "real-b3:p1",
+   "q": "Ktoré tvrdenie možno vyvodiť z textu?",
+   "opts": [
+    "Pltníci ťažili drevo najmä počas letných mesiacov",
+    "Plť sa po skončení plavby už nevracala proti prúdu",
+    "Po Váhu sa na pltiach prepravovalo výlučne drevo",
+    "Pltníctvo zaniklo, lebo v horách sa minuli stromy"
+   ]
+  },
+  {
+   "id": "real-b3-003",
+   "pid": "real-b3:p1",
+   "q": "Čo podľa textu prispelo k zániku pltníctva?",
+   "opts": [
+    "Nedostatok mužov ochotných plaviť drevo",
+    "Dlhé obdobia sucha a pokles hladiny riek",
+    "Zákaz ťažby dreva v horských oblastiach",
+    "Stavba priehrad a nástup inej dopravy"
+   ]
+  },
+  {
+   "id": "real-b3-004",
+   "pid": "real-b3:p2",
+   "q": "Čo je podľa textu soľanka?",
+   "opts": [
+    "Zariadenie, ktoré poháňali kone pri bani",
+    "Hrubá soľ vylámaná priamo zo steny bane",
+    "Panvica, v ktorej sa soľ sušila nad ohňom",
+    "Voda s veľkým množstvom rozpustenej soli"
+   ]
+  },
+  {
+   "id": "real-b3-005",
+   "pid": "real-b3:p2",
+   "q": "Aká bola správna postupnosť pri výrobe soli po roku 1752?",
+   "opts": [
+    "Odparenie vody, rozpustenie soli, vytiahnutie soľanky",
+    "Rozpustenie soli, vytiahnutie soľanky, odparenie vody",
+    "Vytiahnutie soľanky, zatopenie bane, odparenie vody",
+    "Vylámanie soli, odparenie vody, vytiahnutie soľanky"
+   ]
+  },
+  {
+   "id": "real-b3-006",
+   "pid": "real-b3:p2",
+   "q": "Ktorá veta najlepšie vystihuje hlavnú myšlienku textu?",
+   "opts": [
+    "Zatopenie bane neukončilo výrobu soli, len ju zmenilo",
+    "Kone boli kedysi nenahraditeľnými pomocníkmi v baniach",
+    "Technické pamiatky v Prešove treba lepšie chrániť",
+    "Soľné bane boli pre baníkov mimoriadne nebezpečné"
+   ]
+  },
+  {
+   "id": "real-b3-007",
+   "pid": "real-b3:p3",
+   "q": "Why are the churches in the text called articular?",
+   "opts": [
+    "Their builders wrote newspaper articles about them",
+    "Permission for them was set out in articles of law",
+    "Their wooden parts are joined like the joints of a body",
+    "Priests there read articles of faith to the people"
+   ]
+  },
+  {
+   "id": "real-b3-008",
+   "pid": "real-b3:p3",
+   "q": "What can be inferred from the rule that a church had to be finished within a year?",
+   "opts": [
+    "It was meant to protect the builders from cold winters",
+    "It was meant to make sure the churches had tall towers",
+    "It was meant to make building these churches more difficult",
+    "It was meant to help Protestants save money on materials"
+   ]
+  },
+  {
+   "id": "real-b3-009",
+   "pid": "real-b3:p3",
+   "q": "According to the text, what was an articular church not allowed to have?",
+   "opts": [
+    "Any decoration",
+    "Wooden walls",
+    "Many seats",
+    "A tower"
+   ]
+  },
+  {
+   "id": "real-b3-010",
+   "pid": "real-b3:p4",
+   "q": "Who was responsible for making cheese at the salaš?",
+   "opts": [
+    "The youngest helper",
+    "The village mayor",
+    "The sheep owners",
+    "The head shepherd"
+   ]
+  },
+  {
+   "id": "real-b3-011",
+   "pid": "real-b3:p4",
+   "q": "What happens right after the bača adds rennet to the warm milk?",
+   "opts": [
+    "The cheese is made into bryndza",
+    "The milk is left to set",
+    "The cheese is taken to the village",
+    "The sheep are milked again"
+   ]
+  },
+  {
+   "id": "real-b3-012",
+   "pid": "real-b3:p4",
+   "q": "What is žinčica made from, according to the text?",
+   "opts": [
+    "The liquid that drips from the cheese",
+    "The bryndza mixed with spring water",
+    "The cheese brought down to the village",
+    "The milk before any rennet is added"
+   ]
+  },
+  {
+   "id": "real-b3-013",
+   "q": "Ktorý pápež bulou Industriae tuae z roku 880 potvrdil používanie staroslovienčiny pri bohoslužbách a Metoda ako arcibiskupa?",
+   "opts": [
+    "Štefan V.",
+    "Hadrián II.",
+    "Mikuláš I.",
+    "Ján VIII."
+   ]
+  },
+  {
+   "id": "real-b3-014",
+   "q": "Koho určil arcibiskup Metod za svojho nástupcu?",
+   "opts": [
+    "Gorazda",
+    "Klimenta",
+    "Wichinga",
+    "Nauma"
+   ]
+  },
+  {
+   "id": "real-b3-015",
+   "q": "Kde po vyhnaní z Nitry vybudoval knieža Pribina sídlo svojho nového kniežatstva?",
+   "opts": [
+    "V Ostrihome na brehu Dunaja",
+    "V Blatnohrade pri Balatone",
+    "Na Devíne nad sútokom riek",
+    "Vo Velehrade na rieke Morave"
+   ]
+  },
+  {
+   "id": "real-b3-016",
+   "q": "Ktorý mocný šľachtic ovládal na začiatku 14. storočia veľkú časť Slovenska a nazývali ho pánom Váhu a Tatier?",
+   "opts": [
+    "Juraj Turzo z Oravy",
+    "Omodej Aba z Košíc",
+    "Ján Jiskra z Brandýsa",
+    "Matúš Čák Trenčiansky"
+   ]
+  },
+  {
+   "id": "real-b3-017",
+   "q": "Po ktorej bitke s Turkami sa dôsledkom ich postupu stala Bratislava hlavným mestom Uhorska?",
+   "opts": [
+    "Pri Moháči",
+    "Pri Zente",
+    "Pri Varne",
+    "Pri Viedni"
+   ]
+  },
+  {
+   "id": "real-b3-018",
+   "q": "Kto založil v roku 1635 Trnavskú univerzitu?",
+   "opts": [
+    "Matej Bel",
+    "Anton Bernolák",
+    "Peter Pázmaň",
+    "Mikuláš Oláh"
+   ]
+  },
+  {
+   "id": "real-b3-019",
+   "q": "Ktorý panovník zrušil v Uhorsku v roku 1785 nevoľníctvo?",
+   "opts": [
+    "František I.",
+    "Karol VI.",
+    "Jozef II.",
+    "Leopold II."
+   ]
+  },
+  {
+   "id": "real-b3-020",
+   "q": "Ako sa nazývali noviny, ktoré začal Ľudovít Štúr vydávať v roku 1845 v štúrovskej slovenčine?",
+   "opts": [
+    "Cirilometodské noviny",
+    "Slovenskje národňje novini",
+    "Pešťbudínske vedomosti",
+    "Prešpurské noviny"
+   ]
+  },
+  {
+   "id": "real-b3-021",
+   "q": "S ktorou osobnosťou sú spojené udalosti v Černovej v roku 1907, keď žandári strieľali do ľudí pri vysviacke kostola?",
+   "opts": [
+    "S Milanom Hodžom",
+    "S Vavrom Šrobárom",
+    "S Andrejom Hlinkom",
+    "So Svetozárom Hurbanom"
+   ]
+  },
+  {
+   "id": "real-b3-022",
+   "q": "V ktorom roku vypuklo Slovenské národné povstanie?",
+   "opts": [
+    "1945",
+    "1944",
+    "1939",
+    "1948"
+   ]
+  },
+  {
+   "id": "real-b3-023",
+   "q": "Ktorý deň si pripomíname ako Deň Ústavy Slovenskej republiky?",
+   "opts": [
+    "1. september",
+    "1. január",
+    "29. august",
+    "17. november"
+   ]
+  },
+  {
+   "id": "real-b3-024",
+   "q": "Voda z ktorej slovenskej rieky sa cez ďalšie toky dostáva do Baltského mora?",
+   "opts": [
+    "Z Hornádu",
+    "Z Hrona",
+    "Z Torysy",
+    "Z Popradu"
+   ]
+  },
+  {
+   "id": "real-b3-025",
+   "q": "Ktorý vrch je najvyšším vrcholom Malej Fatry?",
+   "opts": [
+    "Veľký Rozsutec",
+    "Veľký Choč",
+    "Chleb",
+    "Veľký Kriváň"
+   ]
+  },
+  {
+   "id": "real-b3-026",
+   "q": "Ktoré slovenské pohorie zaberá najväčšiu plochu?",
+   "opts": [
+    "Štiavnické vrchy",
+    "Nízke Tatry",
+    "Slovenské rudohorie",
+    "Veľká Fatra"
+   ]
+  },
+  {
+   "id": "real-b3-027",
+   "q": "V ktorom meste sa Váh stretáva s Dunajom?",
+   "opts": [
+    "V Piešťanoch",
+    "V Šamoríne",
+    "V Komárne",
+    "V Štúrove"
+   ]
+  },
+  {
+   "id": "real-b3-028",
+   "q": "Ktorý rezbár vytvoril na začiatku 16. storočia hlavný oltár v Chráme svätého Jakuba v Levoči?",
+   "opts": [
+    "Majster Štefan",
+    "Majster Pavol",
+    "Majster Theodorik",
+    "Majster MS"
+   ]
+  },
+  {
+   "id": "real-b3-029",
+   "q": "What is modrotlač, a traditional craft on the UNESCO list of intangible heritage?",
+   "opts": [
+    "Painting blue flowers on pottery before it is fired",
+    "Weaving blue and white carpets from old pieces of cloth",
+    "Decorating the walls of wooden houses with blue paint",
+    "Dyeing cloth blue while a printed pattern stays pale"
+   ]
+  },
+  {
+   "id": "real-b3-030",
+   "q": "In Slovak folk tradition, what was a man supposed to make bit by bit from St Lucy's Day until Christmas Eve?",
+   "opts": [
+    "A wooden nativity scene",
+    "A long wooden pipe",
+    "A small wooden stool",
+    "A straw Morena doll"
+   ]
+  },
+  {
+   "id": "real-b3-031",
+   "q": "Which tall decorated tree do young men traditionally put up for girls at the beginning of May?",
+   "opts": [
+    "A Morena",
+    "A Christmas tree",
+    "A kraslica",
+    "A maypole"
+   ]
+  },
+  {
+   "id": "real-b3-032",
+   "q": "Which plant do Slovaks traditionally have blessed in church on Palm Sunday (Kvetná nedeľa)?",
+   "opts": [
+    "Mistletoe branches",
+    "Fir tree branches",
+    "Pussy willow branches",
+    "Apple tree branches"
+   ]
+  },
+  {
+   "id": "real-b3-033",
+   "q": "Which scientist, born in Bratislava in the 18th century, is known for a water wheel that turns by the reaction of flowing water?",
+   "opts": [
+    "Wolfgang Kempelen",
+    "Aurel Stodola",
+    "Ján Andrej Segner",
+    "Jozef Karol Hell"
+   ]
+  },
+  {
+   "id": "real-b3-034",
+   "q": "In which sport did Matej Tóth win an Olympic gold medal in Rio de Janeiro in 2016?",
+   "opts": [
+    "Race walking",
+    "Canoe slalom",
+    "Biathlon",
+    "Shooting"
+   ]
+  },
+  {
+   "id": "real-b3-035",
+   "q": "Petra Vlhová won an Olympic gold medal in Beijing in 2022. In which sport?",
+   "opts": [
+    "Cross-country skiing",
+    "Alpine skiing",
+    "Figure skating",
+    "Speed skating"
+   ]
+  },
+  {
+   "id": "real-b3-036",
+   "q": "Ivan Bella is remembered in Slovak history as the first Slovak who",
+   "opts": [
+    "flew into space",
+    "climbed Mount Everest",
+    "won a Nobel Prize",
+    "reached the South Pole"
+   ]
+  },
+  {
+   "id": "real-b3-037",
+   "q": "Which American astronaut with Slovak roots was the last person to walk on the Moon during the Apollo programme?",
+   "opts": [
+    "Eugene Cernan",
+    "Neil Armstrong",
+    "James Lovell",
+    "Michael Collins"
+   ]
+  },
+  {
+   "id": "real-b3-038",
+   "q": "V ktorej obci na východnom Slovensku môžu návštevníci vidieť studený gejzír?",
+   "opts": [
+    "V Herľanoch",
+    "Vo Vyhniach",
+    "V Bardejove",
+    "V Sobranciach"
+   ]
+  },
+  {
+   "id": "real-b3-039",
+   "q": "Ktorý slovenský športovec získal na zimných olympijských hrách v Sappore v roku 1972 zlatú medailu v krasokorčuľovaní?",
+   "opts": [
+    "Karol Divín",
+    "Marián Šťastný",
+    "Jozef Sabovčík",
+    "Ondrej Nepela"
+   ]
+  }
+ ]
+}

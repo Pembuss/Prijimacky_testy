@@ -1,0 +1,409 @@
+{
+ "pack": "mat-b3-1",
+ "cat": "mat",
+ "passages": {
+  "mat-b3:p1": "A bike rental shop charges for each bike a fixed fee of €3 plus €2.50 for every started hour. A helmet costs €1.50 per rental. A whole-day ticket costs €18 per bike and replaces both the fixed fee and the hourly charge. When at least four bikes are rented together, 10% is taken off the total bill.",
+  "mat-b3:p2": "V triede je 30 žiakov. V ankete mali napísať, o ktorý nepovinný jazyk majú záujem. Nemčinu uviedlo 18 žiakov a španielčinu 15 žiakov, pričom 7 z nich uviedlo oba jazyky.",
+  "mat-b3:p3": "A plan of a flat is drawn to a scale of 1 : 50. On the plan, the living room is a rectangle 12 cm long and 8 cm wide. The family wants to cover its whole floor with new flooring, which is sold only in full packs of 2.5 m² each."
+ },
+ "questions": [
+  {
+   "id": "mat-b3-001",
+   "pid": "mat-b3:p1",
+   "q": "Eva rents one bike and a helmet for 3 hours and 20 minutes, paying by the hour. How much does she pay?",
+   "opts": [
+    "€13.00",
+    "€14.50",
+    "€16.00",
+    "€12.00"
+   ]
+  },
+  {
+   "id": "mat-b3-002",
+   "pid": "mat-b3:p1",
+   "q": "What is the smallest number of started hours for which the whole-day ticket is cheaper than paying by the hour for one bike?",
+   "opts": [
+    "7",
+    "6",
+    "5",
+    "8"
+   ]
+  },
+  {
+   "id": "mat-b3-003",
+   "pid": "mat-b3:p1",
+   "q": "Four friends rent four bikes together. Each of them also takes a helmet and rides for exactly 2 hours. What is the total bill after the discount?",
+   "opts": [
+    "€36.50",
+    "€38.00",
+    "€34.20",
+    "€28.80"
+   ]
+  },
+  {
+   "id": "mat-b3-004",
+   "pid": "mat-b3:p2",
+   "q": "Koľko žiakov triedy neuviedlo ani jeden z týchto dvoch jazykov?",
+   "opts": [
+    "3",
+    "4",
+    "7",
+    "11"
+   ]
+  },
+  {
+   "id": "mat-b3-005",
+   "pid": "mat-b3:p2",
+   "q": "Koľko žiakov uviedlo práve jeden z týchto dvoch jazykov?",
+   "opts": [
+    "12",
+    "19",
+    "33",
+    "26"
+   ]
+  },
+  {
+   "id": "mat-b3-006",
+   "pid": "mat-b3:p2",
+   "q": "Z triedy náhodne vyberieme jedného žiaka. Aká je pravdepodobnosť, že uviedol španielčinu, ale nie nemčinu?",
+   "opts": [
+    "7/30",
+    "1/2",
+    "11/30",
+    "4/15"
+   ]
+  },
+  {
+   "id": "mat-b3-007",
+   "pid": "mat-b3:p3",
+   "q": "What is the real floor area of the living room?",
+   "opts": [
+    "12 m²",
+    "96 m²",
+    "48 m²",
+    "24 m²"
+   ]
+  },
+  {
+   "id": "mat-b3-008",
+   "pid": "mat-b3:p3",
+   "q": "The family buys 10% more flooring than the floor area to allow for waste. How many packs must they buy?",
+   "opts": [
+    "9",
+    "11",
+    "10",
+    "12"
+   ]
+  },
+  {
+   "id": "mat-b3-009",
+   "q": "Three siblings share €180 in the ratio 2 : 3 : 4. How much does the one with the largest share receive?",
+   "opts": [
+    "€90",
+    "€60",
+    "€80",
+    "€40"
+   ]
+  },
+  {
+   "id": "mat-b3-010",
+   "q": "Pomer počtu chlapcov a dievčat v krúžku je 3 : 5. Keď do krúžku pribudnú 4 chlapci, pomer sa zmení na 5 : 7. Koľko dievčat je v krúžku?",
+   "opts": [
+    "30",
+    "35",
+    "21",
+    "49"
+   ]
+  },
+  {
+   "id": "mat-b3-011",
+   "q": "Na mape s mierkou 1 : 25 000 majú dve chaty vzdialenosť 8 cm. Aká je ich skutočná vzdušná vzdialenosť?",
+   "opts": [
+    "2 km",
+    "200 m",
+    "20 km",
+    "3,2 km"
+   ]
+  },
+  {
+   "id": "mat-b3-012",
+   "q": "On a map with a scale of 1 : 10 000, a park has an area of 6 cm². What is its real area?",
+   "opts": [
+    "600 000 m²",
+    "60 000 m²",
+    "600 m²",
+    "6 000 m²"
+   ]
+  },
+  {
+   "id": "mat-b3-013",
+   "q": "The length of a rectangle is increased by 20% and its width is decreased by 20%. How does its area change?",
+   "opts": [
+    "It decreases by 40%",
+    "It decreases by 4%",
+    "It increases by 4%",
+    "It stays the same"
+   ]
+  },
+  {
+   "id": "mat-b3-014",
+   "q": "The price of a game rose from €40 to €50. By what percentage would the new price have to be reduced to return to €40?",
+   "opts": [
+    "10%",
+    "80%",
+    "20%",
+    "25%"
+   ]
+  },
+  {
+   "id": "mat-b3-015",
+   "q": "Peter vložil do banky 600 € na účet s ročnou úrokovou mierou 3 %. Koľko eur úroku získa za jeden rok? (Daň z úroku neuvažuj.)",
+   "opts": [
+    "618 €",
+    "1,80 €",
+    "18 €",
+    "180 €"
+   ]
+  },
+  {
+   "id": "mat-b3-016",
+   "q": "In a test, 12 girls had a mean score of 75 points and 8 boys had a mean score of 65 points. What was the mean score of all 20 students?",
+   "opts": [
+    "72",
+    "69",
+    "70",
+    "71"
+   ]
+  },
+  {
+   "id": "mat-b3-017",
+   "q": "The sum of three consecutive even numbers is 78. What is the largest of them?",
+   "opts": [
+    "30",
+    "24",
+    "26",
+    "28"
+   ]
+  },
+  {
+   "id": "mat-b3-018",
+   "q": "What is the smallest number greater than 1 that gives a remainder of 1 when divided by 4, by 5 and by 6?",
+   "opts": [
+    "61",
+    "41",
+    "31",
+    "121"
+   ]
+  },
+  {
+   "id": "mat-b3-019",
+   "q": "Z 36 červených a 60 bielych ruží treba uviazať čo najviac rovnakých kytíc tak, aby sa použili všetky ruže. Koľko ruží bude v jednej kytici?",
+   "opts": [
+    "16",
+    "12",
+    "6",
+    "8"
+   ]
+  },
+  {
+   "id": "mat-b3-020",
+   "q": "The pattern of letters MATHSMATHSMATHS... keeps repeating. Which letter is in the 2 028th position?",
+   "opts": [
+    "A",
+    "T",
+    "M",
+    "H"
+   ]
+  },
+  {
+   "id": "mat-b3-021",
+   "q": "What is the last digit of the number 3 to the power of 22?",
+   "opts": [
+    "3",
+    "1",
+    "7",
+    "9"
+   ]
+  },
+  {
+   "id": "mat-b3-022",
+   "q": "The temperature was −7 °C in the morning and 5 °C at noon. By how many degrees did it rise?",
+   "opts": [
+    "13 °C",
+    "35 °C",
+    "12 °C",
+    "2 °C"
+   ]
+  },
+  {
+   "id": "mat-b3-023",
+   "q": "Vypočítaj: 18 − 6 · (5 − 3) + 4",
+   "opts": [
+    "10",
+    "2",
+    "−2",
+    "28"
+   ]
+  },
+  {
+   "id": "mat-b3-024",
+   "q": "How many glasses, each holding 3/20 of a litre, can be filled completely from 2 1/4 litres of juice?",
+   "opts": [
+    "15",
+    "18",
+    "17",
+    "12"
+   ]
+  },
+  {
+   "id": "mat-b3-025",
+   "q": "A candle is 24 cm long and burns down by 1.5 cm every hour. After how many hours of burning will it be 9 cm long?",
+   "opts": [
+    "10",
+    "16",
+    "6",
+    "9"
+   ]
+  },
+  {
+   "id": "mat-b3-026",
+   "q": "Koľko minút je 2,4 hodiny?",
+   "opts": [
+    "240",
+    "160",
+    "124",
+    "144"
+   ]
+  },
+  {
+   "id": "mat-b3-027",
+   "q": "A train 150 m long travels at 72 km/h. How long does it take to cross a bridge 250 m long, from the moment the front enters it until the last carriage leaves it?",
+   "opts": [
+    "20 seconds",
+    "12.5 seconds",
+    "5 seconds",
+    "7.5 seconds"
+   ]
+  },
+  {
+   "id": "mat-b3-028",
+   "q": "Loď ide po prúde rýchlosťou 18 km/h a proti prúdu rýchlosťou 12 km/h. Aká je rýchlosť prúdu rieky?",
+   "opts": [
+    "6 km/h",
+    "2 km/h",
+    "15 km/h",
+    "3 km/h"
+   ]
+  },
+  {
+   "id": "mat-b3-029",
+   "q": "A straight line crosses two parallel lines. One of the two interior angles on the same side of the line is 68°. How large is the other one?",
+   "opts": [
+    "112°",
+    "22°",
+    "68°",
+    "122°"
+   ]
+  },
+  {
+   "id": "mat-b3-030",
+   "q": "What is the smaller angle between the hour hand and the minute hand of a clock at 3:30?",
+   "opts": [
+    "105°",
+    "75°",
+    "90°",
+    "60°"
+   ]
+  },
+  {
+   "id": "mat-b3-031",
+   "q": "How many diagonals does a regular octagon have?",
+   "opts": [
+    "16",
+    "28",
+    "20",
+    "40"
+   ]
+  },
+  {
+   "id": "mat-b3-032",
+   "q": "Rovnoramenný trojuholník má základňu 16 cm a ramená dlhé po 10 cm. Aký je jeho obsah?",
+   "opts": [
+    "60 cm²",
+    "96 cm²",
+    "80 cm²",
+    "48 cm²"
+   ]
+  },
+  {
+   "id": "mat-b3-033",
+   "q": "A shape is a semicircle with a diameter of 14 cm. Using π = 22/7, what is the perimeter of this semicircle, including its straight side?",
+   "opts": [
+    "36 cm",
+    "22 cm",
+    "29 cm",
+    "58 cm"
+   ]
+  },
+  {
+   "id": "mat-b3-034",
+   "q": "The length of each edge of a cube is doubled. How many times larger does its volume become?",
+   "opts": [
+    "6 times",
+    "2 times",
+    "8 times",
+    "4 times"
+   ]
+  },
+  {
+   "id": "mat-b3-035",
+   "q": "A wooden cube with an edge of 4 cm is painted red all over and then cut into 1 cm cubes. How many small cubes have exactly two red faces?",
+   "opts": [
+    "36",
+    "8",
+    "12",
+    "24"
+   ]
+  },
+  {
+   "id": "mat-b3-036",
+   "q": "Hodíme naraz dvoma hracími kockami. Aká je pravdepodobnosť, že súčet padnutých čísel bude 8?",
+   "opts": [
+    "1/6",
+    "5/36",
+    "1/12",
+    "1/9"
+   ]
+  },
+  {
+   "id": "mat-b3-037",
+   "q": "Which of these numbers is a perfect square (the square of a whole number)?",
+   "opts": [
+    "150",
+    "200",
+    "188",
+    "196"
+   ]
+  },
+  {
+   "id": "mat-b3-038",
+   "q": "Which of these fractions is the largest?",
+   "opts": [
+    "4/5",
+    "7/10",
+    "3/4",
+    "5/6"
+   ]
+  },
+  {
+   "id": "mat-b3-039",
+   "q": "The base of a right prism is a right-angled triangle with sides 3 cm, 4 cm and 5 cm. The prism is 10 cm long. What is its total surface area?",
+   "opts": [
+    "126 cm²",
+    "60 cm²",
+    "132 cm²",
+    "120 cm²"
+   ]
+  }
+ ]
+}

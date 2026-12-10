@@ -1,0 +1,84 @@
+{
+ "pack": "sj-skladba-b3-1",
+ "passages": {
+  "sj-skladba-b3:p1": "Keď Hanka otvorila starú truhlicu na povale, ovanula ju vôňa levandule. Navrchu ležal denník, ktorý si písala jej prababička. Hanka ho opatrne vzala do rúk. Čítala až do súmraku, hoci ju mama už dvakrát volala na večeru."
+ },
+ "questions": [
+  {
+   "id": "sj-skladba-b3-003",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "sj-skladba-b3:p1",
+   "q": "Text sa skladá zo štyroch viet (každá sa končí bodkou). Koľko z nich je súvetí a koľko jednoduchých viet?",
+   "opts": [
+    "dve súvetia a dve jednoduché vety",
+    "štyri súvetia, ani jedna jednoduchá veta",
+    "jedno súvetie a tri jednoduché vety",
+    "tri súvetia a jedna jednoduchá veta"
+   ],
+   "correct": "d",
+   "why": "Prvá, druhá a štvrtá veta sú súvetia, tretia („Hanka ho opatrne vzala do rúk.“) je jednoduchá veta."
+  },
+  {
+   "id": "sj-skladba-b3-019",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorá časť súvetia „Keď sme dorazili, zistili sme, že obchod je zatvorený“ je hlavnou vetou?",
+   "opts": [
+    "zistili sme",
+    "Keď sme dorazili",
+    "že obchod je zatvorený",
+    "zistili sme, že obchod je zatvorený"
+   ],
+   "correct": "a",
+   "why": "Od vety „zistili sme“ závisia obe vedľajšie vety."
+  },
+  {
+   "id": "sj-skladba-b3-023",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktoré tvrdenie najlepšie vystihuje, čím sa výklad líši od úvahy?",
+   "opts": [
+    "Objektívne vysvetľuje podstatu javu a jeho súvislosti.",
+    "Vyjadruje najmä osobné pocity a dojmy autora z javu.",
+    "Rozpráva príbeh so zápletkou v časovej postupnosti.",
+    "Podáva len stručné údaje o mieste a čase udalosti."
+   ],
+   "correct": "a",
+   "why": "Výklad objektívne objasňuje príčiny a súvislosti, úvaha obsahuje aj subjektívne názory autora."
+  },
+  {
+   "id": "sj-skladba-b3-030",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá spoluhláska tvorí so spoluhláskou h pár znelá – neznelá?",
+   "opts": [
+    "k",
+    "g",
+    "ch",
+    "f"
+   ],
+   "correct": "c",
+   "why": "Neznelou dvojicou spoluhlásky h je ch; spoluhláska k tvorí pár s g."
+  },
+  {
+   "id": "sj-skladba-b3-031",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorí dvaja vierozvestcovia prišli v roku 863 na Veľkú Moravu?",
+   "opts": [
+    "Gorazd a Kliment",
+    "Cyril a Gorazd",
+    "Konštantín a Metod",
+    "Metod a Kliment"
+   ],
+   "correct": "c",
+   "why": "Bratov Konštantína (Cyrila) a Metoda, rodákov zo Solúna, vyslal na žiadosť kniežaťa Rastislava byzantský cisár Michal III."
+  }
+ ]
+}
