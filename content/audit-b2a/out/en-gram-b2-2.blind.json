@@ -1,0 +1,184 @@
+{
+ "en-gram-b2-027": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://dictionaryblog.cambridge.org/2024/03/06/avoiding-common-mistakes-with-verb-patterns-2/",
+  "evidence": "forget + -ing = memory of a past event: \"I'll never forget meeting the king.\"",
+  "note": ""
+ },
+ "en-gram-b2-028": {
+  "ans": "a",
+  "how": "rule",
+  "src": "rule",
+  "evidence": "get used to + noun/-ing: \"get used to the new school\"",
+  "note": ""
+ },
+ "en-gram-b2-029": {
+  "ans": "b",
+  "how": "rule",
+  "src": "rule",
+  "evidence": "make + object + bare infinitive: \"made us learn\"",
+  "note": ""
+ },
+ "en-gram-b2-030": {
+  "ans": "a",
+  "how": "rule",
+  "src": "rule",
+  "evidence": "allow + object + to-infinitive: \"allow us to use\"",
+  "note": ""
+ },
+ "en-gram-b2-031": {
+  "ans": "d",
+  "how": "rule",
+  "src": "rule",
+  "evidence": "had better + bare infinitive (no \"to\", no \"would/have\")",
+  "note": ""
+ },
+ "en-gram-b2-032": {
+  "ans": "a",
+  "how": "rule",
+  "src": "rule",
+  "evidence": "I'd rather + you + past simple for present/future preference: \"I'd rather you didn't\"",
+  "note": ""
+ },
+ "en-gram-b2-033": {
+  "ans": "d",
+  "how": "rule",
+  "src": "rule",
+  "evidence": "so + many + plural noun + that-clause (such requires \"such a lot of\"/such + adj + noun)",
+  "note": ""
+ },
+ "en-gram-b2-034": {
+  "ans": "a",
+  "how": "rule",
+  "src": "rule",
+  "evidence": "adjective + enough + to-infinitive: \"cool enough\"; \"not cool enough\" matches the wait context",
+  "note": ""
+ },
+ "en-gram-b2-035": {
+  "ans": "d",
+  "how": "rule",
+  "src": "rule",
+  "evidence": "Nobody/no one takes plural \"they\" in tag: \"Nobody called, did they?\" (negative statement, positive tag)",
+  "note": ""
+ },
+ "en-gram-b2-036": {
+  "ans": "c",
+  "how": "rule",
+  "src": "rule",
+  "evidence": "\"Let's ..., shall we?\" is the standard tag",
+  "note": ""
+ },
+ "en-gram-b2-037": {
+  "ans": "d",
+  "how": "rule",
+  "src": "rule",
+  "evidence": "Never + inversion with present perfect: \"Never have I seen\"",
+  "note": ""
+ },
+ "en-gram-b2-038": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-after-negative-adverbials",
+  "evidence": "\"Hardly had ... when\": hardly/scarcely/barely take when; no sooner takes than",
+  "note": ""
+ },
+ "en-gram-b2-039": {
+  "ans": "b",
+  "how": "rule",
+  "src": "rule",
+  "evidence": "Concessive clause with subject+verb: \"Although it was raining\"; Despite needs -ing/noun, However is adverb, Because illogical",
+  "note": ""
+ },
+ "en-gram-b2-040": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/contrasting-ideas-although-despite-others",
+  "evidence": "despite + -ing: \"Despite feeling unhappy, she smiled\"; \"despite of\" wrong; \"in spite he was\" wrong",
+  "note": "Option d \"Although being\" is borderline/rare; BC says -ing after although may be incorrect or borderline"
+ },
+ "en-gram-b2-041": {
+  "ans": "d",
+  "how": "rule",
+  "src": "rule",
+  "evidence": "Contrast between hungry and not eating: Nevertheless",
+  "note": ""
+ },
+ "en-gram-b2-042": {
+  "ans": "c",
+  "how": "rule",
+  "src": "rule",
+  "evidence": "during + noun phrase (my holidays); while needs clause",
+  "note": ""
+ },
+ "en-gram-b2-043": {
+  "ans": "b",
+  "how": "rule",
+  "src": "rule",
+  "evidence": "\"yesterday\" (finished time) requires past simple: lost",
+  "note": ""
+ },
+ "en-gram-b2-044": {
+  "ans": "c",
+  "how": "rule",
+  "src": "rule",
+  "evidence": "\"This is the first time + present perfect\"",
+  "note": ""
+ },
+ "en-gram-b2-045": {
+  "ans": "c",
+  "how": "rule",
+  "src": "rule",
+  "evidence": "By the time + past simple -> past perfect: \"had already started\"",
+  "note": ""
+ },
+ "en-gram-b2-046": {
+  "ans": "b",
+  "how": "rule",
+  "src": "rule",
+  "evidence": "By next June -> future perfect: \"will have finished\"",
+  "note": ""
+ },
+ "en-gram-b2-047": {
+  "ans": "b",
+  "how": "rule",
+  "src": "rule",
+  "evidence": "explain something to somebody; \"explained me\" is incorrect",
+  "note": ""
+ },
+ "en-gram-b2-048": {
+  "ans": "a",
+  "how": "rule",
+  "src": "rule",
+  "evidence": "\"last year\" finished time cannot go with present perfect \"I've been\"",
+  "note": ""
+ },
+ "en-gram-b2-049": {
+  "ans": "d",
+  "how": "rule",
+  "src": "rule",
+  "evidence": "suggest + -ing (or that-clause); \"suggested to go\" is incorrect",
+  "note": ""
+ },
+ "en-gram-b2-050": {
+  "ans": "a",
+  "how": "rule",
+  "src": "rule",
+  "evidence": "No \"will\" in the if-clause of first conditional: \"If I see her\"",
+  "note": ""
+ },
+ "en-gram-b2-051": {
+  "ans": "c",
+  "how": "rule",
+  "src": "rule",
+  "evidence": "have/had something done (causative): \"had our house painted\"",
+  "note": ""
+ },
+ "en-gram-b2-052": {
+  "ans": "b",
+  "how": "rule",
+  "src": "rule",
+  "evidence": "superlative of three: the heaviest (heavy -> heaviest)",
+  "note": ""
+ }
+}

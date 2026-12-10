@@ -1,0 +1,14 @@
+{
+ "sci-geo-b2-013": {
+  "changed": [
+   "q"
+  ],
+  "note": "Odstránená zmienka o Richterovej stupnici (zjednodušenie energie vs. amplitúdy)."
+ },
+ "sci-geo-b2-022": {
+  "changed": [
+   "why"
+  ],
+  "note": "Holandsko opravené na Nizozemsko."
+ }
+}

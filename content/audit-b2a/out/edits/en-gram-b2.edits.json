@@ -1,0 +1,49 @@
+{
+  "en-gram-b2-007": {
+    "changed": [
+      "why"
+    ],
+    "note": "Opravené why (hate berie aj to-infinitív, kľúčové je pasívum)."
+  },
+  "en-gram-b2-022": {
+    "changed": [
+      "diff"
+    ],
+    "note": "few vs a few je B1 kontrast, diff znížené na 2."
+  },
+  "en-gram-b2-030": {
+    "changed": [
+      "diff"
+    ],
+    "note": "allow somebody to do je B1, diff znížené na 2."
+  },
+  "en-gram-b2-038": {
+    "changed": [
+      "opts",
+      "why"
+    ],
+    "note": "Dištraktor \"than\" (sporný podľa Merriam-Webster) nahradený \"while\"; why upravené."
+  },
+  "en-gram-b2-040": {
+    "changed": [
+      "opts",
+      "why"
+    ],
+    "note": "Sporný dištraktor \"Although being\" nahradený jednoznačne nesprávnym \"In spite being\"."
+  },
+  "en-gram-b2-046": {
+    "changed": [
+      "q",
+      "opts",
+      "why"
+    ],
+    "note": "Pridané trvanie (for four years), takže future perfect je jediná možnosť."
+  },
+  "en-gram-b2-049": {
+    "changed": [
+      "opts",
+      "why"
+    ],
+    "note": "Nahradené duplicitné suggest + gerund (011) vzorom avoid + gerund."
+  }
+}

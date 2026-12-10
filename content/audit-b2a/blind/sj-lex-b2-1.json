@@ -1,0 +1,428 @@
+{
+ "pack": "sj-lex-b2-1",
+ "cat": "sj",
+ "passages": {
+  "sj-lex-b2:p1": "Slovná zásoba sa neustále mení. Keď sa v domácnostiach rozšírili počítače, jazyk potreboval nové pomenovania: slovo myš získalo popri zvieratku nový význam a pribudli výrazy ako sťahovať alebo pripojiť sa. Naopak, slovo kolomaž dnes pozná málokto, lebo mazivo na osi drevených vozov sa prestalo používať. Jazykovedci preto hovoria, že slovná zásoba je akýsi odtlačok života spoločnosti: s novými vecami prichádzajú nové slová a so zánikom vecí mizne aj ich názov.",
+  "sj-lex-b2:p2": "Pred obchodom visí tabuľa: „Fresh coffee to go – akcia dňa!“ Nemám nič proti angličtine, no pýtam sa, komu je takýto nápis určený. Obchod stojí v malej dedine, kde cudzinec nezablúdi ani za mesiac, a väčšinu zákazníkov tvoria dôchodkyne. Slovenčina má na kávu, ktorú si odnesiete so sebou, celkom dobrý výraz: káva so sebou. Cudzie slová nie sú hriech; hriechom je používať ich len preto, aby sme pôsobili moderne.",
+  "sj-lex-b2:p3": "Babka zdvihla pokrievku hrnca a para jej zahalila tvár. „Ešte chvíľku,“ povedala, hoci ten sľub som počul už trikrát. Žalúdok mi vyspevoval celú symfóniu a ja som sa len nenápadne obchádzal okolo sporáka ako mačka okolo misky. Keď konečne priniesla polievku na stôl, zdalo sa mi, že čas, ktorý sa pred chvíľou vliekol ako slimák, sa zrazu rozbehol.",
+  "sj-lex-b2:p4": "Slovo atlas pôvodne pomenúvalo mýtického obra, ktorý podľa starých Grékov nesie na pleciach nebeskú klenbu. Flámsky kartograf Gerardus Mercator dal toto meno zbierke svojich máp a odvtedy sa takto volá každá kniha máp. Neskôr sa názov rozšíril aj na knihy s obrázkami venované jednému odboru, napríklad rastlinám alebo ľudskému telu. Zbierka máp tak dnes už nie je jediným významom slova atlas.",
+  "sj-lex-b2:p5": "Úradný jazyk často pôsobí odtrhnuto od života. Namiesto vety „Dajte si pozor, šmýka sa“ čítame „Upozorňuje sa občanov na možnosť vzniku šmyku“. Niektorí v tom vidia výhodu: úradný štýl má byť presný a nezameniteľný. Presnosť však nemusí znamenať ťažkopádnosť. V mnohých krajinách sa preto úrady snažia písať jasne a stručne, aby im občan porozumel na prvé prečítanie.",
+  "sj-lex-b2:p6": "Keď sused Imrich predával auto, chválil ho do nebies. „Ide ako hodinky,“ tvrdil. Kúpil som ho a o týždeň sa mi pod kapotou rozdymilo. Imrich len pokrčil plecami: „Veď som vravel, že ide ako hodinky. Nepovedal som, že dlho.“ Odvtedy beriem jeho slová s rezervou a pri každom jeho „poctivo“ si pozorne prečítam aj drobné písmo."
+ },
+ "questions": [
+  {
+   "id": "sj-lex-b2-001",
+   "pid": "sj-lex-b2:p1",
+   "q": "Ktoré tvrdenie vystihuje hlavnú myšlienku textu o slovnej zásobe?",
+   "opts": [
+    "Počítače zničili väčšinu starých slov.",
+    "Nové slová vznikajú len v oblasti techniky.",
+    "Slovná zásoba sa mení spolu so životom ľudí.",
+    "Zastarané slová by sa mali zakázať."
+   ]
+  },
+  {
+   "id": "sj-lex-b2-002",
+   "pid": "sj-lex-b2:p1",
+   "q": "Prečo podľa textu slovo kolomaž dnes pozná málokto?",
+   "opts": [
+    "Nahradil ho cudzí výraz z počítačovej oblasti.",
+    "Je to nárečový výraz, ktorý spisovný jazyk neprijal.",
+    "Vec, ktorú pomenúvalo, sa prestala bežne používať.",
+    "Slovenčina má už priveľa pomenovaní pre mazivá."
+   ]
+  },
+  {
+   "id": "sj-lex-b2-003",
+   "pid": "sj-lex-b2:p1",
+   "q": "Ktoré slovo z textu získalo popri pôvodnom význame nový význam?",
+   "opts": [
+    "jazykovedec",
+    "myš",
+    "kolomaž",
+    "domácnosť"
+   ]
+  },
+  {
+   "id": "sj-lex-b2-004",
+   "pid": "sj-lex-b2:p2",
+   "q": "Aký postoj zaujíma autor textu k cudzím slovám?",
+   "opts": [
+    "Považuje ich za nevyhnutné v každom obchode.",
+    "Nie sú zlé, no kritizuje ich bezdôvodné používanie.",
+    "Odmieta akékoľvek cudzie slovo ako zbytočné.",
+    "Je mu ľahostajné, aké slová sa používajú."
+   ]
+  },
+  {
+   "id": "sj-lex-b2-005",
+   "pid": "sj-lex-b2:p2",
+   "q": "Prečo autor spomína, že obchod stojí v malej dedine a zákazníčkami sú väčšinou dôchodkyne?",
+   "opts": [
+    "Aby vysvetlil, prečo je káva v obchode lacná.",
+    "Aby dokázal, že starší ľudia sa nechcú učiť jazyky.",
+    "Aby ukázal, že nápis nesedí ľuďom, ktorým je určený.",
+    "Aby upozornil na nedostatok obchodov na vidieku."
+   ]
+  },
+  {
+   "id": "sj-lex-b2-006",
+   "pid": "sj-lex-b2:p3",
+   "q": "Čo vyjadruje obraz „žalúdok mi vyspevoval celú symfóniu“?",
+   "opts": [
+    "Rozprávač počúval hudbu z rádia.",
+    "Rozprávačovi bolo zle od žalúdka.",
+    "Rozprávač bol veľmi hladný.",
+    "Babka pri varení spievala."
+   ]
+  },
+  {
+   "id": "sj-lex-b2-007",
+   "pid": "sj-lex-b2:p3",
+   "q": "Čo prezrádza posledná veta textu o rozprávačovom vnímaní času?",
+   "opts": [
+    "Pri čakaní sa mu čas zdal pomalý, po jedle akoby zrýchlil.",
+    "Čakanie sa mu zdalo kratšie, než v skutočnosti bolo.",
+    "Čas plynul rovnako, rozprávač len stratil pojem o hodinách.",
+    "Čas sa zastavil v okamihu, keď babka priniesla polievku."
+   ]
+  },
+  {
+   "id": "sj-lex-b2-008",
+   "pid": "sj-lex-b2:p4",
+   "q": "Ako sa podľa textu vyvíjal význam slova atlas?",
+   "opts": [
+    "Od mýtickej postavy cez zbierku máp ku obrázkovým knihám.",
+    "Od nebeskej klenby cez knihy o rastlinách ku zbierke máp.",
+    "Od zbierky máp cez mýtického obra ku knihám o rastlinách.",
+    "Od knihy o ľudskom tele cez mapy k mýtickému obrovi."
+   ]
+  },
+  {
+   "id": "sj-lex-b2-009",
+   "pid": "sj-lex-b2:p4",
+   "q": "Ktoré dielo by sa podľa textu dalo nazvať atlas?",
+   "opts": [
+    "slovník cudzích slov s výkladmi",
+    "kniha s obrázkami húb a ich popismi",
+    "zbierka básní o lese a jeho tajomstvách",
+    "kuchárska kniha s receptami na hubovú polievku"
+   ]
+  },
+  {
+   "id": "sj-lex-b2-010",
+   "pid": "sj-lex-b2:p5",
+   "q": "Aký je zámer autora textu o úradnom jazyku?",
+   "opts": [
+    "Presvedčiť čitateľov, aby sa vyhýbali úradom.",
+    "Poučiť čitateľov o pravidlách cestnej premávky.",
+    "Dokázať, že úradný štýl je úplne zbytočný.",
+    "Upozorniť, že presný text nemusí byť ťažkopádny."
+   ]
+  },
+  {
+   "id": "sj-lex-b2-011",
+   "pid": "sj-lex-b2:p5",
+   "q": "Ktoré tvrdenie text NEpodporuje?",
+   "opts": [
+    "Jasne napísaný úradný text môže byť aj presný.",
+    "Úradný text musí byť zložitý, aby bol presný.",
+    "Niektoré úrady sa usilujú písať zrozumiteľnejšie.",
+    "Niektorí ľudia vidia v úradnom štýle výhodu presnosti."
+   ]
+  },
+  {
+   "id": "sj-lex-b2-012",
+   "pid": "sj-lex-b2:p5",
+   "q": "Čo znamená slovo „ťažkopádnosť“ v texte?",
+   "opts": [
+    "stručnosť a jasnosť vyjadrovania",
+    "dôležitosť a vážnosť jeho obsahu",
+    "presnosť všetkých číselných údajov",
+    "neobratnosť a zložitosť vyjadrovania"
+   ]
+  },
+  {
+   "id": "sj-lex-b2-013",
+   "pid": "sj-lex-b2:p6",
+   "q": "V čom spočíva humor rozprávania o aute?",
+   "opts": [
+    "Imrich sa rozprávačovi úprimne ospravedlnil za chybu.",
+    "Rozprávač kúpil auto, ktoré v skutočnosti nebolo auto, ale hodinky.",
+    "Imrich dodatočne vykladá svoje chválenie tak, aby nevyzeral ako klamár.",
+    "Auto sa pokazilo, lebo ho rozprávač nesprávne používal."
+   ]
+  },
+  {
+   "id": "sj-lex-b2-014",
+   "pid": "sj-lex-b2:p6",
+   "q": "Čo znamená spojenie „beriem jeho slová s rezervou“?",
+   "opts": [
+    "považujem ich za vždy pravdivé",
+    "rád ich opakujem ostatným",
+    "neverím im bez pochybností",
+    "zapisujem si ich do zošita"
+   ]
+  },
+  {
+   "id": "sj-lex-b2-015",
+   "q": "Ktorý frazeologizmus vyjadruje, že hľadanie je takmer beznádejné?",
+   "opts": [
+    "držať sa ako kliešť",
+    "tŕpnuť ako osika",
+    "ísť od čerta k beelzebubovi",
+    "hľadať ihlu v kope sena"
+   ]
+  },
+  {
+   "id": "sj-lex-b2-016",
+   "q": "Čo znamená frazeologizmus „držať jazyk za zubami“?",
+   "opts": [
+    "zle sa vyjadrovať",
+    "hovoriť veľmi rýchlo",
+    "hovoriť potichu",
+    "nič neprezradiť"
+   ]
+  },
+  {
+   "id": "sj-lex-b2-017",
+   "q": "V ktorej vete je frazeologizmus „vziať nohy na plecia“ použitý správne?",
+   "opts": [
+    "Keď sa zjavil rozzúrený pes, chlapec vzal nohy na plecia.",
+    "Unavený turista vzal nohy na plecia a pomaly sa vliekol.",
+    "Pri obede vzal Peter nohy na plecia a dlho mlčal.",
+    "Po dlhom dni vzal otec nohy na plecia a oddychoval v kresle."
+   ]
+  },
+  {
+   "id": "sj-lex-b2-018",
+   "q": "Marek sa na spolužiakov často osopoval. Keď potreboval pomoc s úlohou, nikto mu ju nechcel dať. Ktoré príslovie sa k situácii hodí najlepšie?",
+   "opts": [
+    "Koho chleba jješ, toho pieseň spievaj.",
+    "Ako sa do hory volá, tak sa z hory ozýva.",
+    "Aká matka, taká Katka.",
+    "Tak dlho sa chodí s krčahom po vodu, kým sa ucho neodtrhne."
+   ]
+  },
+  {
+   "id": "sj-lex-b2-019",
+   "q": "Ktorý frazeologizmus pochádza z antickej mytológie a označuje najzraniteľnejšie miesto človeka?",
+   "opts": [
+    "Damoklov meč",
+    "gordický uzol",
+    "Achillova päta",
+    "sizyfovská práca"
+   ]
+  },
+  {
+   "id": "sj-lex-b2-020",
+   "q": "Ktorý frazeologizmus vyjadruje opak významu „mať niečo v malíčku“?",
+   "opts": [
+    "poznať to ako svoje päť prstov",
+    "nemať o tom ani potuchy",
+    "byť v tom ako ryba vo vode",
+    "byť v tom doma"
+   ]
+  },
+  {
+   "id": "sj-lex-b2-021",
+   "q": "Čo znamená frazeologizmus vo vete: Riaditeľ nám dal zelenú, a tak sme mohli nástenku vymaľovať?",
+   "opts": [
+    "upozornil nás",
+    "pochválil nás",
+    "prikázal nám to",
+    "dovolil nám to"
+   ]
+  },
+  {
+   "id": "sj-lex-b2-022",
+   "q": "V ktorej vete má slovo „hlava“ význam „vedúca osoba“?",
+   "opts": [
+    "Hlava ma po futbale bolela.",
+    "Prezident je hlavou štátu.",
+    "Na pamätníku bola vytesaná kamenná hlava.",
+    "Z kapusty sme vybrali veľkú hlavu."
+   ]
+  },
+  {
+   "id": "sj-lex-b2-023",
+   "q": "Slovo „los“ môže označovať zviera aj lístok do lotérie. Čo platí o týchto dvoch významoch?",
+   "opts": [
+    "Ide o prenesený význam podľa podobnosti.",
+    "Ide o polysémiu, významy sú príbuzné.",
+    "Ide o synonymá, lebo majú rovnaký tvar.",
+    "Ide o homonymá, významy spolu nesúvisia."
+   ]
+  },
+  {
+   "id": "sj-lex-b2-024",
+   "q": "Ktorý rad je zoradený od najslabšieho po najsilnejší prejav hnevu?",
+   "opts": [
+    "podráždený – nahnevaný – rozzúrený",
+    "nahnevaný – podráždený – rozzúrený",
+    "podráždený – rozzúrený – nahnevaný",
+    "rozzúrený – nahnevaný – podráždený"
+   ]
+  },
+  {
+   "id": "sj-lex-b2-025",
+   "q": "Označ nesprávnu dvojicu antoným.",
+   "opts": [
+    "hojnosť – nedostatok",
+    "zhovievavý – prísny",
+    "chudobný – skromný",
+    "pokrok – úpadok"
+   ]
+  },
+  {
+   "id": "sj-lex-b2-026",
+   "q": "Ktoré slovo je antonymom slova „povrchný“ vo vete: Jeho pozorovanie bolo povrchné?",
+   "opts": [
+    "rýchly",
+    "dôkladný",
+    "nepozorný",
+    "zbežný"
+   ]
+  },
+  {
+   "id": "sj-lex-b2-027",
+   "q": "Ktoré slovo je antonymom slova „úsporný“?",
+   "opts": [
+    "skromný",
+    "zbytočný",
+    "márnotratný",
+    "lakomý"
+   ]
+  },
+  {
+   "id": "sj-lex-b2-028",
+   "q": "Ktorý slovenský výraz zodpovedá cudziemu slovu „fiktívny“?",
+   "opts": [
+    "vymyslený",
+    "skutočný",
+    "pôvodný",
+    "dôležitý"
+   ]
+  },
+  {
+   "id": "sj-lex-b2-029",
+   "q": "Ktorý slovenský výraz zodpovedá cudziemu slovu „adekvátny“?",
+   "opts": [
+    "zodpovedajúci",
+    "ohľaduplný",
+    "nepatrný",
+    "dostupný"
+   ]
+  },
+  {
+   "id": "sj-lex-b2-030",
+   "q": "V ktorej vete je cudzie slovo použité správne?",
+   "opts": [
+    "Efektívne triedenie odpadu nám ušetrilo polovicu času.",
+    "Tá sukňa bola mimoriadne efektívna a pútala pohľady.",
+    "Jej efektívne vystúpenie na pódiu zaujalo všetkých divákov.",
+    "Večerné šaty boli príliš efektívne na obyčajnú návštevu."
+   ]
+  },
+  {
+   "id": "sj-lex-b2-031",
+   "q": "Slová telefón, mikrofón a saxofón majú spoločnú časť -fón. Čo táto časť pôvodne znamená?",
+   "opts": [
+    "diaľka, vzdialenosť",
+    "zvuk, hlas",
+    "prístroj, zariadenie",
+    "vlna, vlnenie"
+   ]
+  },
+  {
+   "id": "sj-lex-b2-032",
+   "q": "Označ nesprávnu dvojicu (cudzie slovo – význam).",
+   "opts": [
+    "relevantný – závažný",
+    "ambiciózny – ctižiadostivý",
+    "prioritný – prednostný",
+    "dominantný – ustupujúci"
+   ]
+  },
+  {
+   "id": "sj-lex-b2-033",
+   "q": "Čo označuje slovo „kompromis“?",
+   "opts": [
+    "dohodu, pri ktorej obe strany ustúpia",
+    "úplné víťazstvo jednej zo strán",
+    "spor, v ktorom nikto nechce ustúpiť",
+    "písomnú sťažnosť na úrad"
+   ]
+  },
+  {
+   "id": "sj-lex-b2-034",
+   "q": "Ktoré slovo je neologizmus, teda nové slovo, ktoré sa v jazyku objavilo alebo rozšírilo nedávno?",
+   "opts": [
+    "dážď",
+    "podcast",
+    "žatva",
+    "kolovrat"
+   ]
+  },
+  {
+   "id": "sj-lex-b2-035",
+   "q": "Ktoré slovo nepatrí do slovotvornej rodiny slova „kvet“?",
+   "opts": [
+    "kvetináč",
+    "kvitnúť",
+    "kvetnatý",
+    "kvitancia"
+   ]
+  },
+  {
+   "id": "sj-lex-b2-036",
+   "q": "Slová psisko, chlapisko a domisko majú príponu -isko. Čo táto prípona v týchto slovách vyjadruje?",
+   "opts": [
+    "pomenovanie miesta, kde sa pracuje",
+    "zdrobnenie s láskavým odtienkom",
+    "zväčšenie s hanlivým odtienkom",
+    "pomenovanie vykonávateľa činnosti"
+   ]
+  },
+  {
+   "id": "sj-lex-b2-037",
+   "q": "Ktoré slovo vzniklo skrátením pôvodného viacslovného pomenovania?",
+   "opts": [
+    "lopatka",
+    "mobil",
+    "okuliare",
+    "zošit"
+   ]
+  },
+  {
+   "id": "sj-lex-b2-038",
+   "q": "V ktorej vete je sloveso „zaspať“ použité v prenesenom význame?",
+   "opts": [
+    "Dedo zaspal v kresle pred televízorom.",
+    "Po tabletke pacient rýchlo zaspal.",
+    "Po polnoci mestečko zaspalo.",
+    "Dieťa zaspalo pri rozprávke."
+   ]
+  },
+  {
+   "id": "sj-lex-b2-039",
+   "q": "V ktorom spojení vzniklo prenesené pomenovanie na základe podobnosti (metafora)?",
+   "opts": [
+    "vypiť tri poháre",
+    "prečítať celého Kukučína",
+    "Celá škola oslavovala.",
+    "ucho hrnca"
+   ]
+  },
+  {
+   "id": "sj-lex-b2-040",
+   "q": "Doplň: Každý musí ...... zodpovednosť za svoje rozhodnutia.",
+   "opts": [
+    "nosiť",
+    "niesť",
+    "vláčiť",
+    "držať"
+   ]
+  }
+ ]
+}

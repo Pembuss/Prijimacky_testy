@@ -1,0 +1,241 @@
+[
+ {
+  "id": "civ-b2-002",
+  "current": {
+   "q": "Ktorý orgán podľa Ústavy SR vyhlasuje vojnový stav, ak je Slovenská republika napadnutá?",
+   "opts": [
+    "prezident Slovenskej republiky",
+    "vláda Slovenskej republiky",
+    "Ústavný súd Slovenskej republiky",
+    "Národná rada SR"
+   ],
+   "a": "d",
+   "diff": 3,
+   "why": "O vyhlásení vojnového stavu pri napadnutí štátu rozhoduje Národná rada SR."
+  },
+  "issues": [
+   {
+    "type": "blind_conflict",
+    "sev": 2,
+    "note": "NR SR len uznáša sa o vypovedaní vojny (čl. 86 k); formulácia 'vyhlasuje vojnový stav' = prezident; mierne riziko zámeny s NR SR",
+    "fix": ""
+   },
+   {
+    "type": "DIRECTIVE",
+    "sev": 3,
+    "note": "ROZHODNUTIE (overené v znení Ústavy SR čl. 86 písm. k), čl. 102 ods. 1 písm. l) a m)): pôvodné zadanie je nepresné – NR SR sa uznáša o vypovedaní vojny, ale vojnový stav vyhlasuje prezident na návrh vlády. Prepíš zadanie na: „Kto môže podľa Ústavy SR na návrh vlády vyhlásiť vojnový stav?“ Správna odpoveď: prezident Slovenskej republiky. Dištraktory: vláda SR, Ústavný súd SR, Národná rada SR (vierohodné, podobnej dĺžky). Aktualizuj index `a` a `why` (prezident na návrh vlády; NR SR sa uznáša o vypovedaní vojny).",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "civ-b2-009",
+  "current": {
+   "q": "Ako sa nazýva osoba, ktorá podniká vo vlastnom mene a na vlastné riziko na základe živnostenského oprávnenia?",
+   "opts": [
+    "zamestnanec",
+    "živnostník",
+    "akcionár",
+    "úradník"
+   ],
+   "a": "b",
+   "diff": 1,
+   "why": "Takto podniká živnostník."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Vysvetlenie \"Takto podniká živnostník.\" je tautologické a nič nevysvetľuje.",
+    "fix": "why: \"Živnostník podniká samostatne na základe živnostenského oprávnenia, vo vlastnom mene a na vlastné riziko.\""
+   }
+  ]
+ },
+ {
+  "id": "civ-b2-012",
+  "current": {
+   "q": "Čo znamená zámok vedľa adresy webovej stránky a predpona https?",
+   "opts": [
+    "stránku schválil štátny úrad ako bezpečnú",
+    "stránka neobsahuje žiadne vírusy ani reklamy",
+    "spojenie so stránkou je šifrované",
+    "stránka patrí overenému obchodníkovi"
+   ],
+   "a": "c",
+   "diff": 3,
+   "why": "https znamená šifrované spojenie; nezaručuje však, že je stránka dôveryhodná."
+  },
+  "issues": [
+   {
+    "type": "level",
+    "sev": 1,
+    "note": "Zámok/https je bežná vedomosť; diff 3 je prisilné. Ikona zámku sa v moderných prehliadačoch (Chrome od 2023) nahrádza inou ikonou, zadanie môže zastarať.",
+    "fix": "Znížiť diff na 2 a formulovať: \"Čo znamená predpona https v adrese stránky?\""
+   }
+  ]
+ },
+ {
+  "id": "civ-b2-014",
+  "current": {
+   "q": "Ktorý z uvedených štátov nepatril medzi šesť zakladajúcich štátov Európskeho hospodárskeho spoločenstva z roku 1957?",
+   "opts": [
+    "Dánsko",
+    "Belgicko",
+    "Taliansko",
+    "Luxembursko"
+   ],
+   "a": "a",
+   "diff": 3,
+   "why": "Zakladateľmi boli Belgicko, Francúzsko, Taliansko, Luxembursko, Nemecko a Holandsko; Dánsko vstúpilo roku 1973."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Vo vysvetlení \"Holandsko\" – správny názov štátu je Nizozemsko.",
+    "fix": "why: ...Luxembursko, Nemecko a Nizozemsko..."
+   }
+  ]
+ },
+ {
+  "id": "civ-b2-019",
+  "current": {
+   "q": "Proti čomu namieral Martin Luther svojimi 95 tézami z roku 1517?",
+   "opts": [
+    "zdaňovaniu cirkevných pozemkov",
+    "prekladu Biblie do národných jazykov",
+    "zavedeniu knihtlače v kláštoroch",
+    "predaju odpustkov"
+   ],
+   "a": "d",
+   "diff": 3,
+   "why": "Luther kritizoval predaj odpustkov; tým odštartoval reformáciu."
+  },
+  "issues": [
+   {
+    "type": "level",
+    "sev": 1,
+    "note": "Luther a odpustky je štandardné učivo a dištraktory sú málo vierohodné; diff 3 je prisilné (skôr 2).",
+    "fix": "Znížiť diff na 2."
+   }
+  ]
+ },
+ {
+  "id": "civ-b2-022",
+  "current": {
+   "q": "Ktoré tvrdenie vyplýva z textu?",
+   "opts": [
+    "Bohatší občania môžu mať vo voľbách viac hlasov.",
+    "Ukázaním lístka iným by sa tajnosť porušila.",
+    "Nátlak na voliča je možný len v uzavretej kabínke.",
+    "Všeobecnosť volieb znamená, že voliť smú aj deti."
+   ],
+   "a": "b",
+   "diff": 3,
+   "why": "Tajnosť znamená, že nikto nevie, koho volič volil; ukázaním lístka by sa porušila.",
+   "passage": "Slovenská ústava ustanovuje, že voľby do Národnej rady sa konajú tajným hlasovaním. Občan vloží vyplnený hlasovací lístok do obálky v uzavretej kabínke, takže nikto nevie, koho volil. Vďaka tomu sa nemusí obávať nátlaku ani pomsty za svoj názor. Všeobecnosť volieb znamená, že voliť môže každý občan, ktorý dovŕšil určený vek, bez ohľadu na pohlavie, vierovyznanie či majetok. Rovnosť volieb znamená, že hlas každého voliča má rovnakú váhu."
+  },
+  "issues": [
+   {
+    "type": "level",
+    "sev": 1,
+    "note": "Dištraktory a, c, d sú zjavne nepravdivé; správna b nie je v texte priamo, ide o jej uvoľnený záver. Diff 3 je skôr 2.",
+    "fix": "Znížiť diff na 2 alebo spraviť dištraktory vierohodnejšími."
+   }
+  ]
+ },
+ {
+  "id": "civ-b2-031",
+  "current": {
+   "q": "Which habit best protects a phone from malware that uses known security weaknesses?",
+   "opts": [
+    "using one strong password everywhere",
+    "turning off the screen lock to save time",
+    "deleting the browser history every week",
+    "installing software updates regularly"
+   ],
+   "a": "d",
+   "diff": 3,
+   "why": "Updates fix known security weaknesses that malware could exploit."
+  },
+  "issues": [
+   {
+    "type": "level",
+    "sev": 1,
+    "note": "Dištraktory sú zjavne zlé praktiky (vypnúť zámok obrazovky, jedno heslo všade), správna odpoveď je ľahko odhaliteľná; diff 3 je prisilné. Tiež \"best\" je nepresné.",
+    "fix": "Znížiť diff na 2 alebo nahradiť dištraktory vierohodnejšími (napr. \"using public Wi-Fi only\")."
+   }
+  ]
+ },
+ {
+  "id": "civ-b2-032",
+  "current": {
+   "q": "Which movement, which began in Italy in the 14th century, is known for renewed interest in ancient Greek and Roman art and learning?",
+   "opts": [
+    "the Industrial Revolution",
+    "the Enlightenment",
+    "the Renaissance",
+    "the Baroque"
+   ],
+   "a": "c",
+   "diff": 3,
+   "why": "The Renaissance means 'rebirth' of classical learning and art."
+  },
+  "issues": [
+   {
+    "type": "level",
+    "sev": 1,
+    "note": "Renesancia je veľmi známa a dištraktory sú ľahko vylúčiteľné (Industrial Revolution je 18. stor.); diff 3 prisilné.",
+    "fix": "Znížiť diff na 2."
+   }
+  ]
+ },
+ {
+  "id": "civ-b2-037",
+  "current": {
+   "q": "What is the main idea of the text?",
+   "opts": [
+    "EU countries cooperate and share one market.",
+    "All EU countries use the euro and one government.",
+    "The EU decides only about trade between countries.",
+    "Large EU countries decide laws for the smaller ones."
+   ],
+   "a": "a",
+   "diff": 3,
+   "why": "The text describes cooperation, the single market and differences such as currency.",
+   "passage": "The European Union is a partnership of countries that cooperate in many areas. Citizens of member states may live, study and work in another member state without needing a visa. Goods also move across borders freely, which is why this area is called the single market. However, not all members use the same currency: some use the euro, while others keep their national money. New laws are decided together, so no country can simply force its will on the others."
+  },
+  "issues": [
+   {
+    "type": "level",
+    "sev": 1,
+    "note": "Otázka na hlavnú myšlienku s tromi zjavne nepravdivými dištraktormi (jedna vláda, iba obchod, veľké štáty rozhodujú) je ľahká; diff 3 neprimerané.",
+    "fix": "Znížiť diff na 2."
+   }
+  ]
+ },
+ {
+  "id": "civ-b2-039",
+  "current": {
+   "q": "A Slovak student plans to study in another EU country. What does the text suggest?",
+   "opts": [
+    "She must first give up her Slovak citizenship.",
+    "She will have to pay in euro in every EU country.",
+    "She can study there only if that country uses the euro.",
+    "A visa is not needed for her to study there."
+   ],
+   "a": "d",
+   "diff": 3,
+   "why": "Citizens of member states may study in another member state without a visa.",
+   "passage": "The European Union is a partnership of countries that cooperate in many areas. Citizens of member states may live, study and work in another member state without needing a visa. Goods also move across borders freely, which is why this area is called the single market. However, not all members use the same currency: some use the euro, while others keep their national money. New laws are decided together, so no country can simply force its will on the others."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Obsahovo prekrýva 038 (možnosť o víze pri štúdiu), takže odpoveď sa dá prenášať z jednej otázky na druhú. Diff 3 prisilné.",
+    "fix": "Zmeniť 039 na iný záver z textu (napr. voľný pohyb tovaru) alebo znížiť diff na 2."
+   }
+  ]
+ }
+]

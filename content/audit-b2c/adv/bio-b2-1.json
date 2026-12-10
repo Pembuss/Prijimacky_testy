@@ -1,0 +1,134 @@
+{
+ "pack": "bio-b2-1",
+ "passages": {
+  "bio-b2:p1": "Žiak chcel zistiť, čo potrebujú semená fazule na vyklíčenie. Do troch téglikov dal po 10 semien. V téglikoch A a B boli semená na vlhkej vate, v tégliku C na suchej vate. Téglik A postavil na okno v izbe (20 °C), téglik B na okno v chladnej miestnosti (5 °C) a téglik C tiež na okno v izbe (20 °C). Po piatich dňoch zapísal výsledky: v tégliku A vyklíčilo 9 semien, v tégliku B jediné semeno a v tégliku C žiadne.",
+  "bio-b2:p2": "Keď sa dotkneme rozpálenej platne, ruku odtiahneme skôr, než pocítime bolesť. Nejde o chybu: podráždenie receptora v koži sa šíri po senzitívnom neuróne do miechy, kde sa signál okamžite prepojí na motorický neurón. Ten privedie pokyn do svalu a sval sa stiahne. Mozog sa o dotyku dozvie až o zlomok sekundy neskôr, keď sa signál dostane aj do jeho kôry, a až vtedy bolesť vnímame. Takáto rýchla, nechcená odpoveď organizmu sa nazýva reflex.",
+  "bio-b2:p3": "After a long run on a hot day, a runner notices that he produces less urine than usual and that it is darker. This is not a sign of illness. The kidneys filter the blood and remove waste products, but they also control how much water the body keeps. When a lot of water is lost in sweat, the blood becomes more concentrated. The brain detects this and releases a hormone that tells the kidneys to return more water to the blood. As a result, less urine is made, and the waste in it is more concentrated, which makes it darker. After the runner drinks enough water, his urine becomes pale again."
+ },
+ "questions": [
+  {
+   "id": "bio-b2-002",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Koľko krčných stavcov má chrbtica človeka?",
+   "opts": [
+    "5",
+    "7",
+    "9",
+    "12"
+   ],
+   "correct": "b",
+   "why": "Chrbtica má 7 krčných, 12 hrudných a 5 driekových stavcov, ďalej krížovú kosť a kostrč."
+  },
+  {
+   "id": "bio-b2-007",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Čo sa deje s bránicou pri nádychu?",
+   "opts": [
+    "uvoľní sa a vyklenie sa nahor do hrudníka",
+    "stiahne sa a vyklenie sa nahor do hrudníka",
+    "stiahne sa a splošťuje sa, objem hrudníka sa zväčší",
+    "uvoľní sa a splošťuje sa, objem hrudníka sa zväčší"
+   ],
+   "correct": "c",
+   "why": "Pri nádychu sa bránica sťahuje a splošťuje sa, čím sa zväčší objem hrudnej dutiny a do pľúc vstúpi vzduch."
+  },
+  {
+   "id": "bio-b2-018",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá časť piestika sa po oplodnení premení na plod?",
+   "opts": [
+    "blizna",
+    "semenník",
+    "čnelka",
+    "peľnica"
+   ],
+   "correct": "b",
+   "why": "Zo semenníka piestika vzniká plod, zo semenných zárodkov v ňom semená."
+  },
+  {
+   "id": "bio-b2-019",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Čo vedie drevná časť cievnych zväzkov v stonke rastliny?",
+   "opts": [
+    "cukry z listov k plodom a koreňom",
+    "kyslík z listov do koreňa",
+    "vodu s minerálmi od koreňa k listom",
+    "oxid uhličitý z koreňa do listov"
+   ],
+   "correct": "c",
+   "why": "Drevná časť vedie vodu s minerálnymi látkami nahor, organické látky vedie lyková časť."
+  },
+  {
+   "id": "bio-b2-032",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "bio-b2:p1",
+   "q": "Prečo žiak do pokusu zaradil téglik A?",
+   "opts": [
+    "aby mal viac semien na vyhodnotenie výsledkov",
+    "aby zistil, či svetlo z okna ovplyvní klíčenie",
+    "aby zistil, ktorá podmienka je pre klíčenie najdôležitejšia",
+    "aby mal na porovnanie téglik s vlhkosťou aj primeranou teplotou"
+   ],
+   "correct": "d",
+   "why": "Téglik A je porovnávací (kontrolný): má vlhkosť aj primeranú teplotu, takže ho možno porovnať s B a C."
+  },
+  {
+   "id": "bio-b2-035",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "bio-b2:p2",
+   "q": "Ktoré poradie súčastí reflexu zodpovedá opisu v texte?",
+   "opts": [
+    "receptor, motorický neurón, miecha, senzitívny neurón, sval",
+    "receptor, senzitívny neurón, mozog, motorický neurón, sval",
+    "receptor, senzitívny neurón, miecha, motorický neurón, sval",
+    "receptor, senzitívny neurón, miecha, mozog, motorický neurón, sval"
+   ],
+   "correct": "c",
+   "why": "Signál ide z receptora senzitívnym neurónom do miechy, odtiaľ motorickým neurónom do svalu."
+  },
+  {
+   "id": "bio-b2-038",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 2,
+   "pid": "bio-b2:p3",
+   "q": "In the text, the word “concentrated” describes a liquid that:",
+   "opts": [
+    "has been heated to a very high temperature",
+    "contains a lot of dissolved substance for its volume",
+    "is made of several different liquids mixed together",
+    "flows much more quickly than it usually does"
+   ],
+   "correct": "b",
+   "why": "A concentrated liquid has a lot of dissolved substance in a small volume."
+  },
+  {
+   "id": "bio-b2-039",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 3,
+   "pid": "bio-b2:p3",
+   "q": "Based on the text, what would most likely happen to a person who drinks a large amount of water in a short time?",
+   "opts": [
+    "The kidneys would return more water to the blood.",
+    "The brain would release more of the water-saving hormone.",
+    "The kidneys would produce more urine, and it would be paler.",
+    "The blood would become more concentrated than before."
+   ],
+   "correct": "c",
+   "why": "Extra water dilutes the blood, so less water is saved and more, paler urine is made."
+  }
+ ]
+}

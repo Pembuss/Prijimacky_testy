@@ -1,0 +1,54 @@
+{
+  "real-b2-004": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktor Svišť vrchovský (tiež tatranský endemit) nahradený Jeleňom lesným, takže správny je jednoznačne len kamzík."
+  },
+  "real-b2-006": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Správna možnosť skrátená na dĺžku podobnú ostatným."
+  },
+  "real-b2-014": {
+    "changed": [
+      "diff"
+    ],
+    "note": "Úzka regionálna znalosť; diff znížená na 2."
+  },
+  "real-b2-018": {
+    "changed": [
+      "why"
+    ],
+    "note": "Opravený tvar názvu dohody vo vysvetlení na Pittsburská."
+  },
+  "real-b2-020": {
+    "changed": [
+      "diff"
+    ],
+    "note": "Kľúč je správny; téma je v 9. ročníku preberaná, diff znížená na 2."
+  },
+  "real-b2-023": {
+    "changed": [
+      "diff"
+    ],
+    "note": "Tokajská oblasť je známa; diff znížená na 2."
+  },
+  "real-b2-025": {
+    "changed": [
+      "diff"
+    ],
+    "note": "Suchoňova Krútňava je v učive hudobnej výchovy; diff znížená na 2."
+  },
+  "real-b2-030": {
+    "changed": [
+      "q",
+      "opts",
+      "a",
+      "why",
+      "diff"
+    ],
+    "note": "Úzko špecializovaná otázka o Hudecovi nahradená známejším faktom (Banič, parachute; overené cez WebSearch: patent 1914, rodák z Neštichu)."
+  }
+}

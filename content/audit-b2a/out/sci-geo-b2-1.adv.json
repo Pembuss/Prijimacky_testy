@@ -1,0 +1,242 @@
+{
+ "sci-geo-b2-001": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-002": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-003": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-004": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-005": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-006": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-007": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-008": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-009": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-010": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-011": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-012": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-013": {
+  "v": "ok",
+  "sev": 1,
+  "note": "Richterova stupnica pôvodne meria amplitúdu vĺn (lokálna magnitúda); väzba na energiu je učebnicové zjednodušenie, no ostatné možnosti sú jasne nesprávne.",
+  "fix": "Voliteľne: \"Čo vyjadruje magnitúda zemetrasenia?\" bez zmienky o Richterovej stupnici."
+ },
+ "sci-geo-b2-014": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-015": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-016": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-017": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-018": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-019": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-020": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-021": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-022": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Vo vysvetlení je \"Holandsko\"; správny názov štátu je Nizozemsko (Holandsko je len región).",
+  "fix": "Nahradiť \"Holandsko\" slovom \"Nizozemsko\"."
+ },
+ "sci-geo-b2-023": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-024": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-025": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-026": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-027": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-028": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-029": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-030": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-031": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-032": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-033": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-034": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-035": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-036": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-037": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-038": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-039": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-geo-b2-040": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

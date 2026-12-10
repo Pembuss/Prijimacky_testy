@@ -1,0 +1,410 @@
+{
+ "pack": "real-b2-1",
+ "cat": "real",
+ "passages": {
+  "real-b2:p1": "Na jar 1848 sa revolučné vlny dotkli aj Uhorska. Maďarskí politici presadzovali v krajine maďarský štát a nechceli uznať práva ostatných národov. Slováci sa preto 10. mája 1848 zišli v Liptovskom Mikuláši a spísali Žiadosti slovenského národa, v ktorých žiadali napríklad používanie slovenčiny v školách a úradoch. Uhorská vláda ich požiadavky odmietla a vodcov Slovákov obvinila zo zrady. V septembri 1848 preto vo Viedni vznikla Slovenská národná rada, na ktorej čele stáli Ľudovít Štúr, Jozef Miloslav Hurban a Michal Miloslav Hodža. Spolu s dobrovoľníkmi sa postavila na stranu cisára, aby si vynútila splnenie slovenských požiadaviek. Ich nádeje sa však nenaplnili.",
+  "real-b2:p2": "Tatranský národný park, skrátene TANAP, vznikol v roku 1949 a je najstarším národným parkom na Slovensku. Rozprestiera sa v najvyššom pohorí Karpát pri hranici s Poľskom. Na poľskej strane Tatier leží Tatrzański Park Narodowy, a tak spolu tvoria jedno prírodné územie rozdelené štátnou hranicou. Žije tu množstvo vzácnych živočíchov, napríklad svište, medvede a kamzíky, pričom kamzík tatranský sa vyskytuje iba v Tatrách. Ochrancovia prírody preto prísne obmedzujú pohyb turistov mimo vyznačených chodníkov, aby sa zvieratá nerušili.",
+  "real-b2:p3": "Piešťany is the best-known spa town in Slovakia. It lies on the river Váh in the west of the country. The town is famous for its hot springs and healing mud, which doctors have used for many decades to treat joint and muscle problems. A statue of a man breaking his crutch, which stands on the bridge leading to the Spa Island, has become the symbol of the town. It shows that patients arrive on crutches but leave healthy. Many visitors come in spring or autumn, when the park on the island is at its most colourful and the weather is not as hot as in July."
+ },
+ "questions": [
+  {
+   "id": "real-b2-001",
+   "pid": "real-b2:p1",
+   "q": "Ktorá požiadavka bola podľa textu súčasťou Žiadostí slovenského národa?",
+   "opts": [
+    "Zrušenie cisárskej vlády v Uhorsku",
+    "Presun hlavného mesta Uhorska do Bratislavy",
+    "Používanie slovenčiny v školách a úradoch",
+    "Vytvorenie samostatného slovenského kráľovstva"
+   ]
+  },
+  {
+   "id": "real-b2-002",
+   "pid": "real-b2:p1",
+   "q": "Prečo sa Slovenská národná rada podľa textu postavila na stranu cisára?",
+   "opts": [
+    "Chcela sa zbaviť vplyvu Viedne na Slovensku",
+    "Chcela si vynútiť splnenie slovenských požiadaviek",
+    "Cisár už predtým uznal Žiadosti slovenského národa",
+    "Cisár jej sľúbil vlastné slovenské vojsko"
+   ]
+  },
+  {
+   "id": "real-b2-003",
+   "pid": "real-b2:p1",
+   "q": "Čo možno z textu vyvodiť o postoji uhorskej vlády k Slovákom?",
+   "opts": [
+    "Nepovažovala ich za rovnoprávnych partnerov a ich vodcov obvinila zo zrady",
+    "Podporovala ich snahu o samostatnosť, no chýbali jej na to financie",
+    "Prijala všetky ich požiadavky, ale neskôr ich stiahla",
+    "Rokovala s nimi vo Viedni o rozdelení Uhorska na dva štáty"
+   ]
+  },
+  {
+   "id": "real-b2-004",
+   "pid": "real-b2:p2",
+   "q": "Ktorý živočích sa podľa textu vyskytuje iba v Tatrách?",
+   "opts": [
+    "Rys ostrovid",
+    "Kamzík tatranský",
+    "Medveď hnedý karpatský",
+    "Jeleň lesný"
+   ]
+  },
+  {
+   "id": "real-b2-005",
+   "pid": "real-b2:p2",
+   "q": "Čo vyplýva z textu o slovenskej a poľskej časti Tatier?",
+   "opts": [
+    "Obe časti spravuje spoločná slovensko-poľská organizácia",
+    "Na poľskej strane sa vyskytujú iné druhy zvierat",
+    "Poľský park bol vyhlásený skôr ako slovenský",
+    "Spolu tvoria jedno prírodné územie rozdelené štátnou hranicou"
+   ]
+  },
+  {
+   "id": "real-b2-006",
+   "pid": "real-b2:p2",
+   "q": "Ktoré tvrdenie o TANAP vyplýva z textu?",
+   "opts": [
+    "Svište žijú iba na slovenskej strane Tatier",
+    "Pred rokom 1949 nemalo Slovensko žiadny národný park",
+    "Turisti smú vstupovať iba mimo vyznačených chodníkov",
+    "Medvede sa vyskytujú iba v Tatrách"
+   ]
+  },
+  {
+   "id": "real-b2-007",
+   "pid": "real-b2:p3",
+   "q": "What do the hot springs and healing mud help with, according to the text?",
+   "opts": [
+    "Stomach and liver problems",
+    "Joint and muscle problems",
+    "Heart and lung problems",
+    "Skin and eye diseases"
+   ]
+  },
+  {
+   "id": "real-b2-008",
+   "pid": "real-b2:p3",
+   "q": "What does the statue of the man breaking his crutch express?",
+   "opts": [
+    "That the bridge was built by a patient",
+    "That patients are cured at the spa",
+    "That doctors in the town are very strict",
+    "That the town makes crutches for patients"
+   ]
+  },
+  {
+   "id": "real-b2-009",
+   "pid": "real-b2:p3",
+   "q": "What can be inferred from the text about the weather in Piešťany in July?",
+   "opts": [
+    "It is rainy and cold",
+    "It can be very hot",
+    "It is the best time for the park",
+    "It is the same as in autumn"
+   ]
+  },
+  {
+   "id": "real-b2-010",
+   "q": "Ktorý štít je najvyšším vrchom Slovenska aj celých Karpát?",
+   "opts": [
+    "Kriváň",
+    "Slavkovský štít",
+    "Lomnický štít",
+    "Gerlachovský štít"
+   ]
+  },
+  {
+   "id": "real-b2-011",
+   "q": "Ktorá rieka preteká cez mesto Košice?",
+   "opts": [
+    "Laborec",
+    "Hornád",
+    "Ondava",
+    "Torysa"
+   ]
+  },
+  {
+   "id": "real-b2-012",
+   "q": "Ktorá z uvedených jaskýň leží v Slovenskom krase a je spolu s maďarskými jaskyňami zapísaná na Zozname svetového dedičstva UNESCO?",
+   "opts": [
+    "Demänovská ľadová jaskyňa",
+    "Domica",
+    "Belianska jaskyňa",
+    "Harmanecká jaskyňa"
+   ]
+  },
+  {
+   "id": "real-b2-013",
+   "q": "Ktoré východoslovenské mesto je pre zachované stredoveké námestie s meštianskymi domami a opevnením zapísané na Zozname svetového dedičstva UNESCO?",
+   "opts": [
+    "Bardejov",
+    "Humenné",
+    "Prešov",
+    "Michalovce"
+   ]
+  },
+  {
+   "id": "real-b2-014",
+   "q": "Ktorá z uvedených obcí je vďaka svojmu drevenému artikulárnemu kostolu súčasťou lokality UNESCO Drevené kostoly v slovenskej časti karpatského oblúka?",
+   "opts": [
+    "Hronsek",
+    "Terchová",
+    "Podolínec",
+    "Svätý Jur"
+   ]
+  },
+  {
+   "id": "real-b2-015",
+   "q": "Kto dal okolo roku 828 v Nitre postaviť prvý známy kresťanský kostol na našom území?",
+   "opts": [
+    "Mojmír I.",
+    "Rastislav",
+    "Svätopluk",
+    "Pribina"
+   ]
+  },
+  {
+   "id": "real-b2-016",
+   "q": "Ktorý panovník vyhnal v roku 833 Pribinu z Nitry a zjednotil Moravské a Nitrianske kniežatstvo?",
+   "opts": [
+    "Svätopluk",
+    "Rastislav",
+    "Koceľ",
+    "Mojmír I."
+   ]
+  },
+  {
+   "id": "real-b2-017",
+   "q": "Ktorú slovenskú kultúrnu inštitúciu zrušila uhorská vláda v roku 1875, krátko po zatvorení troch slovenských gymnázií?",
+   "opts": [
+    "Slovenské národné múzeum",
+    "Slovenské národné divadlo",
+    "Maticu slovenskú",
+    "Spolok svätého Vojtecha"
+   ]
+  },
+  {
+   "id": "real-b2-018",
+   "q": "Ktoré mesto dalo názov dohode z 30. mája 1918, v ktorej sa predstavitelia amerických Slovákov a Čechov dohodli na spoločnom štáte so slovenskou samosprávou?",
+   "opts": [
+    "Chicago",
+    "Pittsburgh",
+    "Cleveland",
+    "Washington"
+   ]
+  },
+  {
+   "id": "real-b2-019",
+   "q": "Ktoré hnutie vzniklo 19. novembra 1989 v Bratislave a stalo sa hlavnou politickou silou Nežnej revolúcie na Slovensku?",
+   "opts": [
+    "Charta 77",
+    "Hnutie za demokratické Slovensko",
+    "Občianske fórum",
+    "Verejnosť proti násiliu"
+   ]
+  },
+  {
+   "id": "real-b2-020",
+   "q": "Ktorý výsledok reforiem z roku 1968 zostal v platnosti aj po nástupe normalizácie?",
+   "opts": [
+    "Premena Československa na federáciu",
+    "Zrušenie cenzúry tlače",
+    "Rehabilitácia obetí politických procesov",
+    "Zavedenie viacstranického systému"
+   ]
+  },
+  {
+   "id": "real-b2-021",
+   "q": "Ktorý samosprávny kraj Slovenska má najväčšiu rozlohu?",
+   "opts": [
+    "Prešovský",
+    "Banskobystrický",
+    "Žilinský",
+    "Košický"
+   ]
+  },
+  {
+   "id": "real-b2-022",
+   "q": "Ktorý zvyk sa tradične spája so sviatkom svätého Ondreja, 30. novembrom?",
+   "opts": [
+    "Liatie olova a veštenie budúcnosti",
+    "Zapaľovanie jánskych ohňov na kopci",
+    "Zdobenie kraslíc voskom",
+    "Stavanie ozdobeného mája pred domom"
+   ]
+  },
+  {
+   "id": "real-b2-023",
+   "q": "V ktorej vinohradníckej oblasti Slovenska leží obec Malá Tŕňa?",
+   "opts": [
+    "Tokajská",
+    "Nitrianska",
+    "Malokarpatská",
+    "Južnoslovenská"
+   ]
+  },
+  {
+   "id": "real-b2-024",
+   "q": "Ktorý básnik je autorom básnickej skladby Hájnikova žena?",
+   "opts": [
+    "Ján Kollár",
+    "Ján Botto",
+    "Pavol Országh Hviezdoslav",
+    "Andrej Sládkovič"
+   ]
+  },
+  {
+   "id": "real-b2-025",
+   "q": "Kto je autorom opery Krútňava?",
+   "opts": [
+    "Ján Levoslav Bella",
+    "Eugen Suchoň",
+    "Ján Cikker",
+    "Alexander Moyzes"
+   ]
+  },
+  {
+   "id": "real-b2-026",
+   "q": "Na ktorom kopci stojí mohyla M. R. Štefánika, ktorú navrhol architekt Dušan Jurkovič?",
+   "opts": [
+    "Straník",
+    "Bradlo",
+    "Zobor",
+    "Skalka"
+   ]
+  },
+  {
+   "id": "real-b2-027",
+   "q": "Ktorá pieseň tvorila spolu s prvou slohou piesne Nad Tatrou sa blýska československú štátnu hymnu?",
+   "opts": [
+    "Kde domov můj",
+    "Ach synku, synku",
+    "Svatý Václave",
+    "Hej, Slované"
+   ]
+  },
+  {
+   "id": "real-b2-028",
+   "q": "Ktoré z uvedených jazier nevzniklo činnosťou ľadovca, ale zosuvom pôdy, ktorý zahradil dolinu?",
+   "opts": [
+    "Morské oko",
+    "Štrbské pleso",
+    "Popradské pleso",
+    "Hincovo pleso"
+   ]
+  },
+  {
+   "id": "real-b2-029",
+   "q": "Which Slovak city is home to the Art Nouveau Church of St Elizabeth, known as the Blue Church?",
+   "opts": [
+    "Košice",
+    "Trnava",
+    "Bratislava",
+    "Nitra"
+   ]
+  },
+  {
+   "id": "real-b2-030",
+   "q": "Which Slovak inventor, born in Neštich (today part of Smolenice), patented a parachute in the USA in 1914?",
+   "opts": [
+    "Aurel Stodola",
+    "Jozef Maximilián Petzval",
+    "Jozef Murgaš",
+    "Štefan Banič"
+   ]
+  },
+  {
+   "id": "real-b2-031",
+   "q": "What is the order of colours on the Slovak flag, from top to bottom?",
+   "opts": [
+    "Blue, white, red",
+    "White, blue, red",
+    "Red, white, blue",
+    "White, red, blue"
+   ]
+  },
+  {
+   "id": "real-b2-032",
+   "q": "What did the Velvet Revolution of November 1989 end in Czechoslovakia?",
+   "opts": [
+    "The membership of the Warsaw Pact",
+    "The communist one-party rule",
+    "The rule of the Habsburg monarchy",
+    "The Second World War occupation"
+   ]
+  },
+  {
+   "id": "real-b2-033",
+   "q": "How many self-governing regions (kraje) does Slovakia have?",
+   "opts": [
+    "Six",
+    "Seven",
+    "Eight",
+    "Nine"
+   ]
+  },
+  {
+   "id": "real-b2-034",
+   "q": "Which castle, rebuilt in a romantic style around 1900, stands near the town of Prievidza?",
+   "opts": [
+    "Trenčín Castle",
+    "Červený Kameň Castle",
+    "Bojnice Castle",
+    "Beckov Castle"
+   ]
+  },
+  {
+   "id": "real-b2-035",
+   "q": "In which year did Slovakia introduce the euro?",
+   "opts": [
+    "2009",
+    "2007",
+    "2004",
+    "2011"
+   ]
+  },
+  {
+   "id": "real-b2-036",
+   "q": "Which small town near Bratislava is famous for its majolica ceramics?",
+   "opts": [
+    "Modra",
+    "Pezinok",
+    "Senec",
+    "Stupava"
+   ]
+  },
+  {
+   "id": "real-b2-037",
+   "q": "What are Slovak lokše?",
+   "opts": [
+    "Sweet buns filled with plum jam",
+    "Fried pastries covered with poppy seeds",
+    "Thin potato pancakes baked on a hot plate",
+    "Small dumplings boiled in sheep's milk"
+   ]
+  },
+  {
+   "id": "real-b2-038",
+   "q": "Which mountain range covers a large part of Slovakia?",
+   "opts": [
+    "The Alps",
+    "The Pyrenees",
+    "The Carpathians",
+    "The Ural Mountains"
+   ]
+  },
+  {
+   "id": "real-b2-039",
+   "q": "In which year did the Slovak national team win the Ice Hockey World Championship?",
+   "opts": [
+    "2010",
+    "2002",
+    "2006",
+    "1999"
+   ]
+  }
+ ]
+}

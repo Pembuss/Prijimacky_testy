@@ -1,0 +1,80 @@
+{
+ "sj-lex-b2-002": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-004": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-005": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-008": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-011": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-014": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-015": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Dištraktor „od čerta k beelzebubovi“ má chybný pravopis: slovníky JÚĽŠ uvádzajú Belzebub/belzebub (aj Belzebul), nie beelzebub. „Tŕpnuť ako osika“ nie je doložený frazeologizmus; KSSJ a SSSJ majú „triasť sa, chvieť sa ako osika“. Drobnosť: ihla v kope sena sa „hľadá“, nie „zháňa“.",
+  "fix": "Opts: „ísť od čerta k belzebubovi“, „triasť sa ako osika“. Zadanie: „Ktorý frazeologizmus vyjadruje hľadanie niečoho, čo sa takmer nedá nájsť?“"
+ },
+ "sj-lex-b2-016": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-018": {
+  "v": "bad_stem",
+  "sev": 2,
+  "note": "Dištraktor cituje príslovie nespisovne: KSSJ aj SSJ uvádzajú „Lepší vrabec v hrsti ako holub na streche“ (zhoda s mužským rodom slova vrabec), nie „Lepšie“. Kľúč c je správny a jednoznačný.",
+  "fix": "„Lepší vrabec v hrsti ako holub na streche.“"
+ },
+ "sj-lex-b2-023": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-030": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-035": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-039": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

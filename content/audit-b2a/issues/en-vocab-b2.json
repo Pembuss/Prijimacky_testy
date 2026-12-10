@@ -1,0 +1,117 @@
+[
+ {
+  "id": "en-vocab-b2-032",
+  "current": {
+   "q": "Doplň.  Tom decided to bite the bullet and tell his boss about the mistake. 'Bite the bullet' means ......",
+   "opts": [
+    "to keep something secret for ever",
+    "to run away from a difficult problem",
+    "to force yourself to do something unpleasant",
+    "to blame somebody else for it"
+   ],
+   "a": "c",
+   "diff": 3,
+   "why": "bite the bullet = zahryznúť do kyslého jablka."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "Veta s kontextom (povedať šéfovi o chybe) a najdlhšia správna možnosť prezrádzajú odpoveď; na úrovni diff 3 je to príliš ľahké.",
+    "fix": "Odstráň kontextovú vetu alebo skráť/vyrovnaj dĺžku možností."
+   }
+  ]
+ },
+ {
+  "id": "en-vocab-b2-044",
+  "current": {
+   "q": "Doplň.  I would like to congratulate you ...... your excellent results.",
+   "opts": [
+    "for",
+    "on",
+    "with",
+    "to"
+   ],
+   "a": "b",
+   "diff": 3,
+   "why": "congratulate somebody on something = blahoželať k."
+  },
+  "issues": [
+   {
+    "type": "ambiguous",
+    "sev": 1,
+    "note": "Oxford Learner s collocations list both on and for after congratulate; Merriam-Webster also; on is the standard/more common.",
+    "fix": "Zmeň možnosť \"for\" na nepochybne zlú (napr. \"at\") alebo prepíš zadanie na \"Congratulations ...... your new job!\" (tam je on jediná štandardná); do why pridaj, že for je zriedkavé."
+   }
+  ]
+ },
+ {
+  "id": "en-vocab-b2-047",
+  "current": {
+   "q": "Doplň.  Her trousers ...... too long, so she took them to be shortened.",
+   "opts": [
+    "was",
+    "were",
+    "is",
+    "has been"
+   ],
+   "a": "b",
+   "diff": 3,
+   "why": "trousers sa používa v množnom čísle; dej je v minulosti."
+  },
+  "issues": [
+   {
+    "type": "level",
+    "sev": 1,
+    "note": "Trousers + were je A2/B1 gramatika, nezodpovedá diff 3 (B2+).",
+    "fix": "Zníž diff na 1-2 alebo nahraď ťažším javom."
+   }
+  ]
+ },
+ {
+  "id": "en-vocab-b2-049",
+  "current": {
+   "q": "Doplň.  I have an ...... with the doctor at four o'clock.",
+   "opts": [
+    "appointment",
+    "arrangement",
+    "engagement",
+    "reservation"
+   ],
+   "a": "a",
+   "diff": 3,
+   "why": "appointment = dohodnutý termín (u lekára)."
+  },
+  "issues": [
+   {
+    "type": "level",
+    "sev": 1,
+    "note": "appointment s lekárom je A2/B1 slovná zásoba, diff 3 je nadhodnotený.",
+    "fix": "Zníž diff na 1-2."
+   }
+  ]
+ },
+ {
+  "id": "en-vocab-b2-050",
+  "current": {
+   "q": "Doplň.  My grandfather gets a small ...... every month since he retired.",
+   "opts": [
+    "salary",
+    "pension",
+    "tax",
+    "ticket"
+   ],
+   "a": "b",
+   "diff": 2,
+   "why": "pension = dôchodok."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 2,
+    "note": "\"gets ... every month since he retired\": since vyžaduje perfektum (has been getting / has received).",
+    "fix": "My grandfather has received a small ...... every month since he retired."
+   }
+  ]
+ }
+]

@@ -1,0 +1,54 @@
+{
+ "pack": "sj-literatura-b2-1",
+ "passages": {
+  "sj-literatura-b2:p3": "Kuchyňa. Otec lúpe zemiaky, dcéra Lenka stojí vo dverách.\nLENKA: (potichu, so skloneným pohľadom) Ocko, môžem sa niečo opýtať?\nOTEC: (nepozrie sa na ňu, lúpe ďalej) Pýtaj sa.\nLENKA: Čo by si povedal, keby si mal dcéru, ktorá nie je z matematiky najlepšia?\nOTEC: (odloží nôž a usmeje sa) Povedal by som, že vysvedčenie už máš za chrbtom a že mi ho treba ukázať.\nLENKA: (vytiahne papier spoza chrbta) Ako si to vedel?\nOTEC: Celý čas si držala ruky za chrbtom."
+ },
+ "questions": [
+  {
+   "id": "sj-literatura-b2-009",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "sj-literatura-b2:p3",
+   "q": "Ako otec zistil, že Lenka skrýva vysvedčenie?",
+   "opts": [
+    "videl papier cez okno kuchyne",
+    "povedala mu o ňom učiteľka",
+    "Lenka mu to povedala hneď na začiatku",
+    "všimol si, že drží ruky za chrbtom"
+   ],
+   "correct": "d",
+   "why": "V poslednej replike otec uvádza, že Lenka celý čas držala ruky za chrbtom."
+  },
+  {
+   "id": "sj-literatura-b2-025",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ako sa nazýva dramatický žáner, ktorý v jednom diele spája vážne a smiešne prvky?",
+   "opts": [
+    "melodráma",
+    "fraška",
+    "pantomíma",
+    "tragikomédia"
+   ],
+   "correct": "d",
+   "why": "Tragikomédia spája vážne a komické prvky v jednom diele."
+  },
+  {
+   "id": "sj-literatura-b2-027",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorá veta obsahuje gradáciu (stupňovanie)?",
+   "opts": [
+    "Prišiel, sadol si, pozrel si ho a odišiel.",
+    "Ráno bolo chladné, poobedie teplé.",
+    "Bolo mu zle, veľmi zle, nesmierne zle.",
+    "Slnko sa smialo na celú dolinu."
+   ],
+   "correct": "c",
+   "why": "Vo vete sa význam postupne stupňuje (zle – veľmi zle – nesmierne zle). Prvá veta je len výpočet dejov a druhá je kontrast (chladné ráno – teplé poobedie)."
+  }
+ ]
+}

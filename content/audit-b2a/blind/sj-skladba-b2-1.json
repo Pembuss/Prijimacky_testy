@@ -1,0 +1,414 @@
+{
+ "pack": "sj-skladba-b2-1",
+ "cat": "sj",
+ "passages": {
+  "sj-skladba-b2:p1": "Keď sa zotmelo, deti sa zhromaždili okolo ohňa. Starý otec, ktorý poznal stovky príbehov, začal rozprávať o vlkolakoch. Všetci mlčali a Anička sa mu tíško pritúlila k rameni.",
+  "sj-skladba-b2:p2": "Ráno sa mesto prebúdzalo pomaly. Ulicami sa preháňali autá ako rozzúrené včely, v pekárni voňal čerstvý chlieb a z okna na treťom poschodí sa niesol Vivaldi. Pán Kováč pozrel na hodinky a vybehol z domu.",
+  "sj-skladba-b2:p3": "Včela zberačka, ktorá objaví bohatý zdroj nektáru, sa vráti do úľa a tancom oznámi ostatným, kde zdroj leží. Ak je zdroj blízko, tancuje v kruhu. Pri vzdialenejšom zdroji tancuje v tvare osmičky a uhol tanca prezrádza smer vzhľadom na slnko.",
+  "sj-skladba-b2:p4": "Žilina – V sobotu sa na Mariánskom námestí uskutoční charitatívny jarmok. Výťažok z predaja koláčov a ručne vyrobených darčekov poputuje na liečbu malej Nelky. Organizátori očakávajú viac ako sto návštevníkov."
+ },
+ "questions": [
+  {
+   "id": "sj-skladba-b2-001",
+   "pid": "sj-skladba-b2:p1",
+   "q": "Aký druh vedľajšej vety je „Keď sa zotmelo“ v prvej vete textu?",
+   "opts": [
+    "účelová",
+    "príčinná",
+    "podmienková",
+    "časová"
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-002",
+   "pid": "sj-skladba-b2:p1",
+   "q": "Ktoré slovo v druhej vete bližšie určuje vedľajšia veta „ktorý poznal stovky príbehov“?",
+   "opts": [
+    "otec",
+    "príbehov",
+    "rozprávať",
+    "vlkolakoch"
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-003",
+   "pid": "sj-skladba-b2:p1",
+   "q": "Prečo je v druhej vete čiarka pred slovom „ktorý“ aj za slovom „príbehov“?",
+   "opts": [
+    "Oddeľujú podmet od prísudku, ktoré sú od seba vzdialené.",
+    "Ohraničujú prívlastok, ktorý sa v súvetí vždy oddeľuje čiarkami.",
+    "Vedľajšia veta je vložená do hlavnej, preto sa oddeľuje z oboch strán.",
+    "Oddeľujú príslovkové určenie, ktoré stojí v strede vety."
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-004",
+   "pid": "sj-skladba-b2:p2",
+   "q": "Ktoré spojenie z textu je personifikácia?",
+   "opts": [
+    "mesto sa prebúdzalo",
+    "v pekárni voňal čerstvý chlieb",
+    "ulicami sa preháňali autá",
+    "pán Kováč pozrel na hodinky"
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-005",
+   "pid": "sj-skladba-b2:p2",
+   "q": "Prečo je spojenie „autá ako rozzúrené včely“ prirovnanie, a nie metafora?",
+   "opts": [
+    "Vlastnosť sa zveličuje nad skutočnú mieru.",
+    "Pomenovanie sa prenáša na základe vecnej súvislosti.",
+    "Dva javy sú spojené porovnávacou spojkou ako.",
+    "Neživá vec sa opisuje ako živá bytosť."
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-006",
+   "pid": "sj-skladba-b2:p2",
+   "q": "Ktorý umelecký prostriedok je v slovách „sa niesol Vivaldi“ (myslí sa tým jeho hudba)?",
+   "opts": [
+    "metonymia",
+    "metafora",
+    "personifikácia",
+    "hyperbola"
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-007",
+   "pid": "sj-skladba-b2:p3",
+   "q": "Ktorý znak textu najlepšie ukazuje, že ide o odborný (náučný) štýl?",
+   "opts": [
+    "Používa básnické prirovnania a zvolania.",
+    "Rozpráva príbeh včely s dialógmi postáv.",
+    "Vecne a presne opisuje jav bez obrazných výrazov.",
+    "Oslovuje čitateľa a vyzýva ho k ohľaduplnosti."
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-008",
+   "pid": "sj-skladba-b2:p3",
+   "q": "Koľko vedľajších viet obsahuje prvá veta textu?",
+   "opts": [
+    "tri",
+    "dve",
+    "jednu",
+    "štyri"
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-009",
+   "pid": "sj-skladba-b2:p3",
+   "q": "Aký druh vedľajšej vety je „Ak je zdroj blízko“?",
+   "opts": [
+    "podmienková",
+    "predmetová",
+    "časová",
+    "príčinná"
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-010",
+   "pid": "sj-skladba-b2:p3",
+   "q": "Ktoré slovo je podmetom vety „uhol tanca prezrádza smer vzhľadom na slnko“?",
+   "opts": [
+    "smer",
+    "slnko",
+    "uhol",
+    "tanca"
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-011",
+   "pid": "sj-skladba-b2:p4",
+   "q": "Do ktorého funkčného štýlu patrí ukážka?",
+   "opts": [
+    "odborný",
+    "publicistický",
+    "umelecký",
+    "administratívny"
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-012",
+   "pid": "sj-skladba-b2:p4",
+   "q": "Prečo ide v ukážke o správu, a nie o reportáž?",
+   "opts": [
+    "Obsahuje množstvo opisov prostredia a pocitov autora.",
+    "Je napísaná v prvej osobe a obsahuje autorove dojmy.",
+    "Vyjadruje názor autora a presviedča o jeho pravdivosti.",
+    "Vecne a stručne informuje, bez dojmov a opisov atmosféry."
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-013",
+   "q": "Vo vete „Starám sa o mladšieho brata.“ je spojenie „o mladšieho brata“:",
+   "opts": [
+    "príslovkové určenie príčiny",
+    "neshodný prívlastok",
+    "doplnok",
+    "predmet"
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-014",
+   "q": "Vo vete „Mama prišla domov unavená.“ je slovo „unavená“:",
+   "opts": [
+    "prívlastok",
+    "príslovkové určenie spôsobu",
+    "doplnok",
+    "časť prísudku"
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-015",
+   "q": "Ktorý je prísudok vo vete „Počasie bolo celý týždeň daždivé.“?",
+   "opts": [
+    "daždivé",
+    "bolo daždivé",
+    "bolo",
+    "počasie bolo"
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-016",
+   "q": "Ktorá z viet je zvolacia?",
+   "opts": [
+    "Otvoril sa nám krásny výhľad.",
+    "Aký krásny výhľad sa nám otvoril!",
+    "Otvoril sa vám krásny výhľad?",
+    "Povedz mi, aký výhľad sa otvoril."
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-017",
+   "q": "Ktorá z uvedených spojok je podraďovacia?",
+   "opts": [
+    "alebo",
+    "ale",
+    "preto",
+    "aby"
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-018",
+   "q": "Aký druh vedľajšej vety je vo vete „Obliekol si hrubú bundu, aby nezmrzol.“?",
+   "opts": [
+    "časová",
+    "podmienková",
+    "príčinná",
+    "účelová"
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-019",
+   "q": "Aký druh vedľajšej vety je „že kľúče zabudla doma“ vo vete „Zistila, že kľúče zabudla doma.“?",
+   "opts": [
+    "predmetová",
+    "prívlastková",
+    "príčinná",
+    "podmetová"
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-020",
+   "q": "Aký druh vedľajšej vety je „Kto skôr príde“ vo vete „Kto skôr príde, ten skôr melie.“?",
+   "opts": [
+    "prívlastková",
+    "časová",
+    "podmetová",
+    "predmetová"
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-021",
+   "q": "V ktorej vete je čiarka napísaná nesprávne?",
+   "opts": [
+    "Otec varil, a mama upratovala.",
+    "Dážď neprestával, preto sme zostali doma.",
+    "Vedela, že sa to stane.",
+    "Stretli sme chlapca, ktorý hral na gitare."
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-022",
+   "q": "Koľko čiarok treba doplniť do vety: Keď sme prišli domov mama nám oznámila že ujo Peter ktorý býva v Brne zavolal.",
+   "opts": [
+    "2",
+    "4",
+    "5",
+    "3"
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-023",
+   "q": "Ktoré slovo má viac písmen ako hlások?",
+   "opts": [
+    "džbán",
+    "štít",
+    "mráz",
+    "lúka"
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-024",
+   "q": "Koľko slabík má slovo „štvrtok“?",
+   "opts": [
+    "dve",
+    "jednu",
+    "štyri",
+    "tri"
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-025",
+   "q": "Ktoré z uvedených slov obsahuje dlhú slabikotvornú spoluhlásku?",
+   "opts": [
+    "vŕba",
+    "smrk",
+    "vlk",
+    "krv"
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-026",
+   "q": "Kde je prízvuk v spojení „na stole“, ktoré sa pri plynulej reči vyslovuje ako jedno prízvukové slovo?",
+   "opts": [
+    "spojenie nemá prízvuk",
+    "na slabike „sto“",
+    "na slabike „le“",
+    "na predložke „na“"
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-027",
+   "q": "Ako sa spisovne vyslovuje slovo „dážď“?",
+   "opts": [
+    "[dášť]",
+    "[dážť]",
+    "[dážď]",
+    "[dášď]"
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-028",
+   "q": "Ktorý rad obsahuje len sonórne (nepárové) spoluhlásky?",
+   "opts": [
+    "ľ, j, p, r",
+    "r, l, ň, z",
+    "m, n, l, j",
+    "m, n, d, j"
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-029",
+   "q": "Ktorý znak je typický pre administratívny štýl?",
+   "opts": [
+    "voľná stavba textu a nárečové výrazy",
+    "subjektívne hodnotenie a expresívne slová",
+    "bohaté využitie básnických prostriedkov",
+    "ustálené formulácie, stručnosť a úradný tón"
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-030",
+   "q": "Označ nesprávnu dvojicu (útvar – funkčný štýl).",
+   "opts": [
+    "balada – umelecký štýl",
+    "pozvánka – odborný štýl",
+    "životopis – administratívny štýl",
+    "reportáž – publicistický štýl"
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-031",
+   "q": "V ktorom poradí idú za sebou časti kompozície rozprávania?",
+   "opts": [
+    "úvod – vyvrcholenie – zápletka – rozuzlenie",
+    "úvod – rozuzlenie – zápletka – vyvrcholenie",
+    "úvod – zápletka – vyvrcholenie – rozuzlenie",
+    "zápletka – úvod – rozuzlenie – vyvrcholenie"
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-032",
+   "q": "Ktorá veta by sa mohla nachádzať v subjektívnom opise domu?",
+   "opts": [
+    "Budova stojí na rohu ulice a má plochú strechu s komínom.",
+    "Dom mi pripadal smutný a opustený, akoby na niekoho čakal.",
+    "Dom je dvojposchodový, so sedlovou strechou a drevenými oknami.",
+    "Fasáda je natretá na bielo a okná majú hnedé rámy."
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-033",
+   "q": "V ktorej vete je použitá gradácia (stupňovanie)?",
+   "opts": [
+    "Včera pršalo a dnes svieti slnko.",
+    "Na lúke kvitli sedmokrásky, margarétky a ďatelina.",
+    "Dnes ráno bola zima a poobede teplo.",
+    "Vietor zosilnel, strhol sa vichor a nakoniec sa rozpútala búrka."
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-034",
+   "q": "Ktorý výraz zjemňuje nepríjemnú skutočnosť (eufemizmus)?",
+   "opts": [
+    "natiahol kopytá",
+    "zahynul",
+    "navždy nás opustil",
+    "skapal"
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-035",
+   "q": "Ktorá dvojica (jazyk – skupina slovanských jazykov) je nesprávna?",
+   "opts": [
+    "chorvátčina – západoslovanský",
+    "lužická srbčina – západoslovanský",
+    "bulharčina – juhoslovanský",
+    "ukrajinčina – východoslovanský"
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-036",
+   "q": "Ktorý z uvedených jazykov nepatrí medzi slovanské?",
+   "opts": [
+    "bieloruština",
+    "macedónčina",
+    "lotyština",
+    "slovinčina"
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-037",
+   "q": "Kto roku 1787 položil základy prvej kodifikácie spisovnej slovenčiny na báze západoslovenského nárečia?",
+   "opts": [
+    "Ľudovít Štúr",
+    "Martin Hattala",
+    "Anton Bernolák",
+    "Ján Kollár"
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-038",
+   "q": "Ako sa nazýva úprava štúrovskej spisovnej slovenčiny z roku 1851?",
+   "opts": [
+    "Hodžovo-Hattalova reforma",
+    "Bernolákova kodifikácia",
+    "Šafárikova reforma",
+    "Cyrilo-metodská reforma"
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-039",
+   "q": "Ktorý jazyk používali Konštantín a Metod ako jazyk bohoslužieb na Veľkej Morave?",
+   "opts": [
+    "stará čeština",
+    "praslovančina",
+    "staroslovienčina",
+    "latinčina"
+   ]
+  }
+ ]
+}

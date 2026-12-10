@@ -1,0 +1,184 @@
+{
+ "en-vocab-b2-001": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://www.ldoceonline.com/dictionary/call-off",
+  "evidence": "The trip to Italy might be called off.",
+  "note": ""
+ },
+ "en-vocab-b2-002": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "Cambridge/Oxford/M-W/Collins returned 403; only partially checked, answered from language knowledge."
+ },
+ "en-vocab-b2-003": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://www.ldoceonline.com/dictionary/work-out",
+  "evidence": "to think about something and manage to understand it",
+  "note": ""
+ },
+ "en-vocab-b2-004": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "Cambridge/Oxford/M-W/Collins returned 403; only partially checked, answered from language knowledge."
+ },
+ "en-vocab-b2-005": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "Cambridge/Oxford/M-W/Collins returned 403; only partially checked, answered from language knowledge."
+ },
+ "en-vocab-b2-006": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "Cambridge/Oxford/M-W/Collins returned 403; only partially checked, answered from language knowledge."
+ },
+ "en-vocab-b2-007": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "Cambridge/Oxford/M-W/Collins returned 403; only partially checked, answered from language knowledge."
+ },
+ "en-vocab-b2-008": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://www.ldoceonline.com/dictionary/take-effect",
+  "evidence": "to start to produce results",
+  "note": "Longman: take effect; the \"will take effect from 1 Jan\" collocation is standard."
+ },
+ "en-vocab-b2-009": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "Cambridge/Oxford/M-W/Collins returned 403; only partially checked, answered from language knowledge."
+ },
+ "en-vocab-b2-010": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://www.ldoceonline.com/dictionary/fast-asleep",
+  "evidence": "Nick was lying on the sofa, fast asleep.",
+  "note": ""
+ },
+ "en-vocab-b2-011": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://www.ldoceonline.com/dictionary/investigation",
+  "evidence": "Prison officials are carrying out a full investigation",
+  "note": "Longman gives carry out/conduct/launch; \"make an investigation\" not attested there, setting/taking clearly wrong. d is best."
+ },
+ "en-vocab-b2-012": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "Word formation (discover -> discovery), rule."
+ },
+ "en-vocab-b2-013": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "Word formation (willing -> willingness)."
+ },
+ "en-vocab-b2-014": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "Prefix rule il- before l."
+ },
+ "en-vocab-b2-015": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "Prefix rule ir- before r."
+ },
+ "en-vocab-b2-016": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "Word formation: -or agent noun."
+ },
+ "en-vocab-b2-017": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "Opposite of useful = useless."
+ },
+ "en-vocab-b2-018": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "effect (noun) vs affect (verb); \"have an effect on\"."
+ },
+ "en-vocab-b2-019": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "affect = influence (verb)."
+ },
+ "en-vocab-b2-020": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://www.ldoceonline.com/dictionary/economical",
+  "evidence": "using money, time, goods etc carefully and without wasting any",
+  "note": "Example there: A small car is more economical to run."
+ },
+ "en-vocab-b2-021": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "sensible = reasonable; takes umbrella."
+ },
+ "en-vocab-b2-022": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://www.ldoceonline.com/dictionary/historic",
+  "evidence": "a historic event or act is very important and will be recorded as part of history",
+  "note": "\"Historical\" (relating to history) also appears in word family but a historic moment is the standard collocation."
+ },
+ "en-vocab-b2-023": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "raise your hand (transitive); rise is intransitive."
+ },
+ "en-vocab-b2-024": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://www.ldoceonline.com/dictionary/rob",
+  "evidence": "They killed four policemen while robbing a bank.",
+  "note": "Stole needs object = money/goods, not the bank."
+ },
+ "en-vocab-b2-025": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "remind sb to do sth."
+ },
+ "en-vocab-b2-026": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "could hardly hear; hardly = almost not (adverb before verb)."
+ }
+}

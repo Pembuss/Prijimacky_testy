@@ -1,0 +1,267 @@
+{
+ "pack": "en-gram-b2-2",
+ "cat": "en",
+ "passages": {},
+ "questions": [
+  {
+   "id": "en-gram-b2-027",
+   "q": "Complete: I will never forget ...... the sea for the first time.",
+   "opts": [
+    "to see",
+    "seeing",
+    "saw",
+    "see"
+   ]
+  },
+  {
+   "id": "en-gram-b2-028",
+   "q": "Complete: It took me a month to get ...... to the new school.",
+   "opts": [
+    "usually",
+    "used",
+    "using",
+    "use"
+   ]
+  },
+  {
+   "id": "en-gram-b2-029",
+   "q": "Complete: The teacher made us ...... the poem by heart.",
+   "opts": [
+    "learn",
+    "learned",
+    "to learn",
+    "learning"
+   ]
+  },
+  {
+   "id": "en-gram-b2-030",
+   "q": "Complete: They do not allow us ...... phones in class.",
+   "opts": [
+    "to use",
+    "use",
+    "for use",
+    "using"
+   ]
+  },
+  {
+   "id": "en-gram-b2-031",
+   "q": "Complete: It is getting dark. We ...... go home.",
+   "opts": [
+    "had better",
+    "had better to",
+    "would better",
+    "have better"
+   ]
+  },
+  {
+   "id": "en-gram-b2-032",
+   "q": "Complete: I'd rather you ...... smoke here.",
+   "opts": [
+    "wouldn't",
+    "didn't",
+    "don't",
+    "won't"
+   ]
+  },
+  {
+   "id": "en-gram-b2-033",
+   "q": "Complete: There were ...... many people that we could not get in.",
+   "opts": [
+    "very",
+    "such",
+    "so",
+    "too"
+   ]
+  },
+  {
+   "id": "en-gram-b2-034",
+   "q": "Complete: The soup is not ...... to eat. Wait a minute.",
+   "opts": [
+    "cool enough",
+    "enough cool",
+    "too cool",
+    "cool too"
+   ]
+  },
+  {
+   "id": "en-gram-b2-035",
+   "q": "Complete: Nobody called, ......?",
+   "opts": [
+    "didn't he",
+    "did it",
+    "did they",
+    "didn't they"
+   ]
+  },
+  {
+   "id": "en-gram-b2-036",
+   "q": "Complete: Let's go for a walk, ......?",
+   "opts": [
+    "will we",
+    "don't we",
+    "let us",
+    "shall we"
+   ]
+  },
+  {
+   "id": "en-gram-b2-037",
+   "q": "Complete: Never ...... such a beautiful sunset.",
+   "opts": [
+    "have I seen",
+    "had seen I",
+    "I saw",
+    "I have seen"
+   ]
+  },
+  {
+   "id": "en-gram-b2-038",
+   "q": "Complete: Hardly had she sat down ...... the phone rang.",
+   "opts": [
+    "then",
+    "when",
+    "while",
+    "that"
+   ]
+  },
+  {
+   "id": "en-gram-b2-039",
+   "q": "Complete: ...... it was raining, we went out for a walk.",
+   "opts": [
+    "Because",
+    "However",
+    "Despite",
+    "Although"
+   ]
+  },
+  {
+   "id": "en-gram-b2-040",
+   "q": "Complete: ...... tired, he finished the race.",
+   "opts": [
+    "Despite being",
+    "Despite of being",
+    "In spite being",
+    "In spite he was"
+   ]
+  },
+  {
+   "id": "en-gram-b2-041",
+   "q": "Complete: I was really hungry. ......, I did not touch the food.",
+   "opts": [
+    "Moreover",
+    "Besides",
+    "Nevertheless",
+    "Therefore"
+   ]
+  },
+  {
+   "id": "en-gram-b2-042",
+   "q": "Complete: I met Ivan ...... my holidays in Croatia.",
+   "opts": [
+    "during",
+    "while",
+    "since",
+    "for"
+   ]
+  },
+  {
+   "id": "en-gram-b2-043",
+   "q": "Complete: Mia ...... her phone yesterday and she still has not found it.",
+   "opts": [
+    "lost",
+    "was losing",
+    "had lost",
+    "has lost"
+   ]
+  },
+  {
+   "id": "en-gram-b2-044",
+   "q": "Complete: This is the first time I ...... sushi.",
+   "opts": [
+    "am eating",
+    "had eaten",
+    "ate",
+    "have eaten"
+   ]
+  },
+  {
+   "id": "en-gram-b2-045",
+   "q": "Complete: By the time we arrived, the film ......",
+   "opts": [
+    "was starting already",
+    "would already start",
+    "has already started",
+    "had already started"
+   ]
+  },
+  {
+   "id": "en-gram-b2-046",
+   "q": "Complete: By next June, she ...... at this university for exactly four years.",
+   "opts": [
+    "will study",
+    "is studying",
+    "will have studied",
+    "studies"
+   ]
+  },
+  {
+   "id": "en-gram-b2-047",
+   "q": "Which sentence is correct?",
+   "opts": [
+    "He explained the rule to me.",
+    "He explained me the rule.",
+    "He explained me about the rule.",
+    "He explained the rule me."
+   ]
+  },
+  {
+   "id": "en-gram-b2-048",
+   "q": "Which sentence is NOT correct? (tenses)",
+   "opts": [
+    "I've been to Rome last year.",
+    "I haven't seen him for ages.",
+    "We moved to Žilina when I was ten.",
+    "She has worked here since 2019."
+   ]
+  },
+  {
+   "id": "en-gram-b2-049",
+   "q": "Which sentence is NOT correct? (verb patterns)",
+   "opts": [
+    "I am looking forward to meeting you.",
+    "He avoided to answer her.",
+    "She enjoys cooking.",
+    "They decided to leave."
+   ]
+  },
+  {
+   "id": "en-gram-b2-050",
+   "q": "Which sentence is NOT correct? (conditionals)",
+   "opts": [
+    "If I see her, I will tell her.",
+    "If I saw her, I would tell her.",
+    "If I had seen her, I would have told her.",
+    "If I will see her, I will tell her."
+   ]
+  },
+  {
+   "id": "en-gram-b2-051",
+   "q": "Complete: We ...... our house painted last month.",
+   "opts": [
+    "did",
+    "made",
+    "had",
+    "were"
+   ]
+  },
+  {
+   "id": "en-gram-b2-052",
+   "q": "Complete: This is the ...... of the three bags.",
+   "opts": [
+    "heavier",
+    "most heavy",
+    "more heavy",
+    "heaviest"
+   ]
+  }
+ ]
+}

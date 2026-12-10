@@ -1,0 +1,409 @@
+{
+ "pack": "mat-b2-1",
+ "cat": "mat",
+ "passages": {
+  "mat-b2:p1": "A school running club has four members. During one week they ran the following distances. Ada: Monday 10 km, Wednesday 9 km, Saturday 12 km. Boris: Monday 7 km, Friday 9 km, Saturday 18 km. Clara: Monday 9 km, Wednesday 10 km, Friday 10 km, Saturday 14 km. Dan: Saturday 20 km only.",
+  "mat-b2:p2": "From Friday, a bookshop reduces all prices by 20%. A notebook normally costs €4 and a pen €1.50. A customer who pays more than €25 after this 20% reduction gets a further €2 off the final bill. Pack A contains 3 notebooks and 4 pens. Pack B contains 2 notebooks and 6 pens.",
+  "mat-b2:p3": "Trieda má 24 žiakov a plánuje výlet. Autobus stojí 264 € a jeho cenu si rovným dielom rozdelia tí žiaci, ktorí pôjdu. Ubytovanie stojí 15 € na osobu a noc, výlet trvá 2 noci. Stravovanie stojí 9 € na osobu a deň, výlet trvá 3 dni. Dvaja žiaci nakoniec nepôjdu."
+ },
+ "questions": [
+  {
+   "id": "mat-b2-001",
+   "pid": "mat-b2:p1",
+   "q": "What was the mean weekly distance of the four runners?",
+   "opts": [
+    "32.5 km",
+    "25.6 km",
+    "34 km",
+    "32 km"
+   ]
+  },
+  {
+   "id": "mat-b2-002",
+   "pid": "mat-b2:p1",
+   "q": "What is the median of the four weekly totals?",
+   "opts": [
+    "32.5 km",
+    "34 km",
+    "31 km",
+    "32 km"
+   ]
+  },
+  {
+   "id": "mat-b2-003",
+   "pid": "mat-b2:p1",
+   "q": "The coach wants the mean weekly distance per runner to be 12.5% higher next week. What total distance must the four runners run together?",
+   "opts": [
+    "160 km",
+    "144 km",
+    "36 km",
+    "140 km"
+   ]
+  },
+  {
+   "id": "mat-b2-004",
+   "pid": "mat-b2:p2",
+   "q": "How much does Pack A cost on Friday?",
+   "opts": [
+    "€16.00",
+    "€14.40",
+    "€16.60",
+    "€3.60"
+   ]
+  },
+  {
+   "id": "mat-b2-005",
+   "pid": "mat-b2:p2",
+   "q": "How much do Pack A and Pack B together cost on Friday?",
+   "opts": [
+    "€33.00",
+    "€19.00",
+    "€26.00",
+    "€28.00"
+   ]
+  },
+  {
+   "id": "mat-b2-006",
+   "pid": "mat-b2:p2",
+   "q": "Tom has exactly €30 and wants to buy as many notebooks as possible on Friday (no pens). How many notebooks can he buy?",
+   "opts": [
+    "8",
+    "9",
+    "7",
+    "10"
+   ]
+  },
+  {
+   "id": "mat-b2-007",
+   "pid": "mat-b2:p3",
+   "q": "Koľko eur celkom zaplatí jeden žiak z tých, ktorí pôjdu na výlet?",
+   "opts": [
+    "84 €",
+    "68 €",
+    "57 €",
+    "69 €"
+   ]
+  },
+  {
+   "id": "mat-b2-008",
+   "pid": "mat-b2:p3",
+   "q": "Ubytovanie sa zlacní o 10 %. O koľko eur sa tým zníži celková suma, ktorú za ubytovanie zaplatia všetci žiaci, ktorí pôjdu?",
+   "opts": [
+    "72 €",
+    "3 €",
+    "660 €",
+    "66 €"
+   ]
+  },
+  {
+   "id": "mat-b2-009",
+   "q": "A T-shirt costs €60. During a sale its price is reduced by 35%. What is the new price?",
+   "opts": [
+    "€25.00",
+    "€21.00",
+    "€39.00",
+    "€95.00"
+   ]
+  },
+  {
+   "id": "mat-b2-010",
+   "q": "Aký je najväčší spoločný deliteľ čísel 84 a 126?",
+   "opts": [
+    "21",
+    "252",
+    "42",
+    "14"
+   ]
+  },
+  {
+   "id": "mat-b2-011",
+   "q": "What is the median of the numbers 12, 5, 9, 3, 7?",
+   "opts": [
+    "9",
+    "7.2",
+    "7",
+    "5"
+   ]
+  },
+  {
+   "id": "mat-b2-012",
+   "q": "Vyrieš rovnicu: 5x − 12 = 2x + 9",
+   "opts": [
+    "x = 7",
+    "x = −1",
+    "x = 21",
+    "x = 3"
+   ]
+  },
+  {
+   "id": "mat-b2-013",
+   "q": "What is the value of 5² − 2³ · 3?",
+   "opts": [
+    "51",
+    "−14",
+    "7",
+    "1"
+   ]
+  },
+  {
+   "id": "mat-b2-014",
+   "q": "Simplify the expression: 2(3x − 4) − 3(x − 2) − 5",
+   "opts": [
+    "3x − 7",
+    "9x − 7",
+    "3x − 19",
+    "3x + 3"
+   ]
+  },
+  {
+   "id": "mat-b2-015",
+   "q": "Z 15 kg jabĺk sa vyrobí 9 litrov džúsu. Koľko kilogramov jabĺk treba na 21 litrov džúsu?",
+   "opts": [
+    "35 kg",
+    "27 kg",
+    "42 kg",
+    "12,6 kg"
+   ]
+  },
+  {
+   "id": "mat-b2-016",
+   "q": "Anna is 3 years older than Boris. Five years ago Anna was twice as old as Boris. How old is Anna now?",
+   "opts": [
+    "8 years",
+    "13 years",
+    "11 years",
+    "16 years"
+   ]
+  },
+  {
+   "id": "mat-b2-017",
+   "q": "The numbers x and y satisfy 2x + y = 11 and x − y = 1. What is the value of x · y?",
+   "opts": [
+    "12",
+    "7",
+    "4",
+    "3"
+   ]
+  },
+  {
+   "id": "mat-b2-018",
+   "q": "What is the sum of all integers x that satisfy −3 < 2x − 1 ≤ 7?",
+   "opts": [
+    "15",
+    "10",
+    "6",
+    "9"
+   ]
+  },
+  {
+   "id": "mat-b2-019",
+   "q": "Rebrík dĺžky 6,5 m je opretený o zvislú stenu. Päta rebríka je 2,5 m od steny. V akej výške sa rebrík dotýka steny?",
+   "opts": [
+    "9 m",
+    "7 m",
+    "4 m",
+    "6 m"
+   ]
+  },
+  {
+   "id": "mat-b2-020",
+   "q": "The diagonal of a rectangle is 17 cm long and one of its sides is 8 cm. What is the area of the rectangle?",
+   "opts": [
+    "60 cm²",
+    "120 cm²",
+    "225 cm²",
+    "136 cm²"
+   ]
+  },
+  {
+   "id": "mat-b2-021",
+   "q": "A circle is inscribed in a square with side 10 cm. Using π = 3.14, what is the area of the part of the square that lies outside the circle?",
+   "opts": [
+    "68.6 cm²",
+    "214 cm²",
+    "21.5 cm²",
+    "78.5 cm²"
+   ]
+  },
+  {
+   "id": "mat-b2-022",
+   "q": "A cylinder has a base radius of 5 cm and a height of 12 cm. Using π = 3.14, what is its volume?",
+   "opts": [
+    "3 768 cm³",
+    "942 cm³",
+    "376.8 cm³",
+    "188.4 cm³"
+   ]
+  },
+  {
+   "id": "mat-b2-023",
+   "q": "Anna, Bruno, Cyril and Dana sit in a row of four seats numbered 1 to 4 from left to right. Dana sits in seat 1. Anna does not sit at either end of the row. Bruno sits immediately to the left of Cyril. Who sits in seat 3?",
+   "opts": [
+    "Bruno",
+    "Cyril",
+    "Anna",
+    "Dana"
+   ]
+  },
+  {
+   "id": "mat-b2-024",
+   "q": "Which of the following numbers is divisible by 36?",
+   "opts": [
+    "3 276",
+    "3 272",
+    "3 726",
+    "3 264"
+   ]
+  },
+  {
+   "id": "mat-b2-025",
+   "q": "How many integers strictly between 100 and 200 are divisible by 6?",
+   "opts": [
+    "17",
+    "16",
+    "18",
+    "33"
+   ]
+  },
+  {
+   "id": "mat-b2-026",
+   "q": "After a 20% discount a bicycle costs €360. What was its original price?",
+   "opts": [
+    "€380.00",
+    "€432.00",
+    "€450.00",
+    "€400.00"
+   ]
+  },
+  {
+   "id": "mat-b2-027",
+   "q": "Three painters would paint a house alone in 6, 12 and 4 days respectively. How long will they need if they all work together at their usual speeds?",
+   "opts": [
+    "22 days",
+    "4 days",
+    "7⅓ days",
+    "2 days"
+   ]
+  },
+  {
+   "id": "mat-b2-028",
+   "q": "Dvanásť robotníkov by dokončilo prácu za 10 dní. Po 4 dňoch štyria robotníci odídu a ostatní dokončia prácu. Za koľko dní od začiatku je práca hotová?",
+   "opts": [
+    "15 dní",
+    "19 dní",
+    "14 dní",
+    "13 dní"
+   ]
+  },
+  {
+   "id": "mat-b2-029",
+   "q": "Tri zošity a dve perá stoja spolu 7,80 €. Jeden zošit a štyri perá stoja spolu 6,60 €. Koľko stojí jeden zošit?",
+   "opts": [
+    "2,60 €",
+    "1,20 €",
+    "2,20 €",
+    "1,80 €"
+   ]
+  },
+  {
+   "id": "mat-b2-030",
+   "q": "Vo vrecúšku sú 4 červené a 6 modrých guľôčok. Náhodne vytiahneme dve guľôčky naraz (bez vrátenia). Aká je pravdepodobnosť, že obe sú červené?",
+   "opts": [
+    "4/25",
+    "1/5",
+    "2/5",
+    "2/15"
+   ]
+  },
+  {
+   "id": "mat-b2-031",
+   "q": "Jeden z troch kamarátov rozbil okno. Adam povedal: „Nebol som to ja.“ Boris povedal: „Bol to Cyril.“ Cyril povedal: „Boris klame.“ Práve jeden z nich hovorí pravdu. Kto rozbil okno?",
+   "opts": [
+    "Adam",
+    "Boris",
+    "Nedá sa určiť",
+    "Cyril"
+   ]
+  },
+  {
+   "id": "mat-b2-032",
+   "q": "Obdĺžniková nádoba so základňou 40 cm × 25 cm je naplnená vodou do výšky 12 cm. Po ponorení kameňa sa hladina vody zvýšila o 2 cm (voda nepretiekla). Aký je objem kameňa?",
+   "opts": [
+    "1 000 cm³",
+    "2 000 cm³",
+    "14 000 cm³",
+    "12 000 cm³"
+   ]
+  },
+  {
+   "id": "mat-b2-033",
+   "q": "Zmiešame 30 %-ný a 10 %-ný roztok soli tak, aby sme dostali 20 litrov 25 %-ného roztoku. Koľko litrov 30 %-ného roztoku treba použiť?",
+   "opts": [
+    "5 l",
+    "12 l",
+    "10 l",
+    "15 l"
+   ]
+  },
+  {
+   "id": "mat-b2-034",
+   "q": "A train leaves a station at 8:00 and travels at 80 km/h. At 9:00 a faster train leaves the same station on the same track in the same direction at 120 km/h. At what time does the second train catch up with the first?",
+   "opts": [
+    "10:00",
+    "10:30",
+    "12:00",
+    "11:00"
+   ]
+  },
+  {
+   "id": "mat-b2-035",
+   "q": "Triangles ABC and DEF are similar. Side AB = 6 cm corresponds to side DE = 9 cm. The area of triangle ABC is 20 cm². What is the area of triangle DEF?",
+   "opts": [
+    "45 cm²",
+    "60 cm²",
+    "67.5 cm²",
+    "30 cm²"
+   ]
+  },
+  {
+   "id": "mat-b2-036",
+   "q": "How many three-digit numbers can be written using the digits 0, 1, 2, 3, 4 if no digit is used more than once?",
+   "opts": [
+    "48",
+    "100",
+    "60",
+    "64"
+   ]
+  },
+  {
+   "id": "mat-b2-037",
+   "q": "Tom spent 1/3 of his money on a book and then 3/4 of the remaining money on a ticket. He had €6 left. How much money did he have at the start?",
+   "opts": [
+    "€48",
+    "€30",
+    "€24",
+    "€36"
+   ]
+  },
+  {
+   "id": "mat-b2-038",
+   "q": "A cyclist rides 30 km at 15 km/h and then another 30 km at 10 km/h. What is the average speed for the whole journey?",
+   "opts": [
+    "15 km/h",
+    "25 km/h",
+    "12 km/h",
+    "12.5 km/h"
+   ]
+  },
+  {
+   "id": "mat-b2-039",
+   "q": "Calculate: 1.5 · 0.4 + 2.4 ÷ 0.8",
+   "opts": [
+    "36",
+    "3.6",
+    "3",
+    "0.9"
+   ]
+  }
+ ]
+}

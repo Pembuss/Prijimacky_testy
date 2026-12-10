@@ -1,0 +1,838 @@
+{
+  "batch": "en-vocab-b2",
+  "passages": {},
+  "questions": [
+    {
+      "id": "en-vocab-b2-001",
+      "cat": "en",
+      "sub": "frázové slovesá",
+      "lang": "en",
+      "diff": 2,
+      "q": "Doplň.  The concert was ...... because the singer was ill, and all tickets were refunded.",
+      "opts": [
+        "called off",
+        "called on",
+        "called up",
+        "called in"
+      ],
+      "a": 0,
+      "why": "call off = zrušiť (naplánovanú akciu)."
+    },
+    {
+      "id": "en-vocab-b2-002",
+      "cat": "en",
+      "sub": "frázové slovesá",
+      "lang": "en",
+      "diff": 3,
+      "q": "Doplň.  It took her months to ...... her fear of flying.",
+      "opts": [
+        "get off",
+        "get over",
+        "get on",
+        "get along"
+      ],
+      "a": 1,
+      "why": "get over = prekonať (strach, chorobu)."
+    },
+    {
+      "id": "en-vocab-b2-003",
+      "cat": "en",
+      "sub": "frázové slovesá",
+      "lang": "en",
+      "diff": 3,
+      "q": "Doplň.  I cannot ...... why he behaved so rudely at the party.",
+      "opts": [
+        "turn out",
+        "carry out",
+        "work out",
+        "set out"
+      ],
+      "a": 2,
+      "why": "work out = prísť na to, pochopiť."
+    },
+    {
+      "id": "en-vocab-b2-004",
+      "cat": "en",
+      "sub": "frázové slovesá",
+      "lang": "en",
+      "diff": 1,
+      "q": "Doplň.  Our car ran ...... of petrol on the motorway.",
+      "opts": [
+        "off",
+        "away",
+        "down",
+        "out"
+      ],
+      "a": 3,
+      "why": "run out of = minúť sa, dôjsť."
+    },
+    {
+      "id": "en-vocab-b2-005",
+      "cat": "en",
+      "sub": "frázové slovesá",
+      "lang": "en",
+      "diff": 2,
+      "q": "Doplň.  The pupils must ...... their projects by Friday, so the teacher can mark them.",
+      "opts": [
+        "hand out",
+        "hand in",
+        "hand down",
+        "hand round"
+      ],
+      "a": 1,
+      "why": "hand in = odovzdať (učiteľovi); hand out = rozdať."
+    },
+    {
+      "id": "en-vocab-b2-006",
+      "cat": "en",
+      "sub": "frázové slovesá",
+      "lang": "en",
+      "diff": 1,
+      "q": "Doplň.  The plane ...... at 7.45 and landed in Rome at 9.10.",
+      "opts": [
+        "put off",
+        "got off",
+        "took off",
+        "went off"
+      ],
+      "a": 2,
+      "why": "take off = (lietadlo) vzlietnuť."
+    },
+    {
+      "id": "en-vocab-b2-007",
+      "cat": "en",
+      "sub": "frázové slovesá",
+      "lang": "en",
+      "diff": 1,
+      "q": "Doplň.  I cannot hear the film. Could you ...... the volume, please?",
+      "opts": [
+        "turn down",
+        "turn off",
+        "turn over",
+        "turn up"
+      ],
+      "a": 3,
+      "why": "turn up = zosilniť; turn down = stíšiť."
+    },
+    {
+      "id": "en-vocab-b2-008",
+      "cat": "en",
+      "sub": "collocations",
+      "lang": "en",
+      "diff": 3,
+      "q": "Doplň.  The new law will ...... effect from the first of January.",
+      "opts": [
+        "take",
+        "give",
+        "run",
+        "get"
+      ],
+      "a": 0,
+      "why": "take effect = nadobudnúť účinnosť."
+    },
+    {
+      "id": "en-vocab-b2-009",
+      "cat": "en",
+      "sub": "collocations",
+      "lang": "en",
+      "diff": 2,
+      "q": "Doplň.  I need a ...... cup of coffee to wake me up.",
+      "opts": [
+        "heavy",
+        "tall",
+        "strong",
+        "deep"
+      ],
+      "a": 2,
+      "why": "strong coffee je ustálené spojenie."
+    },
+    {
+      "id": "en-vocab-b2-010",
+      "cat": "en",
+      "sub": "collocations",
+      "lang": "en",
+      "diff": 3,
+      "q": "Doplň.  She was ...... asleep when the phone rang, so she did not hear it.",
+      "opts": [
+        "quick",
+        "hard",
+        "soon",
+        "fast"
+      ],
+      "a": 3,
+      "why": "fast asleep = tvrdo spiaci."
+    },
+    {
+      "id": "en-vocab-b2-011",
+      "cat": "en",
+      "sub": "collocations",
+      "lang": "en",
+      "diff": 2,
+      "q": "Doplň.  The police are ...... an investigation into the robbery.",
+      "opts": [
+        "carrying out",
+        "making",
+        "taking",
+        "setting"
+      ],
+      "a": 0,
+      "why": "carry out an investigation = viesť vyšetrovanie."
+    },
+    {
+      "id": "en-vocab-b2-012",
+      "cat": "en",
+      "sub": "word formation",
+      "lang": "en",
+      "diff": 2,
+      "q": "Doplň.  The scientists made an important ...... last year. (discover)",
+      "opts": [
+        "discoverer",
+        "discovery",
+        "discovered",
+        "discovering"
+      ],
+      "a": 1,
+      "why": "Za členom important chýba podstatné meno: discovery."
+    },
+    {
+      "id": "en-vocab-b2-013",
+      "cat": "en",
+      "sub": "word formation",
+      "lang": "en",
+      "diff": 3,
+      "q": "Doplň.  His ...... to learn new things made him a successful student. (willing)",
+      "opts": [
+        "willingly",
+        "willing",
+        "unwillingness",
+        "willingness"
+      ],
+      "a": 3,
+      "why": "Po privlastňovacom zámene his nasleduje podstatné meno: willingness."
+    },
+    {
+      "id": "en-vocab-b2-014",
+      "cat": "en",
+      "sub": "word formation",
+      "lang": "en",
+      "diff": 1,
+      "q": "Doplň.  The opposite of 'legal' is ......",
+      "opts": [
+        "illegal",
+        "unlegal",
+        "inlegal",
+        "dislegal"
+      ],
+      "a": 0,
+      "why": "Pred l sa používa predpona il-: illegal."
+    },
+    {
+      "id": "en-vocab-b2-015",
+      "cat": "en",
+      "sub": "word formation",
+      "lang": "en",
+      "diff": 3,
+      "q": "Doplň.  The opposite of 'responsible' is ......",
+      "opts": [
+        "unresponsible",
+        "irresponsible",
+        "inresponsible",
+        "disresponsible"
+      ],
+      "a": 1,
+      "why": "ir- + responsible = irresponsible."
+    },
+    {
+      "id": "en-vocab-b2-016",
+      "cat": "en",
+      "sub": "word formation",
+      "lang": "en",
+      "diff": 2,
+      "q": "Doplň.  A person who takes part in a competition is a ......",
+      "opts": [
+        "competer",
+        "competitive",
+        "competitor",
+        "competition"
+      ],
+      "a": 2,
+      "why": "-or označuje osobu: competitor."
+    },
+    {
+      "id": "en-vocab-b2-017",
+      "cat": "en",
+      "sub": "word formation",
+      "lang": "en",
+      "diff": 1,
+      "q": "Doplň.  The opposite of 'useful' is ......",
+      "opts": [
+        "useless",
+        "unuseful",
+        "disuseful",
+        "nonuseful"
+      ],
+      "a": 0,
+      "why": "-ful -> -less: useless."
+    },
+    {
+      "id": "en-vocab-b2-018",
+      "cat": "en",
+      "sub": "rozdiel medzi podobnými slovami",
+      "lang": "en",
+      "diff": 1,
+      "q": "Doplň.  The loud music had a bad ...... on my concentration.",
+      "opts": [
+        "affect",
+        "effect",
+        "defect",
+        "affection"
+      ],
+      "a": 1,
+      "why": "effect = podstatné meno (účinok); affect = sloveso."
+    },
+    {
+      "id": "en-vocab-b2-019",
+      "cat": "en",
+      "sub": "rozdiel medzi podobnými slovami",
+      "lang": "en",
+      "diff": 2,
+      "q": "Doplň.  Air pollution can seriously ...... people's health.",
+      "opts": [
+        "effect",
+        "infect",
+        "affect",
+        "reflect"
+      ],
+      "a": 2,
+      "why": "affect = ovplyvniť (sloveso)."
+    },
+    {
+      "id": "en-vocab-b2-020",
+      "cat": "en",
+      "sub": "rozdiel medzi podobnými slovami",
+      "lang": "en",
+      "diff": 3,
+      "q": "Doplň.  A small car is usually more ...... than a big one because it uses less petrol.",
+      "opts": [
+        "economic",
+        "economy",
+        "economics",
+        "economical"
+      ],
+      "a": 3,
+      "why": "economical = hospodárny; economic = hospodársky."
+    },
+    {
+      "id": "en-vocab-b2-021",
+      "cat": "en",
+      "sub": "rozdiel medzi podobnými slovami",
+      "lang": "en",
+      "diff": 3,
+      "q": "Doplň.  Be ......! The forecast says it will rain, so take an umbrella.",
+      "opts": [
+        "sensitive",
+        "sensible",
+        "sensational",
+        "senseless"
+      ],
+      "a": 1,
+      "why": "sensible = rozumný; sensitive = citlivý (falošný priateľ)."
+    },
+    {
+      "id": "en-vocab-b2-022",
+      "cat": "en",
+      "sub": "rozdiel medzi podobnými slovami",
+      "lang": "en",
+      "diff": 3,
+      "q": "Doplň.  The signing of the treaty was a ...... moment for the whole country.",
+      "opts": [
+        "historical",
+        "historian",
+        "historic",
+        "history"
+      ],
+      "a": 2,
+      "why": "historic = významný, prelomový; historical = týkajúci sa histórie."
+    },
+    {
+      "id": "en-vocab-b2-023",
+      "cat": "en",
+      "sub": "rozdiel medzi podobnými slovami",
+      "lang": "en",
+      "diff": 2,
+      "q": "Doplň.  The teacher asked us to ...... our hands if we knew the answer.",
+      "opts": [
+        "rise",
+        "arise",
+        "grow",
+        "raise"
+      ],
+      "a": 3,
+      "why": "raise (vyžaduje predmet) = zdvihnúť; rise sa používa bez predmetu."
+    },
+    {
+      "id": "en-vocab-b2-024",
+      "cat": "en",
+      "sub": "rozdiel medzi podobnými slovami",
+      "lang": "en",
+      "diff": 2,
+      "q": "Doplň.  Two men ...... a bank in the city centre yesterday.",
+      "opts": [
+        "robbed",
+        "stole",
+        "kidnapped",
+        "cheated"
+      ],
+      "a": 0,
+      "why": "rob + miesto/osoba; steal + vec."
+    },
+    {
+      "id": "en-vocab-b2-025",
+      "cat": "en",
+      "sub": "rozdiel medzi podobnými slovami",
+      "lang": "en",
+      "diff": 2,
+      "q": "Doplň.  Please ...... me to call the dentist tomorrow. I always forget.",
+      "opts": [
+        "remember",
+        "recall",
+        "remind",
+        "memorise"
+      ],
+      "a": 2,
+      "why": "remind somebody to do something = pripomenúť niekomu."
+    },
+    {
+      "id": "en-vocab-b2-026",
+      "cat": "en",
+      "sub": "rozdiel medzi podobnými slovami",
+      "lang": "en",
+      "diff": 2,
+      "q": "Doplň.  I could ...... hear what he said because of the noise.",
+      "opts": [
+        "hard",
+        "harder",
+        "hardness",
+        "hardly"
+      ],
+      "a": 3,
+      "why": "hardly = sotva; hard = tvrdo, usilovne."
+    },
+    {
+      "id": "en-vocab-b2-027",
+      "cat": "en",
+      "sub": "idiómy",
+      "lang": "en",
+      "diff": 1,
+      "q": "Doplň.  What does the idiom 'to be over the moon' mean?",
+      "opts": [
+        "to be extremely happy",
+        "to be extremely angry",
+        "to be extremely tired",
+        "to be extremely confused"
+      ],
+      "a": 0,
+      "why": "over the moon = nesmierne šťastný."
+    },
+    {
+      "id": "en-vocab-b2-028",
+      "cat": "en",
+      "sub": "idiómy",
+      "lang": "en",
+      "diff": 2,
+      "q": "Doplň.  What does 'It is not my cup of tea' mean?",
+      "opts": [
+        "I cannot afford to buy it.",
+        "I do not really like it.",
+        "I have never tried it yet.",
+        "It is too hot for me now."
+      ],
+      "a": 1,
+      "why": "not my cup of tea = nie je to pre mňa, nemám to rád."
+    },
+    {
+      "id": "en-vocab-b2-029",
+      "cat": "en",
+      "sub": "idiómy",
+      "lang": "en",
+      "diff": 3,
+      "q": "Doplň.  What does the idiom 'to hit the nail on the head' mean?",
+      "opts": [
+        "to hurt yourself with a tool",
+        "to start your job too early",
+        "to make a very loud noise at work",
+        "to describe something exactly right"
+      ],
+      "a": 3,
+      "why": "hit the nail on the head = trafiť klinec po hlavičke."
+    },
+    {
+      "id": "en-vocab-b2-030",
+      "cat": "en",
+      "sub": "idiómy",
+      "lang": "en",
+      "diff": 3,
+      "q": "Doplň.  What does 'Do not count your chickens before they hatch' mean?",
+      "opts": [
+        "Do not be sure of success too early.",
+        "Do not spend money on farm animals.",
+        "Do not cheat when you are counting.",
+        "Do not wait too long to make a decision."
+      ],
+      "a": 0,
+      "why": "Neradujte sa predčasne (delenie medveďa)."
+    },
+    {
+      "id": "en-vocab-b2-031",
+      "cat": "en",
+      "sub": "idiómy",
+      "lang": "en",
+      "diff": 3,
+      "q": "Doplň.  What does 'to get cold feet' mean?",
+      "opts": [
+        "to feel very cold in the winter",
+        "to become nervous before a planned action",
+        "to refuse to walk any further",
+        "to make a quick decision at once"
+      ],
+      "a": 1,
+      "why": "get cold feet = dostať strach tesne pred plánovanou vecou."
+    },
+    {
+      "id": "en-vocab-b2-032",
+      "cat": "en",
+      "sub": "idiómy",
+      "lang": "en",
+      "diff": 3,
+      "q": "Doplň.  The idiom 'bite the bullet' means ......",
+      "opts": [
+        "to hide an unpleasant truth for ever",
+        "to run away from a difficult problem",
+        "to face something unpleasant bravely",
+        "to blame somebody else for a mistake"
+      ],
+      "a": 2,
+      "why": "bite the bullet = zahryznúť do kyslého jablka (odvážne sa pustiť do niečoho nepríjemného)."
+    },
+    {
+      "id": "en-vocab-b2-033",
+      "cat": "en",
+      "sub": "idiómy",
+      "lang": "en",
+      "diff": 2,
+      "q": "Doplň.  It is no use crying over spilt ......",
+      "opts": [
+        "milk",
+        "water",
+        "tea",
+        "juice"
+      ],
+      "a": 0,
+      "why": "Ustálené porekadlo: It is no use crying over spilt milk."
+    },
+    {
+      "id": "en-vocab-b2-034",
+      "cat": "en",
+      "sub": "synonymá a antonymá",
+      "lang": "en",
+      "diff": 3,
+      "q": "Doplň.  Which word is closest in meaning to 'reluctant'?",
+      "opts": [
+        "eager",
+        "unwilling",
+        "anxious",
+        "certain"
+      ],
+      "a": 1,
+      "why": "reluctant = neochotný = unwilling."
+    },
+    {
+      "id": "en-vocab-b2-035",
+      "cat": "en",
+      "sub": "synonymá a antonymá",
+      "lang": "en",
+      "diff": 3,
+      "q": "Doplň.  Which word means the opposite of 'scarce'?",
+      "opts": [
+        "rare",
+        "precious",
+        "plentiful",
+        "tiny"
+      ],
+      "a": 2,
+      "why": "scarce = nedostatkový; plentiful = hojný."
+    },
+    {
+      "id": "en-vocab-b2-036",
+      "cat": "en",
+      "sub": "synonymá a antonymá",
+      "lang": "en",
+      "diff": 2,
+      "q": "Doplň.  Which word means the opposite of 'temporary'?",
+      "opts": [
+        "brief",
+        "sudden",
+        "flexible",
+        "permanent"
+      ],
+      "a": 3,
+      "why": "temporary = dočasný; permanent = trvalý."
+    },
+    {
+      "id": "en-vocab-b2-037",
+      "cat": "en",
+      "sub": "synonymá a antonymá",
+      "lang": "en",
+      "diff": 3,
+      "q": "Doplň.  Which word is closest in meaning to the verb 'abandon'?",
+      "opts": [
+        "rescue",
+        "desert",
+        "gather",
+        "guard"
+      ],
+      "a": 1,
+      "why": "abandon = opustiť; desert = opustiť, nechať na pospas."
+    },
+    {
+      "id": "en-vocab-b2-038",
+      "cat": "en",
+      "sub": "odd one out",
+      "lang": "en",
+      "diff": 2,
+      "q": "Doplň.  Which word is the odd one out?  (furious, delighted, irritated, annoyed)",
+      "opts": [
+        "furious",
+        "irritated",
+        "delighted",
+        "annoyed"
+      ],
+      "a": 2,
+      "why": "Ostatné tri vyjadrujú hnev; delighted = potešený."
+    },
+    {
+      "id": "en-vocab-b2-039",
+      "cat": "en",
+      "sub": "odd one out",
+      "lang": "en",
+      "diff": 3,
+      "q": "Doplň.  Which word is the odd one out?  (drizzle, shower, downpour, breeze)",
+      "opts": [
+        "drizzle",
+        "shower",
+        "downpour",
+        "breeze"
+      ],
+      "a": 3,
+      "why": "Ostatné tri sú druhy dažďa; breeze = vánok."
+    },
+    {
+      "id": "en-vocab-b2-040",
+      "cat": "en",
+      "sub": "odd one out",
+      "lang": "en",
+      "diff": 2,
+      "q": "Doplň.  Which word is the odd one out?  (bake, boil, fry, chop)",
+      "opts": [
+        "chop",
+        "bake",
+        "boil",
+        "fry"
+      ],
+      "a": 0,
+      "why": "Bake, boil, fry sú spôsoby tepelnej úpravy; chop = krájať."
+    },
+    {
+      "id": "en-vocab-b2-041",
+      "cat": "en",
+      "sub": "predložkové väzby",
+      "lang": "en",
+      "diff": 1,
+      "q": "Doplň.  She is very proud ...... her son's success.",
+      "opts": [
+        "about",
+        "for",
+        "of",
+        "with"
+      ],
+      "a": 2,
+      "why": "be proud of = byť hrdý na."
+    },
+    {
+      "id": "en-vocab-b2-042",
+      "cat": "en",
+      "sub": "predložkové väzby",
+      "lang": "en",
+      "diff": 2,
+      "q": "Doplň.  I am not very keen ...... horror films.",
+      "opts": [
+        "of",
+        "at",
+        "to",
+        "on"
+      ],
+      "a": 3,
+      "why": "be keen on = mať záujem o, mať rád."
+    },
+    {
+      "id": "en-vocab-b2-043",
+      "cat": "en",
+      "sub": "predložkové väzby",
+      "lang": "en",
+      "diff": 2,
+      "q": "Doplň.  She insisted ...... paying for the meal.",
+      "opts": [
+        "on",
+        "at",
+        "for",
+        "to"
+      ],
+      "a": 0,
+      "why": "insist on + -ing = trvať na."
+    },
+    {
+      "id": "en-vocab-b2-044",
+      "cat": "en",
+      "sub": "predložkové väzby",
+      "lang": "en",
+      "diff": 3,
+      "q": "Doplň.  I would like to congratulate you ...... your excellent results.",
+      "opts": [
+        "at",
+        "on",
+        "with",
+        "to"
+      ],
+      "a": 1,
+      "why": "congratulate somebody on something = blahoželať k niečomu; predložky at, with ani to sa po congratulate nepoužívajú."
+    },
+    {
+      "id": "en-vocab-b2-045",
+      "cat": "en",
+      "sub": "countable/uncountable",
+      "lang": "en",
+      "diff": 2,
+      "q": "Doplň.  Which sentence is correct?",
+      "opts": [
+        "The news about the match were surprising.",
+        "A news about the match was surprising.",
+        "The newses about the match were surprising.",
+        "The news about the match was surprising."
+      ],
+      "a": 3,
+      "why": "news je nepočítateľné podstatné meno v jednotnom čísle."
+    },
+    {
+      "id": "en-vocab-b2-046",
+      "cat": "en",
+      "sub": "countable/uncountable",
+      "lang": "en",
+      "diff": 2,
+      "q": "Doplň.  There is too much ...... on the roads in the morning.",
+      "opts": [
+        "traffic",
+        "vehicles",
+        "lorries",
+        "buses"
+      ],
+      "a": 0,
+      "why": "traffic je nepočítateľné; vehicles, lorries a buses sú počítateľné (many)."
+    },
+    {
+      "id": "en-vocab-b2-047",
+      "cat": "en",
+      "sub": "countable/uncountable",
+      "lang": "en",
+      "diff": 2,
+      "q": "Doplň.  Her trousers ...... too long, so she took them to be shortened.",
+      "opts": [
+        "was",
+        "were",
+        "is",
+        "has been"
+      ],
+      "a": 1,
+      "why": "trousers sa používa v množnom čísle; dej je v minulosti."
+    },
+    {
+      "id": "en-vocab-b2-048",
+      "cat": "en",
+      "sub": "falošní priatelia",
+      "lang": "en",
+      "diff": 3,
+      "q": "Doplň.  He looks young, but ...... he is nearly fifty.",
+      "opts": [
+        "currently",
+        "recently",
+        "actually",
+        "lately"
+      ],
+      "a": 2,
+      "why": "actually = vlastne, v skutočnosti (nie aktuálne)."
+    },
+    {
+      "id": "en-vocab-b2-049",
+      "cat": "en",
+      "sub": "falošní priatelia",
+      "lang": "en",
+      "diff": 2,
+      "q": "Doplň.  I have an ...... with the doctor at four o'clock.",
+      "opts": [
+        "appointment",
+        "arrangement",
+        "engagement",
+        "reservation"
+      ],
+      "a": 0,
+      "why": "appointment = dohodnutý termín (u lekára)."
+    },
+    {
+      "id": "en-vocab-b2-050",
+      "cat": "en",
+      "sub": "falošní priatelia",
+      "lang": "en",
+      "diff": 2,
+      "q": "Doplň.  My grandfather has received a small ...... every month since he retired.",
+      "opts": [
+        "salary",
+        "pension",
+        "tax",
+        "ticket"
+      ],
+      "a": 1,
+      "why": "pension = dôchodok."
+    },
+    {
+      "id": "en-vocab-b2-051",
+      "cat": "en",
+      "sub": "falošní priatelia",
+      "lang": "en",
+      "diff": 2,
+      "q": "Doplň.  My mother works in a car ......, where they make engine parts.",
+      "opts": [
+        "fabric",
+        "factor",
+        "factory",
+        "farm"
+      ],
+      "a": 2,
+      "why": "factory = továreň; fabric = látka."
+    },
+    {
+      "id": "en-vocab-b2-052",
+      "cat": "en",
+      "sub": "frázové slovesá",
+      "lang": "en",
+      "diff": 2,
+      "q": "Doplň.  The little boy takes ...... his grandfather: they have the same smile and the same walk.",
+      "opts": [
+        "over",
+        "up",
+        "in",
+        "after"
+      ],
+      "a": 3,
+      "why": "take after = podobať sa na (rodiča, starého rodiča)."
+    }
+  ]
+}

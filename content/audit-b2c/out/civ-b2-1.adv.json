@@ -1,0 +1,62 @@
+{
+ "civ-b2-002": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Kľúč je správny (čl. 102 Ústavy SR), ale tri možnosti majú \"Slovenskej republiky\" a štvrtá skratku \"SR\".",
+  "fix": "d: \"Národná rada Slovenskej republiky\"."
+ },
+ "civ-b2-009": {
+  "v": "hint",
+  "sev": 1,
+  "note": "Zadanie obsahuje \"živnostenského oprávnenia\", takže odpoveď \"živnostník\" prezrádza spoločný koreň slova.",
+  "fix": "Zadanie: \"Ako sa nazýva fyzická osoba, ktorá po ohlásení svojej činnosti na úrade podniká vo vlastnom mene a na vlastné riziko?\""
+ },
+ "civ-b2-012": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-014": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-019": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-022": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-031": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-032": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-037": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-039": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

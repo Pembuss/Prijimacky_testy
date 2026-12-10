@@ -1,0 +1,314 @@
+{
+ "en-vocab-b2-001": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-002": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-003": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-004": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-005": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-006": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-007": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-008": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-009": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-010": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-011": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-012": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-013": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-014": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-015": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-016": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-017": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-018": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-019": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-020": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-021": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-022": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-023": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-024": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-025": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-026": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-027": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-028": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-029": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-030": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-031": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-032": {
+  "v": "hint",
+  "sev": 1,
+  "note": "Veta s kontextom (povedať šéfovi o chybe) a najdlhšia správna možnosť prezrádzajú odpoveď; na úrovni diff 3 je to príliš ľahké.",
+  "fix": "Odstráň kontextovú vetu alebo skráť/vyrovnaj dĺžku možností."
+ },
+ "en-vocab-b2-033": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-034": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-035": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-036": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-037": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-038": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-039": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-040": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-041": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-042": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-043": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-044": {
+  "v": "ambiguous",
+  "sev": 1,
+  "note": "Oxford Learner s collocations list both on and for after congratulate; Merriam-Webster also; on is the standard/more common.",
+  "fix": "Zmeň možnosť \"for\" na nepochybne zlú (napr. \"at\") alebo prepíš zadanie na \"Congratulations ...... your new job!\" (tam je on jediná štandardná); do why pridaj, že for je zriedkavé."
+ },
+ "en-vocab-b2-045": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-046": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-047": {
+  "v": "level",
+  "sev": 1,
+  "note": "Trousers + were je A2/B1 gramatika, nezodpovedá diff 3 (B2+).",
+  "fix": "Zníž diff na 1-2 alebo nahraď ťažším javom."
+ },
+ "en-vocab-b2-048": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-049": {
+  "v": "level",
+  "sev": 1,
+  "note": "appointment s lekárom je A2/B1 slovná zásoba, diff 3 je nadhodnotený.",
+  "fix": "Zníž diff na 1-2."
+ },
+ "en-vocab-b2-050": {
+  "v": "bad_stem",
+  "sev": 2,
+  "note": "\"gets ... every month since he retired\": since vyžaduje perfektum (has been getting / has received).",
+  "fix": "My grandfather has received a small ...... every month since he retired."
+ },
+ "en-vocab-b2-051": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b2-052": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

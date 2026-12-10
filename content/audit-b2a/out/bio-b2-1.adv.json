@@ -1,0 +1,236 @@
+{
+ "bio-b2-001": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-002": {
+  "v": "bad_stem",
+  "sev": 2,
+  "note": "Vysvetlenie je vecne chybné: za driekovými stavcami nasleduje krížová kosť a kostrč, nie \"driekovú kosť\" (drieková časť chrbtice sú už spomenuté driekové stavce).",
+  "fix": "why: \"Chrbtica má 7 krčných, 12 hrudných a 5 driekových stavcov, ďalej krížovú kosť a kostrč.\""
+ },
+ "bio-b2-003": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-004": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-005": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-006": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-007": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Sloveso \"splošťuje\" je bez zvratného \"sa\" gramaticky nesprávne (splošťuje sa).",
+  "fix": "Možnosti c a d: \"stiahne sa a splošťuje sa, objem hrudníka sa zväčší\" / \"uvoľní sa a splošťuje sa ...\". Why: \"...sťahuje a splošťuje sa...\""
+ },
+ "bio-b2-008": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-009": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-010": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-011": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-012": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-013": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-014": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-015": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-016": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-017": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-018": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-019": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "\"Byľ\" je špecifický typ stonky bylín; pre ZŠ je bežnejší pojem \"stonka\" (drevo/cievne zväzky majú aj dreviny).",
+  "fix": "Q: \"Čo vedie drevná časť cievnych zväzkov v stonke rastliny?\""
+ },
+ "bio-b2-020": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-021": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-022": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-023": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-024": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-025": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-026": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-027": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-028": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-029": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-030": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-031": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-032": {
+  "v": "level",
+  "sev": 1,
+  "note": "Dištraktory a, b sú zjavne absurdné a c vs. d rozlíši každý, kto pozná pojem porovnávací pokus; reálne náročnosť diff 2, nie 3. Možnosť d je navyše najdlhšia a \"všetkými podmienkami\" nie je presné (kyslík, svetlo sa nemenili).",
+  "fix": "Zamen a/b za vierohodné dištraktory (napr. \"aby mal viac semien na vyhodnotenie\", \"aby overil, či semená fazule vôbec vyklíčia\"); d: \"aby mal na porovnanie téglik s vlhkosťou aj primeranou teplotou\"."
+ },
+ "bio-b2-033": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-034": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-035": {
+  "v": "level",
+  "sev": 1,
+  "note": "Poradie je v texte doslovne opísané, stačí ho prečítať; pre diff 3 (cieľ náročnejší) je to skôr diff 2.",
+  "fix": "Zvýš náročnosť, napr. pridaj dištraktor s mozgom na správnom mieste (receptor, senzitívny neurón, miecha, mozog, motorický neurón, sval) alebo otázku preformuluj na \"Ktoré súčasti reflexu NIE SÚ pri reflexnom oblúku podľa textu nutné pre stiahnutie svalu?\""
+ },
+ "bio-b2-036": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-037": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-038": {
+  "v": "hint",
+  "sev": 1,
+  "note": "Správna možnosť b je výrazne dlhšia a presnejšia (9 slov) než dištraktory (3 až 7 slov).",
+  "fix": "Vyrovnaj dĺžku, napr. a \"has been heated to a high temperature\", c \"is made of several different liquids mixed together\", d \"flows more quickly than it usually does\", b \"contains a lot of dissolved substance for its volume\"."
+ },
+ "bio-b2-039": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Text neuvádza, čo sa stane po vypití veľkého množstva vody (len že po vypití \"enough water\" moč zbledne); \"According to the text\" je nepresné, ide o vyvodenie záveru.",
+  "fix": "\"Based on the text, what would most likely happen ...\" "
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "pack": "en-gram-b2-1",
+ "cat": "en",
+ "passages": {},
+ "questions": [
+  {
+   "id": "en-gram-b2-007",
+   "q": "Complete: She hates ...... what to do.",
+   "opts": [
+    "telling",
+    "being told",
+    "told",
+    "to be telling"
+   ]
+  },
+  {
+   "id": "en-gram-b2-022",
+   "q": "Complete: There were ...... people at the concert, so the hall was almost empty.",
+   "opts": [
+    "few",
+    "a little",
+    "little",
+    "a few"
+   ]
+  },
+  {
+   "id": "en-gram-b2-030",
+   "q": "Complete: They do not allow us ...... phones in class.",
+   "opts": [
+    "to use",
+    "use",
+    "for use",
+    "using"
+   ]
+  },
+  {
+   "id": "en-gram-b2-038",
+   "q": "Complete: Hardly had she sat down ...... the phone rang.",
+   "opts": [
+    "then",
+    "when",
+    "while",
+    "that"
+   ]
+  },
+  {
+   "id": "en-gram-b2-040",
+   "q": "Complete: ...... tired, he finished the race.",
+   "opts": [
+    "Despite being",
+    "Despite of being",
+    "In spite being",
+    "In spite he was"
+   ]
+  },
+  {
+   "id": "en-gram-b2-046",
+   "q": "Complete: By next June, she ...... at this university for exactly four years.",
+   "opts": [
+    "will study",
+    "is studying",
+    "will have studied",
+    "studies"
+   ]
+  },
+  {
+   "id": "en-gram-b2-049",
+   "q": "Which sentence is NOT correct? (verb patterns)",
+   "opts": [
+    "I am looking forward to meeting you.",
+    "He avoided to answer her.",
+    "She enjoys cooking.",
+    "They decided to leave."
+   ]
+  }
+ ]
+}

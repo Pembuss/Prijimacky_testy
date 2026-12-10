@@ -1,0 +1,786 @@
+{
+ "pack": "en-gram-b2-1",
+ "passages": {},
+ "questions": [
+  {
+   "id": "en-gram-b2-001",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: If it ...... so cold, we would go for a walk.",
+   "opts": [
+    "weren't",
+    "isn't",
+    "wouldn't be",
+    "hadn't been"
+   ],
+   "correct": "a",
+   "why": "Second conditional (unreal present): if + past simple; \"were\" is used for all persons in formal English."
+  },
+  {
+   "id": "en-gram-b2-002",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: If I had taken the earlier train, I ...... in Prague now.",
+   "opts": [
+    "will be",
+    "would be",
+    "would have been",
+    "had been"
+   ],
+   "correct": "b",
+   "why": "Mixed conditional: a past condition (if + past perfect) with a present result (would + infinitive)."
+  },
+  {
+   "id": "en-gram-b2-003",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: You can borrow my bike ...... you bring it back tomorrow.",
+   "opts": [
+    "unless",
+    "even if",
+    "as long as",
+    "in case"
+   ],
+   "correct": "c",
+   "why": "\"As long as\" means \"only if\"; \"unless\" would reverse the meaning."
+  },
+  {
+   "id": "en-gram-b2-004",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: I wish I ...... more free time. I am always busy.",
+   "opts": [
+    "have",
+    "would have",
+    "had had",
+    "had"
+   ],
+   "correct": "d",
+   "why": "Wish + past simple expresses regret about a present situation."
+  },
+  {
+   "id": "en-gram-b2-005",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: If only I ...... the answer yesterday!",
+   "opts": [
+    "had known",
+    "knew",
+    "would know",
+    "have known"
+   ],
+   "correct": "a",
+   "why": "If only + past perfect expresses regret about the past."
+  },
+  {
+   "id": "en-gram-b2-006",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: The window ...... when I got home.",
+   "opts": [
+    "has been broken",
+    "had been broken",
+    "was breaking",
+    "broke"
+   ],
+   "correct": "b",
+   "why": "The breaking happened before I got home, so the past perfect passive is needed."
+  },
+  {
+   "id": "en-gram-b2-007",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: She hates ...... what to do.",
+   "opts": [
+    "to be telling",
+    "telling",
+    "being told",
+    "told"
+   ],
+   "correct": "c",
+   "why": "Here a passive is needed because she is the person who is told what to do: \"being told\" is the passive gerund. \"To be telling\" and \"telling\" are active forms, and \"told\" alone does not fit after \"hates\"."
+  },
+  {
+   "id": "en-gram-b2-008",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: The report ...... by Friday.",
+   "opts": [
+    "must finish",
+    "must have finished",
+    "must be finishing",
+    "must be finished"
+   ],
+   "correct": "d",
+   "why": "Modal passive: modal + be + past participle."
+  },
+  {
+   "id": "en-gram-b2-009",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: \"I am going to the cinema tonight,\" said Eva. -> Eva said she ...... to the cinema that night.",
+   "opts": [
+    "was going",
+    "is going",
+    "goes",
+    "will go"
+   ],
+   "correct": "a",
+   "why": "Reported speech: present continuous shifts back to past continuous."
+  },
+  {
+   "id": "en-gram-b2-010",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: \"Where did you buy that jacket?\" Tom asked me. -> Tom asked me where ...... that jacket.",
+   "opts": [
+    "had I bought",
+    "I had bought",
+    "did I buy",
+    "have I bought"
+   ],
+   "correct": "b",
+   "why": "Reported questions use statement word order and the past simple shifts to the past perfect."
+  },
+  {
+   "id": "en-gram-b2-011",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: \"Let's go to the lake,\" said Mark. -> Mark suggested ...... to the lake.",
+   "opts": [
+    "to go",
+    "us to go",
+    "going",
+    "we going"
+   ],
+   "correct": "c",
+   "why": "Suggest is followed by a gerund (or a that-clause), not by an infinitive."
+  },
+  {
+   "id": "en-gram-b2-012",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: The ground is wet. It ...... during the night.",
+   "opts": [
+    "must rain",
+    "can have rained",
+    "must be raining",
+    "must have rained"
+   ],
+   "correct": "d",
+   "why": "Must have + past participle expresses a logical deduction about the past."
+  },
+  {
+   "id": "en-gram-b2-013",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: I can't find my phone. I ...... it on the bus.",
+   "opts": [
+    "might have left",
+    "might leave",
+    "must leave",
+    "should leave"
+   ],
+   "correct": "a",
+   "why": "Might have + past participle expresses a possibility about the past."
+  },
+  {
+   "id": "en-gram-b2-014",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: You ...... told me about the problem earlier! Now it is too late.",
+   "opts": [
+    "must have",
+    "should have",
+    "would",
+    "may have"
+   ],
+   "correct": "b",
+   "why": "Should have + past participle expresses criticism or regret about the past."
+  },
+  {
+   "id": "en-gram-b2-015",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: We took umbrellas, but it did not rain. We ...... them.",
+   "opts": [
+    "mustn't have taken",
+    "couldn't take",
+    "needn't have taken",
+    "needn't take"
+   ],
+   "correct": "c",
+   "why": "Needn't have + past participle: we did something that was not necessary."
+  },
+  {
+   "id": "en-gram-b2-016",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Complete: At our school students ...... wear a uniform.",
+   "opts": [
+    "ought",
+    "need",
+    "should to",
+    "have to"
+   ],
+   "correct": "d",
+   "why": "\"Have to\" expresses obligation; \"ought\" needs \"to\" and \"should\" is not followed by \"to\"."
+  },
+  {
+   "id": "en-gram-b2-017",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Complete: The girl ...... sits next to me is from Poland.",
+   "opts": [
+    "who",
+    "whose",
+    "whom",
+    "which"
+   ],
+   "correct": "a",
+   "why": "\"Who\" is the relative pronoun for a person as the subject."
+  },
+  {
+   "id": "en-gram-b2-018",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: My brother, ...... lives in Brno, is a dentist.",
+   "opts": [
+    "that",
+    "who",
+    "which",
+    "whom"
+   ],
+   "correct": "b",
+   "why": "In a non-defining clause (with commas) \"that\" cannot be used; a person as subject takes \"who\"."
+  },
+  {
+   "id": "en-gram-b2-019",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Complete: She is ...... most talented singer in our school.",
+   "opts": [
+    "a",
+    "an",
+    "the",
+    "no article"
+   ],
+   "correct": "c",
+   "why": "A superlative is used with \"the\"."
+  },
+  {
+   "id": "en-gram-b2-020",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: ...... Netherlands is famous for its tulips.",
+   "opts": [
+    "A",
+    "An",
+    "No article",
+    "The"
+   ],
+   "correct": "d",
+   "why": "Country names that are plural or contain \"Kingdom/States/Republic\" take \"the\": the Netherlands."
+  },
+  {
+   "id": "en-gram-b2-021",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Complete: We have ...... time left, so let us hurry.",
+   "opts": [
+    "little",
+    "few",
+    "a few",
+    "many"
+   ],
+   "correct": "a",
+   "why": "\"Time\" is uncountable and the meaning is negative (hardly any), so \"little\" is used."
+  },
+  {
+   "id": "en-gram-b2-022",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: There were ...... people at the concert, so the hall was almost empty.",
+   "opts": [
+    "a few",
+    "few",
+    "little",
+    "a little"
+   ],
+   "correct": "b",
+   "why": "\"Few\" (countable, negative meaning) = hardly any; \"a few\" would mean some."
+  },
+  {
+   "id": "en-gram-b2-023",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: My new phone is twice ...... my old one.",
+   "opts": [
+    "more expensive as",
+    "expensive than",
+    "as expensive as",
+    "the most expensive of"
+   ],
+   "correct": "c",
+   "why": "Multiplying structure: twice as + adjective + as."
+  },
+  {
+   "id": "en-gram-b2-024",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Complete: The weather is getting ...... every day.",
+   "opts": [
+    "more cold and more cold",
+    "coldest and coldest",
+    "cold and cold",
+    "colder and colder"
+   ],
+   "correct": "d",
+   "why": "Short adjectives form the \"-er and -er\" pattern for gradual change."
+  },
+  {
+   "id": "en-gram-b2-025",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: I am looking forward to ...... you next week.",
+   "opts": [
+    "seeing",
+    "see",
+    "saw",
+    "be seeing"
+   ],
+   "correct": "a",
+   "why": "After the preposition \"to\" in \"look forward to\" we use the gerund."
+  },
+  {
+   "id": "en-gram-b2-026",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Complete: Remember ...... the door before you leave.",
+   "opts": [
+    "locking",
+    "to lock",
+    "lock",
+    "locked"
+   ],
+   "correct": "b",
+   "why": "Remember + to-infinitive refers to a task to be done; remember + gerund refers to a past memory."
+  },
+  {
+   "id": "en-gram-b2-027",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: I will never forget ...... the sea for the first time.",
+   "opts": [
+    "to see",
+    "see",
+    "seeing",
+    "saw"
+   ],
+   "correct": "c",
+   "why": "Forget + gerund refers to a memory of a past action."
+  },
+  {
+   "id": "en-gram-b2-028",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: It took me a month to get ...... to the new school.",
+   "opts": [
+    "use",
+    "using",
+    "usually",
+    "used"
+   ],
+   "correct": "d",
+   "why": "\"Get used to\" + noun/gerund means to become accustomed to; \"used\" is the correct form."
+  },
+  {
+   "id": "en-gram-b2-029",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: The teacher made us ...... the poem by heart.",
+   "opts": [
+    "learn",
+    "to learn",
+    "learning",
+    "learned"
+   ],
+   "correct": "a",
+   "why": "\"Make\" + object is followed by a bare infinitive in the active voice."
+  },
+  {
+   "id": "en-gram-b2-030",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: They do not allow us ...... phones in class.",
+   "opts": [
+    "use",
+    "to use",
+    "using",
+    "for use"
+   ],
+   "correct": "b",
+   "why": "\"Allow somebody to do something\" - the to-infinitive follows the object."
+  },
+  {
+   "id": "en-gram-b2-031",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: It is getting dark. We ...... go home.",
+   "opts": [
+    "had better to",
+    "would better",
+    "had better",
+    "have better"
+   ],
+   "correct": "c",
+   "why": "\"Had better\" is followed by a bare infinitive."
+  },
+  {
+   "id": "en-gram-b2-032",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: I'd rather you ...... smoke here.",
+   "opts": [
+    "don't",
+    "won't",
+    "wouldn't",
+    "didn't"
+   ],
+   "correct": "d",
+   "why": "\"Would rather\" + subject + past simple expresses a preference about someone else's present or future behaviour."
+  },
+  {
+   "id": "en-gram-b2-033",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: There were ...... many people that we could not get in.",
+   "opts": [
+    "so",
+    "such",
+    "too",
+    "very"
+   ],
+   "correct": "a",
+   "why": "\"So\" is used with \"many/much/few/little\" and adjectives; \"so ... that\" shows result."
+  },
+  {
+   "id": "en-gram-b2-034",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: The soup is not ...... to eat. Wait a minute.",
+   "opts": [
+    "enough cool",
+    "cool enough",
+    "too cool",
+    "cool too"
+   ],
+   "correct": "b",
+   "why": "\"Enough\" follows an adjective."
+  },
+  {
+   "id": "en-gram-b2-035",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: Nobody called, ......?",
+   "opts": [
+    "didn't they",
+    "did it",
+    "did they",
+    "didn't he"
+   ],
+   "correct": "c",
+   "why": "\"Nobody\" has a negative meaning, so the tag is positive; we use \"they\" after nobody."
+  },
+  {
+   "id": "en-gram-b2-036",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: Let's go for a walk, ......?",
+   "opts": [
+    "will we",
+    "don't we",
+    "let us",
+    "shall we"
+   ],
+   "correct": "d",
+   "why": "The tag after \"Let's\" is \"shall we?\"."
+  },
+  {
+   "id": "en-gram-b2-037",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: Never ...... such a beautiful sunset.",
+   "opts": [
+    "have I seen",
+    "I have seen",
+    "I saw",
+    "had seen I"
+   ],
+   "correct": "a",
+   "why": "After a negative adverb at the beginning (Never), the auxiliary comes before the subject."
+  },
+  {
+   "id": "en-gram-b2-038",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: Hardly had she sat down ...... the phone rang.",
+   "opts": [
+    "while",
+    "when",
+    "that",
+    "then"
+   ],
+   "correct": "b",
+   "why": "\"Hardly ... when\" is the correct pair; \"no sooner ... than\" is the parallel structure, and \"while\", \"that\" and \"then\" do not fit here."
+  },
+  {
+   "id": "en-gram-b2-039",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: ...... it was raining, we went out for a walk.",
+   "opts": [
+    "Despite",
+    "However",
+    "Although",
+    "Because"
+   ],
+   "correct": "c",
+   "why": "\"Although\" is followed by a clause and expresses contrast."
+  },
+  {
+   "id": "en-gram-b2-040",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: ...... tired, he finished the race.",
+   "opts": [
+    "Despite of being",
+    "In spite being",
+    "In spite he was",
+    "Despite being"
+   ],
+   "correct": "d",
+   "why": "\"Despite\" is followed by a noun or gerund and is never used with \"of\"; \"in spite\" needs \"of\" (\"in spite of being\"), and neither \"despite\" nor \"in spite of\" is followed by a clause."
+  },
+  {
+   "id": "en-gram-b2-041",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: I was really hungry. ......, I did not touch the food.",
+   "opts": [
+    "Nevertheless",
+    "Therefore",
+    "Moreover",
+    "Besides"
+   ],
+   "correct": "a",
+   "why": "\"Nevertheless\" expresses contrast with the previous sentence."
+  },
+  {
+   "id": "en-gram-b2-042",
+   "cat": "en",
+   "lang": "en",
+   "diff": 1,
+   "q": "Complete: I met Ivan ...... my holidays in Croatia.",
+   "opts": [
+    "while",
+    "during",
+    "since",
+    "for"
+   ],
+   "correct": "b",
+   "why": "\"During\" is followed by a noun phrase; \"while\" is followed by a clause."
+  },
+  {
+   "id": "en-gram-b2-043",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: Mia ...... her phone yesterday and she still has not found it.",
+   "opts": [
+    "has lost",
+    "had lost",
+    "lost",
+    "was losing"
+   ],
+   "correct": "c",
+   "why": "A finished time (yesterday) requires the past simple."
+  },
+  {
+   "id": "en-gram-b2-044",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: This is the first time I ...... sushi.",
+   "opts": [
+    "ate",
+    "am eating",
+    "had eaten",
+    "have eaten"
+   ],
+   "correct": "d",
+   "why": "After \"This is the first time\" we use the present perfect."
+  },
+  {
+   "id": "en-gram-b2-045",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: By the time we arrived, the film ......",
+   "opts": [
+    "had already started",
+    "has already started",
+    "would already start",
+    "was starting already"
+   ],
+   "correct": "a",
+   "why": "Past perfect shows an action completed before another past action."
+  },
+  {
+   "id": "en-gram-b2-046",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: By next June, she ...... at this university for exactly four years.",
+   "opts": [
+    "will study",
+    "will have studied",
+    "studies",
+    "is studying"
+   ],
+   "correct": "b",
+   "why": "Future perfect: the four years will be completed by a point in the future (\"by next June\"); the simple future and present forms cannot express this."
+  },
+  {
+   "id": "en-gram-b2-047",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which sentence is correct?",
+   "opts": [
+    "He explained me the rule.",
+    "He explained me about the rule.",
+    "He explained the rule to me.",
+    "He explained the rule me."
+   ],
+   "correct": "c",
+   "why": "\"Explain\" is followed by the thing explained, then \"to\" + person."
+  },
+  {
+   "id": "en-gram-b2-048",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which sentence is NOT correct? (tenses)",
+   "opts": [
+    "She has worked here since 2019.",
+    "We moved to Žilina when I was ten.",
+    "I haven't seen him for ages.",
+    "I've been to Rome last year."
+   ],
+   "correct": "d",
+   "why": "A finished time expression (last year) cannot be used with the present perfect; it needs the past simple."
+  },
+  {
+   "id": "en-gram-b2-049",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Which sentence is NOT correct? (verb patterns)",
+   "opts": [
+    "He avoided to answer her.",
+    "She enjoys cooking.",
+    "They decided to leave.",
+    "I am looking forward to meeting you."
+   ],
+   "correct": "a",
+   "why": "\"Avoid\" is followed by a gerund (avoided answering), not by the to-infinitive."
+  },
+  {
+   "id": "en-gram-b2-050",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which sentence is NOT correct? (conditionals)",
+   "opts": [
+    "If I see her, I will tell her.",
+    "If I will see her, I will tell her.",
+    "If I saw her, I would tell her.",
+    "If I had seen her, I would have told her."
+   ],
+   "correct": "b",
+   "why": "In a first conditional the if-clause uses the present simple, not \"will\"."
+  },
+  {
+   "id": "en-gram-b2-051",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: We ...... our house painted last month.",
+   "opts": [
+    "made",
+    "were",
+    "had",
+    "did"
+   ],
+   "correct": "c",
+   "why": "\"Have something done\" means to arrange for somebody else to do it."
+  },
+  {
+   "id": "en-gram-b2-052",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: This is the ...... of the three bags.",
+   "opts": [
+    "heavier",
+    "most heavy",
+    "more heavy",
+    "heaviest"
+   ],
+   "correct": "d",
+   "why": "Superlative of a short adjective: the heaviest (heavy -> heaviest)."
+  }
+ ]
+}

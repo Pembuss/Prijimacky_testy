@@ -1,0 +1,604 @@
+{
+ "pack": "bio-b2-1",
+ "passages": {
+  "bio-b2:p1": "Žiak chcel zistiť, čo potrebujú semená fazule na vyklíčenie. Do troch téglikov dal po 10 semien. V téglikoch A a B boli semená na vlhkej vate, v tégliku C na suchej vate. Téglik A postavil na okno v izbe (20 °C), téglik B na okno v chladnej miestnosti (5 °C) a téglik C tiež na okno v izbe (20 °C). Po piatich dňoch zapísal výsledky: v tégliku A vyklíčilo 9 semien, v tégliku B jediné semeno a v tégliku C žiadne.",
+  "bio-b2:p2": "Keď sa dotkneme rozpálenej platne, ruku odtiahneme skôr, než pocítime bolesť. Nejde o chybu: podráždenie receptora v koži sa šíri po senzitívnom neuróne do miechy, kde sa signál okamžite prepojí na motorický neurón. Ten privedie pokyn do svalu a sval sa stiahne. Mozog sa o dotyku dozvie až o zlomok sekundy neskôr, keď sa signál dostane aj do jeho kôry, a až vtedy bolesť vnímame. Takáto rýchla, nechcená odpoveď organizmu sa nazýva reflex.",
+  "bio-b2:p3": "After a long run on a hot day, a runner notices that he produces less urine than usual and that it is darker. This is not a sign of illness. The kidneys filter the blood and remove waste products, but they also control how much water the body keeps. When a lot of water is lost in sweat, the blood becomes more concentrated. The brain detects this and releases a hormone that tells the kidneys to return more water to the blood. As a result, less urine is made, and the waste in it is more concentrated, which makes it darker. After the runner drinks enough water, his urine becomes pale again."
+ },
+ "questions": [
+  {
+   "id": "bio-b2-001",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý sval pri ohnutí lakťa pôsobí ako protihráč (antagonista) dvojhlavého svalu ramena?",
+   "opts": [
+    "trojhlavý sval ramena",
+    "deltový sval",
+    "priamy sval brucha",
+    "dvojhlavý sval stehna"
+   ],
+   "correct": "a",
+   "why": "Pri ohnutí lakťa sa sťahuje dvojhlavý sval ramena (biceps), jeho protihráčom je trojhlavý sval ramena (triceps), ktorý lakeť vystiera."
+  },
+  {
+   "id": "bio-b2-002",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Koľko krčných stavcov má chrbtica človeka?",
+   "opts": [
+    "5",
+    "7",
+    "9",
+    "12"
+   ],
+   "correct": "b",
+   "why": "Chrbtica má 7 krčných, 12 hrudných a 5 driekových stavcov, ďalej krížovú a driekovú kosť."
+  },
+  {
+   "id": "bio-b2-003",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré bunkové organely vytvárajú bielkoviny podľa informácie prenesenej z jadra?",
+   "opts": [
+    "lyzozómy",
+    "Golgiho aparát",
+    "ribozómy",
+    "vakuoly"
+   ],
+   "correct": "c",
+   "why": "Syntéza bielkovín prebieha na ribozómoch."
+  },
+  {
+   "id": "bio-b2-004",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré tkanivo tvorí povrchovú vrstvu kože a vystiela vnútorný povrch tráviacej rúry?",
+   "opts": [
+    "spojivové tkanivo",
+    "svalové tkanivo",
+    "nervové tkanivo",
+    "epitelové tkanivo"
+   ],
+   "correct": "d",
+   "why": "Epitelové (krycie) tkanivo pokrýva povrch tela a vystiela dutiny a vnútro orgánov."
+  },
+  {
+   "id": "bio-b2-005",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorá srdcová chlopňa sa nachádza medzi ľavou predsieňou a ľavou komorou?",
+   "opts": [
+    "dvojcípa chlopňa",
+    "trojcípa chlopňa",
+    "aortálna chlopňa",
+    "pľúcnicová chlopňa"
+   ],
+   "correct": "a",
+   "why": "Medzi ľavou predsieňou a komorou je dvojcípa (mitrálna) chlopňa; trojcípa je vpravo."
+  },
+  {
+   "id": "bio-b2-006",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktoré tvrdenie o pľúcnom obehu je správne?",
+   "opts": [
+    "Pľúcna tepna privádza z ľavej komory do pľúc krv bohatú na kyslík.",
+    "Pľúcne žily privádzajú do ľavej predsiene krv bohatú na kyslík.",
+    "Pľúcne žily odvádzajú z pľúc do pravej predsiene krv bohatú na CO₂.",
+    "Pľúcna tepna vychádza z ľavej komory srdca."
+   ],
+   "correct": "b",
+   "why": "Pľúcnou tepnou ide odkysličená krv z pravej komory do pľúc, pľúcnymi žilami sa okysličená krv vracia do ľavej predsiene."
+  },
+  {
+   "id": "bio-b2-007",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Čo sa deje s bránicou pri nádychu?",
+   "opts": [
+    "uvoľní sa a vyklenie sa nahor do hrudníka",
+    "stiahne sa a vyklenie sa nahor do hrudníka",
+    "stiahne sa a splošťuje, objem hrudníka sa zväčší",
+    "uvoľní sa a splošťuje, objem hrudníka sa zväčší"
+   ],
+   "correct": "c",
+   "why": "Pri nádychu sa bránica sťahuje a splošťuje, čím sa zväčší objem hrudnej dutiny a do pľúc vstúpi vzduch."
+  },
+  {
+   "id": "bio-b2-008",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý tráviaci enzým štiepi v žalúdku bielkoviny?",
+   "opts": [
+    "amyláza",
+    "lipáza",
+    "trypsín",
+    "pepsín"
+   ],
+   "correct": "d",
+   "why": "V žalúdku štiepi bielkoviny pepsín; trypsín pôsobí až v tenkom čreve."
+  },
+  {
+   "id": "bio-b2-009",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorá časť vylučovacej sústavy odvádza moč z močového mechúra von z tela?",
+   "opts": [
+    "močová rúra",
+    "močovod",
+    "obličková panvička",
+    "obličková tepna"
+   ],
+   "correct": "a",
+   "why": "Z močového mechúra odteká moč močovou rúrou; močovod vedie moč z obličky do mechúra."
+  },
+  {
+   "id": "bio-b2-010",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré bunky sietnice zabezpečujú farebné videnie pri dobrom osvetlení?",
+   "opts": [
+    "tyčinky",
+    "čapíky",
+    "bunky slepej škvrny",
+    "bunky rohovky"
+   ],
+   "correct": "b",
+   "why": "Čapíky vnímajú farby pri dobrom svetle, tyčinky vidia šerosvit; slepá škvrna receptory nemá."
+  },
+  {
+   "id": "bio-b2-011",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Krátkozraký človek vidí zle do diaľky, lebo obraz vzdialených predmetov mu vzniká:",
+   "opts": [
+    "za sietnicou",
+    "na slepej škvrne",
+    "pred sietnicou",
+    "presne na žltej škvrne"
+   ],
+   "correct": "c",
+   "why": "Pri krátkozrakosti je oko pridlhé alebo príliš lomivé, preto sa obraz zaostrí pred sietnicou."
+  },
+  {
+   "id": "bio-b2-012",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá žľaza s vnútorným vylučovaním leží na spodine mozgu a svojimi hormónmi riadi činnosť iných žliaz?",
+   "opts": [
+    "štítna žľaza",
+    "nadoblička",
+    "podžalúdková žľaza",
+    "podmozgová žľaza"
+   ],
+   "correct": "d",
+   "why": "Podmozgová žľaza (hypofýza) riadi činnosť mnohých iných hormonálnych žliaz."
+  },
+  {
+   "id": "bio-b2-013",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Kde sa vyvíja plod počas tehotenstva?",
+   "opts": [
+    "v maternici",
+    "vo vajcovode",
+    "vo vaječníku",
+    "v pošve"
+   ],
+   "correct": "a",
+   "why": "Oplodnené vajíčko sa uhniezdi v maternici, kde sa plod vyvíja."
+  },
+  {
+   "id": "bio-b2-014",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Čím sa vírusy zásadne líšia od baktérií?",
+   "opts": [
+    "Vírusy sú väčšie než baktérie a majú pravé bunkové jadro.",
+    "Vírusy nemajú bunkovú stavbu a množia sa len v živých bunkách.",
+    "Vírusy možno liečiť antibiotikami, kým baktérie nie.",
+    "Vírusy sú jednobunkové organizmy a množia sa pučaním aj delením."
+   ],
+   "correct": "b",
+   "why": "Vírusy nie sú bunky a množia sa len vo vnútri hostiteľskej bunky; antibiotiká na ne nepôsobia."
+  },
+  {
+   "id": "bio-b2-015",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Aké pohlavné chromozómy má telová bunka muža?",
+   "opts": [
+    "XX",
+    "YY",
+    "XY",
+    "X0"
+   ],
+   "correct": "c",
+   "why": "Muž má pohlavné chromozómy XY, žena XX."
+  },
+  {
+   "id": "bio-b2-016",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Hrach so žltými semenami má dominantnú alelu A, so zelenými recesívnu alelu a. Skrížia sa dve heterozygotné rastliny (Aa × Aa). Aký podiel potomkov bude mať zelené semená?",
+   "opts": [
+    "0 %",
+    "50 %",
+    "75 %",
+    "25 %"
+   ],
+   "correct": "d",
+   "why": "Potomkovia: AA, Aa, Aa, aa v pomere 1 : 2 : 1. Zelené (aa) je jedna štvrtina, teda 25 %."
+  },
+  {
+   "id": "bio-b2-017",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý príklad vzťahu medzi organizmami je parazitizmus?",
+   "opts": [
+    "kliešť živiaci sa krvou psa",
+    "včela opeľujúca kvety jablone",
+    "vlk požierajúci zajaca",
+    "baktérie žijúce v hrčkách na koreňoch hrachu"
+   ],
+   "correct": "a",
+   "why": "Parazit žije na hostiteľovi a poškodzuje ho; včela a baktérie majú vzťah vzájomne výhodný, vlk je predátor."
+  },
+  {
+   "id": "bio-b2-018",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá časť piestika sa po oplodnení premení na plod?",
+   "opts": [
+    "znak",
+    "semenník",
+    "čnelka",
+    "peľnica"
+   ],
+   "correct": "b",
+   "why": "Zo semenníka piestika vzniká plod, zo semenných zárodkov v ňom semená."
+  },
+  {
+   "id": "bio-b2-019",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Čo vedie drevná časť cievnych zväzkov v byli rastliny?",
+   "opts": [
+    "cukry z listov k plodom a koreňom",
+    "kyslík z listov do koreňa",
+    "vodu s minerálmi od koreňa k listom",
+    "oxid uhličitý z koreňa do listov"
+   ],
+   "correct": "c",
+   "why": "Drevná časť vedie vodu s minerálnymi látkami nahor, organické látky vedie lyková časť."
+  },
+  {
+   "id": "bio-b2-020",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý z uvedených živočíchov patrí medzi pavúkovce?",
+   "opts": [
+    "mravec",
+    "stonožka",
+    "svrček",
+    "kliešť"
+   ],
+   "correct": "d",
+   "why": "Kliešť má 4 páry kráčavých nôh a patrí medzi pavúkovce; mravec a svrček sú hmyz."
+  },
+  {
+   "id": "bio-b2-021",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý z uvedených živočíchov má dvojdielne srdce (jednu predsieň a jednu komoru)?",
+   "opts": [
+    "kapor",
+    "užovka",
+    "žaba",
+    "vrabec"
+   ],
+   "correct": "a",
+   "why": "Ryby majú dvojdielne srdce; žaba má trojdielne, užovka trojdielne (komora čiastočne rozdelená) a vták štvordielne."
+  },
+  {
+   "id": "bio-b2-022",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Aký postup pri silnejšom krvácaní z nosa zodpovedá zásadám prvej pomoci?",
+   "opts": [
+    "posadiť sa, zakloniť hlavu a stlačiť nosové krídla",
+    "posadiť sa, predkloniť hlavu a stlačiť nos na 10 minút",
+    "ľahnúť si na chrbát a čakať, kým krvácanie prestane",
+    "posadiť sa, predkloniť hlavu a hlasno sa vysmrkať"
+   ],
+   "correct": "b",
+   "why": "Postihnutý sa posadí s predkloneným trupom, aby krv nestekala do hrdla, a stlačí mäkkú časť nosa asi 10 minút."
+  },
+  {
+   "id": "bio-b2-023",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Bezvedomý človek normálne dýcha, nie je podozrenie na úraz chrbtice a nemá ďalšie závažné zranenia. Čo má zachránca urobiť po privolaní záchrannej služby?",
+   "opts": [
+    "posadiť ho a podoprieť mu hlavu vankúšom, aby sa nedusil",
+    "nechať ho ležať na chrbte, podložiť mu hlavu a sledovať dýchanie",
+    "uložiť ho do stabilizovanej polohy na boku a sledovať dýchanie",
+    "uložiť ho na brucho a zdvihnúť mu nohy"
+   ],
+   "correct": "c",
+   "why": "Dýchajúceho bezvedomého uložíme do stabilizovanej polohy na boku, aby sa neudusil, a sledujeme dýchanie."
+  },
+  {
+   "id": "bio-b2-024",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Index telesnej hmotnosti (BMI) sa počíta ako hmotnosť v kg delená druhou mocninou výšky v metroch. Aké je BMI človeka s hmotnosťou 72 kg a výškou 1,80 m (zaokrúhlené na desatiny)?",
+   "opts": [
+    "19,8",
+    "24,0",
+    "40,0",
+    "22,2"
+   ],
+   "correct": "d",
+   "why": "72 : (1,8 · 1,8) = 72 : 3,24 = 22,2."
+  },
+  {
+   "id": "bio-b2-025",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorá látka v tabakovom dyme spôsobuje závislosť od fajčenia?",
+   "opts": [
+    "nikotín",
+    "oxid uhoľnatý",
+    "decht",
+    "formaldehyd"
+   ],
+   "correct": "a",
+   "why": "Návykovou látkou v tabakovom dyme je nikotín."
+  },
+  {
+   "id": "bio-b2-026",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which blood vessels contain valves that prevent the blood from flowing backwards?",
+   "opts": [
+    "arteries",
+    "veins",
+    "capillaries",
+    "arterioles"
+   ],
+   "correct": "b",
+   "why": "Veins carry blood at low pressure and have valves; arteries have thick elastic walls instead."
+  },
+  {
+   "id": "bio-b2-027",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 3,
+   "q": "What is the function of the villi in the small intestine?",
+   "opts": [
+    "to produce bile for fat digestion",
+    "to kill harmful bacteria in the food",
+    "to enlarge the surface for absorption",
+    "to store undigested waste before it leaves"
+   ],
+   "correct": "c",
+   "why": "Villi are tiny finger-like folds that greatly increase the surface area for absorbing nutrients."
+  },
+  {
+   "id": "bio-b2-028",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which process releases energy from glucose inside the cells?",
+   "opts": [
+    "photosynthesis",
+    "digestion",
+    "osmosis",
+    "cellular respiration"
+   ],
+   "correct": "d",
+   "why": "In cellular respiration, glucose is broken down (with oxygen) and energy is released."
+  },
+  {
+   "id": "bio-b2-029",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which part of a plant absorbs most of the water from the soil?",
+   "opts": [
+    "the root hairs",
+    "the stem",
+    "the leaves",
+    "the flower"
+   ],
+   "correct": "a",
+   "why": "Root hairs have a large surface area and take up water and minerals from the soil."
+  },
+  {
+   "id": "bio-b2-030",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which two organs make up the central nervous system?",
+   "opts": [
+    "the brain and the nerves",
+    "the brain and the spinal cord",
+    "the spinal cord and the eyes",
+    "the brain and the heart"
+   ],
+   "correct": "b",
+   "why": "The central nervous system consists of the brain and the spinal cord."
+  },
+  {
+   "id": "bio-b2-031",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "bio-b2:p1",
+   "q": "Ktoré dve podmienky klíčenia pokus podľa výsledkov najlepšie potvrdil?",
+   "opts": [
+    "svetlo a vlhkosť",
+    "svetlo a teplo",
+    "vlhkosť a primerané teplo",
+    "teplo a živiny v pôde"
+   ],
+   "correct": "c",
+   "why": "Bez vlhkosti (C) vyklíčilo 0 semien a pri 5 °C (B) len jedno, pri vlhkosti a 20 °C (A) väčšina."
+  },
+  {
+   "id": "bio-b2-032",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "bio-b2:p1",
+   "q": "Prečo žiak do pokusu zaradil téglik A?",
+   "opts": [
+    "aby zistil, koľko semien sa zmestí do jedného téglika",
+    "aby zistil, aké veľké budú rastliny po mesiaci",
+    "aby zistil, ktorá podmienka je pre klíčenie najdôležitejšia",
+    "aby mal na porovnanie téglik so všetkými podmienkami"
+   ],
+   "correct": "d",
+   "why": "Téglik A je porovnávací (kontrolný): má vlhkosť aj primeranú teplotu, takže ho možno porovnať s B a C."
+  },
+  {
+   "id": "bio-b2-033",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "bio-b2:p1",
+   "q": "Ktoré tvrdenie pokus nepreukázal?",
+   "opts": [
+    "Svetlo je nevyhnutné na vyklíčenie semien fazule.",
+    "Bez vody semená fazule nevyklíčia.",
+    "Pri 5 °C vyklíčilo oveľa menej semien než pri 20 °C.",
+    "Pri vhodných podmienkach vyklíčila väčšina semien."
+   ],
+   "correct": "a",
+   "why": "Všetky tégliky boli na svetle a svetlo sa nemenilo, preto pokus o jeho vplyve nič nehovorí."
+  },
+  {
+   "id": "bio-b2-034",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "bio-b2:p2",
+   "q": "Prečo ruku odtiahneme skôr, než pocítime bolesť?",
+   "opts": [
+    "pretože bolesť vzniká priamo v koži a nie až v mozgu",
+    "pretože sa signál prepojí už v mieche a mozog sa o ňom dozvie neskôr",
+    "pretože motorický neurón vedie signál oveľa pomalšie než senzitívny",
+    "pretože sa sval stiahne ešte pred podráždením receptora"
+   ],
+   "correct": "b",
+   "why": "Reflex sa vybaví cez miechu, mozog dostane signál až neskôr, a vtedy vnímame bolesť."
+  },
+  {
+   "id": "bio-b2-035",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "bio-b2:p2",
+   "q": "Ktoré poradie súčastí reflexu zodpovedá opisu v texte?",
+   "opts": [
+    "receptor, motorický neurón, miecha, senzitívny neurón, sval",
+    "receptor, senzitívny neurón, mozog, motorický neurón, sval",
+    "receptor, senzitívny neurón, miecha, motorický neurón, sval",
+    "sval, senzitívny neurón, miecha, motorický neurón, receptor"
+   ],
+   "correct": "c",
+   "why": "Signál ide z receptora senzitívnym neurónom do miechy, odtiaľ motorickým neurónom do svalu."
+  },
+  {
+   "id": "bio-b2-036",
+   "cat": "bio",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "bio-b2:p2",
+   "q": "Ktorú situáciu možno podľa textu pokladať za reflex?",
+   "opts": [
+    "Rozhodneme sa chytiť letiacu loptu.",
+    "Pri písaní diktátu premýšľame nad pravopisom.",
+    "Učíme sa nový tanečný krok.",
+    "Zažmurkáme, keď nám do oka vletí prach."
+   ],
+   "correct": "d",
+   "why": "Reflex je rýchla nechcená odpoveď; zažmurkanie pri prachu vzniká bez rozhodnutia."
+  },
+  {
+   "id": "bio-b2-037",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 2,
+   "pid": "bio-b2:p3",
+   "q": "Why is the runner's urine darker than usual?",
+   "opts": [
+    "The same waste is dissolved in less water.",
+    "The kidneys have stopped filtering the blood.",
+    "The runner has an infection of the bladder.",
+    "The body makes more waste when it is hot."
+   ],
+   "correct": "a",
+   "why": "The kidneys save water, so the waste is dissolved in a smaller amount of water and the urine is darker."
+  },
+  {
+   "id": "bio-b2-038",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 2,
+   "pid": "bio-b2:p3",
+   "q": "In the text, the word “concentrated” describes a liquid that:",
+   "opts": [
+    "has been heated",
+    "contains a lot of dissolved substance for its volume",
+    "is made of several different liquids",
+    "flows more quickly than usual"
+   ],
+   "correct": "b",
+   "why": "A concentrated liquid has a lot of dissolved substance in a small volume."
+  },
+  {
+   "id": "bio-b2-039",
+   "cat": "bio",
+   "lang": "en",
+   "diff": 3,
+   "pid": "bio-b2:p3",
+   "q": "According to the text, what would most likely happen to a person who drinks a large amount of water in a short time?",
+   "opts": [
+    "The kidneys would return more water to the blood.",
+    "The brain would release more of the water-saving hormone.",
+    "The kidneys would produce more urine, and it would be paler.",
+    "The blood would become more concentrated than before."
+   ],
+   "correct": "c",
+   "why": "Extra water dilutes the blood, so less water is saved and more, paler urine is made."
+  }
+ ]
+}

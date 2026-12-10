@@ -1,0 +1,275 @@
+{
+ "civ-b2-001": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://sk.wikisource.org/wiki/Ústava_Slovenskej_republiky",
+  "evidence": "Predsedu vlády vymenúva a odvoláva prezident Slovenskej republiky. (čl. 110 ods. 1)",
+  "note": ""
+ },
+ "civ-b2-002": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://sk.wikisource.org/wiki/Ústava_Slovenskej_republiky",
+  "evidence": "čl. 102 ods. 1 písm. m): prezident na návrh vlády môže vyhlásiť vojnový stav",
+  "note": "NR SR len uznáša sa o vypovedaní vojny (čl. 86 k); formulácia 'vyhlasuje vojnový stav' = prezident; mierne riziko zámeny s NR SR"
+ },
+ "civ-b2-003": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Convention_on_the_Rights_of_the_Child",
+  "evidence": "any human being under the age of eighteen, unless the age of majority is attained earlier",
+  "note": ""
+ },
+ "civ-b2-004": {
+  "ans": "c",
+  "how": "rule",
+  "src": "knowledge of standard definitions",
+  "evidence": "Hierarchia: ústava > zákon > nariadenie vlády > VZN obce",
+  "note": ""
+ },
+ "civ-b2-005": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Najvyšší_kontrolný_úrad_Slovenskej_republiky",
+  "evidence": "NKÚ SR kontroluje hospodárenie so štátnym majetkom a verejnými prostriedkami (čl. 60-61 ústavy)",
+  "note": ""
+ },
+ "civ-b2-006": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Manželstvo",
+  "evidence": "manželstvo možno výnimočne povoliť maloletému staršiemu ako 16 rokov",
+  "note": "Zákon o rodine §9: plnoletosť 18, súd môže povoliť od 16"
+ },
+ "civ-b2-007": {
+  "ans": "d",
+  "how": "rule",
+  "src": "knowledge of standard definitions",
+  "evidence": "Priame dane: z príjmov; DPH a spotrebné dane sú nepriame",
+  "note": ""
+ },
+ "civ-b2-008": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "2400-2650 = -250",
+  "note": ""
+ },
+ "civ-b2-009": {
+  "ans": "b",
+  "how": "rule",
+  "src": "knowledge of standard definitions",
+  "evidence": "živnostník podniká na vlastné meno a riziko na základe živnostenského oprávnenia (živnostenský zákon)",
+  "note": ""
+ },
+ "civ-b2-010": {
+  "ans": "c",
+  "how": "rule",
+  "src": "knowledge of standard definitions",
+  "evidence": "dezinformácia = zámerne šírená nepravdivá informácia",
+  "note": ""
+ },
+ "civ-b2-011": {
+  "ans": "b",
+  "how": "rule",
+  "src": "knowledge of standard definitions",
+  "evidence": "kybergrooming = manipulácia dieťaťa online s cieľom zneužitia",
+  "note": ""
+ },
+ "civ-b2-012": {
+  "ans": "a",
+  "how": "rule",
+  "src": "knowledge of standard definitions",
+  "evidence": "HTTPS = šifrované spojenie; nezaručuje dôveryhodnosť obsahu",
+  "note": ""
+ },
+ "civ-b2-013": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies_sk",
+  "evidence": "Európska komisia navrhuje nové právne predpisy EÚ (výlučné právo iniciatívy)",
+  "note": ""
+ },
+ "civ-b2-014": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Treaty_of_Rome",
+  "evidence": "Zakladatelia 1957: Belgicko, Francúzsko, Nemecko, Taliansko, Luxembursko, Holandsko",
+  "note": "Dánsko vstúpilo 1973"
+ },
+ "civ-b2-015": {
+  "ans": "d",
+  "how": "rule",
+  "src": "knowledge of standard definitions",
+  "evidence": "Schengen = odstránenie kontrol na vnútorných hraniciach",
+  "note": ""
+ },
+ "civ-b2-016": {
+  "ans": "d",
+  "how": "rule",
+  "src": "knowledge of standard definitions",
+  "evidence": "Bezpečnostná rada OSN: 5 stálych členov s právom veta",
+  "note": ""
+ },
+ "civ-b2-017": {
+  "ans": "a",
+  "how": "rule",
+  "src": "knowledge of standard definitions",
+  "evidence": "Liberté, égalité, fraternité",
+  "note": ""
+ },
+ "civ-b2-018": {
+  "ans": "a",
+  "how": "rule",
+  "src": "knowledge of standard definitions",
+  "evidence": "Wolfgang von Kempelen, Turek (1770)",
+  "note": ""
+ },
+ "civ-b2-019": {
+  "ans": "c",
+  "how": "rule",
+  "src": "knowledge of standard definitions",
+  "evidence": "95 téz namierených proti predaju odpustkov",
+  "note": ""
+ },
+ "civ-b2-020": {
+  "ans": "c",
+  "how": "source",
+  "src": "passage civ-b2:p1",
+  "evidence": "Vďaka tomu sa nemusí obávať nátlaku ani pomsty za svoj názor.",
+  "note": ""
+ },
+ "civ-b2-021": {
+  "ans": "a",
+  "how": "source",
+  "src": "passage civ-b2:p1",
+  "evidence": "Rovnosť volieb znamená, že hlas každého voliča má rovnakú váhu.",
+  "note": ""
+ },
+ "civ-b2-022": {
+  "ans": "a",
+  "how": "source",
+  "src": "passage civ-b2:p1",
+  "evidence": "nikto nevie, koho volil",
+  "note": ""
+ },
+ "civ-b2-023": {
+  "ans": "c",
+  "how": "source",
+  "src": "passage civ-b2:p2",
+  "evidence": "Ak sú výdavky vyššie ako príjmy, hovoríme o schodku rozpočtu.",
+  "note": ""
+ },
+ "civ-b2-024": {
+  "ans": "a",
+  "how": "source",
+  "src": "passage civ-b2:p2",
+  "evidence": "Štát ho zvyčajne pokrýva požičiavaním, čím vzniká dlh",
+  "note": ""
+ },
+ "civ-b2-025": {
+  "ans": "b",
+  "how": "source",
+  "src": "passage civ-b2:p2",
+  "evidence": "dlh, ktorý treba neskôr splácať aj s úrokmi",
+  "note": ""
+ },
+ "civ-b2-026": {
+  "ans": "d",
+  "how": "rule",
+  "src": "knowledge of standard definitions",
+  "evidence": "UN flag: white world map in olive branches on light blue",
+  "note": ""
+ },
+ "civ-b2-027": {
+  "ans": "b",
+  "how": "rule",
+  "src": "knowledge of standard definitions",
+  "evidence": "CRC art. 28: right to education",
+  "note": ""
+ },
+ "civ-b2-028": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://sk.wikisource.org/wiki/Ústava_Slovenskej_republiky",
+  "evidence": "Ústavný súd rozhoduje o súlade zákonov s ústavou (čl. 125)",
+  "note": ""
+ },
+ "civ-b2-029": {
+  "ans": "b",
+  "how": "rule",
+  "src": "knowledge of standard definitions",
+  "evidence": "monopoly = single seller",
+  "note": ""
+ },
+ "civ-b2-030": {
+  "ans": "b",
+  "how": "rule",
+  "src": "knowledge of standard definitions",
+  "evidence": "interest = extra payment for borrowed money",
+  "note": ""
+ },
+ "civ-b2-031": {
+  "ans": "b",
+  "how": "rule",
+  "src": "knowledge of standard definitions",
+  "evidence": "regular updates patch known vulnerabilities",
+  "note": ""
+ },
+ "civ-b2-032": {
+  "ans": "a",
+  "how": "rule",
+  "src": "knowledge of standard definitions",
+  "evidence": "Renaissance began in 14th-century Italy",
+  "note": ""
+ },
+ "civ-b2-033": {
+  "ans": "c",
+  "how": "rule",
+  "src": "knowledge of standard definitions",
+  "evidence": "Newton: laws of motion and universal gravitation",
+  "note": ""
+ },
+ "civ-b2-034": {
+  "ans": "c",
+  "how": "rule",
+  "src": "knowledge of standard definitions",
+  "evidence": "Industrial Revolution began in Great Britain",
+  "note": ""
+ },
+ "civ-b2-035": {
+  "ans": "b",
+  "how": "rule",
+  "src": "knowledge of standard definitions",
+  "evidence": "constitution sets the basic rules of the state",
+  "note": ""
+ },
+ "civ-b2-036": {
+  "ans": "b",
+  "how": "rule",
+  "src": "knowledge of standard definitions",
+  "evidence": "plagiarism = presenting another's work as one's own",
+  "note": ""
+ },
+ "civ-b2-037": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage civ-b2:p3",
+  "evidence": "partnership of countries that cooperate ... single market",
+  "note": ""
+ },
+ "civ-b2-038": {
+  "ans": "a",
+  "how": "source",
+  "src": "passage civ-b2:p3",
+  "evidence": "New laws are decided together",
+  "note": ""
+ },
+ "civ-b2-039": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage civ-b2:p3",
+  "evidence": "may live, study and work in another member state without needing a visa",
+  "note": ""
+ }
+}

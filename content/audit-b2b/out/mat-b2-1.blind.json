@@ -1,0 +1,275 @@
+{
+ "mat-b2-001": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "totals 31,34,43,20 sum 128 mean 32",
+  "note": ""
+ },
+ "mat-b2-002": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "sorted 20,31,34,43 median 32.5",
+  "note": ""
+ },
+ "mat-b2-003": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "32*1.125*4=144",
+  "note": ""
+ },
+ "mat-b2-004": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "3*3.2+4*1.2=14.400000000000002",
+  "note": ""
+ },
+ "mat-b2-005": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "A 14.400000000000002 + B 13.600000000000001 = 28.000000000000004 >25 -> minus 2 = 26.000000000000004",
+  "note": ""
+ },
+ "mat-b2-006": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "30/3.2=9.375",
+  "note": ""
+ },
+ "mat-b2-007": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "bus 264/22=12, acc 30, food 27 = 69",
+  "note": ""
+ },
+ "mat-b2-008": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "22*30*0.1=66",
+  "note": ""
+ },
+ "mat-b2-009": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "60*0.65=39",
+  "note": ""
+ },
+ "mat-b2-010": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "gcd=42",
+  "note": ""
+ },
+ "mat-b2-011": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "sorted 3,5,7,9,12 -> 7",
+  "note": ""
+ },
+ "mat-b2-012": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "3x=21, x=7",
+  "note": ""
+ },
+ "mat-b2-013": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "25-24=1",
+  "note": ""
+ },
+ "mat-b2-014": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "6x-8-3x+6-5 = 3x-7; at x=4: 5=5",
+  "note": ""
+ },
+ "mat-b2-015": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "21*15/9=35",
+  "note": ""
+ },
+ "mat-b2-016": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "search: Anna=11",
+  "note": ""
+ },
+ "mat-b2-017": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "x=4,y=3 product 12",
+  "note": ""
+ },
+ "mat-b2-018": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "x in 0,1,2,3,4",
+  "note": ""
+ },
+ "mat-b2-019": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "sqrt(6.5^2-2.5^2)=6",
+  "note": ""
+ },
+ "mat-b2-020": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "other side 15, area 120",
+  "note": ""
+ },
+ "mat-b2-021": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "100-3.14*25=21.5",
+  "note": ""
+ },
+ "mat-b2-022": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "3.14*25*12=942",
+  "note": ""
+ },
+ "mat-b2-023": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "brute force seat3: Bruno",
+  "note": ""
+ },
+ "mat-b2-024": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "mod 36: 3276=0,3726=18,3272=32,3264=24",
+  "note": ""
+ },
+ "mat-b2-025": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "count=17",
+  "note": ""
+ },
+ "mat-b2-026": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "360/0.8=450",
+  "note": ""
+ },
+ "mat-b2-027": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "1/(1/6+1/12+1/4)=2",
+  "note": ""
+ },
+ "mat-b2-028": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "total 120 wd; 4d*12=48; 72/8=9 -> 13 days",
+  "note": ""
+ },
+ "mat-b2-029": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "notebook 1.8, pen 1.2",
+  "note": ""
+ },
+ "mat-b2-030": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "4/10*3/9=0.13333333333333333=2/15",
+  "note": ""
+ },
+ "mat-b2-031": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "only culprit with exactly one true statement: Adam",
+  "note": ""
+ },
+ "mat-b2-032": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "40*25*2=2000",
+  "note": ""
+ },
+ "mat-b2-033": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "0.3x+0.1(20-x)=5 -> x=15",
+  "note": ""
+ },
+ "mat-b2-034": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "head start 80 km, closing 40 km/h -> 2h after 9:00 = 11:00",
+  "note": ""
+ },
+ "mat-b2-035": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "20*(9/6)^2=45",
+  "note": ""
+ },
+ "mat-b2-036": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "count=48",
+  "note": ""
+ },
+ "mat-b2-037": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "left=(2/3)(1/4)=1/6 of start -> 36",
+  "note": ""
+ },
+ "mat-b2-038": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "60/(2+3)=12",
+  "note": ""
+ },
+ "mat-b2-039": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "0.6+3=3.5999999999999996",
+  "note": ""
+ }
+}

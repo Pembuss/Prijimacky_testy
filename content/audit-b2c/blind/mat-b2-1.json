@@ -1,0 +1,20 @@
+{
+ "pack": "mat-b2-1",
+ "cat": "mat",
+ "passages": {
+  "mat-b2:p2": "From Friday, a bookshop reduces all prices by 20%. A notebook normally costs €4 and a pen €1.50. A customer who pays more than €25 after this 20% reduction gets a further €2 off the final bill. Pack A contains 3 notebooks and 4 pens. Pack B contains 2 notebooks and 6 pens."
+ },
+ "questions": [
+  {
+   "id": "mat-b2-005",
+   "pid": "mat-b2:p2",
+   "q": "A customer buys Pack A and Pack B in a single purchase. How much does the final bill come to on Friday?",
+   "opts": [
+    "€19.00",
+    "€33.00",
+    "€28.00",
+    "€26.00"
+   ]
+  }
+ ]
+}

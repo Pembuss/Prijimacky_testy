@@ -1,0 +1,275 @@
+{
+ "sj-skladba-b2-001": {
+  "ans": "d",
+  "how": "rule",
+  "src": "Pravidlá slovenského pravopisu / skladba (pravidla.juls.savba.sk)",
+  "evidence": "Keď sa zotmelo = časová (kedy).",
+  "note": ""
+ },
+ "sj-skladba-b2-002": {
+  "ans": "a",
+  "how": "rule",
+  "src": "Pravidlá slovenského pravopisu / skladba (pravidla.juls.savba.sk)",
+  "evidence": "ktorý poznal stovky príbehov = prívlastková, bližšie určuje podstatné meno otec.",
+  "note": ""
+ },
+ "sj-skladba-b2-003": {
+  "ans": "c",
+  "how": "rule",
+  "src": "Pravidlá slovenského pravopisu / skladba (pravidla.juls.savba.sk)",
+  "evidence": "Vložená vedľajšia veta sa oddeľuje čiarkami z oboch strán; b je nesprávne (slovo vždy).",
+  "note": ""
+ },
+ "sj-skladba-b2-004": {
+  "ans": "a",
+  "how": "rule",
+  "src": "Pravidlá slovenského pravopisu / skladba (pravidla.juls.savba.sk)",
+  "evidence": "mesto sa prebúdzalo: neživé javu pripísaná živá činnosť.",
+  "note": ""
+ },
+ "sj-skladba-b2-005": {
+  "ans": "c",
+  "how": "rule",
+  "src": "Pravidlá slovenského pravopisu / skladba (pravidla.juls.savba.sk)",
+  "evidence": "Prirovnanie je formálne viazané porovnávacou spojkou ako.",
+  "note": ""
+ },
+ "sj-skladba-b2-006": {
+  "ans": "a",
+  "how": "rule",
+  "src": "Pravidlá slovenského pravopisu / skladba (pravidla.juls.savba.sk)",
+  "evidence": "Autor namiesto diela (hudby) = metonymia.",
+  "note": ""
+ },
+ "sj-skladba-b2-007": {
+  "ans": "c",
+  "how": "rule",
+  "src": "Pravidlá slovenského pravopisu / skladba (pravidla.juls.savba.sk)",
+  "evidence": "Odborný štýl: vecnosť, presnosť, bez obrazných výrazov.",
+  "note": ""
+ },
+ "sj-skladba-b2-008": {
+  "ans": "b",
+  "how": "rule",
+  "src": "Pravidlá slovenského pravopisu / skladba (pravidla.juls.savba.sk)",
+  "evidence": "Včela zberačka, ktorá objaví..., sa vráti ... a tancom oznámi ostatným, kde zdroj leží: vedľajšie vety 'ktorá objaví...' a 'kde zdroj leží' = 2.",
+  "note": ""
+ },
+ "sj-skladba-b2-009": {
+  "ans": "a",
+  "how": "rule",
+  "src": "Pravidlá slovenského pravopisu / skladba (pravidla.juls.savba.sk)",
+  "evidence": "Ak = podmienková.",
+  "note": ""
+ },
+ "sj-skladba-b2-010": {
+  "ans": "c",
+  "how": "rule",
+  "src": "Pravidlá slovenského pravopisu / skladba (pravidla.juls.savba.sk)",
+  "evidence": "uhol prezrádza (kto/čo?) = podmet uhol.",
+  "note": ""
+ },
+ "sj-skladba-b2-011": {
+  "ans": "b",
+  "how": "rule",
+  "src": "Pravidlá slovenského pravopisu / skladba (pravidla.juls.savba.sk)",
+  "evidence": "Spravodajská správa s dátumom/miestom = publicistický štýl.",
+  "note": ""
+ },
+ "sj-skladba-b2-012": {
+  "ans": "d",
+  "how": "rule",
+  "src": "Pravidlá slovenského pravopisu / skladba (pravidla.juls.savba.sk)",
+  "evidence": "Správa: vecná, stručná informácia bez dojmov (na rozdiel od reportáže).",
+  "note": ""
+ },
+ "sj-skladba-b2-013": {
+  "ans": "d",
+  "how": "rule",
+  "src": "Pravidlá slovenského pravopisu / skladba (pravidla.juls.savba.sk)",
+  "evidence": "starať sa o koho = predmet.",
+  "note": ""
+ },
+ "sj-skladba-b2-014": {
+  "ans": "c",
+  "how": "rule",
+  "src": "Pravidlá slovenského pravopisu / skladba (pravidla.juls.savba.sk)",
+  "evidence": "prišla domov unavená: unavená = doplnok (vzťahuje sa na podmet aj prísudok).",
+  "note": ""
+ },
+ "sj-skladba-b2-015": {
+  "ans": "b",
+  "how": "rule",
+  "src": "Pravidlá slovenského pravopisu / skladba (pravidla.juls.savba.sk)",
+  "evidence": "Slovesno-menný (zložený) prísudok: bolo daždivé.",
+  "note": ""
+ },
+ "sj-skladba-b2-016": {
+  "ans": "b",
+  "how": "rule",
+  "src": "Pravidlá slovenského pravopisu / skladba (pravidla.juls.savba.sk)",
+  "evidence": "Zvolacia veta s výrazom aký + výkričník; d je rozkazovacia s vedľajšou vetou.",
+  "note": ""
+ },
+ "sj-skladba-b2-017": {
+  "ans": "d",
+  "how": "rule",
+  "src": "Pravidlá slovenského pravopisu / skladba (pravidla.juls.savba.sk)",
+  "evidence": "aby je podraďovacia; alebo/ale sú priraďovacie, preto je odvodzovací výraz.",
+  "note": ""
+ },
+ "sj-skladba-b2-018": {
+  "ans": "d",
+  "how": "rule",
+  "src": "Pravidlá slovenského pravopisu / skladba (pravidla.juls.savba.sk)",
+  "evidence": "aby nezmrzol = účelová.",
+  "note": ""
+ },
+ "sj-skladba-b2-019": {
+  "ans": "a",
+  "how": "rule",
+  "src": "Pravidlá slovenského pravopisu / skladba (pravidla.juls.savba.sk)",
+  "evidence": "Zistila (čo?) že... = predmetová.",
+  "note": ""
+ },
+ "sj-skladba-b2-020": {
+  "ans": "c",
+  "how": "rule",
+  "src": "Pravidlá slovenského pravopisu / skladba (pravidla.juls.savba.sk)",
+  "evidence": "Kto skôr príde = podmetová (kto je podmet hlavnej vety ten).",
+  "note": ""
+ },
+ "sj-skladba-b2-021": {
+  "ans": "a",
+  "how": "rule",
+  "src": "Pravidlá slovenského pravopisu / skladba (pravidla.juls.savba.sk)",
+  "evidence": "Pred a (zlučovacia spojka) sa čiarka v jednoduchom priraďovaní nepíše.",
+  "note": ""
+ },
+ "sj-skladba-b2-022": {
+  "ans": "b",
+  "how": "rule",
+  "src": "Pravidlá slovenského pravopisu / skladba (pravidla.juls.savba.sk)",
+  "evidence": "Keď sme prišli domov, mama nám oznámila, že ujo Peter, ktorý býva v Brne, zavolal = 4 čiarky.",
+  "note": ""
+ },
+ "sj-skladba-b2-023": {
+  "ans": "a",
+  "how": "rule",
+  "src": "Pravidlá slovenského pravopisu / skladba (pravidla.juls.savba.sk)",
+  "evidence": "džbán: 5 písmen, 4 hlásky (dž = jedna hláska); ostatné 4 písmená/4 hlásky.",
+  "note": ""
+ },
+ "sj-skladba-b2-024": {
+  "ans": "a",
+  "how": "rule",
+  "src": "Pravidlá slovenského pravopisu / skladba (pravidla.juls.savba.sk)",
+  "evidence": "štvr-tok: r je slabikotvorné, 2 slabiky.",
+  "note": ""
+ },
+ "sj-skladba-b2-025": {
+  "ans": "a",
+  "how": "rule",
+  "src": "Pravidlá slovenského pravopisu / skladba (pravidla.juls.savba.sk)",
+  "evidence": "ŕ je dlhá slabikotvorná; smrk, vlk, krv majú krátke r/l.",
+  "note": ""
+ },
+ "sj-skladba-b2-026": {
+  "ans": "d",
+  "how": "rule",
+  "src": "https://ssag.sk/studovna/files/Zvukova-rovina-jazyka.pdf",
+  "evidence": "Predložka s podstatným menom tvorí prízvukový takt, prízvuk na prvej slabike = na predložke 'na'.",
+  "note": ""
+ },
+ "sj-skladba-b2-027": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "https://www.juls.savba.sk/ediela/psp2000/psp.pdf",
+  "evidence": "Spodobovanie na konci slova: [dášť]. Zdroj PSP nenájdený priamo (vyhľadávanie nevrátilo konkrétny záznam).",
+  "note": ""
+ },
+ "sj-skladba-b2-028": {
+  "ans": "c",
+  "how": "rule",
+  "src": "Pravidlá slovenského pravopisu / skladba (pravidla.juls.savba.sk)",
+  "evidence": "Sonórne: m, n, ň, l, ľ, r, j, v; v a: p, v b: z, v d: d nie sú sonórne.",
+  "note": ""
+ },
+ "sj-skladba-b2-029": {
+  "ans": "d",
+  "how": "rule",
+  "src": "Pravidlá slovenského pravopisu / skladba (pravidla.juls.savba.sk)",
+  "evidence": "Administratívny štýl: ustálené formulácie, stručnosť, úradný tón.",
+  "note": ""
+ },
+ "sj-skladba-b2-030": {
+  "ans": "b",
+  "how": "rule",
+  "src": "Pravidlá slovenského pravopisu / skladba (pravidla.juls.savba.sk)",
+  "evidence": "Pozvánka nie je odborný útvar (administratívny/hovorový); ostatné dvojice sú správne.",
+  "note": ""
+ },
+ "sj-skladba-b2-031": {
+  "ans": "c",
+  "how": "rule",
+  "src": "Pravidlá slovenského pravopisu / skladba (pravidla.juls.savba.sk)",
+  "evidence": "Kompozícia rozprávania: úvod, zápletka, vyvrcholenie, rozuzlenie.",
+  "note": ""
+ },
+ "sj-skladba-b2-032": {
+  "ans": "b",
+  "how": "rule",
+  "src": "Pravidlá slovenského pravopisu / skladba (pravidla.juls.savba.sk)",
+  "evidence": "Subjektívny opis obsahuje dojmy a pocity autora.",
+  "note": ""
+ },
+ "sj-skladba-b2-033": {
+  "ans": "d",
+  "how": "rule",
+  "src": "Pravidlá slovenského pravopisu / skladba (pravidla.juls.savba.sk)",
+  "evidence": "Gradácia: vietor zosilnel – vichor – búrka (stupňovanie).",
+  "note": ""
+ },
+ "sj-skladba-b2-034": {
+  "ans": "c",
+  "how": "rule",
+  "src": "Pravidlá slovenského pravopisu / skladba (pravidla.juls.savba.sk)",
+  "evidence": "Eufemizmus: navždy nás opustil; ostatné neutrálne alebo expresívne/vulgárne.",
+  "note": "Možná pochybnosť: 'natiahol kopytá' je expresívne, nie zjemnenie."
+ },
+ "sj-skladba-b2-035": {
+  "ans": "a",
+  "how": "rule",
+  "src": "Pravidlá slovenského pravopisu / skladba (pravidla.juls.savba.sk)",
+  "evidence": "Chorvátčina je juhoslovanský jazyk.",
+  "note": ""
+ },
+ "sj-skladba-b2-036": {
+  "ans": "c",
+  "how": "rule",
+  "src": "Pravidlá slovenského pravopisu / skladba (pravidla.juls.savba.sk)",
+  "evidence": "Lotyština je baltský jazyk.",
+  "note": ""
+ },
+ "sj-skladba-b2-037": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://www.teraz.sk/slovensko/a/309012-clanok.html",
+  "evidence": "Bernolák 1787 prvý kodifikátor na báze západoslovenského nárečia.",
+  "note": ""
+ },
+ "sj-skladba-b2-038": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "Hodža-Hattalova reforma 1851.",
+  "note": ""
+ },
+ "sj-skladba-b2-039": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "Staroslovienčina (cirkevná slovančina).",
+  "note": ""
+ }
+}

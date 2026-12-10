@@ -1,0 +1,184 @@
+{
+ "en-vocab-b2-027": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://www.ldoceonline.com/dictionary/over-the-moon",
+  "evidence": "over the moon: very happy",
+  "note": ""
+ },
+ "en-vocab-b2-028": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "Cambridge/Oxford/M-W/Collins returned 403; only partially checked, answered from language knowledge."
+ },
+ "en-vocab-b2-029": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "Cambridge/Oxford/M-W/Collins returned 403; only partially checked, answered from language knowledge."
+ },
+ "en-vocab-b2-030": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "Cambridge/Oxford/M-W/Collins returned 403; only partially checked, answered from language knowledge."
+ },
+ "en-vocab-b2-031": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "Cambridge/Oxford/M-W/Collins returned 403; only partially checked, answered from language knowledge."
+ },
+ "en-vocab-b2-032": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "Cambridge/Oxford/M-W/Collins returned 403; only partially checked, answered from language knowledge."
+ },
+ "en-vocab-b2-033": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "Proverb: no use crying over spilt milk."
+ },
+ "en-vocab-b2-034": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "Cambridge/Oxford/M-W/Collins returned 403; only partially checked, answered from language knowledge."
+ },
+ "en-vocab-b2-035": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "Cambridge/Oxford/M-W/Collins returned 403; only partially checked, answered from language knowledge."
+ },
+ "en-vocab-b2-036": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "Cambridge/Oxford/M-W/Collins returned 403; only partially checked, answered from language knowledge."
+ },
+ "en-vocab-b2-037": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "Cambridge/Oxford/M-W/Collins returned 403; only partially checked, answered from language knowledge."
+ },
+ "en-vocab-b2-038": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "Delighted is positive; others are anger words."
+ },
+ "en-vocab-b2-039": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "Breeze is wind, not rain."
+ },
+ "en-vocab-b2-040": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "Chop is not a cooking-by-heat method."
+ },
+ "en-vocab-b2-041": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://www.ldoceonline.com/dictionary/proud",
+  "evidence": "proud of + noun; \"proud for\" is incorrect",
+  "note": ""
+ },
+ "en-vocab-b2-042": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://www.ldoceonline.com/dictionary/keen",
+  "evidence": "You are keen on something... Daniel's very keen on tennis.",
+  "note": ""
+ },
+ "en-vocab-b2-043": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "insist on doing sth; Longman fetch failed (usage limit)."
+ },
+ "en-vocab-b2-044": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://www.ldoceonline.com/dictionary/congratulate",
+  "evidence": "I'd like to congratulate you on your new job.",
+  "note": ""
+ },
+ "en-vocab-b2-045": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://www.ldoceonline.com/dictionary/news",
+  "evidence": "News is an uncountable noun and is followed by a singular verb.",
+  "note": ""
+ },
+ "en-vocab-b2-046": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "traffic is uncountable; \"too much\" excludes plural nouns."
+ },
+ "en-vocab-b2-047": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "Trousers is plural, so were."
+ },
+ "en-vocab-b2-048": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "actually = in fact (contrast)."
+ },
+ "en-vocab-b2-049": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "appointment with doctor."
+ },
+ "en-vocab-b2-050": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://www.ldoceonline.com/dictionary/pension",
+  "evidence": "an amount of money paid regularly by the government or company to someone who does not work anymore",
+  "note": ""
+ },
+ "en-vocab-b2-051": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "",
+  "note": "car factory."
+ },
+ "en-vocab-b2-052": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://www.ldoceonline.com/dictionary/take-after",
+  "evidence": "to look or behave like an older relative",
+  "note": ""
+ }
+}

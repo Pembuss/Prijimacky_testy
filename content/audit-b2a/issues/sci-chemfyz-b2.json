@@ -1,0 +1,161 @@
+[
+ {
+  "id": "sci-chemfyz-b2-003",
+  "current": {
+   "q": "Čo z toho, že plameň sviečky zhasol, vyplýva o plyne z balóna?",
+   "opts": [
+    "Podporuje horenie ako kyslík.",
+    "Je horľavý ako vodík.",
+    "Je to vodná para.",
+    "Nepodporuje horenie."
+   ],
+   "a": "d",
+   "diff": 2,
+   "why": "Plyn zhasil plameň, teda nepodporuje horenie; vzniká oxid uhličitý.",
+   "passage": "Žiak vložil do banky 5 g jedlej sódy (hydrogenuhličitanu sodného) a nalial 50 ml octu, čo je roztok kyseliny octovej. Na hrdlo banky hneď nasadil balón. Zmes zašumela, vznikali bublinky a balón sa nafúkol. Žiak položil banku s balónom na váhu a zistil, že pred pokusom aj po ňom ukazovala rovnakú hmotnosť. Potom plyn z balóna pustil na horiacu sviečku a plameň zhasol."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Stem je krkolomný (\"Čo z toho, že ... vyplýva o plyne\").",
+    "fix": "Čo vyplýva zo zhasnutia plameňa o plyne z balóna?"
+   }
+  ]
+ },
+ {
+  "id": "sci-chemfyz-b2-004",
+  "current": {
+   "q": "Why did the temperature stay at 0 °C for six minutes?",
+   "opts": [
+    "The burner was not giving out any heat at that time.",
+    "The heat was used to melt the ice, not to raise the temperature.",
+    "The thermometer could not measure above 0 °C.",
+    "The ice stopped absorbing heat because it was too cold."
+   ],
+   "a": "b",
+   "diff": 2,
+   "why": "During melting, the supplied energy changes the state of the water, so the temperature stays constant.",
+   "passage": "A student heated crushed ice in a beaker and recorded the temperature every minute. At first the temperature rose from −10 °C to 0 °C. Then it stayed at 0 °C for six minutes while the ice melted, although the burner kept heating. When all the ice had melted, the temperature rose again until it reached 100 °C. There it stayed constant while the water boiled."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "Správna možnosť b je najdlhšia a najkonkrétnejšia (64 znakov vs. ~45-52 pri dištraktoroch).",
+    "fix": "Skráť b (\"The heat melts the ice instead of warming it.\") alebo predĺž dištraktory na podobnú dĺžku."
+   }
+  ]
+ },
+ {
+  "id": "sci-chemfyz-b2-008",
+  "current": {
+   "q": "Aké napätie je po zapojení druhého rezistora na prvom rezistore?",
+   "opts": [
+    "6 V",
+    "1,5 V",
+    "3 V",
+    "12 V"
+   ],
+   "a": "c",
+   "diff": 3,
+   "why": "Prúd je 0,25 A, takže U = 0,25 A · 12 Ω = 3 V; napätie zdroja sa delí na dva rovnaké rezistory.",
+   "passage": "Žiačka zapojila do obvodu zdroj napätia 6 V, rezistor s odporom 12 Ω a ampérmeter. Ampérmeter ukázal prúd 0,5 A. Potom zapojila za prvý rezistor ďalší rezistor s odporom 12 Ω tak, že boli v obvode za sebou. Napätie zdroja ostalo rovnaké."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Nemotorné znenie \"po zapojení druhého rezistora na prvom rezistore\".",
+    "fix": "Aké napätie bude na prvom rezistore po zapojení druhého rezistora?"
+   }
+  ]
+ },
+ {
+  "id": "sci-chemfyz-b2-032",
+  "current": {
+   "q": "A resultant force of 20 N acts on a trolley of mass 4 kg. What is its acceleration?",
+   "opts": [
+    "80 m/s²",
+    "0.2 m/s²",
+    "5 m/s²",
+    "16 m/s²"
+   ],
+   "a": "c",
+   "diff": 3,
+   "why": "a = F ÷ m = 20 N ÷ 4 kg = 5 m/s²."
+  },
+  "issues": [
+   {
+    "type": "level",
+    "sev": 2,
+    "note": "2. Newtonov zákon vo forme F=m·a (výpočet zrýchlenia) je v ŠVP (gymnázium 8-ročné) až v štandarde 5.-8. ročník, nie v časti 1.-4. ročník (ekv. ZŠ); na prijímačky z učiva 9. ročníka nevhodné. Výpočet 20/4=5 OK. (Pozn.: zadanie označilo ako 009 - v balíku je to 032; 009 je atóm sodíka, bez problému.)",
+    "fix": "Vyradiť, alebo nahradiť kvalitatívnou otázkou (väčšia výsledná sila pri rovnakej hmotnosti = väčšie zrýchlenie)."
+   },
+   {
+    "type": "DIRECTIVE",
+    "sev": 3,
+    "note": "ROZHODNUTIE (štátny vzdelávací program): výpočet F = m·a je nad učivo ZŠ. Nahraď ho úlohou z učiva ZŠ: mechanická práca W = F·s (alebo výkon P = W/t) s peknými číslami, v angličtine. Iná než existujúce otázky v banke (pozri content\\gen\\exist-sci.txt). Výsledok prepočítaj programom, dištraktory = typické chyby (zámena vzorca, jednotky).",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "sci-chemfyz-b2-033",
+  "current": {
+   "q": "A ball of mass 0.5 kg moves at a speed of 4 m/s. What is its kinetic energy?",
+   "opts": [
+    "8 J",
+    "2 J",
+    "4 J",
+    "1 J"
+   ],
+   "a": "c",
+   "diff": 3,
+   "why": "E = ½ m v² = ½ · 0.5 · 16 = 4 J."
+  },
+  "issues": [
+   {
+    "type": "level",
+    "sev": 2,
+    "note": "Vzorec E_k = ½mv² je v ŠVP gymnázia až v 5.-8. ročníku; ZŠ pozná kinetickú energiu kvalitatívne. Výpočet 0,5·0,5·16=4 J OK.",
+    "fix": "Vyradiť alebo prepísať kvalitatívne (ako sa zmení E_k pri zdvojnásobení rýchlosti - to je ale tiež nad ZŠ) - radšej nahradiť úlohou o mechanickej práci/výkone."
+   },
+   {
+    "type": "DIRECTIVE",
+    "sev": 3,
+    "note": "ROZHODNUTIE (ŠVP): kinetická energia E = ½mv² je nad učivo ZŠ. Nahraď úlohou z učiva ZŠ: tlak p = F/S (v angličtine), s peknými číslami; iná než existujúce otázky (pozri content\\gen\\exist-sci.txt); výsledok prepočítaj programom.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "sci-chemfyz-b2-034",
+  "current": {
+   "q": "Two resistors, 6 Ω and 3 Ω, are connected in parallel. What is their total resistance?",
+   "opts": [
+    "2 Ω",
+    "9 Ω",
+    "4.5 Ω",
+    "18 Ω"
+   ],
+   "a": "a",
+   "diff": 3,
+   "why": "1/R = 1/6 + 1/3 = 1/2, so R = 2 Ω."
+  },
+  "issues": [
+   {
+    "type": "level",
+    "sev": 2,
+    "note": "Výpočet výsledného odporu paralelného zapojenia (1/R=1/R1+1/R2) je v ŠVP až v 5.-8. ročníku gymnázia (\"sériové a paralelné zapojenie rezistorov\"); v ZŠ iba kvalitatívne (spotrebiče za sebou a vedľa seba). Výpočet 2 Ω správny. Pozn.: v balíku je to 034; 007 je sériové zapojenie (24 Ω, 0,25 A) a pre ZŠ vhodné.",
+    "fix": "Vyradiť alebo nahradiť úlohou s Ohmovým zákonom (U=I·R) pre jeden rezistor, prípadne sériovým zapojením."
+   },
+   {
+    "type": "DIRECTIVE",
+    "sev": 3,
+    "note": "ROZHODNUTIE (ŠVP): výpočet paralelného zapojenia rezistorov je nad učivo ZŠ. Nahraď úlohou s Ohmovým zákonom pre jeden rezistor (R = U/I alebo U = R·I, v angličtine), prípadne sériovým zapojením; iná než sci-chemfyz-b2-007/008 a existujúce otázky; výsledok prepočítaj programom.",
+    "fix": ""
+   }
+  ]
+ }
+]

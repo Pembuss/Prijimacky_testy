@@ -1,0 +1,184 @@
+{
+ "en-gram-b2-027": {
+  "ans": "b",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "never forget + gerund = past experience",
+  "note": ""
+ },
+ "en-gram-b2-028": {
+  "ans": "b",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "get used to",
+  "note": ""
+ },
+ "en-gram-b2-029": {
+  "ans": "a",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "make somebody + bare infinitive",
+  "note": ""
+ },
+ "en-gram-b2-030": {
+  "ans": "a",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "allow somebody + to-infinitive",
+  "note": ""
+ },
+ "en-gram-b2-031": {
+  "ans": "a",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "had better + bare infinitive",
+  "note": ""
+ },
+ "en-gram-b2-032": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/unreal-time",
+  "evidence": "I'd rather you didn't eat dinner on the new sofa.",
+  "note": "source shows only the past form; \"I'd rather you wouldn't\" is heard informally (from knowledge, not verified), so replacing that distractor would be safer"
+ },
+ "en-gram-b2-033": {
+  "ans": "c",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "so many ... that",
+  "note": ""
+ },
+ "en-gram-b2-034": {
+  "ans": "a",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "adjective + enough",
+  "note": ""
+ },
+ "en-gram-b2-035": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://continuingstudies.uvic.ca/elc/studyzone/410/grammar/410-tag-questions",
+  "evidence": "Nobody left a message, did they?",
+  "note": ""
+ },
+ "en-gram-b2-036": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://continuingstudies.uvic.ca/elc/studyzone/410/grammar/410-tag-questions",
+  "evidence": "Let's invite the neighbours over for dinner on the weekend, shall we?",
+  "note": ""
+ },
+ "en-gram-b2-037": {
+  "ans": "a",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "inversion after negative adverb: Never have I seen",
+  "note": ""
+ },
+ "en-gram-b2-038": {
+  "ans": "b",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "Hardly ... when",
+  "note": ""
+ },
+ "en-gram-b2-039": {
+  "ans": "d",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "concession + clause: although",
+  "note": ""
+ },
+ "en-gram-b2-040": {
+  "ans": "a",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "despite + gerund; \"despite of\", \"in spite being\" are wrong",
+  "note": ""
+ },
+ "en-gram-b2-041": {
+  "ans": "c",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "contrast linker: nevertheless",
+  "note": ""
+ },
+ "en-gram-b2-042": {
+  "ans": "a",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "during + noun phrase",
+  "note": ""
+ },
+ "en-gram-b2-043": {
+  "ans": "a",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "finished past time (yesterday): past simple",
+  "note": ""
+ },
+ "en-gram-b2-044": {
+  "ans": "d",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "first time + present perfect",
+  "note": ""
+ },
+ "en-gram-b2-045": {
+  "ans": "d",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "by the time + past simple, then past perfect",
+  "note": ""
+ },
+ "en-gram-b2-046": {
+  "ans": "c",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "by next June ... for four years: future perfect",
+  "note": ""
+ },
+ "en-gram-b2-047": {
+  "ans": "a",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "explain something to somebody",
+  "note": ""
+ },
+ "en-gram-b2-048": {
+  "ans": "a",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "\"last year\" needs past simple, not present perfect",
+  "note": ""
+ },
+ "en-gram-b2-049": {
+  "ans": "b",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "avoid + gerund",
+  "note": ""
+ },
+ "en-gram-b2-050": {
+  "ans": "d",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "no \"will\" in the first-conditional if-clause",
+  "note": ""
+ },
+ "en-gram-b2-051": {
+  "ans": "c",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "have something done",
+  "note": ""
+ },
+ "en-gram-b2-052": {
+  "ans": "d",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "superlative with three items: the heaviest",
+  "note": ""
+ }
+}

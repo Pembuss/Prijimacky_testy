@@ -1,0 +1,66 @@
+{
+  "en-reading-b2-012": {
+    "changed": [
+      "diff"
+    ],
+    "note": "Distractors are clearly wrong, so diff lowered to 2."
+  },
+  "en-reading-b2-014": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Removed gendered wording in option c."
+  },
+  "en-reading-b2-027": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Option a now matches what the text actually states."
+  },
+  "en-reading-b2-029": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Lengthened distractors to match the key in length and style."
+  },
+  "en-reading-b2-031": {
+    "changed": [
+      "q",
+      "why"
+    ],
+    "note": "Stem reworded per directive; why updated."
+  },
+  "en-reading-b2-037": {
+    "changed": [
+      "why"
+    ],
+    "note": "Gender-neutral why."
+  },
+  "en-reading-b2-038": {
+    "changed": [
+      "why"
+    ],
+    "note": "Gender-neutral why."
+  },
+  "en-reading-b2-039": {
+    "changed": [
+      "q",
+      "opts",
+      "why"
+    ],
+    "note": "Stem changed to disadvantage so only one option is clearly correct."
+  },
+  "en-reading-b2-041": {
+    "changed": [
+      "diff"
+    ],
+    "note": "Persistent is close to the quoted phrase, so diff lowered to 2."
+  },
+  "en-reading-b2-043": {
+    "changed": [
+      "opts",
+      "why"
+    ],
+    "note": "Key now follows the wording of the text."
+  }
+}

@@ -1,0 +1,282 @@
+{
+ "sj-lex-b2-001": {
+  "ans": "c",
+  "how": "source",
+  "src": "passage in input file",
+  "evidence": "text p1: slovná zásoba sa mení s novými vecami",
+  "note": ""
+ },
+ "sj-lex-b2-002": {
+  "ans": "c",
+  "how": "source",
+  "src": "passage in input file",
+  "evidence": "p1: mazivo na osi drevených vozov sa prestalo používať",
+  "note": ""
+ },
+ "sj-lex-b2-003": {
+  "ans": "b",
+  "how": "source",
+  "src": "passage in input file",
+  "evidence": "p1: slovo myš získalo popri zvieratku nový význam",
+  "note": ""
+ },
+ "sj-lex-b2-004": {
+  "ans": "b",
+  "how": "source",
+  "src": "passage in input file",
+  "evidence": "p2: Cudzie slová nie sú hriech; hriechom je používať ich len preto, aby sme pôsobili moderne",
+  "note": ""
+ },
+ "sj-lex-b2-005": {
+  "ans": "c",
+  "how": "source",
+  "src": "passage in input file",
+  "evidence": "p2: nápis nesedí cieľovej skupine (dedina, dôchodkyne)",
+  "note": ""
+ },
+ "sj-lex-b2-006": {
+  "ans": "c",
+  "how": "source",
+  "src": "passage in input file",
+  "evidence": "p3: hladný rozprávač pri sporáku; obraz = škvŕkanie žalúdka",
+  "note": ""
+ },
+ "sj-lex-b2-007": {
+  "ans": "a",
+  "how": "source",
+  "src": "passage in input file",
+  "evidence": "p3: čas sa vliekol ako slimák, potom sa zrazu rozbehol",
+  "note": ""
+ },
+ "sj-lex-b2-008": {
+  "ans": "a",
+  "how": "source",
+  "src": "passage in input file",
+  "evidence": "p4: mýtický obor -> zbierka máp -> knihy s obrázkami k odboru",
+  "note": ""
+ },
+ "sj-lex-b2-009": {
+  "ans": "b",
+  "how": "source",
+  "src": "passage in input file",
+  "evidence": "p4: knihy s obrázkami venované jednému odboru, napr. rastlinám",
+  "note": "možnosť b: kozmetika, 'popismi' je nezvyčajný tvar (správne 'popismi' len ako nárečové; lepšie 'popisom')"
+ },
+ "sj-lex-b2-010": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage in input file",
+  "evidence": "p5: Presnosť však nemusí znamenať ťažkopádnosť",
+  "note": ""
+ },
+ "sj-lex-b2-011": {
+  "ans": "b",
+  "how": "source",
+  "src": "passage in input file",
+  "evidence": "p5: text tvrdí opak (presnosť nemusí znamenať ťažkopádnosť)",
+  "note": ""
+ },
+ "sj-lex-b2-012": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage in input file",
+  "evidence": "ťažkopádnosť = neobratnosť, zložitosť",
+  "note": ""
+ },
+ "sj-lex-b2-013": {
+  "ans": "c",
+  "how": "source",
+  "src": "passage in input file",
+  "evidence": "p6: Nepovedal som, že dlho",
+  "note": ""
+ },
+ "sj-lex-b2-014": {
+  "ans": "c",
+  "how": "source",
+  "src": "passage in input file",
+  "evidence": "s rezervou = s nedôverou/výhradami",
+  "note": ""
+ },
+ "sj-lex-b2-015": {
+  "ans": "d",
+  "how": "rule",
+  "src": "jazykové pravidlá/KSSJ",
+  "evidence": "hľadať ihlu v kope sena = hľadať niečo takmer nenájditeľné",
+  "note": "nepotvrdené priamo online (dynamická stránka slovnik.juls.savba.sk nevrátila heslo)"
+ },
+ "sj-lex-b2-016": {
+  "ans": "d",
+  "how": "rule",
+  "src": "jazykové pravidlá/KSSJ",
+  "evidence": "držať jazyk za zubami = mlčať, nič neprezradiť",
+  "note": "nepotvrdené priamo online (dynamická stránka slovnik.juls.savba.sk nevrátila heslo)"
+ },
+ "sj-lex-b2-017": {
+  "ans": "a",
+  "how": "rule",
+  "src": "jazykové pravidlá/KSSJ",
+  "evidence": "vziať nohy na plecia = utiecť",
+  "note": "nepotvrdené priamo online (dynamická stránka slovnik.juls.savba.sk nevrátila heslo)"
+ },
+ "sj-lex-b2-018": {
+  "ans": "b",
+  "how": "rule",
+  "src": "jazykové pravidlá/KSSJ",
+  "evidence": "Ako sa do hory volá, tak sa z hory ozýva",
+  "note": "nepotvrdené priamo online (dynamická stránka slovnik.juls.savba.sk nevrátila heslo)"
+ },
+ "sj-lex-b2-019": {
+  "ans": "c",
+  "how": "rule",
+  "src": "jazykové pravidlá/KSSJ",
+  "evidence": "Achillova päta = slabé miesto",
+  "note": "nepotvrdené priamo online (dynamická stránka slovnik.juls.savba.sk nevrátila heslo)"
+ },
+ "sj-lex-b2-020": {
+  "ans": "b",
+  "how": "rule",
+  "src": "jazykové pravidlá/KSSJ",
+  "evidence": "nemať potuchy = opak 'mať v malíčku'; ostatné sú synonymá",
+  "note": "nepotvrdené priamo online (dynamická stránka slovnik.juls.savba.sk nevrátila heslo)"
+ },
+ "sj-lex-b2-021": {
+  "ans": "d",
+  "how": "rule",
+  "src": "jazykové pravidlá/KSSJ",
+  "evidence": "dať zelenú = dovoliť",
+  "note": "nepotvrdené priamo online (dynamická stránka slovnik.juls.savba.sk nevrátila heslo)"
+ },
+ "sj-lex-b2-022": {
+  "ans": "b",
+  "how": "rule",
+  "src": "jazykové pravidlá/KSSJ",
+  "evidence": "hlava štátu = predstaviteľ",
+  "note": "nepotvrdené priamo online (dynamická stránka slovnik.juls.savba.sk nevrátila heslo)"
+ },
+ "sj-lex-b2-023": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://is.muni.cz/el/phil/jaro2022/NOI_121/homonymi.pdf",
+  "evidence": "los (zviera) a los (žreb) = homonymá, nesúvisia",
+  "note": ""
+ },
+ "sj-lex-b2-024": {
+  "ans": "a",
+  "how": "rule",
+  "src": "jazykové pravidlá/KSSJ",
+  "evidence": "podráždený < nahnevaný < rozzúrený",
+  "note": "nepotvrdené priamo online (dynamická stránka slovnik.juls.savba.sk nevrátila heslo)"
+ },
+ "sj-lex-b2-025": {
+  "ans": "c",
+  "how": "rule",
+  "src": "jazykové pravidlá/KSSJ",
+  "evidence": "chudobný a skromný nie sú antonymá",
+  "note": "nepotvrdené priamo online (dynamická stránka slovnik.juls.savba.sk nevrátila heslo)"
+ },
+ "sj-lex-b2-026": {
+  "ans": "b",
+  "how": "rule",
+  "src": "jazykové pravidlá/KSSJ",
+  "evidence": "povrchný >< dôkladný",
+  "note": "nepotvrdené priamo online (dynamická stránka slovnik.juls.savba.sk nevrátila heslo)"
+ },
+ "sj-lex-b2-027": {
+  "ans": "c",
+  "how": "rule",
+  "src": "jazykové pravidlá/KSSJ",
+  "evidence": "úsporný >< márnotratný",
+  "note": "nepotvrdené priamo online (dynamická stránka slovnik.juls.savba.sk nevrátila heslo)"
+ },
+ "sj-lex-b2-028": {
+  "ans": "a",
+  "how": "rule",
+  "src": "jazykové pravidlá/KSSJ",
+  "evidence": "fiktívny = vymyslený",
+  "note": "nepotvrdené priamo online (dynamická stránka slovnik.juls.savba.sk nevrátila heslo)"
+ },
+ "sj-lex-b2-029": {
+  "ans": "a",
+  "how": "rule",
+  "src": "jazykové pravidlá/KSSJ",
+  "evidence": "adekvátny = zodpovedajúci",
+  "note": "nepotvrdené priamo online (dynamická stránka slovnik.juls.savba.sk nevrátila heslo)"
+ },
+ "sj-lex-b2-030": {
+  "ans": "a",
+  "how": "rule",
+  "src": "jazykové pravidlá/KSSJ",
+  "evidence": "efektívny = účinný, hospodárny; sukňa/šaty by boli efektné",
+  "note": "nepotvrdené priamo online (dynamická stránka slovnik.juls.savba.sk nevrátila heslo)"
+ },
+ "sj-lex-b2-031": {
+  "ans": "b",
+  "how": "rule",
+  "src": "jazykové pravidlá/KSSJ",
+  "evidence": "gr. phōnē = zvuk, hlas",
+  "note": "nepotvrdené priamo online (dynamická stránka slovnik.juls.savba.sk nevrátila heslo)"
+ },
+ "sj-lex-b2-032": {
+  "ans": "d",
+  "how": "rule",
+  "src": "jazykové pravidlá/KSSJ",
+  "evidence": "dominantný = prevládajúci, nie ustupujúci",
+  "note": "nepotvrdené priamo online (dynamická stránka slovnik.juls.savba.sk nevrátila heslo)"
+ },
+ "sj-lex-b2-033": {
+  "ans": "a",
+  "how": "rule",
+  "src": "jazykové pravidlá/KSSJ",
+  "evidence": "kompromis = dohoda vzájomným ústupkom",
+  "note": "nepotvrdené priamo online (dynamická stránka slovnik.juls.savba.sk nevrátila heslo)"
+ },
+ "sj-lex-b2-034": {
+  "ans": "b",
+  "how": "rule",
+  "src": "jazykové pravidlá/KSSJ",
+  "evidence": "podcast = nový výraz",
+  "note": "nepotvrdené priamo online (dynamická stránka slovnik.juls.savba.sk nevrátila heslo)"
+ },
+ "sj-lex-b2-035": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://www.financnykompas.sk/clanok/kvitancia",
+  "evidence": "kvitancia (lat./fr. quittance, potvrdenka) nemá spoločný koreň s kvet",
+  "note": ""
+ },
+ "sj-lex-b2-036": {
+  "ans": "c",
+  "how": "rule",
+  "src": "jazykové pravidlá/KSSJ",
+  "evidence": "-isko = zväčšenina expresívna, hanlivá (psisko, chlapisko)",
+  "note": "nepotvrdené priamo online (dynamická stránka slovnik.juls.savba.sk nevrátila heslo)"
+ },
+ "sj-lex-b2-037": {
+  "ans": "b",
+  "how": "rule",
+  "src": "jazykové pravidlá/KSSJ",
+  "evidence": "mobil < mobilný telefón",
+  "note": "nepotvrdené priamo online (dynamická stránka slovnik.juls.savba.sk nevrátila heslo)"
+ },
+ "sj-lex-b2-038": {
+  "ans": "c",
+  "how": "rule",
+  "src": "jazykové pravidlá/KSSJ",
+  "evidence": "mestečko zaspalo = personifikácia",
+  "note": "nepotvrdené priamo online (dynamická stránka slovnik.juls.savba.sk nevrátila heslo)"
+ },
+ "sj-lex-b2-039": {
+  "ans": "d",
+  "how": "rule",
+  "src": "jazykové pravidlá/KSSJ",
+  "evidence": "ucho hrnca = metafora; ostatné metonymia",
+  "note": "nepotvrdené priamo online (dynamická stránka slovnik.juls.savba.sk nevrátila heslo)"
+ },
+ "sj-lex-b2-040": {
+  "ans": "b",
+  "how": "rule",
+  "src": "jazykové pravidlá/KSSJ",
+  "evidence": "niesť zodpovednosť (ustálené spojenie)",
+  "note": "nepotvrdené priamo online (dynamická stránka slovnik.juls.savba.sk nevrátila heslo)"
+ }
+}

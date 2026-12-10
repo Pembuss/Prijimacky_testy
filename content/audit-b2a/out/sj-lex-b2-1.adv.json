@@ -1,0 +1,242 @@
+{
+ "sj-lex-b2-001": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-002": {
+  "v": "level",
+  "sev": 1,
+  "note": "Odpoveď je v texte doslovne (\"mazivo ... sa prestalo používať\"), čo je skôr diff 1–2 než 3.",
+  "fix": "Znížiť diff na 2."
+ },
+ "sj-lex-b2-003": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-004": {
+  "v": "hint",
+  "sev": 1,
+  "note": "Správna možnosť je jediná vyvážená a najdlhšia; dištraktory obsahujú absolútne výrazy (akékoľvek, každom, ľahostajné).",
+  "fix": "Zmierniť dištraktory a skrátiť správnu: \"Nie sú zlé, ale kritizuje ich zbytočné používanie.\""
+ },
+ "sj-lex-b2-005": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Vysvetlenie (why) je kostrbaté a nepresné (\"skutočné publikum je iné než to, na ktoré nápis pôsobí\"). Text hovorí, že anglický nápis nezodpovedá zákazníkom (dôchodkyniam v dedine).",
+  "fix": "why: \"Autor ukazuje, že anglický nápis nezodpovedá ľuďom, ktorí v obchode nakupujú.\""
+ },
+ "sj-lex-b2-006": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-007": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-008": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Gramatika v správnej možnosti: \"ku obrázkovým knihám\" – pred samohláskou sa používa \"k\", nie \"ku\" (pravidlá pravopisu).",
+  "fix": "\"Od mýtickej postavy cez zbierku máp k obrázkovým knihám.\" (rovnako upraviť ku v ostatných možnostiach)"
+ },
+ "sj-lex-b2-009": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-010": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-011": {
+  "v": "bad_stem",
+  "sev": 2,
+  "note": "why je chybné: hovorí \"preto prvé tvrdenie text nepodporuje\", hoci správna je možnosť d (štvrtá), nie prvá.",
+  "fix": "why: \"Autor tvrdí, že presnosť nevyžaduje ťažkopádnosť, preto tvrdenie, že text musí byť zložitý, text nepodporuje.\""
+ },
+ "sj-lex-b2-012": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-013": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-014": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Správna možnosť \"neverím im bez pochybností\" je dvojzmyselná (môže znamenať aj \"verím s pochybnosťami\") a je zle štylizovaná.",
+  "fix": "\"neverím im celkom\" alebo \"pristupujem k nim s nedôverou\"."
+ },
+ "sj-lex-b2-015": {
+  "v": "hint",
+  "sev": 2,
+  "note": "Zadanie obsahuje \"hľadanie\" a jediná možnosť s lexémou hľadať je b; ostatné frazeologizmy (kliešť, osika, čert) sa s hľadaním nespájajú, odpoveď sa dá odhadnúť bez znalosti frazeologizmu.",
+  "fix": "Zmeniť zadanie na opis významu bez zhodného slova, napr. \"vyjadruje úsilie o niečo takmer nenájditeľné\" a pridať dištraktor s podobnou témou (napr. \"naháňať vietor\")."
+ },
+ "sj-lex-b2-016": {
+  "v": "level",
+  "sev": 1,
+  "note": "Veľmi známe spojenie a dištraktory sú nepravdepodobné; skôr diff 1 než 2.",
+  "fix": "Znížiť diff na 1, alebo pridať vierohodnejší dištraktor (\"hovoriť nezrozumiteľne\")."
+ },
+ "sj-lex-b2-017": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-018": {
+  "v": "bad_stem",
+  "sev": 2,
+  "note": "Dištraktor a: \"Koho chleba jješ\" je pravopisne/tvaroslovne podozrivý (2. os. sg. slovesa jesť je \"ješ\"; ustálené slovenské znenie je skôr \"Koho chlieb ješ, toho pieseň spievaj\", forma \"chleba jješ\" pripomína české \"Koho chleba jíš\"). Kľúč c je správny, ale chybný dištraktor môže pôsobiť ako preklep.",
+  "fix": "\"Koho chlieb ješ, toho pieseň spievaj.\" Overiť v Slovníku prísloví. Zvážiť aj dištraktor d (krčah) – je správny, ale mimo témy."
+ },
+ "sj-lex-b2-019": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-020": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-021": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-022": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-023": {
+  "v": "ok",
+  "sev": 1,
+  "note": "Kľúč platí (los zviera slov. pôvodu / los=lístok z nem. Los – rôzny pôvod), no v slovníkoch môže byť klasifikácia odlišná; zadanie je ošetrené slovom \"súvisia\". Prekrytie s existujúcimi homonymami v banke neviem posúdiť (nesmiem čítať banku); tematicky sa prekrýva len s č. 22 (polysémia hlava).",
+  "fix": "Kozmeticky: \"Ide o homonymá, významy spolu nesúvisia\" -> \"...majú rôzny pôvod a nesúvisia\"."
+ },
+ "sj-lex-b2-024": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-025": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-026": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-027": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-028": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-029": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-030": {
+  "v": "ambiguous",
+  "sev": 2,
+  "note": "Možnosť a (\"efektívne vystúpenie ... zaujalo divákov\") je obhájiteľná: efektívny = účinný, dosahujúci výsledok, a vystúpenie, ktoré zaujalo divákov, ho dosiahlo. Autor mal na mysli efektné; dištraktor teda nie je jednoznačne chybný (b, d sú jasné).",
+  "fix": "Prepísať a, aby bolo nesporne chybné: \"Jej efektívny kostým na pódiu zaujal všetkých divákov.\" (kostým, nie vystúpenie)."
+ },
+ "sj-lex-b2-031": {
+  "v": "ok",
+  "sev": 1,
+  "note": "Kľúč platí (gr. phōnḗ = zvuk, hlas), ale náročnosť je vysoká pre 9. ročník (etymológia gréckych koreňov mimo učiva); b (diaľka) je tele-, takže ide o poctivý dištraktor. Odporúčam ponechať len ak je diff 3 zámerný.",
+  "fix": "Ponechať, prípadne dať do 15 % najťažších položiek."
+ },
+ "sj-lex-b2-032": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-033": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-034": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-035": {
+  "v": "ok",
+  "sev": 1,
+  "note": "Kľúč platí (kvitancia < stredoveká lat. quietantia, cez nem./fr.), no tvrdenie \"pochádza z latinčiny\" je zjednodušené (do slovenčiny cez nemčinu). Rodina slova kvet neobsahuje kvitancia, takže jednoznačné. Podobnosť s kvitnúť robí otázku lingvisticky zaujímavú, ale pre žiaka je to etymologická znalosť.",
+  "fix": "why: \"Kvitancia (potvrdenka) je cudzie slovo (pôvodom z latinčiny cez nemčinu); ostatné súvisia s kvetom.\""
+ },
+ "sj-lex-b2-036": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-037": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-038": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b2-039": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Možnosť b je celá veta s veľkým písmenom a bodkou, ostatné sú spojenia; formálne vyčnieva (a otázka pýta \"spojenie\").",
+  "fix": "\"celá škola oslavovala\""
+ },
+ "sj-lex-b2-040": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

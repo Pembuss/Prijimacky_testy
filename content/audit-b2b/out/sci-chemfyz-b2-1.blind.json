@@ -1,0 +1,275 @@
+{
+ "sci-chemfyz-b2-001": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Sodium_bicarbonate",
+  "evidence": "Sodium bicarbonate reacts with acetic acid (found in vinegar), producing sodium acetate, water, and carbon dioxide",
+  "note": ""
+ },
+ "sci-chemfyz-b2-002": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Conservation_of_mass",
+  "evidence": "closed to all incoming and outgoing transfers of matter, the mass of the system must remain constant over time.",
+  "note": ""
+ },
+ "sci-chemfyz-b2-003": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Carbon_dioxide",
+  "evidence": "Commercial applications include ... fire suppression.",
+  "note": "CO2 hasi plamen; zdroj uvadza pouzitie na hasenie."
+ },
+ "sci-chemfyz-b2-004": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://openstax.org/books/college-physics/pages/14-3-phase-change-and-latent-heat",
+  "evidence": "There is no temperature change until a phase change is complete.",
+  "note": ""
+ },
+ "sci-chemfyz-b2-005": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Boiling_point",
+  "evidence": "a liquid ... will boil into its vapor phase as additional thermal energy is applied",
+  "note": ""
+ },
+ "sci-chemfyz-b2-006": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://openstax.org/books/college-physics/pages/14-3-phase-change-and-latent-heat",
+  "evidence": "Q = mL",
+  "note": "Teplo na topenie je umerne hmotnosti; pri rovnakom horaku trva dlhsie."
+ },
+ "sci-chemfyz-b2-007": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "6/(12+12)=0.25 A",
+  "note": ""
+ },
+ "sci-chemfyz-b2-008": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "I*R = 0.25*12 = 3 V",
+  "note": ""
+ },
+ "sci-chemfyz-b2-009": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://is.muni.cz/el/ped/jaro2017/UPV_0019/32_31_04Castice_uvnitr_atomu.pdf?lang=cs",
+  "evidence": "V neutrálním atomu se počet protonů rovná počtu elektronů",
+  "note": ""
+ },
+ "sci-chemfyz-b2-010": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "17+18=35",
+  "note": ""
+ },
+ "sci-chemfyz-b2-011": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Valence_electron",
+  "evidence": "elements whose atoms have the same number of valence electrons are often grouped together",
+  "note": "Podobnost vlastnosti: pocet valencnych elektronov urcuje vazbove spravanie."
+ },
+ "sci-chemfyz-b2-012": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "2 H2 : 1 O2 -> 6/2 = 3 molekuly O2",
+  "note": ""
+ },
+ "sci-chemfyz-b2-013": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Neutralization_(chemistry)",
+  "evidence": "HCl + NaOH -> NaCl + H2O",
+  "note": ""
+ },
+ "sci-chemfyz-b2-014": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Propane",
+  "evidence": "Propane is a three-carbon chain alkane with the molecular formula C3H8",
+  "note": ""
+ },
+ "sci-chemfyz-b2-015": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Separatory_funnel",
+  "evidence": "The solvents normally do not form a unified solution together because they are immiscible.",
+  "note": ""
+ },
+ "sci-chemfyz-b2-016": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "250/5^3 = 2 g/cm3",
+  "note": ""
+ },
+ "sci-chemfyz-b2-017": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "270/(180-80) = 2.7 g/cm3",
+  "note": ""
+ },
+ "sci-chemfyz-b2-018": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "500 N / (2*0.025 m2) = 10000 Pa = 10 kPa",
+  "note": ""
+ },
+ "sci-chemfyz-b2-019": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "300*10*10/20 = 1500 W",
+  "note": ""
+ },
+ "sci-chemfyz-b2-020": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "(200+400)/20 = 30 s",
+  "note": ""
+ },
+ "sci-chemfyz-b2-021": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Inertia",
+  "evidence": "natural tendency of objects in motion to stay in motion",
+  "note": ""
+ },
+ "sci-chemfyz-b2-022": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "340*6 = 2040 m",
+  "note": ""
+ },
+ "sci-chemfyz-b2-023": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Sublimation_(phase_transition)",
+  "evidence": "Sublimation is the transition of a substance directly from the solid to the gas state",
+  "note": ""
+ },
+ "sci-chemfyz-b2-024": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Atom",
+  "evidence": "An atom consists of a nucleus of protons and generally neutrons",
+  "note": ""
+ },
+ "sci-chemfyz-b2-025": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Halogen",
+  "evidence": "fluorine (F), chlorine (Cl), bromine (Br), iodine (I), and the radioactive elements astatine (At) and tennessine (Ts)",
+  "note": ""
+ },
+ "sci-chemfyz-b2-026": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Magnesium",
+  "evidence": "Direct reaction of magnesium with air or oxygen ... forms only the normal oxide MgO.",
+  "note": ""
+ },
+ "sci-chemfyz-b2-027": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Zinc",
+  "evidence": "the subsequent reaction with the acid releases hydrogen gas",
+  "note": ""
+ },
+ "sci-chemfyz-b2-028": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Litmus",
+  "evidence": "red litmus paper turns blue under basic or alkaline conditions",
+  "note": ""
+ },
+ "sci-chemfyz-b2-029": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "360/400=0.9 g/cm3 < 1 -> floats",
+  "note": ""
+ },
+ "sci-chemfyz-b2-030": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "120 km / 3 h = 40 km/h",
+  "note": ""
+ },
+ "sci-chemfyz-b2-031": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "30-12 = 18 N",
+  "note": ""
+ },
+ "sci-chemfyz-b2-032": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "80*15=1200 J",
+  "note": ""
+ },
+ "sci-chemfyz-b2-033": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "60 N / 0.002 m2 = 30000 Pa = 30 kPa",
+  "note": ""
+ },
+ "sci-chemfyz-b2-034": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "9/0.3 = 30 ohm",
+  "note": ""
+ },
+ "sci-chemfyz-b2-035": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Voltmeter",
+  "evidence": "is connected in parallel with the circuit examined",
+  "note": ""
+ },
+ "sci-chemfyz-b2-036": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "I = P/U = 36/12 = 3 A",
+  "note": ""
+ },
+ "sci-chemfyz-b2-037": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Dispersive_prism",
+  "evidence": "longer wavelengths (red) undergo a smaller deviation than shorter wavelengths (blue)",
+  "note": "Violet ma najkratsiu vlnovu dlzku z moznosti."
+ },
+ "sci-chemfyz-b2-038": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Loudness",
+  "evidence": "loudness is the subjective perception of sound pressure",
+  "note": "Akusticky tlak (amplituda vlny) urcuje hlasitost."
+ },
+ "sci-chemfyz-b2-039": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Magnet",
+  "evidence": "emerge from the magnet's north pole and reenter at the south pole",
+  "note": ""
+ }
+}

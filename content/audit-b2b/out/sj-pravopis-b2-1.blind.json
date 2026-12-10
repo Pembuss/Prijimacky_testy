@@ -1,0 +1,282 @@
+{
+ "sj-pravopis-b2-001": {
+  "ans": "b",
+  "how": "rule",
+  "src": "gramatické pravidlo (zdroj k tejto otázke nenačítaný)",
+  "evidence": "Tomáš (muž. životný) + Mirka: zmiešaný podmet, prísudok má -li: báli sa, nie bály.",
+  "note": ""
+ },
+ "sj-pravopis-b2-002": {
+  "ans": "c",
+  "how": "rule",
+  "src": "gramatické pravidlo (zdroj k tejto otázke nenačítaný)",
+  "evidence": "chlieb – neživotné mužského rodu na tvrdú spoluhlásku: vzor dub (o dube – o chlebe).",
+  "note": ""
+ },
+ "sj-pravopis-b2-003": {
+  "ans": "c",
+  "how": "rule",
+  "src": "gramatické pravidlo (zdroj k tejto otázke nenačítaný)",
+  "evidence": "Predložka popri sa viaže s lokálom: popri potoku.",
+  "note": ""
+ },
+ "sj-pravopis-b2-004": {
+  "ans": "a",
+  "how": "rule",
+  "src": "gramatické pravidlo (zdroj k tejto otázke nenačítaný)",
+  "evidence": "čakali (čakať) je nedokonavé; vstal, zazvonil, rozhodol sa sú dokonavé.",
+  "note": ""
+ },
+ "sj-pravopis-b2-005": {
+  "ans": "d",
+  "how": "rule",
+  "src": "gramatické pravidlo (zdroj k tejto otázke nenačítaný)",
+  "evidence": "Nominatív množného čísla, mužský rod životný, vzor pekný: koncovka -í (malí).",
+  "note": ""
+ },
+ "sj-pravopis-b2-006": {
+  "ans": "d",
+  "how": "rule",
+  "src": "gramatické pravidlo (zdroj k tejto otázke nenačítaný)",
+  "evidence": "traja – základná číslovka (tvar číslovky tri pre mužské osoby).",
+  "note": ""
+ },
+ "sj-pravopis-b2-007": {
+  "ans": "b",
+  "how": "rule",
+  "src": "gramatické pravidlo (zdroj k tejto otázke nenačítaný)",
+  "evidence": "Rytmické krátenie: po dlhej slabike mú- má byť prípona krátka: múdry. krásne, cudzí, dlhý sú správne.",
+  "note": "V zadaní je krásne s krátkym e, čo je správne."
+ },
+ "sj-pravopis-b2-008": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://www.juls.savba.sk/ediela/psp2000/psp.pdf",
+  "evidence": "„po b: by, aby, býk, ... obývať, obyvateľ, prebývať“",
+  "note": ""
+ },
+ "sj-pravopis-b2-009": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://www.juls.savba.sk/ediela/psp2000/psp.pdf",
+  "evidence": "„pytliak, kopyto“; „pýcha, pýšiť sa, pyšnieť, pyšný ... pýtať sa“",
+  "note": ""
+ },
+ "sj-pravopis-b2-010": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://www.juls.savba.sk/ediela/psp2000/psp.pdf",
+  "evidence": "„po v: vy (tvar zámena), vykať, vydra, vyhňa“",
+  "note": ""
+ },
+ "sj-pravopis-b2-011": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://www.juls.savba.sk/ediela/psp2000/psp.pdf",
+  "evidence": "„v základoch týchto slov: mäkký, mäso, ... zmätok, pamäť, smäd“",
+  "note": ""
+ },
+ "sj-pravopis-b2-012": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://www.juls.savba.sk/ediela/psp2000/psp.pdf",
+  "evidence": "„poväčšine, zväčšiť, povädnúť“",
+  "note": ""
+ },
+ "sj-pravopis-b2-013": {
+  "ans": "a",
+  "how": "rule",
+  "src": "gramatické pravidlo (zdroj k tejto otázke nenačítaný)",
+  "evidence": "Správne je nôž (dvojhlásku ô); kôra, vôňa, stôl sú správne.",
+  "note": ""
+ },
+ "sj-pravopis-b2-014": {
+  "ans": "b",
+  "how": "rule",
+  "src": "gramatické pravidlo (zdroj k tejto otázke nenačítaný)",
+  "evidence": "Spodobovanie: znelé d pred neznelým t sa vyslovuje ako t: [ottiaľ].",
+  "note": "Presnejší fonetický prepis by mal mäkké ť ([otťiaľ]); z ponúkaných možností vyhovuje len b."
+ },
+ "sj-pravopis-b2-015": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://www.juls.savba.sk/ediela/psp2000/psp.pdf",
+  "evidence": "„Slabičná podoba predložky z je zo“; „predložka v/vo“",
+  "note": "Zdroj uvádza podoby zo/vo, ale nie konkrétne mená Žilina a Vranov; ich použitie je podľa pravidla (z+ž: zo, v+v: vo)."
+ },
+ "sj-pravopis-b2-016": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://www.juls.savba.sk/ediela/psp2000/psp.pdf",
+  "evidence": "„Slabičná podoba sa vyslovuje so spoluhláskou s iba v spojení s tvarom zámena ja: so mnou“",
+  "note": ""
+ },
+ "sj-pravopis-b2-017": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://www.juls.savba.sk/ediela/psp2000/psp.pdf",
+  "evidence": "„ministerstvo hospodárstva – Ministerstvo hospodárstva Slovenskej republiky“",
+  "note": ""
+ },
+ "sj-pravopis-b2-018": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://www.juls.savba.sk/ediela/psp2000/psp.pdf",
+  "evidence": "„Dovedna sa píšu číslovky v základnom tvare, napr. pätnásť, dvadsaťsedem, stojeden“",
+  "note": ""
+ },
+ "sj-pravopis-b2-019": {
+  "ans": "a",
+  "how": "rule",
+  "src": "gramatické pravidlo (zdroj k tejto otázke nenačítaný)",
+  "evidence": "Spisovná podoba je reštaurácia (au, š, c).",
+  "note": "restaurácia (bez š) nie je bežná spisovná podoba; slovník JÚĽŠ sa nepodarilo načítať."
+ },
+ "sj-pravopis-b2-020": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://www.juls.savba.sk/ediela/psp2000/psp.pdf",
+  "evidence": "„V nevetnom prirovnaní sa pred spojkami ako, než, sťa, ani čiarka nepíše“",
+  "note": ""
+ },
+ "sj-pravopis-b2-021": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://www.juls.savba.sk/ediela/psp2000/psp.pdf",
+  "evidence": "„Čiarka sa za vsunutou vedľajšou vetou píše aj vtedy, ak za touto vetou nasleduje spojka a“",
+  "note": "Vzorová veta zdroja: Rozkázal, aby mu priviedli koňa, a vydal povely."
+ },
+ "sj-pravopis-b2-022": {
+  "ans": "d",
+  "how": "rule",
+  "src": "gramatické pravidlo (zdroj k tejto otázke nenačítaný)",
+  "evidence": "vajce – vajca, vajcu: vzor srdce; vysvedčenie je vzor vysvedčenie, okno mesto, dievča dievča.",
+  "note": ""
+ },
+ "sj-pravopis-b2-023": {
+  "ans": "b",
+  "how": "rule",
+  "src": "gramatické pravidlo (zdroj k tejto otázke nenačítaný)",
+  "evidence": "mesto – gen. pl. miest.",
+  "note": ""
+ },
+ "sj-pravopis-b2-024": {
+  "ans": "c",
+  "how": "rule",
+  "src": "gramatické pravidlo (zdroj k tejto otázke nenačítaný)",
+  "evidence": "Vzor hrdina, lokál sg.: o hrdinovi (o našom hrdinovi).",
+  "note": ""
+ },
+ "sj-pravopis-b2-025": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://www.juls.savba.sk/ediela/psp2000/psp.pdf",
+  "evidence": "„dub – duba, dubu, ... duboch, dubmi“",
+  "note": ""
+ },
+ "sj-pravopis-b2-026": {
+  "ans": "c",
+  "how": "rule",
+  "src": "gramatické pravidlo (zdroj k tejto otázke nenačítaný)",
+  "evidence": "Po číslovke päť genitív plurálu: päť okien.",
+  "note": ""
+ },
+ "sj-pravopis-b2-027": {
+  "ans": "b",
+  "how": "rule",
+  "src": "gramatické pravidlo (zdroj k tejto otázke nenačítaný)",
+  "evidence": "ktorú uvádza vedľajšiu vetu a odkazuje na kniha: vzťažné zámeno.",
+  "note": ""
+ },
+ "sj-pravopis-b2-028": {
+  "ans": "d",
+  "how": "rule",
+  "src": "gramatické pravidlo (zdroj k tejto otázke nenačítaný)",
+  "evidence": "Po predložke u sa používa tvar neho: u neho.",
+  "note": ""
+ },
+ "sj-pravopis-b2-029": {
+  "ans": "d",
+  "how": "rule",
+  "src": "gramatické pravidlo (zdroj k tejto otázke nenačítaný)",
+  "evidence": "trikrát – násobná číslovka; tretina zlomková, traja základná, tretí radová.",
+  "note": ""
+ },
+ "sj-pravopis-b2-030": {
+  "ans": "c",
+  "how": "rule",
+  "src": "gramatické pravidlo (zdroj k tejto otázke nenačítaný)",
+  "evidence": "Predložka bez + genitív číslovky päť: bez piatich minút šesť.",
+  "note": ""
+ },
+ "sj-pravopis-b2-031": {
+  "ans": "c",
+  "how": "rule",
+  "src": "gramatické pravidlo (zdroj k tejto otázke nenačítaný)",
+  "evidence": "volať (nedok.) – zavolať (dok.).",
+  "note": ""
+ },
+ "sj-pravopis-b2-032": {
+  "ans": "c",
+  "how": "rule",
+  "src": "gramatické pravidlo (zdroj k tejto otázke nenačítaný)",
+  "evidence": "Podmieňovací spôsob minulý: bol by som prišiel.",
+  "note": ""
+ },
+ "sj-pravopis-b2-033": {
+  "ans": "a",
+  "how": "rule",
+  "src": "gramatické pravidlo (zdroj k tejto otázke nenačítaný)",
+  "evidence": "Okno bolo rozbité – opisné pasívum (byť + trpné príčastie).",
+  "note": ""
+ },
+ "sj-pravopis-b2-034": {
+  "ans": "c",
+  "how": "rule",
+  "src": "gramatické pravidlo (zdroj k tejto otázke nenačítaný)",
+  "evidence": "Koláč (m.) bol upečený, pôvodca v inštrumentáli: mamou.",
+  "note": ""
+ },
+ "sj-pravopis-b2-035": {
+  "ans": "a",
+  "how": "rule",
+  "src": "gramatické pravidlo (zdroj k tejto otázke nenačítaný)",
+  "evidence": "Komparatív od veľký je nepravidelný: väčší.",
+  "note": ""
+ },
+ "sj-pravopis-b2-036": {
+  "ans": "a",
+  "how": "rule",
+  "src": "gramatické pravidlo (zdroj k tejto otázke nenačítaný)",
+  "evidence": "plavec – osoba, ktorá pláva (činiteľské meno).",
+  "note": ""
+ },
+ "sj-pravopis-b2-037": {
+  "ans": "d",
+  "how": "rule",
+  "src": "gramatické pravidlo (zdroj k tejto otázke nenačítaný)",
+  "evidence": "dobrota ← dobrý; stolár ← stôl, pekáreň ← pekár/piecť, chodník ← chodiť/chod.",
+  "note": ""
+ },
+ "sj-pravopis-b2-038": {
+  "ans": "b",
+  "how": "rule",
+  "src": "gramatické pravidlo (zdroj k tejto otázke nenačítaný)",
+  "evidence": "pobrežie = po- + breh + -ie (predponovo-príponové odvodenie).",
+  "note": "Slabé riziko: zabehnúť (za-beh-núť) možno niekto chápať obdobne, zvyčajne sa však berie ako predponové odvodenie."
+ },
+ "sj-pravopis-b2-039": {
+  "ans": "d",
+  "how": "rule",
+  "src": "gramatické pravidlo (zdroj k tejto otázke nenačítaný)",
+  "evidence": "2. os. mn. č. rozkazovacieho spôsobu: robte.",
+  "note": ""
+ },
+ "sj-pravopis-b2-040": {
+  "ans": "a",
+  "how": "rule",
+  "src": "gramatické pravidlo (zdroj k tejto otázke nenačítaný)",
+  "evidence": "Po uvádzacej vete dvojbodka, výkričník je vnútri úvodzoviek: Mama povedala: „Poď domov!“",
+  "note": ""
+ }
+}

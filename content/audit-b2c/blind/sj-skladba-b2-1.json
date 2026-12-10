@@ -1,0 +1,40 @@
+{
+ "pack": "sj-skladba-b2-1",
+ "cat": "sj",
+ "passages": {
+  "sj-skladba-b2:p3": "Včela zberačka, ktorá objaví bohatý zdroj nektáru, sa vráti do úľa a tancom oznámi ostatným, kde zdroj leží. Ak je zdroj blízko, tancuje v kruhu. Pri vzdialenejšom zdroji tancuje v tvare osmičky a uhol tanca prezrádza smer vzhľadom na slnko."
+ },
+ "questions": [
+  {
+   "id": "sj-skladba-b2-007",
+   "pid": "sj-skladba-b2:p3",
+   "q": "Ktorý znak textu najlepšie ukazuje, že ide o odborný (náučný) štýl?",
+   "opts": [
+    "Vecne a presne opisuje pozorovaný jav.",
+    "Rozpráva príbeh včely s dialógmi postáv.",
+    "Používa expresívne a hovorové výrazy.",
+    "Používa básnické prirovnania a zvolania."
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-033",
+   "q": "V ktorej vete je použitá gradácia (stupňovanie)?",
+   "opts": [
+    "Včera pršalo celý deň a dnes svieti slnko.",
+    "Vietor zosilnel, strhol sa vichor a rozpútala sa búrka.",
+    "Dnes ráno bola veľká zima a poobede už teplo.",
+    "Na lúke kvitli sedmokrásky, margarétky a ďatelina."
+   ]
+  },
+  {
+   "id": "sj-skladba-b2-037",
+   "q": "Kto roku 1787 položil základy prvej kodifikácie spisovnej slovenčiny na báze západoslovenského nárečia?",
+   "opts": [
+    "Anton Bernolák",
+    "Martin Hattala",
+    "Ján Kollár",
+    "Ľudovít Štúr"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "pack": "sj-lex-b2-1",
+ "cat": "sj",
+ "passages": {
+  "sj-lex-b2:p1": "Slovná zásoba sa neustále mení. Keď sa v domácnostiach rozšírili počítače, jazyk potreboval nové pomenovania: slovo myš získalo popri zvieratku nový význam a pribudli výrazy ako sťahovať alebo pripojiť sa. Naopak, slovo kolomaž dnes pozná málokto, lebo mazivo na osi drevených vozov sa prestalo používať. Jazykovedci preto hovoria, že slovná zásoba je akýsi odtlačok života spoločnosti: s novými vecami prichádzajú nové slová a so zánikom vecí mizne aj ich názov.",
+  "sj-lex-b2:p2": "Pred obchodom visí tabuľa: „Fresh coffee to go – akcia dňa!“ Nemám nič proti angličtine, no pýtam sa, komu je takýto nápis určený. Obchod stojí v malej dedine, kde cudzinec nezablúdi ani za mesiac, a väčšinu zákazníkov tvoria dôchodkyne. Slovenčina má na kávu, ktorú si odnesiete so sebou, celkom dobrý výraz: káva so sebou. Cudzie slová nie sú hriech; hriechom je používať ich len preto, aby sme pôsobili moderne.",
+  "sj-lex-b2:p4": "Slovo atlas pôvodne pomenúvalo mýtického obra, ktorý podľa starých Grékov nesie na pleciach nebeskú klenbu. Flámsky kartograf Gerardus Mercator dal toto meno zbierke svojich máp a odvtedy sa takto volá každá kniha máp. Neskôr sa názov rozšíril aj na knihy s obrázkami venované jednému odboru, napríklad rastlinám alebo ľudskému telu. Zbierka máp tak dnes už nie je jediným významom slova atlas.",
+  "sj-lex-b2:p5": "Úradný jazyk často pôsobí odtrhnuto od života. Namiesto vety „Dajte si pozor, šmýka sa“ čítame „Upozorňuje sa občanov na možnosť vzniku šmyku“. Niektorí v tom vidia výhodu: úradný štýl má byť presný a nezameniteľný. Presnosť však nemusí znamenať ťažkopádnosť. V mnohých krajinách sa preto úrady snažia písať jasne a stručne, aby im občan porozumel na prvé prečítanie.",
+  "sj-lex-b2:p6": "Keď sused Imrich predával auto, chválil ho do nebies. „Ide ako hodinky,“ tvrdil. Kúpil som ho a o týždeň sa mi pod kapotou rozdymilo. Imrich len pokrčil plecami: „Veď som vravel, že ide ako hodinky. Nepovedal som, že dlho.“ Odvtedy beriem jeho slová s rezervou a pri každom jeho „poctivo“ si pozorne prečítam aj drobné písmo."
+ },
+ "questions": [
+  {
+   "id": "sj-lex-b2-002",
+   "pid": "sj-lex-b2:p1",
+   "q": "Prečo podľa textu slovo kolomaž dnes pozná málokto?",
+   "opts": [
+    "Je to nárečový výraz, ktorý spisovný jazyk neprijal.",
+    "Vec, ktorú pomenúvalo, sa prestala bežne používať.",
+    "Nahradil ho cudzí výraz z počítačovej oblasti.",
+    "Slovenčina má už priveľa pomenovaní pre mazivá."
+   ]
+  },
+  {
+   "id": "sj-lex-b2-004",
+   "pid": "sj-lex-b2:p2",
+   "q": "Aký postoj zaujíma autor textu k cudzím slovám?",
+   "opts": [
+    "Nezaujíma ho, ktoré slová obchodníci používajú.",
+    "Pokladá ich za potrebné, lebo zvyšujú predaj tovaru.",
+    "Nie sú zlé, ale kritizuje ich zbytočné používanie.",
+    "Považuje ich za škodlivé a chce ich z obchodov vylúčiť."
+   ]
+  },
+  {
+   "id": "sj-lex-b2-005",
+   "pid": "sj-lex-b2:p2",
+   "q": "Prečo autor spomína, že obchod stojí v malej dedine a zákazníčkami sú väčšinou dôchodkyne?",
+   "opts": [
+    "Aby dokázal, že starší ľudia sa nechcú učiť jazyky.",
+    "Aby upozornil na nedostatok obchodov na vidieku.",
+    "Aby vysvetlil, prečo je káva v obchode lacná.",
+    "Aby ukázal, že nápis nesedí ľuďom, ktorým je určený."
+   ]
+  },
+  {
+   "id": "sj-lex-b2-008",
+   "pid": "sj-lex-b2:p4",
+   "q": "Ako sa podľa textu vyvíjal význam slova atlas?",
+   "opts": [
+    "Od mýtickej postavy cez zbierku máp k obrázkovým knihám.",
+    "Od knihy o ľudskom tele cez mapy k mýtickému obrovi.",
+    "Od nebeskej klenby cez knihy o rastlinách ku zbierke máp.",
+    "Od zbierky máp cez mýtického obra ku knihám o rastlinách."
+   ]
+  },
+  {
+   "id": "sj-lex-b2-011",
+   "pid": "sj-lex-b2:p5",
+   "q": "Ktoré tvrdenie text NEpodporuje?",
+   "opts": [
+    "Jasne napísaný úradný text môže byť aj presný.",
+    "Úradný text musí byť zložitý, aby bol presný.",
+    "Niektorí ľudia vidia v úradnom štýle výhodu presnosti.",
+    "Niektoré úrady sa usilujú písať zrozumiteľnejšie."
+   ]
+  },
+  {
+   "id": "sj-lex-b2-014",
+   "pid": "sj-lex-b2:p6",
+   "q": "Čo znamená spojenie „beriem jeho slová s rezervou“?",
+   "opts": [
+    "rád ich opakujem ostatným",
+    "považujem ich za vždy pravdivé",
+    "neverím im celkom",
+    "zapisujem si ich do zošita"
+   ]
+  },
+  {
+   "id": "sj-lex-b2-015",
+   "q": "Ktorý frazeologizmus vyjadruje snahu zohnať niečo takmer nezohnateľné?",
+   "opts": [
+    "mlátiť prázdnu slamu",
+    "ísť od čerta k beelzebubovi",
+    "hľadať ihlu v kope sena",
+    "tŕpnuť ako osika"
+   ]
+  },
+  {
+   "id": "sj-lex-b2-016",
+   "q": "Čo znamená frazeologizmus „držať jazyk za zubami“?",
+   "opts": [
+    "zle sa vyjadrovať",
+    "hovoriť potichu",
+    "hovoriť veľmi rýchlo",
+    "nič neprezradiť"
+   ]
+  },
+  {
+   "id": "sj-lex-b2-018",
+   "q": "Marek sa na spolužiakov často osopoval. Keď potreboval pomoc s úlohou, nikto mu ju nechcel dať. Ktoré príslovie sa k situácii hodí najlepšie?",
+   "opts": [
+    "Ako sa do hory volá, tak sa z hory ozýva.",
+    "Lepšie vrabec v hrsti ako holub na streche.",
+    "Tak dlho sa chodí s krčahom po vodu, kým sa ucho neodtrhne.",
+    "Aká matka, taká Katka."
+   ]
+  },
+  {
+   "id": "sj-lex-b2-023",
+   "q": "Slovo „los“ môže označovať zviera aj lístok do lotérie. Čo platí o týchto dvoch významoch?",
+   "opts": [
+    "Ide o polysémiu, významy sú príbuzné.",
+    "Ide o prenesený význam podľa podobnosti.",
+    "Ide o homonymá, majú rôzny pôvod a nesúvisia.",
+    "Ide o synonymá, lebo majú rovnaký tvar."
+   ]
+  },
+  {
+   "id": "sj-lex-b2-030",
+   "q": "V ktorej vete je cudzie slovo použité správne?",
+   "opts": [
+    "Jej efektívny kostým na pódiu zaujal všetkých divákov.",
+    "Efektívne triedenie odpadu nám ušetrilo polovicu času.",
+    "Večerné šaty boli príliš efektívne na obyčajnú návštevu.",
+    "Tá sukňa bola mimoriadne efektívna a pútala pohľady."
+   ]
+  },
+  {
+   "id": "sj-lex-b2-035",
+   "q": "Ktoré slovo nepatrí do slovotvornej rodiny slova „kvet“?",
+   "opts": [
+    "kvitnúť",
+    "kvetnatý",
+    "kvitancia",
+    "kvetináč"
+   ]
+  },
+  {
+   "id": "sj-lex-b2-039",
+   "q": "V ktorom spojení vzniklo prenesené pomenovanie na základe podobnosti (metafora)?",
+   "opts": [
+    "celá škola oslavovala",
+    "vypiť tri poháre",
+    "prečítať celého Kukučína",
+    "ucho hrnca"
+   ]
+  }
+ ]
+}

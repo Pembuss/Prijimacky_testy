@@ -1,0 +1,191 @@
+{
+ "en-reading-b2-028": {
+  "ans": "b",
+  "how": "source",
+  "src": "passage text",
+  "evidence": "derived from attached passage",
+  "note": ""
+ },
+ "en-reading-b2-029": {
+  "ans": "b",
+  "how": "source",
+  "src": "passage text",
+  "evidence": "derived from attached passage",
+  "note": ""
+ },
+ "en-reading-b2-030": {
+  "ans": "a",
+  "how": "source",
+  "src": "passage text",
+  "evidence": "derived from attached passage",
+  "note": ""
+ },
+ "en-reading-b2-031": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage text",
+  "evidence": "derived from attached passage",
+  "note": ""
+ },
+ "en-reading-b2-032": {
+  "ans": "b",
+  "how": "source",
+  "src": "passage text",
+  "evidence": "derived from attached passage",
+  "note": ""
+ },
+ "en-reading-b2-033": {
+  "ans": "b",
+  "how": "source",
+  "src": "passage text",
+  "evidence": "derived from attached passage",
+  "note": ""
+ },
+ "en-reading-b2-034": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage text",
+  "evidence": "derived from attached passage",
+  "note": ""
+ },
+ "en-reading-b2-035": {
+  "ans": "b",
+  "how": "source",
+  "src": "passage text",
+  "evidence": "derived from attached passage",
+  "note": ""
+ },
+ "en-reading-b2-036": {
+  "ans": "c",
+  "how": "source",
+  "src": "passage text",
+  "evidence": "derived from attached passage",
+  "note": ""
+ },
+ "en-reading-b2-037": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage text",
+  "evidence": "derived from attached passage",
+  "note": ""
+ },
+ "en-reading-b2-038": {
+  "ans": "c",
+  "how": "source",
+  "src": "passage text",
+  "evidence": "derived from attached passage",
+  "note": ""
+ },
+ "en-reading-b2-039": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage text",
+  "evidence": "derived from attached passage",
+  "note": ""
+ },
+ "en-reading-b2-040": {
+  "ans": "a",
+  "how": "source",
+  "src": "passage text",
+  "evidence": "derived from attached passage",
+  "note": ""
+ },
+ "en-reading-b2-041": {
+  "ans": "c",
+  "how": "source",
+  "src": "passage text",
+  "evidence": "derived from attached passage",
+  "note": ""
+ },
+ "en-reading-b2-042": {
+  "ans": "c",
+  "how": "source",
+  "src": "passage text",
+  "evidence": "derived from attached passage",
+  "note": ""
+ },
+ "en-reading-b2-043": {
+  "ans": "a",
+  "how": "source",
+  "src": "passage text",
+  "evidence": "derived from attached passage",
+  "note": ""
+ },
+ "en-reading-b2-044": {
+  "ans": "c",
+  "how": "source",
+  "src": "passage text",
+  "evidence": "derived from attached passage",
+  "note": ""
+ },
+ "en-reading-b2-045": {
+  "ans": "a",
+  "how": "source",
+  "src": "passage text",
+  "evidence": "derived from attached passage",
+  "note": ""
+ },
+ "en-reading-b2-046": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "9 s / 3 = 3 km; text: \"divide by three: the result is the distance in kilometres\"",
+  "note": ""
+ },
+ "en-reading-b2-047": {
+  "ans": "b",
+  "how": "source",
+  "src": "passage text",
+  "evidence": "derived from attached passage",
+  "note": ""
+ },
+ "en-reading-b2-048": {
+  "ans": "b",
+  "how": "source",
+  "src": "passage text",
+  "evidence": "derived from attached passage",
+  "note": ""
+ },
+ "en-reading-b2-049": {
+  "ans": "b",
+  "how": "source",
+  "src": "passage text",
+  "evidence": "derived from attached passage",
+  "note": ""
+ },
+ "en-reading-b2-050": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage text",
+  "evidence": "derived from attached passage",
+  "note": ""
+ },
+ "en-reading-b2-051": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage text",
+  "evidence": "derived from attached passage",
+  "note": ""
+ },
+ "en-reading-b2-052": {
+  "ans": "a",
+  "how": "source",
+  "src": "passage text",
+  "evidence": "derived from attached passage",
+  "note": ""
+ },
+ "en-reading-b2-053": {
+  "ans": "c",
+  "how": "source",
+  "src": "passage text",
+  "evidence": "derived from attached passage",
+  "note": ""
+ },
+ "en-reading-b2-054": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage text",
+  "evidence": "derived from attached passage",
+  "note": ""
+ }
+}

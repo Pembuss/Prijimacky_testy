@@ -1,0 +1,184 @@
+{
+ "en-vocab-b2-001": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "call off = cancel",
+  "note": "Cambridge/Oxford vracali 403, nebolo mozne overit"
+ },
+ "en-vocab-b2-002": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "get over = recover from",
+  "note": "Cambridge/Oxford vracali 403, nebolo mozne overit"
+ },
+ "en-vocab-b2-003": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wiktionary.org/wiki/work_out",
+  "evidence": "I can't work these instructions out.",
+  "note": ""
+ },
+ "en-vocab-b2-004": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "run out of = have none left",
+  "note": "Cambridge/Oxford vracali 403, nebolo mozne overit"
+ },
+ "en-vocab-b2-005": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "hand in = submit",
+  "note": "Cambridge/Oxford vracali 403, nebolo mozne overit"
+ },
+ "en-vocab-b2-006": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "take off = leave the ground",
+  "note": "Cambridge/Oxford vracali 403, nebolo mozne overit"
+ },
+ "en-vocab-b2-007": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "turn up = increase volume",
+  "note": "Cambridge/Oxford vracali 403, nebolo mozne overit"
+ },
+ "en-vocab-b2-008": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wiktionary.org/wiki/take_effect",
+  "evidence": "The new regulations will take effect once they are approved",
+  "note": ""
+ },
+ "en-vocab-b2-009": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "strong coffee",
+  "note": "Cambridge/Oxford vracali 403, nebolo mozne overit"
+ },
+ "en-vocab-b2-010": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "fast asleep",
+  "note": "Cambridge/Oxford vracali 403, nebolo mozne overit"
+ },
+ "en-vocab-b2-011": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wiktionary.org/wiki/carry_out",
+  "evidence": "the rebuilding which is now being carried out",
+  "note": "carry out an investigation je standardna kolokacia; make/take/set nie"
+ },
+ "en-vocab-b2-012": {
+  "ans": "c",
+  "how": "rule",
+  "src": "",
+  "evidence": "make a discovery; noun",
+  "note": ""
+ },
+ "en-vocab-b2-013": {
+  "ans": "c",
+  "how": "rule",
+  "src": "",
+  "evidence": "his willingness; noun of willing",
+  "note": ""
+ },
+ "en-vocab-b2-014": {
+  "ans": "c",
+  "how": "rule",
+  "src": "",
+  "evidence": "il- before l: illegal",
+  "note": ""
+ },
+ "en-vocab-b2-015": {
+  "ans": "d",
+  "how": "rule",
+  "src": "",
+  "evidence": "ir- before r: irresponsible",
+  "note": ""
+ },
+ "en-vocab-b2-016": {
+  "ans": "d",
+  "how": "rule",
+  "src": "",
+  "evidence": "competitor = person who competes",
+  "note": ""
+ },
+ "en-vocab-b2-017": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "opposite of useful = useless",
+  "note": "Cambridge/Oxford vracali 403, nebolo mozne overit"
+ },
+ "en-vocab-b2-018": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "have an effect on (noun)",
+  "note": "Cambridge/Oxford vracali 403, nebolo mozne overit"
+ },
+ "en-vocab-b2-019": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "affect = verb",
+  "note": "Cambridge/Oxford vracali 403, nebolo mozne overit"
+ },
+ "en-vocab-b2-020": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "economical = saving money; economic = relating to economy",
+  "note": "economical vs economic: len economical sedi; Cambridge/Oxford vracali 403, nebolo mozne overit"
+ },
+ "en-vocab-b2-021": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "sensible = reasonable; takes umbrella",
+  "note": "Cambridge/Oxford vracali 403, nebolo mozne overit"
+ },
+ "en-vocab-b2-022": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wiktionary.org/wiki/historic",
+  "evidence": "having importance or significance in history",
+  "note": ""
+ },
+ "en-vocab-b2-023": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "raise your hand (transitive)",
+  "note": "Cambridge/Oxford vracali 403, nebolo mozne overit"
+ },
+ "en-vocab-b2-024": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "rob a bank; steal takes object stolen",
+  "note": "Cambridge/Oxford vracali 403, nebolo mozne overit"
+ },
+ "en-vocab-b2-025": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "remind me to",
+  "note": "Cambridge/Oxford vracali 403, nebolo mozne overit"
+ },
+ "en-vocab-b2-026": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "could hardly hear = almost not",
+  "note": "Cambridge/Oxford vracali 403, nebolo mozne overit"
+ }
+}

@@ -1,0 +1,314 @@
+{
+ "pack": "en-reading-b2-1",
+ "cat": "en",
+ "passages": {
+  "en-reading-b2:p1": "The octopus has long been famous for being clever. In one aquarium, staff were puzzled when fish kept disappearing from a tank at night. Eventually a camera showed the culprit: an octopus from a neighbouring tank was climbing out, eating the fish and then returning home before morning. Scientists have also seen octopuses unscrew jar lids and carry coconut shells to use as portable shelters. This is surprising, because an octopus lives only a few years and usually never meets its parents, so every young one has to learn everything alone. Another oddity is that about two thirds of its neurons are found in its arms, not in its head. Some researchers therefore suggest that each arm can make simple decisions by itself.",
+  "en-reading-b2:p2": "In 1941, a Swiss engineer called George de Mestral went for a walk in the mountains with his dog. When they got home, he found that small, spiky seed cases, known as burrs, had stuck to his trousers and to the dog's fur. Most people would simply have thrown them away, but de Mestral looked at them under a microscope. He saw that each burr was covered with tiny hooks that caught on loops of fabric. After years of experiments, he managed to copy this natural system with two strips of material, one covered with hooks and the other with soft loops. At first, manufacturers laughed at the idea. Today, however, this kind of fastener is used on shoes and bags, and even in spacecraft.",
+  "en-reading-b2:p3": "Living on the International Space Station is not as relaxing as it may look in photographs. Because there is almost no gravity, an astronaut's muscles and bones weaken quickly. To fight this, every crew member must exercise for about two hours a day, using special machines with straps that hold the body in place. Sleeping is also unusual. Astronauts sleep in small cabins, fastened to the wall in a sleeping bag, otherwise they would float around and bump into equipment. As the station circles the Earth about sixteen times a day, the crew could see sixteen sunrises in every twenty-four hours, so the windows of the sleeping areas are covered to keep it dark. Food is another challenge: crumbs are dangerous because they can float into machines or eyes, so many meals are eaten from sealed packets.",
+  "en-reading-b2:p4": "To: Ms Novak\nSubject: Science project\n\nDear Ms Novak,\nI am writing about the science project that is due on Friday. My partner, Daniel, has been ill since Monday, so we have not been able to finish the experiment together. I have taken the measurements on my own, but we planned to present the results as a pair, and I do not think it would be fair to Daniel to present without him. Would it be possible to move our presentation to next Wednesday? In the meantime, I will write the report and send it to you by Friday as planned, so that you can see we have not been wasting time. I am sorry for any inconvenience this may cause.\nYours sincerely,\nEva",
+  "en-reading-b2:p5": "SATURDAY BIKE DOCTOR\nIs your bike making strange noises? Does the chain keep falling off? Bring it to the old bus depot behind the library on the first Saturday of every month, between 9 a.m. and 1 p.m. Our volunteers will check your brakes, tyres and gears free of charge. You only pay for new parts, and we sell those at cost price, so we make no profit. Children under twelve must come with an adult. We are unable to repair electric bikes, because they need special tools. If you would like to learn how to fix your own bike, ask for one of our short lessons, which start every hour. Places are limited, so please arrive early.",
+  "en-reading-b2:p6": "Mia: We have to choose a topic for the history presentation. I was thinking about castles.\nJack: Hmm, everybody will choose castles. Our teacher said that last year she got six presentations about them.\nMia: True. What about something more unusual, like the history of school lunches?\nJack: That sounds funny, but where would we find the information? I doubt there are many books about it.\nMia: We could interview our grandparents. They would remember what they ate at school.\nJack: Good point! And we could compare their menus with ours. It would be original, and we would learn something about daily life in the past.\nMia: Great. Shall I ask Ms Bell if it is allowed?\nJack: Yes, but let's prepare a short plan first, so she can see that we are serious.",
+  "en-reading-b2:p7": "By the time Lena realised the fog was coming in, it was already too late. Ten minutes earlier she had been able to see the whole valley; now she could hardly see her own boots. She stopped walking, as her father had always taught her. 'Panic is the real danger,' he used to say. She took out her phone, but there was no signal, so she looked at the map she had put in her backpack that morning. The path, she remembered, followed a stream. If she could hear running water, she would be on the right track. She stood still and listened. At first there was only silence, but then, faintly, to her left, she heard it. Slowly, step by step, she moved towards the sound, and half an hour later she saw the lights of the mountain hut shining through the white mist.",
+  "en-reading-b2:p8": "Many marathon runners talk about 'hitting the wall'. It usually happens around the thirty-kilometre mark, when the body has used up most of its stored energy. Suddenly, the legs feel heavy, the mind becomes foggy and every step seems to need enormous effort. Experienced runners know that the wall is not a mystery but a matter of planning. They do not start too fast, since that burns energy too early. They also take small amounts of sugary drinks or gels during the race instead of waiting until they feel tired, because by then it is often too late to recover. Beginners often believe that the wall is a sign that they are not fit enough, but even professionals can suffer from it if they make mistakes in pacing.",
+  "en-reading-b2:p9": "Many students feel sleepy in the afternoon and blame their lessons, but the real cause may be much simpler: they have not drunk enough water. The human body is about sixty per cent water, and even a small loss can affect how we think. In one study, pupils who drank a glass of water before a test did slightly better than those who did not. However, researchers warn that the results should be treated carefully, as the study involved only a small group. Doctors do not recommend a fixed number of glasses for everyone, because how much you need depends on your size, the weather and how active you are. A good habit is to keep a bottle of water on your desk and take small sips throughout the day."
+ },
+ "questions": [
+  {
+   "id": "en-reading-b2-001",
+   "pid": "en-reading-b2:p1",
+   "q": "What is the best title for the text?",
+   "opts": [
+    "Dangerous animals of the deep sea",
+    "Why octopuses live for a short time",
+    "Clever behaviour of the octopus",
+    "How to keep fish in an aquarium"
+   ]
+  },
+  {
+   "id": "en-reading-b2-002",
+   "pid": "en-reading-b2:p1",
+   "q": "Who had been taking the fish from the tank?",
+   "opts": [
+    "An octopus from another tank",
+    "A camera that fell into the water",
+    "A member of the aquarium staff",
+    "A larger fish in the same tank"
+   ]
+  },
+  {
+   "id": "en-reading-b2-003",
+   "pid": "en-reading-b2:p1",
+   "q": "Why does the writer find the octopus's intelligence surprising?",
+   "opts": [
+    "It spends its whole life inside an aquarium",
+    "It lives only briefly and learns without any teacher",
+    "It can survive for days outside the water",
+    "Its brain is bigger than that of most mammals"
+   ]
+  },
+  {
+   "id": "en-reading-b2-004",
+   "pid": "en-reading-b2:p2",
+   "q": "What gave de Mestral the idea for his invention?",
+   "opts": [
+    "The tiny hooks on the seed cases",
+    "A new type of microscope",
+    "The loops of fabric on his trousers",
+    "The soft fur of his dog"
+   ]
+  },
+  {
+   "id": "en-reading-b2-005",
+   "pid": "en-reading-b2:p2",
+   "q": "In the text, the phrase 'caught on' is closest in meaning to",
+   "opts": [
+    "fastened firmly onto",
+    "became very popular with",
+    "was understood by",
+    "was noticed by"
+   ]
+  },
+  {
+   "id": "en-reading-b2-006",
+   "pid": "en-reading-b2:p2",
+   "q": "What does the text suggest about de Mestral?",
+   "opts": [
+    "He disliked walking in the mountains",
+    "He wanted to sell his idea to the army",
+    "He was already a famous inventor in 1941",
+    "He studied something that other people ignored"
+   ]
+  },
+  {
+   "id": "en-reading-b2-007",
+   "pid": "en-reading-b2:p3",
+   "q": "What is the main idea of the text?",
+   "opts": [
+    "Exercise machines are the most important equipment on the station",
+    "Space food is far more interesting than the meals we eat on Earth",
+    "Weightlessness creates problems that need special solutions",
+    "Astronauts have too little free time because of their daily exercise"
+   ]
+  },
+  {
+   "id": "en-reading-b2-008",
+   "pid": "en-reading-b2:p3",
+   "q": "Why must astronauts exercise every day?",
+   "opts": [
+    "To stop their muscles and bones from weakening",
+    "To keep warm inside the cold space station",
+    "To prepare their bodies for the return to the Earth's gravity",
+    "To get tired enough to fall asleep in their cabins"
+   ]
+  },
+  {
+   "id": "en-reading-b2-009",
+   "pid": "en-reading-b2:p3",
+   "q": "Which statement is NOT supported by the text?",
+   "opts": [
+    "The windows in the sleeping areas are covered",
+    "Loose crumbs can cause trouble on the station",
+    "Astronauts sleep better in space than they do on Earth",
+    "Astronauts attach themselves to the wall when sleeping"
+   ]
+  },
+  {
+   "id": "en-reading-b2-010",
+   "pid": "en-reading-b2:p4",
+   "q": "Why is Eva writing to Ms Novak?",
+   "opts": [
+    "To ask for help with the measurements",
+    "To ask for a later date for the presentation",
+    "To complain about the partner she was given",
+    "To tell her that the experiment has failed"
+   ]
+  },
+  {
+   "id": "en-reading-b2-011",
+   "pid": "en-reading-b2:p4",
+   "q": "What does Eva promise to do by Friday?",
+   "opts": [
+    "Present the results alone",
+    "Visit Daniel at home",
+    "Send the written report",
+    "Repeat the experiment"
+   ]
+  },
+  {
+   "id": "en-reading-b2-012",
+   "pid": "en-reading-b2:p4",
+   "q": "How would you describe Eva's tone in the e-mail?",
+   "opts": [
+    "Angry and demanding",
+    "Nervous and confused",
+    "Careless and relaxed",
+    "Polite and responsible"
+   ]
+  },
+  {
+   "id": "en-reading-b2-013",
+   "pid": "en-reading-b2:p5",
+   "q": "What do customers have to pay for?",
+   "opts": [
+    "Replacement parts only",
+    "The work of the volunteers",
+    "Entry to the old bus depot",
+    "The short lessons"
+   ]
+  },
+  {
+   "id": "en-reading-b2-014",
+   "pid": "en-reading-b2:p5",
+   "q": "What does 'at cost price' mean in the text?",
+   "opts": [
+    "For half the price that ordinary bicycle shops usually charge",
+    "For the price of one repair together with one short lesson",
+    "For a price that each customer chooses and pays himself",
+    "For the same amount that the organisers paid for the parts"
+   ]
+  },
+  {
+   "id": "en-reading-b2-015",
+   "pid": "en-reading-b2:p5",
+   "q": "Who would be refused help at the Bike Doctor?",
+   "opts": [
+    "A woman whose electric bike has a flat battery",
+    "A boy of thirteen who comes alone with faulty brakes",
+    "A girl who wants to join a lesson at eleven o'clock",
+    "A man with a loose chain who arrives at 12:30"
+   ]
+  },
+  {
+   "id": "en-reading-b2-016",
+   "pid": "en-reading-b2:p6",
+   "q": "What do Mia and Jack finally decide to do?",
+   "opts": [
+    "Write a short book based on interviews with their grandparents",
+    "Prepare a presentation about school lunches in the past",
+    "Ask their teacher to describe the school menus she remembers",
+    "Give a presentation on the history of castles in their region"
+   ]
+  },
+  {
+   "id": "en-reading-b2-017",
+   "pid": "en-reading-b2:p6",
+   "q": "Why does Jack not want to choose castles?",
+   "opts": [
+    "There is not enough information about castles in books",
+    "Too many other pupils will probably choose them",
+    "Castles are boring and old-fashioned for a modern audience",
+    "Ms Bell has forbidden that topic for this year's class"
+   ]
+  },
+  {
+   "id": "en-reading-b2-018",
+   "pid": "en-reading-b2:p6",
+   "q": "Why does Jack suggest preparing a plan before asking Ms Bell?",
+   "opts": [
+    "He thinks that Mia has not yet made up her mind about it",
+    "He would like to change the topic after a few weeks",
+    "He is afraid that Ms Bell will forget the topic they chose",
+    "He wants to show the teacher that the idea is serious"
+   ]
+  },
+  {
+   "id": "en-reading-b2-019",
+   "pid": "en-reading-b2:p7",
+   "q": "In the text, 'on the right track' means",
+   "opts": [
+    "walking on a railway line",
+    "staying close to her father",
+    "going in the correct direction",
+    "moving faster than before"
+   ]
+  },
+  {
+   "id": "en-reading-b2-020",
+   "pid": "en-reading-b2:p7",
+   "q": "Why did Lena stop walking when the fog came?",
+   "opts": [
+    "She heard a strange noise coming from the left side of the path",
+    "She had lost her map somewhere in the thick white fog",
+    "She wanted to rest for a while after a long and tiring climb",
+    "She remembered her father's advice about staying calm"
+   ]
+  },
+  {
+   "id": "en-reading-b2-021",
+   "pid": "en-reading-b2:p7",
+   "q": "What helped Lena most to find her way?",
+   "opts": [
+    "Her knowledge that the path ran beside a stream",
+    "The signal on her mobile phone",
+    "The lights of the hut seen from a distance",
+    "Her father's voice calling from the hut"
+   ]
+  },
+  {
+   "id": "en-reading-b2-022",
+   "pid": "en-reading-b2:p8",
+   "q": "What is the main message of the text?",
+   "opts": [
+    "Only inexperienced beginners ever have to deal with hitting the wall",
+    "The wall is a mystery that sports science is unable to explain",
+    "Hitting the wall can often be prevented by careful planning",
+    "Sugary drinks and gels are harmful for serious long-distance runners"
+   ]
+  },
+  {
+   "id": "en-reading-b2-023",
+   "pid": "en-reading-b2:p8",
+   "q": "In the last sentence, 'pacing' refers to",
+   "opts": [
+    "the speed at which a runner moves during the race",
+    "the distance between the runner and the finish line",
+    "the amount of time a runner spends on training before a race",
+    "the length of each step that a runner takes during the race"
+   ]
+  },
+  {
+   "id": "en-reading-b2-024",
+   "pid": "en-reading-b2:p8",
+   "q": "Why do experienced runners drink sugary drinks before they feel tired?",
+   "opts": [
+    "They want to run faster than all the other competitors in the race",
+    "The drinks help them to start the race more quickly than others",
+    "Recovery is difficult once the energy is already gone",
+    "They are not allowed to take any drinks later in the race"
+   ]
+  },
+  {
+   "id": "en-reading-b2-025",
+   "pid": "en-reading-b2:p9",
+   "q": "What is the writer's main purpose?",
+   "opts": [
+    "To suggest a simple cause of afternoon tiredness and give advice",
+    "To prove that school lessons are far too long for young people",
+    "To describe how doctors treat patients who have lost a lot of water",
+    "To advertise a particular brand of bottled drinking water to students"
+   ]
+  },
+  {
+   "id": "en-reading-b2-026",
+   "pid": "en-reading-b2:p9",
+   "q": "Why do researchers say the study results should be treated carefully?",
+   "opts": [
+    "The test was too difficult for them",
+    "The pupils did worse than expected",
+    "The weather was very hot that day",
+    "Only a small number of pupils took part"
+   ]
+  },
+  {
+   "id": "en-reading-b2-027",
+   "pid": "en-reading-b2:p9",
+   "q": "Which of the following statements is NOT supported by the text?",
+   "opts": [
+    "Drinking water before a test may help pupils to concentrate a little",
+    "Everybody needs the same number of glasses of water a day",
+    "The amount of water a person needs varies from one person to another",
+    "Tiredness in the afternoon can sometimes be caused by a lack of water"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "pack": "sj-pravopis-b2-1",
+ "cat": "sj",
+ "passages": {
+  "sj-pravopis-b2:p1": "V sobotu sme sa vybrali na výlet do Slovenského raja. Chodník viedol popri potoku, cez drevené rebríky a úzke lávky. Kamaráti Tomáš a Mirka sa bály výšky, ale nakoniec zvládli aj najstrmší úsek. Na vrchole sme si pochutili na chlebe s maslom a pili sme čaj z termosky.",
+  "sj-pravopis-b2:p2": "Pekár vstal skoro ráno, rozkrojil chlieb a rozhodol sa upiecť koláče. Po obede zazvonil zvonček a pred pekárňou čakali traja malí zákazníci."
+ },
+ "questions": [
+  {
+   "id": "sj-pravopis-b2-001",
+   "pid": "sj-pravopis-b2:p1",
+   "q": "Ktoré slovo v texte je napísané nesprávne?",
+   "opts": [
+    "drevené",
+    "bály",
+    "Kamaráti",
+    "pochutili"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-005",
+   "pid": "sj-pravopis-b2:p2",
+   "q": "Prečo sa v texte píše „traja malí zákazníci“, a nie „traja malý zákazníci“?",
+   "opts": [
+    "Slovo malí je v 4. páde množného čísla, v ktorom majú prídavné mená koncovku -í.",
+    "Po dlhej slabike sa podľa rytmického zákona v koncovke zvyčajne píše dlhé -í.",
+    "Prídavné mená vzoru pekný majú v množnom čísle koncovku -í aj pri neživotných menách.",
+    "Ide o mužský rod životný v nominatíve množného čísla, ktorý má koncovku -í."
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-008",
+   "q": "Ktoré slovo sa píše s y po spoluhláske b?",
+   "opts": [
+    "bicykel",
+    "bizón",
+    "biskup",
+    "obyvateľ"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-009",
+   "q": "V ktorom riadku sú všetky slová napísané správne?",
+   "opts": [
+    "pyšný, kopyto, pitliak, pýtať sa",
+    "pyšný, kopito, pytliak, pýtať sa",
+    "pišný, kopyto, pytliak, pýtať sa",
+    "pyšný, kopyto, pytliak, pýtať sa"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-010",
+   "q": "Ktoré slovo sa píše s y po spoluhláske v?",
+   "opts": [
+    "vitamín",
+    "vidlica",
+    "vydra",
+    "víťaz"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-016",
+   "q": "Ktorá veta je napísaná správne?",
+   "opts": [
+    "Do Košíc cestovala zo mnou.",
+    "Do Košíc cestovala vo mnou.",
+    "Do Košíc cestovala so mnou.",
+    "Do Košíc cestovala s mnou."
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-018",
+   "q": "Ktorý je správny základný (neskloňovaný) zápis čísla 125 slovom?",
+   "opts": [
+    "stodvadsaťpät",
+    "stodvadsaťpäť",
+    "sto a dvadsaťpäť",
+    "stodvadsať päť"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-021",
+   "q": "Ktorá veta je interpunkčne správna?",
+   "opts": [
+    "Povedal že príde, a odišiel.",
+    "Povedal, že príde a odišiel.",
+    "Povedal že príde a odišiel.",
+    "Povedal, že príde, a odišiel."
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-022",
+   "q": "Ktoré podstatné meno sa skloňuje podľa vzoru srdce?",
+   "opts": [
+    "okno",
+    "dievča",
+    "vysvedčenie",
+    "vajce"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-023",
+   "q": "Aký je genitív množného čísla slova mesto?",
+   "opts": [
+    "mestov",
+    "miest",
+    "mestí",
+    "miesta"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-027",
+   "q": "Aký druh zámena je slovo „ktorú“ vo vete „Kniha, ktorú som čítal, bola napínavá“?",
+   "opts": [
+    "opytovacie zámeno",
+    "vzťažné zámeno",
+    "neurčité zámeno",
+    "ukazovacie zámeno"
+   ]
+  }
+ ]
+}

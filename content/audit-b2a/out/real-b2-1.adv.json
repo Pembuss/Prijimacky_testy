@@ -1,0 +1,236 @@
+{
+ "real-b2-001": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-002": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-003": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-004": {
+  "v": "ambiguous",
+  "sev": 1,
+  "note": "Svišť vrchovský (Marmota marmota latirostris) je tiež tatranský endemit, takže znalý žiak môže váhať; text výslovne hovorí iba o kamzíkovi tatranskom.",
+  "fix": "Nahradiť dištraktor Svišť vrchovský napr. Jeleň lesný."
+ },
+ "real-b2-005": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-006": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-007": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-008": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-009": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-010": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-011": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-012": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-013": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-014": {
+  "v": "level",
+  "sev": 1,
+  "note": "Hronsek (artikulárny kostol z 1726) je v UNESCO lokalite (8 lokalít, 2008) – kľúč správny, ale otázka je pre 14–15-ročných veľmi detailná regionálna znalosť.",
+  "fix": "Zvážiť zníženie na diff 2 alebo pridať nápovedu (stredné Slovensko, okres Banská Bystrica)."
+ },
+ "real-b2-015": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-016": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-017": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-018": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Kľúč správny (30. 5. 1918, Pittsburgh). Vo why je neštandardný tvar Pittsburghskú; slovenský názov je Pittsburská dohoda.",
+  "fix": "why: Ide o Pittsburskú dohodu z roku 1918."
+ },
+ "real-b2-019": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-020": {
+  "v": "level",
+  "sev": 1,
+  "note": "Kľúč správny (federalizácia od 1. 1. 1969 prežila normalizáciu; cenzúra, rehabilitácie sa zvrátili; viacstranícky systém sa v 1968 nezaviedol). Abstraktná téma nad rámec bežného 9. ročníka.",
+  "fix": "Zvážiť diff 3 -> iný, konkrétnejší dištraktorový set; alebo ponechať ako náročnú."
+ },
+ "real-b2-021": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-022": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-023": {
+  "v": "level",
+  "sev": 1,
+  "note": "Malá Tŕňa leží v Slovenskej tokajskej oblasti – kľúč správny, ale ide o veľmi úzku znalosť.",
+  "fix": "Zvážiť doplnenie kontextu (napr. vínna oblasť pri hranici s Maďarskom) alebo nahradiť známejšou obcou."
+ },
+ "real-b2-024": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-025": {
+  "v": "level",
+  "sev": 1,
+  "note": "Krútňava (1949) je Suchoňova opera – kľúč správny, ale poznať operných skladateľov je pre 14–15-ročných náročné.",
+  "fix": "Zvážiť zníženie náročnosti alebo pridať kontext (prvá slovenská národná opera 20. storočia)."
+ },
+ "real-b2-026": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-027": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-028": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-029": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-030": {
+  "v": "level",
+  "sev": 1,
+  "note": "Hudec sa narodil v Banskej Bystrici (1893) a navrhol Park Hotel v Šanghaji (dokončený 1934); kľúč správny, no téma je nad bežný učebnicový rozsah. Hudec je opisovaný ako maďarsko-slovenský architekt.",
+  "fix": "Ponechať, prípadne zvýšiť diff alebo pridať nápovedu."
+ },
+ "real-b2-031": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-032": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-033": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-034": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-035": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-036": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-037": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-038": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-039": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

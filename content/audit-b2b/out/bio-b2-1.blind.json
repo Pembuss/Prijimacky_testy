@@ -1,0 +1,275 @@
+{
+ "bio-b2-001": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Triceps",
+  "evidence": "The triceps is an extensor muscle of the elbow joint and an antagonist of the biceps",
+  "note": ""
+ },
+ "bio-b2-002": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Cervical_vertebrae",
+  "evidence": "It consists of 7 bones",
+  "note": ""
+ },
+ "bio-b2-003": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Ribosome",
+  "evidence": "bind to the messenger RNA molecules and use the RNA's sequence of nucleotides",
+  "note": ""
+ },
+ "bio-b2-004": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Epithelium",
+  "evidence": "Epithelium lines both the outside (skin) and the inside cavities and lumina of bodies.",
+  "note": ""
+ },
+ "bio-b2-005": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Mitral_valve",
+  "evidence": "lies between the left atrium and the left ventricle of the heart",
+  "note": ""
+ },
+ "bio-b2-006": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Pulmonary_circulation",
+  "evidence": "Oxygenated blood leaves the lungs through pulmonary veins",
+  "note": ""
+ },
+ "bio-b2-007": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Thoracic_diaphragm",
+  "evidence": "During inhalation, the diaphragm contracts and moves in the inferior direction",
+  "note": ""
+ },
+ "bio-b2-008": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Pepsin",
+  "evidence": "breaks down proteins into smaller peptides and amino acids",
+  "note": ""
+ },
+ "bio-b2-009": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Urethra",
+  "evidence": "The urethra transports urine from the bladder to the outside of the body.",
+  "note": ""
+ },
+ "bio-b2-010": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Cone_cell",
+  "evidence": "The comparison of the responses of different cone cell classes enables color vision.",
+  "note": ""
+ },
+ "bio-b2-011": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Myopia",
+  "evidence": "in front of, instead of on, the retina",
+  "note": ""
+ },
+ "bio-b2-012": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Pituitary_gland",
+  "evidence": "The pituitary gland and the hypothalamus control much of the body's endocrine system",
+  "note": ""
+ },
+ "bio-b2-013": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Uterus",
+  "evidence": "accommodates the embryonic and fetal development of one or more fertilized eggs until birth",
+  "note": ""
+ },
+ "bio-b2-014": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Virus",
+  "evidence": "replicates only inside the living cells of an organism",
+  "note": ""
+ },
+ "bio-b2-015": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/XY_sex-determination_system",
+  "evidence": "males typically have two different kinds of sex chromosomes (XY)",
+  "note": ""
+ },
+ "bio-b2-016": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "Aa x Aa -> aa = 1/4 = 25 %",
+  "note": ""
+ },
+ "bio-b2-017": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Parasitism",
+  "evidence": "one organism, the parasite, lives",
+  "note": "Kliešte uvedené ako ektoparazity."
+ },
+ "bio-b2-018": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Ovary_(botany)",
+  "evidence": "After double fertilization and ripening, the ovary becomes the fruit.",
+  "note": "sk.wikipedia: semenník = spodná rozšírená časť piestika."
+ },
+ "bio-b2-019": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Xylem",
+  "evidence": "The basic function of the xylem is to transport water upward from the roots",
+  "note": ""
+ },
+ "bio-b2-020": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Arachnid",
+  "evidence": "Arachnida includes, among others, spiders, scorpions, ticks, mites",
+  "note": ""
+ },
+ "bio-b2-021": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Fish_anatomy",
+  "evidence": "Fish have what is often described as a two-chambered heart.",
+  "note": ""
+ },
+ "bio-b2-022": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://www.nhs.uk/conditions/nosebleed/",
+  "evidence": "pinch your nose just above your nostrils for 10 to 15 minutes",
+  "note": "NHS: sit and lean forward, 10-15 minút."
+ },
+ "bio-b2-023": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://www.sja.org.uk/first-aid-advice/recovery-position/",
+  "evidence": "is not responding to you but is breathing normally",
+  "note": ""
+ },
+ "bio-b2-024": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "72/(1.8^2) = 22.2",
+  "note": ""
+ },
+ "bio-b2-025": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Nicotine",
+  "evidence": "It is highly addictive and hard to discontinue.",
+  "note": ""
+ },
+ "bio-b2-026": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Vein",
+  "evidence": "The venous valves serve to prevent regurgitation (backflow)",
+  "note": ""
+ },
+ "bio-b2-027": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Intestinal_villus",
+  "evidence": "increase the internal surface area of the intestinal walls",
+  "note": ""
+ },
+ "bio-b2-028": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Cellular_respiration",
+  "evidence": "a set of metabolic reactions and processes that take place in the cells",
+  "note": "Uvoľňuje energiu z glukózy."
+ },
+ "bio-b2-029": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Root_hair",
+  "evidence": "In roots, most water absorption happens through the root hairs.",
+  "note": ""
+ },
+ "bio-b2-030": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Central_nervous_system",
+  "evidence": "consisting primarily of the brain and the spinal cord",
+  "note": ""
+ },
+ "bio-b2-031": {
+  "ans": "b",
+  "how": "rule",
+  "src": "",
+  "evidence": "A moist+20C: 9; B moist+5C: 1; C dry+20C: 0",
+  "note": "logic from passage/stem"
+ },
+ "bio-b2-032": {
+  "ans": "c",
+  "how": "rule",
+  "src": "",
+  "evidence": "",
+  "note": "logic from passage/stem"
+ },
+ "bio-b2-033": {
+  "ans": "b",
+  "how": "rule",
+  "src": "",
+  "evidence": "light not varied in experiment",
+  "note": "logic from passage/stem"
+ },
+ "bio-b2-034": {
+  "ans": "d",
+  "how": "rule",
+  "src": "",
+  "evidence": "",
+  "note": "logic from passage/stem"
+ },
+ "bio-b2-035": {
+  "ans": "d",
+  "how": "rule",
+  "src": "",
+  "evidence": "",
+  "note": "logic from passage/stem"
+ },
+ "bio-b2-036": {
+  "ans": "c",
+  "how": "rule",
+  "src": "",
+  "evidence": "",
+  "note": "logic from passage/stem"
+ },
+ "bio-b2-037": {
+  "ans": "c",
+  "how": "rule",
+  "src": "",
+  "evidence": "",
+  "note": "logic from passage/stem"
+ },
+ "bio-b2-038": {
+  "ans": "d",
+  "how": "rule",
+  "src": "",
+  "evidence": "",
+  "note": "logic from passage/stem"
+ },
+ "bio-b2-039": {
+  "ans": "d",
+  "how": "rule",
+  "src": "",
+  "evidence": "",
+  "note": "logic from passage/stem"
+ }
+}

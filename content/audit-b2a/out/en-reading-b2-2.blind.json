@@ -1,0 +1,191 @@
+{
+ "en-reading-b2-028": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage",
+  "evidence": "most of the 200 teenagers chose paper",
+  "note": ""
+ },
+ "en-reading-b2-029": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wiktionary.org/wiki/tempt (Cambridge/Oxford returned 403)",
+  "evidence": "a tablet constantly tempts you to check your messages; tempt = \"to entice\"",
+  "note": ""
+ },
+ "en-reading-b2-030": {
+  "ans": "a",
+  "how": "source",
+  "src": "passage",
+  "evidence": "It's which is better for a particular purpose",
+  "note": ""
+ },
+ "en-reading-b2-031": {
+  "ans": "?",
+  "how": "source",
+  "src": "passage",
+  "evidence": "usual way: ear directly on chest; he then rolled paper into a tube",
+  "note": "Ambiguous: a (first instrument he used) and c (usual method before) both defensible; text does not state what he used first for this patient."
+ },
+ "en-reading-b2-032": {
+  "ans": "c",
+  "how": "source",
+  "src": "passage",
+  "evidence": "he felt uncomfortable about doing it in the usual way",
+  "note": ""
+ },
+ "en-reading-b2-033": {
+  "ans": "c",
+  "how": "source",
+  "src": "passage",
+  "evidence": "he could hear her heartbeat more clearly than ever before",
+  "note": ""
+ },
+ "en-reading-b2-034": {
+  "ans": "c",
+  "how": "source",
+  "src": "passage",
+  "evidence": "Because thermals form mainly over land, storks avoid crossing wide seas",
+  "note": ""
+ },
+ "en-reading-b2-035": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage",
+  "evidence": "glide upwards on them with very little effort",
+  "note": ""
+ },
+ "en-reading-b2-036": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage",
+  "evidence": "some young storks now stop in Spain... food at rubbish dumps. This is changing the habits",
+  "note": "Generalisation but best of options."
+ },
+ "en-reading-b2-037": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage",
+  "evidence": "night trains were only for adventurous backpackers",
+  "note": ""
+ },
+ "en-reading-b2-038": {
+  "ans": "c",
+  "how": "source",
+  "src": "passage",
+  "evidence": "the train swayed and made a rhythmic clacking noise. Then... that very noise put me to sleep",
+  "note": ""
+ },
+ "en-reading-b2-039": {
+  "ans": "a",
+  "how": "source",
+  "src": "passage",
+  "evidence": "there was no shower on board",
+  "note": ""
+ },
+ "en-reading-b2-040": {
+  "ans": "b",
+  "how": "source",
+  "src": "passage",
+  "evidence": "Soon a competition began over which class could grow the biggest pumpkin",
+  "note": ""
+ },
+ "en-reading-b2-041": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage",
+  "evidence": "Mr Horak... did not give up",
+  "note": ""
+ },
+ "en-reading-b2-042": {
+  "ans": "a",
+  "how": "source",
+  "src": "passage",
+  "evidence": "pupils now understand where food comes from",
+  "note": ""
+ },
+ "en-reading-b2-043": {
+  "ans": "a",
+  "how": "source",
+  "src": "passage",
+  "evidence": "assuming it must be the best recipe",
+  "note": ""
+ },
+ "en-reading-b2-044": {
+  "ans": "a",
+  "how": "source",
+  "src": "passage",
+  "evidence": "How long was 'not too long'? He guessed forty minutes",
+  "note": ""
+ },
+ "en-reading-b2-045": {
+  "ans": "a",
+  "how": "source",
+  "src": "passage",
+  "evidence": "nobody noticed the tiny burnt edge... except Sam",
+  "note": ""
+ },
+ "en-reading-b2-046": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "9 s / 3 = 3 km",
+  "note": ""
+ },
+ "en-reading-b2-047": {
+  "ans": "a",
+  "how": "source",
+  "src": "passage",
+  "evidence": "Light travels much faster than sound",
+  "note": ""
+ },
+ "en-reading-b2-048": {
+  "ans": "a",
+  "how": "source",
+  "src": "passage",
+  "evidence": "it jumps to the ground or to another cloud",
+  "note": "Lightning also goes cloud to cloud, so the statement is unsupported."
+ },
+ "en-reading-b2-049": {
+  "ans": "a",
+  "how": "source",
+  "src": "passage",
+  "evidence": "prepare a one-minute speech from any book or film",
+  "note": ""
+ },
+ "en-reading-b2-050": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage",
+  "evidence": "if you would rather stay behind the scenes (helpers for scenery, costumes, lighting)",
+  "note": ""
+ },
+ "en-reading-b2-051": {
+  "ans": "b",
+  "how": "source",
+  "src": "passage",
+  "evidence": "No singing is necessary",
+  "note": "Reassurance purpose; b is the only reasonable option."
+ },
+ "en-reading-b2-052": {
+  "ans": "b",
+  "how": "source",
+  "src": "passage",
+  "evidence": "I read with interest the article in last month's issue",
+  "note": ""
+ },
+ "en-reading-b2-053": {
+  "ans": "c",
+  "how": "source",
+  "src": "passage",
+  "evidence": "teachers talk to each other, so that we do not get four big tasks on the same day",
+  "note": ""
+ },
+ "en-reading-b2-054": {
+  "ans": "a",
+  "how": "source",
+  "src": "passage",
+  "evidence": "removing it completely would be a mistake... teachers talk to each other",
+  "note": ""
+ }
+}

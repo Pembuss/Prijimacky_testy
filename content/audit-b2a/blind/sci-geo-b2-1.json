@@ -1,0 +1,420 @@
+{
+ "pack": "sci-geo-b2-1",
+ "cat": "sci",
+ "passages": {
+  "sci-geo-b2:p1": "Pásmový čas sa na Zemi odvodzuje z poludníkov: každých 15° zemepisnej dĺžky zodpovedá rozdielu jednej hodiny a na východ je čas vždy väčší. Mesto Alfa leží na 15° východnej dĺžky, mesto Beta na 60° východnej dĺžky a mesto Gama na 30° západnej dĺžky. Letný čas v úlohe nezohľadňuj.",
+  "sci-geo-b2:p2": "Turistická mapa má mierku 1 : 50 000. Trasa vedie z údolia v nadmorskej výške 800 m k chate vo výške 1 400 m a na mape má dĺžku 12 cm. V údolí nameral turista teplotu vzduchu 14 °C. Predpokladaj, že teplota s výškou klesá o 0,6 °C na každých 100 m.",
+  "sci-geo-b2:p3": "Weather station Q recorded the following average monthly rainfall: January 8 mm, April 40 mm, July 112 mm and October 60 mm. The average temperature was −4 °C in January and 19 °C in July. The station lies in the temperate zone, far from the sea."
+ },
+ "questions": [
+  {
+   "id": "sci-geo-b2-001",
+   "pid": "sci-geo-b2:p1",
+   "q": "Keď je v meste Alfa 12:00, koľko hodín je v meste Beta?",
+   "opts": [
+    "14:00",
+    "09:00",
+    "16:00",
+    "15:00"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-002",
+   "pid": "sci-geo-b2:p1",
+   "q": "Keď je v meste Alfa 20:00, koľko hodín je v meste Gama?",
+   "opts": [
+    "18:00",
+    "14:00",
+    "23:00",
+    "17:00"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-003",
+   "pid": "sci-geo-b2:p1",
+   "q": "V meste Beta je 10. mája 03:00. Aký dátum a čas je práve v meste Gama?",
+   "opts": [
+    "9. mája 21:00",
+    "10. mája 09:00",
+    "9. mája 23:00",
+    "9. mája 18:00"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-004",
+   "pid": "sci-geo-b2:p2",
+   "q": "Aká je skutočná dĺžka trasy z údolia k chate?",
+   "opts": [
+    "6 km",
+    "60 km",
+    "1,2 km",
+    "600 m"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-005",
+   "pid": "sci-geo-b2:p2",
+   "q": "Iná trasa má v skutočnosti dĺžku 9 km. Akú dĺžku má na tejto mape?",
+   "opts": [
+    "18 cm",
+    "180 cm",
+    "1,8 cm",
+    "4,5 cm"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-006",
+   "pid": "sci-geo-b2:p2",
+   "q": "Aká teplota vzduchu je podľa predpokladu pri chate?",
+   "opts": [
+    "8,0 °C",
+    "10,4 °C",
+    "17,6 °C",
+    "13,4 °C"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-007",
+   "pid": "sci-geo-b2:p3",
+   "q": "Which of the four months was the wettest?",
+   "opts": [
+    "October",
+    "January",
+    "July",
+    "April"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-008",
+   "pid": "sci-geo-b2:p3",
+   "q": "How many times more rain fell in July than in January?",
+   "opts": [
+    "7 times",
+    "16 times",
+    "12 times",
+    "14 times"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-009",
+   "pid": "sci-geo-b2:p3",
+   "q": "Which statement about the station is best supported by the text?",
+   "opts": [
+    "It lies near the equator because rainfall is high in July.",
+    "Its yearly temperature range is large, as in a continental climate.",
+    "It is in the Southern Hemisphere because January is coldest.",
+    "It has no seasons because rain falls in every month."
+   ]
+  },
+  {
+   "id": "sci-geo-b2-010",
+   "q": "Ktorá rieka je najdlhšou riekou, ktorá celá preteká územím Slovenska?",
+   "opts": [
+    "Hron",
+    "Nitra",
+    "Orava",
+    "Váh"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-011",
+   "q": "Ktoré jazero je najhlbším jazerom sveta?",
+   "opts": [
+    "Bajkal",
+    "Tanganika",
+    "Horné",
+    "Ladožské"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-012",
+   "q": "Ktoré mesto je hlavným mestom Turecka?",
+   "opts": [
+    "Istanbul",
+    "Izmir",
+    "Bursa",
+    "Ankara"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-013",
+   "q": "Čo vyjadruje magnitúda zemetrasenia určená Richterovou stupnicou?",
+   "opts": [
+    "dĺžku trvania otrasov",
+    "energiu uvoľnenú v ohnisku",
+    "rozsah škôd na budovách",
+    "hĺbku ohniska pod povrchom"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-014",
+   "q": "Ktoré seizmické vlny z ohniska zemetrasenia dorazia k seizmografu ako prvé?",
+   "opts": [
+    "povrchové vlny",
+    "primárne (P) vlny",
+    "Loveove vlny",
+    "sekundárne (S) vlny"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-015",
+   "q": "Na ktorom ostrove leží činná sopka Etna?",
+   "opts": [
+    "na Sicílii",
+    "na Malte",
+    "na Sardínii",
+    "na Kréte"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-016",
+   "q": "Dve mestá sú od seba vzdialené 35 km. Aká je ich vzdialenosť na mape s mierkou 1 : 500 000?",
+   "opts": [
+    "0,7 cm",
+    "17,5 cm",
+    "7 cm",
+    "70 cm"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-017",
+   "q": "Na ktorej rovnobežke leží severný obratník (obratník Raka)?",
+   "opts": [
+    "približne 66,5° s. š.",
+    "približne 23,5° j. š.",
+    "približne 23,5° s. š.",
+    "približne 45° s. š."
+   ]
+  },
+  {
+   "id": "sci-geo-b2-018",
+   "q": "Po ktorom poludníku vedie približne medzinárodná dátumová hranica?",
+   "opts": [
+    "po 90. západnom poludníku",
+    "po nultom poludníku",
+    "po 180. poludníku",
+    "po 90. východnom poludníku"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-019",
+   "q": "Prečo sa približne každý štvrtý rok vkladá do kalendára 29. február?",
+   "opts": [
+    "Zem obehne Slnko za približne 365 dní a 6 hodín.",
+    "Zem sa otočí okolo osi za 23 hodín a 56 minút.",
+    "Os Zeme sa každé štyri roky vychýli o jeden stupeň.",
+    "Mesiac obehne Zem približne za 29,5 dňa."
+   ]
+  },
+  {
+   "id": "sci-geo-b2-020",
+   "q": "V jednom štáte sa na 1 000 obyvateľov narodilo 11 detí a zomrelo 14 ľudí. Sťahovanie zanedbaj. Čo platí?",
+   "opts": [
+    "prirodzený prírastok 3 ‰",
+    "prirodzený úbytok 25 ‰",
+    "prirodzený prírastok 25 ‰",
+    "prirodzený úbytok 3 ‰"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-021",
+   "q": "Ktoré odvetvie patrí do sekundárneho sektora hospodárstva?",
+   "opts": [
+    "cestovný ruch",
+    "chov dobytka",
+    "preprava tovaru",
+    "výroba automobilov"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-022",
+   "q": "Ktorý z uvedených štátov patril medzi šesť zakladajúcich členov Európskeho hospodárskeho spoločenstva z roku 1957?",
+   "opts": [
+    "Dánsko",
+    "Taliansko",
+    "Írsko",
+    "Španielsko"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-023",
+   "q": "Do ktorej rieky ústi rieka Nitra?",
+   "opts": [
+    "do Ipľa",
+    "do Hrona",
+    "do Moravy",
+    "do Váhu"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-024",
+   "q": "Ktorá oceánska priehlbina je najhlbšia na svete?",
+   "opts": [
+    "Jávska priekopa",
+    "Kurilská priekopa",
+    "Portorikánska priekopa",
+    "Marianska priekopa"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-025",
+   "q": "Západné pobrežie Nórska má v zime oveľa miernejšie podnebie než pobrežie Labradoru v Kanade na podobnej rovnobežke. Čo to najlepšie vysvetľuje?",
+   "opts": [
+    "Nórsko leží oveľa bližšie k rovníku než Labrador, a preto je teplejšie.",
+    "Teplý Golfský prúd a západné vetry prinášajú teplejší vzduch.",
+    "Nórsko dostáva v zime viac slnečného žiarenia ako Labrador.",
+    "Studený Labradorský prúd otepľuje pobrežie Nórska zo severu."
+   ]
+  },
+  {
+   "id": "sci-geo-b2-026",
+   "q": "Ktoré dva oceány spája Panamský prieplav?",
+   "opts": [
+    "Atlantický a Tichý",
+    "Atlantický a Indický",
+    "Indický a Tichý",
+    "Tichý a Severný ľadový"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-027",
+   "q": "Ktorý proces najlepšie vysvetľuje vznik Himalájí?",
+   "opts": [
+    "činnosť ľadovcov počas mladších treťohôr",
+    "opakované sopečné výbuchy na pevnine a sopečný popol",
+    "rozchádzanie dvoch dosiek na dne oceánu",
+    "zrážka indickej a eurázijskej litosférickej dosky"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-028",
+   "q": "Aké počasie prináša v lete zvyčajne oblasť vysokého tlaku vzduchu (anticyklóna)?",
+   "opts": [
+    "jasné a pokojné počasie s malou oblačnosťou",
+    "silné búrky s prudkým dažďom a krúpami",
+    "prudký vietor a rýchle zmeny počasia",
+    "trvalé zamračené počasie s mrholením"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-029",
+   "q": "Which sea lies between the Italian Peninsula and the Balkan Peninsula?",
+   "opts": [
+    "The Adriatic Sea",
+    "The Aegean Sea",
+    "The Tyrrhenian Sea",
+    "The Baltic Sea"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-030",
+   "q": "What is the capital city of New Zealand?",
+   "opts": [
+    "Wellington",
+    "Sydney",
+    "Auckland",
+    "Christchurch"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-031",
+   "q": "What is the capital city of Switzerland?",
+   "opts": [
+    "Zurich",
+    "Basel",
+    "Bern",
+    "Geneva"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-032",
+   "q": "Which is the largest island in the world?",
+   "opts": [
+    "Borneo",
+    "Madagascar",
+    "New Guinea",
+    "Greenland"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-033",
+   "q": "The Great Barrier Reef lies off the coast of which country?",
+   "opts": [
+    "Australia",
+    "Brazil",
+    "South Africa",
+    "the Philippines"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-034",
+   "q": "A long period with much less rainfall than normal is called a ......",
+   "opts": [
+    "monsoon",
+    "drought",
+    "flood",
+    "blizzard"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-035",
+   "q": "What do we call a line on a weather map that joins places with equal atmospheric pressure?",
+   "opts": [
+    "a contour line",
+    "an isobar",
+    "a meridian",
+    "an isotherm"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-036",
+   "q": "Granite and basalt are examples of which type of rock?",
+   "opts": [
+    "metamorphic",
+    "sedimentary",
+    "organic",
+    "igneous"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-037",
+   "q": "In which layer of the atmosphere is the ozone layer found?",
+   "opts": [
+    "the exosphere",
+    "the troposphere",
+    "the stratosphere",
+    "the mesosphere"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-038",
+   "q": "Which mountain range forms most of the border between France and Spain?",
+   "opts": [
+    "The Carpathians",
+    "The Apennines",
+    "The Pyrenees",
+    "The Alps"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-039",
+   "q": "Which canal, opened in 1869, connects the Mediterranean Sea with the Red Sea?",
+   "opts": [
+    "The Corinth Canal",
+    "The Suez Canal",
+    "The Panama Canal",
+    "The Kiel Canal"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-040",
+   "q": "Two tectonic plates are moving away from each other. What type of plate boundary is this?",
+   "opts": [
+    "transform",
+    "divergent",
+    "convergent",
+    "collision"
+   ]
+  }
+ ]
+}

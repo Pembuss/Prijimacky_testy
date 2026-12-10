@@ -1,0 +1,282 @@
+{
+ "sci-geo-b2-001": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "Beta-Alfa=(60-15)/15=3 h -> 12:00+3h=15:00",
+  "note": ""
+ },
+ "sci-geo-b2-002": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "Gama-Alfa=(-30-15)/15=-3 h -> 20:00-3h=17:00",
+  "note": ""
+ },
+ "sci-geo-b2-003": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "Gama-Beta=(-30-60)/15=-6 h -> 10.5. 03:00-6h = 9.5. 21:00",
+  "note": ""
+ },
+ "sci-geo-b2-004": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "12 cm*50000=600000 cm = 6 km",
+  "note": ""
+ },
+ "sci-geo-b2-005": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "9 km=900000 cm /50000 = 18 cm",
+  "note": ""
+ },
+ "sci-geo-b2-006": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "14-0.6*(1400-800)/100 = 10.4",
+  "note": ""
+ },
+ "sci-geo-b2-008": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "112/8=14",
+  "note": ""
+ },
+ "sci-geo-b2-016": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "35 km=3500000 cm /500000 = 7 cm",
+  "note": ""
+ },
+ "sci-geo-b2-020": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "11-14 = -3 promile -> prirodzeny ubytok 3 promile",
+  "note": ""
+ },
+ "sci-geo-b2-007": {
+  "ans": "d",
+  "how": "rule",
+  "src": "passage",
+  "evidence": "July 112 mm is the max of 8/40/112/60",
+  "note": ""
+ },
+ "sci-geo-b2-009": {
+  "ans": "c",
+  "how": "rule",
+  "src": "passage",
+  "evidence": "Jan -4 C and Jul 19 C = 23 C range (text-based); other options contradict text/facts",
+  "note": ""
+ },
+ "sci-geo-b2-010": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Váh",
+  "evidence": "\"najdlhšia slovenská rieka\" (403 km)",
+  "note": "zdroj výslovne neuvádza \"celá na území SR\""
+ },
+ "sci-geo-b2-011": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Lake_Baikal",
+  "evidence": "\"the deepest lake in the world\"",
+  "note": ""
+ },
+ "sci-geo-b2-012": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Ankara",
+  "evidence": "\"Ankara is the capital city of Turkey.\"",
+  "note": ""
+ },
+ "sci-geo-b2-013": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Seismic_magnitude_scales",
+  "evidence": "\"approximately related to the released seismic energy\"",
+  "note": ""
+ },
+ "sci-geo-b2-014": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/P_wave",
+  "evidence": "\"are the first signal from an earthquake to arrive\"",
+  "note": ""
+ },
+ "sci-geo-b2-015": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Mount_Etna",
+  "evidence": "\"an active stratovolcano on the east coast of Sicily, Italy\"",
+  "note": ""
+ },
+ "sci-geo-b2-017": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Tropic_of_Cancer",
+  "evidence": "\"23.43579°) north of the Equator\"",
+  "note": ""
+ },
+ "sci-geo-b2-018": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/International_Date_Line",
+  "evidence": "\"roughly following the 180.0° line of longitude\"",
+  "note": ""
+ },
+ "sci-geo-b2-019": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Leap_year",
+  "evidence": "365-dňový rok \"is shorter than a tropical year by almost six hours\"",
+  "note": ""
+ },
+ "sci-geo-b2-021": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Secondary_sector_of_the_economy",
+  "evidence": "\"Examples include textile production, car manufacturing, and handicraft.\"",
+  "note": ""
+ },
+ "sci-geo-b2-022": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/European_Economic_Community",
+  "evidence": "\"six founding members: Belgium, France, Italy, Luxembourg, the Netherlands and West Germany\"",
+  "note": ""
+ },
+ "sci-geo-b2-023": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Nitra_(rieka)",
+  "evidence": "\"Je ľavostranný prítok Váhu, kam sa vlieva pri obci Komoča.\"",
+  "note": ""
+ },
+ "sci-geo-b2-024": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Mariana_Trench",
+  "evidence": "\"the deepest oceanic trench on Earth\"",
+  "note": ""
+ },
+ "sci-geo-b2-025": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/North_Atlantic_Current",
+  "evidence": "\"winds rather than ocean currents\" sú hlavnou príčinou rozdielu zimnej klímy",
+  "note": "Možnosť c (prúd a západné vetry) je jediná správna; zdroj zdôrazňuje vetry viac ako Golfský prúd."
+ },
+ "sci-geo-b2-026": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Panama_Canal",
+  "evidence": "\"connects the Caribbean Sea in the Atlantic Ocean with the Pacific Ocean\"",
+  "note": ""
+ },
+ "sci-geo-b2-027": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Himalayas",
+  "evidence": "\"uplifted after the collision of the Indian tectonic plate with the Eurasian plate\"",
+  "note": ""
+ },
+ "sci-geo-b2-028": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Anticyclone",
+  "evidence": "\"High pressure systems in the temperate latitudes generally bring warm weather in summer.\"",
+  "note": "jasná obloha je typická pre tlakovú výš"
+ },
+ "sci-geo-b2-029": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Adriatic_Sea",
+  "evidence": "\"separating the Italian Peninsula from the Balkan Peninsula\"",
+  "note": ""
+ },
+ "sci-geo-b2-030": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Wellington",
+  "evidence": "\"The city has served as New Zealand's capital since 1865.\"",
+  "note": ""
+ },
+ "sci-geo-b2-031": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Bern",
+  "evidence": "\"is the de facto capital of Switzerland\"",
+  "note": "ústava hlavné mesto neurčuje (Bern je federálne mesto)"
+ },
+ "sci-geo-b2-032": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Greenland",
+  "evidence": "\"It is the world's largest island\"",
+  "note": ""
+ },
+ "sci-geo-b2-033": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Great_Barrier_Reef",
+  "evidence": "\"off the coast of Queensland, Australia\"",
+  "note": ""
+ },
+ "sci-geo-b2-034": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Drought",
+  "evidence": "\"a period of drier-than-normal conditions\"",
+  "note": ""
+ },
+ "sci-geo-b2-035": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Contour_line",
+  "evidence": "\"a line of equal or constant pressure on a graph, plot, or map\"",
+  "note": ""
+ },
+ "sci-geo-b2-036": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Igneous_rock",
+  "evidence": "\"Basalt is the most common extrusive igneous rock.\" (žula je medzi intruzívnymi)",
+  "note": ""
+ },
+ "sci-geo-b2-037": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Ozone_layer",
+  "evidence": "\"mainly found in the lower portion of the stratosphere\"",
+  "note": ""
+ },
+ "sci-geo-b2-038": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Pyrenees",
+  "evidence": "\"The main crest mostly forms a political divide between the states of Spain and France.\"",
+  "note": ""
+ },
+ "sci-geo-b2-039": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Suez_Canal",
+  "evidence": "\"connecting the Mediterranean Sea to the Red Sea through the Isthmus of Suez\" (1869)",
+  "note": ""
+ },
+ "sci-geo-b2-040": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Divergent_boundary",
+  "evidence": "\"between two tectonic plates that are moving away from each other\"",
+  "note": ""
+ }
+}

@@ -1,0 +1,416 @@
+{
+ "pack": "sj-pravopis-b2-1",
+ "cat": "sj",
+ "passages": {
+  "sj-pravopis-b2:p1": "V sobotu sme sa vybrali na výlet do Slovenského raja. Chodník viedol popri potoku, cez drevené rebríky a úzke lávky. Kamaráti Tomáš a Mirka sa bály výšky, ale nakoniec zvládli aj najstrmší úsek. Na vrchole sme si pochutili na chlebe s maslom a pili sme čaj z termosky.",
+  "sj-pravopis-b2:p2": "Pekár vstal skoro ráno, rozkrojil chlieb a rozhodol sa upiecť koláče. Po obede zazvonil zvonček a pred pekárňou čakali traja malí zákazníci."
+ },
+ "questions": [
+  {
+   "id": "sj-pravopis-b2-001",
+   "pid": "sj-pravopis-b2:p1",
+   "q": "Ktoré slovo v texte je napísané nesprávne?",
+   "opts": [
+    "drevené",
+    "bály",
+    "Kamaráti",
+    "pochutili"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-002",
+   "pid": "sj-pravopis-b2:p1",
+   "q": "Podľa ktorého vzoru sa skloňuje podstatné meno chlieb (v texte tvar chlebe)?",
+   "opts": [
+    "hrdina",
+    "chlap",
+    "dub",
+    "stroj"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-003",
+   "pid": "sj-pravopis-b2:p1",
+   "q": "V ktorom páde je v texte tvar potoku v spojení „popri potoku“?",
+   "opts": [
+    "akuzatív (4. pád)",
+    "datív (3. pád)",
+    "lokál (6. pád)",
+    "genitív (2. pád)"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-004",
+   "pid": "sj-pravopis-b2:p2",
+   "q": "Ktoré sloveso v texte je nedokonavé?",
+   "opts": [
+    "čakali",
+    "vstal",
+    "zazvonil",
+    "rozhodol sa"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-005",
+   "pid": "sj-pravopis-b2:p2",
+   "q": "Prečo sa v texte píše „traja malí zákazníci“, a nie „traja malý zákazníci“?",
+   "opts": [
+    "Slovo malí je v 4. páde množného čísla, v ktorom majú prídavné mená koncovku -í.",
+    "Po dlhej slabike sa podľa rytmického zákona v koncovke zvyčajne píše dlhé -í.",
+    "Prídavné mená vzoru pekný majú v množnom čísle koncovku -í aj pri neživotných menách.",
+    "Ide o mužský rod životný v nominatíve množného čísla, ktorý má koncovku -í."
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-006",
+   "pid": "sj-pravopis-b2:p2",
+   "q": "Aký slovný druh je v texte slovo traja?",
+   "opts": [
+    "neurčité zámeno",
+    "prídavné meno",
+    "radová číslovka",
+    "základná číslovka"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-007",
+   "q": "V ktorom spojení je pravopisná chyba?",
+   "opts": [
+    "krásne ženy",
+    "múdrý chlapec",
+    "cudzí človek",
+    "dlhý chodník"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-008",
+   "q": "Ktoré slovo sa píše s y po spoluhláske b?",
+   "opts": [
+    "bicykel",
+    "bizón",
+    "biskup",
+    "obyvateľ"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-009",
+   "q": "V ktorom riadku sú všetky slová napísané správne?",
+   "opts": [
+    "pyšný, kopyto, pitliak, pýtať sa",
+    "pyšný, kopito, pytliak, pýtať sa",
+    "pišný, kopyto, pytliak, pýtať sa",
+    "pyšný, kopyto, pytliak, pýtať sa"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-010",
+   "q": "Ktoré slovo sa píše s y po spoluhláske v?",
+   "opts": [
+    "vitamín",
+    "vidlica",
+    "vydra",
+    "víťaz"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-011",
+   "q": "Ktoré slovo sa píše s ä?",
+   "opts": [
+    "meter",
+    "medveď",
+    "pamäť",
+    "mesiac"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-012",
+   "q": "Označ slovo s pravopisnou chybou.",
+   "opts": [
+    "pätnásť",
+    "zvečšiť",
+    "svätý",
+    "zmäknúť"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-013",
+   "q": "Ktoré slovo je napísané nesprávne?",
+   "opts": [
+    "nož",
+    "kôra",
+    "vôňa",
+    "stôl"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-014",
+   "q": "Ako sa spisovne vyslovuje slovo odtiaľ?",
+   "opts": [
+    "[otdiaľ]",
+    "[ottiaľ]",
+    "[odiaľ]",
+    "[odtiaľ]"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-015",
+   "q": "Doplň správne predložky: Pochádza ... Žiliny a býva ... Vranove.",
+   "opts": [
+    "z – vo",
+    "z – v",
+    "zo – v",
+    "zo – vo"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-016",
+   "q": "Ktorá veta je napísaná správne?",
+   "opts": [
+    "Do Košíc cestovala zo mnou.",
+    "Do Košíc cestovala vo mnou.",
+    "Do Košíc cestovala so mnou.",
+    "Do Košíc cestovala s mnou."
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-017",
+   "q": "Ktoré slová v názve „ministerstvo zdravotníctva slovenskej republiky“ sa píšu s veľkým začiatočným písmenom?",
+   "opts": [
+    "Ministerstvo, Zdravotníctva, Slovenskej, Republiky",
+    "Ministerstvo, Slovenskej, Republiky",
+    "Ministerstvo, Slovenskej",
+    "Ministerstvo, Zdravotníctva, Slovenskej"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-018",
+   "q": "Ktorý je správny základný (neskloňovaný) zápis čísla 125 slovom?",
+   "opts": [
+    "stodvadsaťpät",
+    "stodvadsaťpäť",
+    "sto a dvadsaťpäť",
+    "stodvadsať päť"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-019",
+   "q": "Ktoré slovo je napísané správne?",
+   "opts": [
+    "reštaurácia",
+    "reštavrácia",
+    "reštaurasia",
+    "restaurácia"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-020",
+   "q": "Ktorú vetu s porovnaním napísal žiak správne?",
+   "opts": [
+    "Je vyšší, ako jeho brat.",
+    "Je vyšší, ako, jeho brat.",
+    "Je vyšší ako jeho brat.",
+    "Je vyšší ako, jeho brat."
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-021",
+   "q": "Ktorá veta je interpunkčne správna?",
+   "opts": [
+    "Povedal že príde, a odišiel.",
+    "Povedal, že príde a odišiel.",
+    "Povedal že príde a odišiel.",
+    "Povedal, že príde, a odišiel."
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-022",
+   "q": "Ktoré podstatné meno sa skloňuje podľa vzoru srdce?",
+   "opts": [
+    "okno",
+    "dievča",
+    "vysvedčenie",
+    "vajce"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-023",
+   "q": "Aký je genitív množného čísla slova mesto?",
+   "opts": [
+    "mestov",
+    "miest",
+    "mestí",
+    "miesta"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-024",
+   "q": "Doplň správny tvar: Rozprávali sme sa o našom ... (hrdina).",
+   "opts": [
+    "hrdine",
+    "hrdinu",
+    "hrdinovi",
+    "hrdinom"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-025",
+   "q": "Aký je inštrumentál množného čísla slova dub?",
+   "opts": [
+    "dubmi",
+    "dubami",
+    "dubmy",
+    "dubi"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-026",
+   "q": "Doplň správny tvar: V triede je päť ... (okno).",
+   "opts": [
+    "okno",
+    "okna",
+    "okien",
+    "okná"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-027",
+   "q": "Aký druh zámena je slovo „ktorú“ vo vete „Kniha, ktorú som čítal, bola napínavá“?",
+   "opts": [
+    "opytovacie zámeno",
+    "vzťažné zámeno",
+    "neurčité zámeno",
+    "ukazovacie zámeno"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-028",
+   "q": "Doplň správny tvar zámena: Bol som u ... na návšteve (on).",
+   "opts": [
+    "ho",
+    "jeho",
+    "mu",
+    "neho"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-029",
+   "q": "Ktorá z uvedených číslovok je násobná?",
+   "opts": [
+    "tretina",
+    "traja",
+    "tretí",
+    "trikrát"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-030",
+   "q": "Doplň správny tvar číslovky: Bez ... minút šesť.",
+   "opts": [
+    "piatych",
+    "päť",
+    "piatich",
+    "piat"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-031",
+   "q": "Ktorá dvojica slovies je v poradí nedokonavé – dokonavé?",
+   "opts": [
+    "otvoriť – zatvoriť",
+    "vstať – vstávať",
+    "volať – zavolať",
+    "kúpiť – kupovať"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-032",
+   "q": "Ktorý tvar je v podmieňovacom spôsobe minulom?",
+   "opts": [
+    "prišiel by som",
+    "budem prichádzať",
+    "bol by som prišiel",
+    "som prišiel"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-033",
+   "q": "Ktorá veta obsahuje sloveso v trpnom rode?",
+   "opts": [
+    "Okno bolo rozbité loptou.",
+    "Mama varila obed.",
+    "Chlapec rozbil okno loptou.",
+    "Žiaci písali test."
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-034",
+   "q": "Vetu „Mama upiekla koláč.“ pretvorte do trpného rodu.",
+   "opts": [
+    "Koláč bol upečený mama.",
+    "Koláč bola upečená mamou.",
+    "Koláč bol upečený mamou.",
+    "Koláč sa upiekol mamou."
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-035",
+   "q": "Aký je druhý stupeň prídavného mena veľký?",
+   "opts": [
+    "väčší",
+    "najväčší",
+    "veľkší",
+    "veľkejší"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-036",
+   "q": "Ktoré slovo pomenúva vykonávateľa činnosti a je odvodené od slovesa plávať?",
+   "opts": [
+    "plavec",
+    "plavidlo",
+    "plavba",
+    "plavky"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-037",
+   "q": "Ktoré podstatné meno je odvodené od prídavného mena?",
+   "opts": [
+    "stolár",
+    "pekáreň",
+    "chodník",
+    "dobrota"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-038",
+   "q": "Ktoré slovo vzniklo predponou aj príponou súčasne?",
+   "opts": [
+    "brehový",
+    "pobrežie",
+    "zabehnúť",
+    "bežec"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-039",
+   "q": "Ktorý tvar je rozkazovací spôsob 2. osoby množného čísla slovesa robiť?",
+   "opts": [
+    "robili",
+    "robíte",
+    "robme",
+    "robte"
+   ]
+  },
+  {
+   "id": "sj-pravopis-b2-040",
+   "q": "Ktorý zápis priamej reči je správny?",
+   "opts": [
+    "Mama povedala: „Poď domov!“",
+    "Mama povedala: „Poď domov“!",
+    "Mama povedala „Poď domov!“",
+    "Mama povedala, „Poď domov!“"
+   ]
+  }
+ ]
+}

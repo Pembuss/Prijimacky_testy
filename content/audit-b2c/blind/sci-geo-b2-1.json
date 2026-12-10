@@ -1,0 +1,27 @@
+{
+ "pack": "sci-geo-b2-1",
+ "cat": "sci",
+ "passages": {},
+ "questions": [
+  {
+   "id": "sci-geo-b2-013",
+   "q": "Čo vyjadruje magnitúda zemetrasenia?",
+   "opts": [
+    "energiu uvoľnenú v ohnisku",
+    "dĺžku trvania otrasov",
+    "hĺbku ohniska pod povrchom",
+    "rozsah škôd na budovách"
+   ]
+  },
+  {
+   "id": "sci-geo-b2-022",
+   "q": "Ktorý z uvedených štátov patril medzi šesť zakladajúcich členov Európskeho hospodárskeho spoločenstva z roku 1957?",
+   "opts": [
+    "Írsko",
+    "Dánsko",
+    "Španielsko",
+    "Taliansko"
+   ]
+  }
+ ]
+}

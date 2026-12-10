@@ -1,0 +1,101 @@
+# Existujúce texty na čítanie (začiatky)
+bio:p1: Pri športovaní srdce bije rýchlejšie, pretože svaly potrebujú viac kyslíka a živín. Krv ich k svalom privádza 
+bio:p2: V malom jazere žijú riasy, perloočky, plotice a šťuka. Riasy využívajú svetlo na tvorbu organických látok, per
+bio:p3: Námorníci na dlhých plavbách v minulosti často ochoreli na skorbut. Prejavoval sa krvácaním ďasien a slabosťou
+bio:p4: Hnedá farba očí je dominantná nad modrou. Alelu pre hnedé oči označíme H, alelu pre modré oči h. Otec má genot
+bio:p5: Pri silnom krvácaní z rany na ruke si zachránca rýchlo nasadil jednorazové rukavice, ranu prekryl čistou gázou
+bio:p6: The human heart is a muscular organ about the size of a fist. It has four chambers: two atria at the top and t
+civ:p1: Obec je základnou jednotkou územnej samosprávy. Obyvatelia obce si vo voľbách volia starostu a poslancov obecn
+civ:p2: Inflácia znamená dlhodobý rast všeobecnej cenovej hladiny. Ak ceny rastú, no mzdy ostávajú rovnaké, za rovnakú
+civ:p3: Phishing je podvod, pri ktorom sa útočník tvári ako dôveryhodná firma alebo banka. Pošle správu s odkazom na f
+civ:p4: In a democracy, power is shared among three branches of government. The legislature makes laws, the executive 
+civ:p5: The Olympic Games began in ancient Greece more than two thousand years ago, in a place called Olympia. They we
+civ:p6: Not everything you read online is true. Some websites publish shocking headlines just to get more clicks, even
+en-reading:p1: Hi Tom, Greetings from Brighton! We arrived on Saturday, and the weather has been terrible so far. It rained a
+en-reading:p2: In recent years, more and more people in big cities have started keeping bees on the roofs of their buildings.
+en-reading:p3: SCHOOL LIBRARY - NEW OPENING HOURS. From 1 October the library will be open from 8:00 to 16:00 on Mondays, Wed
+en-reading:p4: Lucy had been practising the piano for months, but she still felt sick when she thought about the school conce
+en-reading:p5: Anna: Are you coming to Sam's party on Saturday? Ben: I'd love to, but I have a football match in the morning,
+en-reading:p6: The village of Orchard Hill lies in a green valley between two forests. There is only one shop, which also wor
+en-reading:p7: My first week as a vegetarian. I decided to stop eating meat after watching a documentary about farms. On Mond
+en-reading:p8: How to make a paper boat. First, take a rectangular sheet of paper and fold it in half from top to bottom. Nex
+en-reading:p9: A 12-year-old boy from Leeds has been praised for rescuing a neighbour's dog from a frozen pond. Harry Collins
+en-reading:p10: I read 'The Last Lighthouse' in just two days, and I couldn't put it down. The story follows a girl called Mia
+en-reading:p11: Dear Emma, Thank you for your invitation to stay with you in August! I'd love to come, but there is a small pr
+en-reading:p12: Many people think that camels store water in their humps, but this is not true. The humps are actually full of
+en-reading:p13: SUMMER ENGLISH CAMP in Cornwall! Are you between 12 and 16? Come and spend two weeks by the sea! In the mornin
+en-reading:p14: When Oliver found an old wallet on the pavement, he looked around, but nobody was nearby. Inside there were fi
+en-reading:p15: My grandfather is seventy-eight years old, but he behaves like a much younger man. Every morning he gets up at
+en-reading:p16: A new cycle path will open next month between Greenfield and the town centre. The 6-kilometre path, which cost
+en-reading:p17: Dear Sir or Madam, I am writing to complain about the pair of trainers I bought from your website on 3 March. 
+en-reading:p18: Chess is more than a game for the pupils at Riverside School. Since the school started a chess club two years 
+en-reading:p19: Day three of our trip to Edinburgh, and my legs are killing me! This morning we climbed Arthur's Seat, an old 
+en-reading:p20: Every year, millions of plastic bottles end up in the oceans. Scientists say that a bottle can take hundreds o
+en-reading:p21: Assistant: Good morning. Can I help you? Customer: Yes, please. I bought this jacket here last Saturday, but i
+en-reading:p22: Mr Evans had taught history at the same school for thirty years. On his last day, the students surprised him i
+en-reading:p23: The Science Museum in our town reopened last week after being closed for a year. The building has been complet
+en-reading:p24: Hi Mum, Just a quick message to say that I'll be late tonight. Mr Clarke has asked the football team to stay a
+en-reading:p25: The film 'Mountain Rescue' is not original, but it is great fun to watch. It tells the story of two brothers w
+en-reading:p26: Teenagers need between eight and ten hours of sleep each night, but many get far less. One reason is that duri
+en-reading:p27: LOST: a small brown backpack. I lost it on Tuesday afternoon on bus 14 between the sports centre and the main 
+en-reading:p28: Every evening, a fox visited the garden of an old woman called Mrs Hill. At first she was frightened and chase
+en-reading:p29: Tips for a successful job interview. Firstly, find out as much as you can about the company before you go. Sec
+en-reading:p30: In Japan, many schools do not have cleaners. Instead, pupils clean their classrooms, corridors and even toilet
+mat:p1: The morning bus from Žilina to Martin leaves at 8:15 and arrives at 9:00. The distance between the two towns i
+mat:p2: Recipe for pancakes (for 4 people): 200 g of flour, 3 eggs, 500 ml of milk and 40 g of sugar. Mix everything t
+mat:p3: In a class of 24 students, one third walk to school and one quarter come by bus. The remaining students come e
+mat:p4: Peter wrote four tests, each of them out of 25 points. He scored 14, 18, 16 and 20 points.
+mat:p5: Obdĺžniková záhrada má rozmery 18 m a 12 m a je dookola oplotená. Tretinu jej plochy zaberajú zemiaky, štvrtin
+mat:p6: Mária vyšla z domu o 9:30 na bicykli a išla stálou rýchlosťou 18 km/h. K jazeru dorazila za 40 minút. Pri jaze
+mat:p7: A swimming pool has the shape of a cuboid. It is 25 m long, 10 m wide and 2 m deep.
+mat:p8: In a school shop a notebook costs €2.40 and a pack of 5 notebooks costs €10. A pen costs €0.80, but if you buy
+mat:p9: V škole je 150 žiakov, z toho 60 % tvoria chlapci. Futbal hrá polovica chlapcov a tretina dievčat.
+real:p1: Veľká Morava bola v 9. storočí jedným z prvých veľkých slovanských štátov v strednej Európe a zasahovala aj na
+real:p2: Čičmany sú obec v Strážovských vrchoch, známa drevenicami s bielymi ornamentmi na tmavom dreve. Ornamenty maľo
+real:p3: Banská Štiavnica patrila v stredoveku k najvýznamnejším banským mestám Uhorska. Ťažilo sa tu striebro a zlato.
+real:p4: Ľudovít Štúr sa narodil v Uhrovci a patril k vedúcim osobnostiam slovenského národného obrodenia. V roku 1843 
+real:p5: Fašiangy sú obdobím zábav a veselíc, ktoré sa začína po Troch kráľoch a trvá do Popolcovej stredy. Konali sa v
+real:p6: Bratislava is the capital of Slovakia and lies on the Danube, close to the borders with Austria and Hungary. A
+real:p7: In Slovakia, the main Christmas celebration takes place on 24 December, on Christmas Eve. The family sits down
+real:p8: Spiš Castle is one of the largest castle complexes in Central Europe. It stands on a hill above the town of Sp
+real:p9: Slovakia has given the world several inventors. Štefan Banič, a Slovak living in the USA, designed a parachute
+sci-chemfyz:p1: Žiak mal v miske zmes železných pilín, piesku a kuchynskej soli. Najprv k zmesi priblížil magnet, ktorý z nej 
+sci-chemfyz:p3: Žiak zostavil jednoduchý elektrický obvod z batérie, spínača a žiarovky. Po zapnutí spínača žiarovka svietila.
+sci-chemfyz:p4: Maya placed a lit candle on a plate and covered it with a glass jar. After a few seconds the flame went out. S
+sci-chemfyz:p2: Tom has two blocks, one made of wood and one of iron. Each block has a volume of 100 cm³. The wooden block has
+sci-geo:p1: Slovensko leží v strednej Európe a hraničí s piatimi štátmi. Na severe susedí s Poľskom, na juhu s Maďarskom, 
+sci-geo:p2: Meteorológ zapísal údaje o štyroch mestách. Mesto A: priemerná teplota v januári −2 °C, v júli 22 °C, ročný úh
+sci-geo:p3: Turistická mapa má mierku 1 : 50 000. Chata A a chata B sú od seba na mape vzdialené 8 cm. Chata C je od chaty
+sci-geo:p4: The Earth rotates once around its axis in about 24 hours, which causes day and night. It also travels around t
+sci-geo:p5: Tropical rainforests grow close to the equator, where it is warm and wet all year round. They cover only a sma
+sci-geo:p6: Ropa, zemný plyn a uhlie sa nazývajú fosílne palivá. Vznikali počas miliónov rokov z odumretých organizmov, pr
+sci-geo:p7: Dunaj je po Volge druhou najdlhšou riekou Európy. Pramení v Čiernom lese v Nemecku a ústi do Čierneho mora. Pr
+sj-lex:p8: Moja babka z Oravy vždy hovorila, že ráno je múdrejšie večera. Keď sme sa s bratom pred skúškou trápili s učiv
+sj-lex:p3: Keď Mišo dostal z diktátu päťku, vzal si to k srdcu. Do konca týždňa sedel nad knihami a nedal si pokoj. Tried
+sj-lex:p5: Naša škola oslávila sto rokov od založenia a vedenie pripravilo slávnostný program. Prejavy trvali tak dlho, ž
+sj-lex:p4: Netopiere sa často mylne považujú za hlodavce. V skutočnosti patria do samostatného radu cicavcov, ktorý je s 
+sj-lex:p6: Rieka po týždni dažďov vystúpila z brehov. Voda zaplavila záhrady aj pivnice, no obyvatelia dediny neklesli na
+sj-lex:p2: Mnohí rodičia tvrdia, že deti dnes trávia príliš veľa času pred obrazovkami. Učiteľka Jana však pri pozorovaní
+sj-lex:p1: Starý Jozef býval celý život stolárom. Keď mu pred rokom ochoreli ruky, predal dielňu a väčšinu času trávi na 
+sj-lex:p7: V stredoveku si remeselníci v mestách zakladali cechy. Cech určoval, kto môže vykonávať dané remeslo, aké prav
+sj-literatura:p1: Večer sa skláňa nad tichým poľom, stojím tu sám so svojím bôľom. Vietor mi nesie tvoj dávny hlas, spomínam na 
+sj-literatura:p2: Marek stál pri okne a pozeral, ako sused už po tretí raz zametá dvor, hoci na ňom nebolo ani lístka. „Zasa sa 
+sj-literatura:p3: Vrabec sa pochválil, že on by hravo zdvihol aj najťažšiu vetvu. Keď mu havran podal tenkú halúzku, vrabec ju n
+sj-literatura:p4: Jeseň je maliar s mokrým štetcom, maľuje listy dozlata a dočervena. Ráno sa vlečie ako unavený starec, večer s
+sj-literatura:p5: RICHARD: (nahnevane) Kto mi zasa zjedol koláč? ANNA: (nevinne) Ja určite nie. RICHARD: A čo to máš na brade? A
+sj-literatura:p6: Hovorí sa, že na kopci nad dedinou kedysi stál hrad zlého pána. Keď ľuďom odopieral chlieb, zem sa zachvela a 
+sj-literatura:p7: Babka Zuzana nikdy nič nevyhodila. V komore mala škatuľky od zápaliek, gombíky, kúsky vlny aj pokrivené klince
+sj-literatura:p8: Ešte som tu, ešte dýcham, ešte vidím, ešte viem, že za každou horou, riekou čaká na mňa nový deň.
+sj-pravopis:p1: Včera sme boli s bratom v mestkej knižnici. Požičali sme si zaujímavé knihi o živočíchoch a rastlinách. Brat c
+sj-pravopis:p2: Ach, aký krásny deň! Rýchlo som obliekol novú bundu a vybehol som von. Pred domom už čakali kamaráti, ale nikt
+sj-pravopis:p3: Janko a Marienka sa vybrali s dedkom na trh. Kúpili si jablká, hrušky a veľký koláč s makom. Dedko zaplatil pä
+sj-pravopis:p4: Včera sme na výlete videli vodopád, ktorý padal z vysokej skaly. Cestou domov sme stretli horského záchranára,
+sj-pravopis:p5: Zajtra ráno vstanem skoro, lebo pôjdeme na huby. Oco už pripravil košíky. Včera lialo, takže lesy budú plné hú
+sj-pravopis:p6: Do mesta prišiel cirkus ktorý sme dlho očakávali. Sedeli sme v prvom rade a pozerali sme na šikovných artistov
+sj-skladba:p1: Večerný les sa ticho ukladal na spánok. Zlatý lúč slnka sa kĺzal po mokrých listoch. Nad potokom sa vznášala h
+sj-skladba:p2: Starý rybár včera pomaly zahadzoval sieť do jazera.
+sj-skladba:p3: Ak zajtra neprší, pôjdeme na výlet. Mama pripravila obed a otec zbalil batohy. Je to dobrý nápad.
+sj-skladba:p4: Vietor si pospevoval v korunách stromov. Na stanici som čakal na vlak celú večnosť. Jej hlas znel ako striebor
+sj-skladba:p5: Vážená pani riaditeľka, žiadam Vás o uvoľnenie môjho syna Petra Nováka z vyučovania dňa 12. marca z dôvodu náv
+sj-skladba:p6: Včera ráno som zaspal. Vybehol som z domu bez raňajok a dobehol na zastávku v poslednej chvíli. Autobus však p
+sj-skladba:p7: Celé námestie tlieskalo. Večer sme si potom doma pustili Mozarta a dlho sme mlčky počúvali.

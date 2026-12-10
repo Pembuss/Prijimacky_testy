@@ -1,0 +1,101 @@
+# Existujúce otázky oblasti mat (100). NOVÉ otázky nesmú byť rovnaké ani takmer rovnaké (iné fakty, iné čísla, iné vety, iné témy v rámci podoblasti).
+mat-001 [text: cestovný poriadok] At what time does the return bus arrive in Žilina? => 17:20
+mat-002 [text: cestovný poriadok] What is the average speed of the morning bus? => 60 km/h
+mat-003 [text: cestovný poriadok] Tom needs 18 minutes to walk to the bus station and wants to be there 12 minutes before the morning bus leaves. At what time must he leave h => 7:45
+mat-004 [text: recept] How much flour is needed for pancakes for 10 people? => 500 g
+mat-005 [text: recept] How much milk is needed for pancakes for 6 people? => 750 ml
+mat-006 [text: recept] How many eggs are needed for pancakes for 12 people? => 9
+mat-007 [text: zlomky] How many students walk to school? => 8
+mat-008 [text: zlomky] How many students come by bike? => 5
+mat-009 [text: zlomky] How many more students walk than come by bike? => 3
+mat-010 [text: priemer] What is the arithmetic mean of Peter's four test scores? => 17
+mat-011 [text: priemer] Peter writes a fifth test, also out of 25 points. How many points does he need to get so that the mean of all five tests is 18? => 22
+mat-012 [text: percentá] What percentage of the maximum points did Peter get in his best test? => 80%
+mat-013 [text: geometria] Aký dlhý je plot okolo záhrady? => 60 m
+mat-014 [text: geometria] Na akej ploche záhrady rastú zemiaky? => 72 m²
+mat-015 [text: geometria] Aká veľká je plocha trávnika? => 90 m²
+mat-016 [text: pohyb] Ako ďaleko je jazero od domu Márie? => 12 km
+mat-017 [text: pohyb] O koľkej sa Mária vrátila domov? => 13:10
+mat-018 [text: pohyb] Ako dlho bola Mária mimo domu? => 3 h 40 min
+mat-019 [text: objem] How many litres of water does the pool hold when it is full? => 500 000 L
+mat-020 [text: objem] A pump delivers 50 m³ of water per hour. How long does it take to fill the empty pool completely? => 10 hours
+mat-021 [text: povrch] What is the total area of the four side walls of the pool (without the bottom)? => 140 m²
+mat-022 [text: ceny] What is the lowest price for which you can buy 10 notebooks? => €20
+mat-023 [text: ceny] How much do 10 pens cost? => €6.40
+mat-024 [text: ceny] How much money do you save on each notebook when buying a pack of 5 instead of single notebooks? => €0.40
+mat-025 [text: percentá] Koľko dievčat je v škole? => 60
+mat-026 [text: zlomky] Koľko žiakov školy hrá futbal? => 65
+mat-027 [text: zlomky] Koľko žiakov školy nehrá futbal? => 85
+mat-028 [trojčlenka] Five notebooks cost €6. How much do eight notebooks cost at the same price? => €9.60
+mat-029 [trojčlenka] Auto spotrebuje 7 litrov benzínu na 100 km. Koľko litrov spotrebuje na 250 km? => 17,5 l
+mat-030 [nepriama trojčlenka] Six workers build a wall in 12 days. How many days would nine workers need if they all work at the same speed? => 8 days
+mat-031 [nepriama trojčlenka] Four pipes fill a tank in 15 hours. How long will it take six identical pipes? => 10 hours
+mat-032 [trojčlenka] Stroj vyrobí 45 fliaš za 9 minút. Koľko fliaš vyrobí za jednu hodinu? => 300
+mat-033 [nepriama trojčlenka] A cyclist riding at 20 km/h needs 3 hours for a journey. How long will the same journey take at 15 km/h? => 4 hours
+mat-034 [obvod kolesa] A wheel has a diameter of 70 cm. Using π = 22/7, how far does it travel in 10 full rotations? => 22 m
+mat-035 [obvod kolesa] Koleso má obvod 2 m. Koľko úplných otáčok urobí na dráhe 1,5 km? => 750
+mat-036 [pravouhlý trojuholník] What is the area of a right-angled triangle with legs 9 cm and 12 cm? => 54 cm²
+mat-037 [Pytagorova veta] What is the perimeter of a right-angled triangle with legs 5 cm and 12 cm? => 30 cm
+mat-038 [pravouhlý trojuholník] Pravouhlý trojuholník má preponu 10 cm a jednu odvesnu 6 cm. Aký je jeho obsah? => 24 cm²
+mat-039 [stredná priečka] In a triangle ABC, the sides are 14 cm, 10 cm and 16 cm. How long is the midsegment parallel to the side of length 16 cm? => 8 cm
+mat-040 [stredná priečka] A midsegment of a triangle is 7.5 cm long. How long is the side of the triangle parallel to it? => 15 cm
+mat-041 [počet obdĺžnikov] Koľko rôznych obdĺžnikov s celočíselnými rozmermi strán v cm má obsah 24 cm²? (Obdĺžnik so stranami 2 cm a 12 cm je rovnaký ako obdĺžnik s 1 => 4
+mat-042 [počet obdĺžnikov] How many different rectangles with whole-number side lengths (in cm) have an area of 36 cm²? A square counts as a rectangle and a 3 x 12 rec => 5
+mat-043 [počet obdĺžnikov] Among all rectangles with whole-number sides (in cm) and area 24 cm², what is the smallest possible perimeter? => 20 cm
+mat-044 [percentá] What is 15% of 240? => 36
+mat-045 [percentá] A jacket costs €80. The price is raised by 25% and later lowered by 25%. What is the final price? => €75
+mat-046 [percentá] 18 is what percentage of 72? => 25%
+mat-047 [percentá] 30 % z neznámeho čísla je 45. Aké je to číslo? => 150
+mat-048 [percentá] A coat costs €120. It is first reduced by 20% and then the reduced price is lowered by a further 10%. What is the final price? => €86.40
+mat-049 [zlomky] Calculate: 3/4 + 2/3 = => 1 5/12
+mat-050 [zlomky] Nádrž je naplnená z 1/5. Po dolití 24 litrov je naplnená z 3/5. Aký je objem celej nádrže? => 60 l
+mat-051 [desatinné čísla] Calculate: 2.4 ÷ 0.06 = => 40
+mat-052 [desatinné čísla] Calculate: 5 - 2.38 = => 2.62
+mat-053 [mocniny] Vypočítaj: 2³ · 3² = => 72
+mat-054 [mocniny] What is the value of (-2)⁴? => 16
+mat-055 [odmocniny] Štvorec má obsah 81 cm². Aký je jeho obvod? => 36 cm
+mat-056 [odmocniny] Calculate: √144 + √25 = => 17
+mat-057 [rovnice] Solve the equation: 3x - 7 = 20 => x = 9
+mat-058 [rovnice] Solve the equation: 2(x + 3) = 5x - 9 => x = 5
+mat-059 [rovnice] Vyrieš rovnicu: x/4 + 3 = 8 => x = 20
+mat-060 [nerovnice] How many positive integers x satisfy the inequality 2x - 5 < 9? => 6
+mat-061 [nerovnice] What is the largest integer x that satisfies 3x + 4 ≤ 25? => 7
+mat-062 [slovná úloha: pohyb] Two cars are 300 km apart. They drive towards each other at 70 km/h and 80 km/h at the same time. After how many hours do they meet? => 2 hours
+mat-063 [slovná úloha: pohyb] Nákladné auto ide rýchlosťou 45 km/h. Za ním je vo vzdialenosti 45 km osobné auto, ktoré ide rovnakým smerom rýchlosťou 60 km/h. Za koľko ho => 3 h
+mat-064 [slovná úloha: spoločná práca] Anna paints a fence in 6 hours and Ben paints the same fence in 3 hours. How long will they need if they work together? => 2 hours
+mat-065 [slovná úloha: spoločná práca] One pump fills a pool in 10 hours, another pump in 15 hours. How long do both pumps need together? => 6 hours
+mat-066 [slovná úloha: zmesi] Zmiešame 2 kg kávy za 12 €/kg a 3 kg kávy za 22 €/kg. Aká je cena 1 kg zmesi? => 18 €
+mat-067 [slovná úloha: zmesi] A 200 g salt solution contains 10% salt. 50 g of pure salt is added and dissolved. What percentage of salt does the new solution contain? => 28%
+mat-068 [slovná úloha: vek] A father is 4 times as old as his son. In 20 years he will be twice as old as his son. How old is the son now? => 10
+mat-069 [slovná úloha: vek] Súčet veku mamy a dcéry je 50 rokov. Mama je o 26 rokov staršia ako dcéra. Koľko rokov má dcéra? => 12
+mat-070 [NSD] What is the greatest common divisor of 48 and 36? => 12
+mat-071 [NSN] What is the lowest common multiple of 12 and 18? => 36
+mat-072 [prvočísla] Which of these numbers is a prime number? => 53
+mat-073 [NSN] Z autobusovej stanice odídu súčasne dva autobusy. Jeden odchádza každých 12 minút, druhý každých 20 minút. Po koľkých minútach odídu znova s => 60 minút
+mat-074 [deliteľnosť] Which digit can replace * so that the number 52* is divisible by 9? => 2
+mat-075 [súčet uhlov] The angles of a triangle are in the ratio 2 : 3 : 4. How large is the largest angle? => 80°
+mat-076 [súčet uhlov] Two interior angles of a triangle are 35° and 80°. How large is the exterior angle at the third vertex? => 115°
+mat-077 [uhly] Rovnoramenný trojuholník má uhol pri hlavnom vrchole 40°. Aký veľký je uhol pri základni? => 70°
+mat-078 [kruh] A circle has a radius of 7 cm. Using π = 22/7, what is its area? => 154 cm²
+mat-079 [kruh] The area of a circle is 25π cm². What is its diameter? => 10 cm
+mat-080 [kocka] A cube has a volume of 64 cm³. What is its surface area? => 96 cm²
+mat-081 [kváder] Aký je povrch kvádra s rozmermi 5 cm, 4 cm a 3 cm? => 94 cm²
+mat-082 [kváder] An aquarium is 60 cm long, 30 cm wide and 40 cm high. How many litres of water does it hold when full? => 72 L
+mat-083 [jednotky] A car drives at 90 km/h. What is its speed in m/s? => 25 m/s
+mat-084 [jednotky] Premeň: 0,35 m² = => 3 500 cm²
+mat-085 [jednotky] How many millilitres are 3 litres and 50 millilitres? => 3 050 ml
+mat-086 [súmernosť] How many axes of symmetry does a regular hexagon have? => 6
+mat-087 [súmernosť] Ktorý z týchto štvoruholníkov nemá žiadnu os súmernosti? => všeobecný rovnobežník
+mat-088 [štvoruholníky] What is the area of a trapezium with parallel sides 10 cm and 6 cm and height 5 cm? => 40 cm²
+mat-089 [štvoruholníky] The diagonals of a rhombus are 10 cm and 24 cm long. What is the perimeter of the rhombus? => 52 cm
+mat-090 [súčet uhlov] What is the sum of the interior angles of a hexagon? => 720°
+mat-091 [kombinatorika] A menu offers 3 soups, 4 main courses and 2 desserts. How many different three-course meals (one of each) can you choose? => 24
+mat-092 [kombinatorika] Koľko rôznych trojciferných čísel možno vytvoriť z číslic 1, 2, 3, ak sa každá použije práve raz? => 6
+mat-093 [kombinatorika] Five friends meet and each of them shakes hands with every other friend exactly once. How many handshakes are there in total? => 10
+mat-094 [pravdepodobnosť] A bag contains 3 red, 5 blue and 2 green balls. One ball is drawn at random. What is the probability that it is not red? => 7/10
+mat-095 [pravdepodobnosť] A fair six-sided die is rolled once. What is the probability of getting a number greater than 4 or the number 1? => 1/2
+mat-096 [postupnosti] Aký je 10. člen postupnosti 3, 7, 11, 15, ...? => 39
+mat-097 [postupnosti] What is the next number in the sequence 2, 6, 18, 54, ...? => 162
+mat-098 [aritmetický priemer] What is the arithmetic mean of the numbers 4, 7, 9 and 12? => 8
+mat-099 [aritmetický priemer] The mean of five numbers is 14. Four of them are 10, 12, 13 and 15. What is the fifth number? => 20
+mat-100 [logické úlohy] Four runners finished a race. A finished before B, C finished after B, and D finished before A. Who finished second? => A

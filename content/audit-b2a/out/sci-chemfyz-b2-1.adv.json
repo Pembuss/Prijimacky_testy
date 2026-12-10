@@ -1,0 +1,236 @@
+{
+ "sci-chemfyz-b2-001": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b2-002": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b2-003": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Stem je krkolomný (\"Čo z toho, že ... vyplýva o plyne\").",
+  "fix": "Čo vyplýva zo zhasnutia plameňa o plyne z balóna?"
+ },
+ "sci-chemfyz-b2-004": {
+  "v": "hint",
+  "sev": 1,
+  "note": "Správna možnosť b je najdlhšia a najkonkrétnejšia (64 znakov vs. ~45-52 pri dištraktoroch).",
+  "fix": "Skráť b (\"The heat melts the ice instead of warming it.\") alebo predĺž dištraktory na podobnú dĺžku."
+ },
+ "sci-chemfyz-b2-005": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b2-006": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b2-007": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b2-008": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Nemotorné znenie \"po zapojení druhého rezistora na prvom rezistore\".",
+  "fix": "Aké napätie bude na prvom rezistore po zapojení druhého rezistora?"
+ },
+ "sci-chemfyz-b2-009": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b2-010": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b2-011": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b2-012": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b2-013": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b2-014": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b2-015": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b2-016": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b2-017": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b2-018": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b2-019": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b2-020": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b2-021": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b2-022": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b2-023": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b2-024": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b2-025": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b2-026": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b2-027": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b2-028": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b2-029": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b2-030": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b2-031": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b2-032": {
+  "v": "level",
+  "sev": 2,
+  "note": "2. Newtonov zákon vo forme F=m·a (výpočet zrýchlenia) je v ŠVP (gymnázium 8-ročné) až v štandarde 5.-8. ročník, nie v časti 1.-4. ročník (ekv. ZŠ); na prijímačky z učiva 9. ročníka nevhodné. Výpočet 20/4=5 OK. (Pozn.: zadanie označilo ako 009 - v balíku je to 032; 009 je atóm sodíka, bez problému.)",
+  "fix": "Vyradiť, alebo nahradiť kvalitatívnou otázkou (väčšia výsledná sila pri rovnakej hmotnosti = väčšie zrýchlenie)."
+ },
+ "sci-chemfyz-b2-033": {
+  "v": "level",
+  "sev": 2,
+  "note": "Vzorec E_k = ½mv² je v ŠVP gymnázia až v 5.-8. ročníku; ZŠ pozná kinetickú energiu kvalitatívne. Výpočet 0,5·0,5·16=4 J OK.",
+  "fix": "Vyradiť alebo prepísať kvalitatívne (ako sa zmení E_k pri zdvojnásobení rýchlosti - to je ale tiež nad ZŠ) - radšej nahradiť úlohou o mechanickej práci/výkone."
+ },
+ "sci-chemfyz-b2-034": {
+  "v": "level",
+  "sev": 2,
+  "note": "Výpočet výsledného odporu paralelného zapojenia (1/R=1/R1+1/R2) je v ŠVP až v 5.-8. ročníku gymnázia (\"sériové a paralelné zapojenie rezistorov\"); v ZŠ iba kvalitatívne (spotrebiče za sebou a vedľa seba). Výpočet 2 Ω správny. Pozn.: v balíku je to 034; 007 je sériové zapojenie (24 Ω, 0,25 A) a pre ZŠ vhodné.",
+  "fix": "Vyradiť alebo nahradiť úlohou s Ohmovým zákonom (U=I·R) pre jeden rezistor, prípadne sériovým zapojením."
+ },
+ "sci-chemfyz-b2-035": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b2-036": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b2-037": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b2-038": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b2-039": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

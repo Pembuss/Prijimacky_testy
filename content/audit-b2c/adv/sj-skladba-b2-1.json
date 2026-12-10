@@ -1,0 +1,54 @@
+{
+ "pack": "sj-skladba-b2-1",
+ "passages": {
+  "sj-skladba-b2:p3": "Včela zberačka, ktorá objaví bohatý zdroj nektáru, sa vráti do úľa a tancom oznámi ostatným, kde zdroj leží. Ak je zdroj blízko, tancuje v kruhu. Pri vzdialenejšom zdroji tancuje v tvare osmičky a uhol tanca prezrádza smer vzhľadom na slnko."
+ },
+ "questions": [
+  {
+   "id": "sj-skladba-b2-007",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "sj-skladba-b2:p3",
+   "q": "Ktorý znak textu najlepšie ukazuje, že ide o odborný (náučný) štýl?",
+   "opts": [
+    "Používa básnické prirovnania a zvolania.",
+    "Rozpráva príbeh včely s dialógmi postáv.",
+    "Používa expresívne a hovorové výrazy.",
+    "Vecne a presne opisuje pozorovaný jav."
+   ],
+   "correct": "d",
+   "why": "Odborný štýl je vecný, presný a objektívny, bez emocionálnych a obrazných prostriedkov."
+  },
+  {
+   "id": "sj-skladba-b2-033",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "V ktorej vete je použitá gradácia (stupňovanie)?",
+   "opts": [
+    "Vietor zosilnel, strhol sa vichor a rozpútala sa búrka.",
+    "Na lúke kvitli sedmokrásky, margarétky a ďatelina.",
+    "Dnes ráno bola veľká zima a poobede už teplo.",
+    "Včera pršalo celý deň a dnes svieti slnko."
+   ],
+   "correct": "a",
+   "why": "Výrazy vietor – vichor – búrka sú zoradené podľa rastúcej sily, čo je gradácia."
+  },
+  {
+   "id": "sj-skladba-b2-037",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Kto roku 1787 položil základy prvej kodifikácie spisovnej slovenčiny na báze západoslovenského nárečia?",
+   "opts": [
+    "Ľudovít Štúr",
+    "Ján Kollár",
+    "Anton Bernolák",
+    "Martin Hattala"
+   ],
+   "correct": "c",
+   "why": "Prvú kodifikáciu (bernolákovčinu) vypracoval Anton Bernolák, jej základy položil v roku 1787."
+  }
+ ]
+}

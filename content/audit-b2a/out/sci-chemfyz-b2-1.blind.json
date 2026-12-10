@@ -1,0 +1,275 @@
+{
+ "sci-chemfyz-b2-001": {
+  "ans": "d",
+  "how": "rule",
+  "src": "passage",
+  "evidence": "Zo sódy a kyseliny octovej vzniká CO2 (nový plyn) – chemická reakcia",
+  "note": ""
+ },
+ "sci-chemfyz-b2-002": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Law_of_conservation_of_mass",
+  "evidence": "the total mass of the reactants is equal to the total mass of the products",
+  "note": ""
+ },
+ "sci-chemfyz-b2-003": {
+  "ans": "b",
+  "how": "rule",
+  "src": "passage",
+  "evidence": "Plameň zhasol => plyn nepodporuje horenie (CO2)",
+  "note": ""
+ },
+ "sci-chemfyz-b2-004": {
+  "ans": "b",
+  "how": "rule",
+  "src": "passage",
+  "evidence": "Latent heat of fusion: heat melts ice, temperature constant (text: while the ice melted)",
+  "note": ""
+ },
+ "sci-chemfyz-b2-005": {
+  "ans": "c",
+  "how": "rule",
+  "src": "passage",
+  "evidence": "Boiling: liquid -> gas",
+  "note": ""
+ },
+ "sci-chemfyz-b2-006": {
+  "ans": "b",
+  "how": "rule",
+  "src": "reasoning",
+  "evidence": "Twice the ice needs twice the heat for melting, same burner power => longer plateau; melting point does not change",
+  "note": ""
+ },
+ "sci-chemfyz-b2-007": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "R=24 ohm, I=6/24=0.25 A",
+  "note": ""
+ },
+ "sci-chemfyz-b2-008": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "U1=0.25*12=3 V",
+  "note": ""
+ },
+ "sci-chemfyz-b2-009": {
+  "ans": "a",
+  "how": "rule",
+  "src": "definition",
+  "evidence": "Neutrálny atóm: počet elektrónov = protónové číslo = 11",
+  "note": ""
+ },
+ "sci-chemfyz-b2-010": {
+  "ans": "b",
+  "how": "rule",
+  "src": "definition",
+  "evidence": "17+18=35",
+  "note": ""
+ },
+ "sci-chemfyz-b2-011": {
+  "ans": "b",
+  "how": "rule",
+  "src": "definition",
+  "evidence": "Rovnaký počet valenčných elektrónov v skupine",
+  "note": ""
+ },
+ "sci-chemfyz-b2-012": {
+  "ans": "c",
+  "how": "computed",
+  "src": "arithmetic",
+  "evidence": "6 H2 * (1 O2 / 2 H2) = 3",
+  "note": ""
+ },
+ "sci-chemfyz-b2-013": {
+  "ans": "c",
+  "how": "rule",
+  "src": "definition",
+  "evidence": "HCl + NaOH -> NaCl + H2O",
+  "note": ""
+ },
+ "sci-chemfyz-b2-014": {
+  "ans": "b",
+  "how": "rule",
+  "src": "definition",
+  "evidence": "Uhľovodík obsahuje iba C a H: C3H8",
+  "note": ""
+ },
+ "sci-chemfyz-b2-015": {
+  "ans": "a",
+  "how": "rule",
+  "src": "definition",
+  "evidence": "Nemiešateľné kvapaliny – oddeľovací lievik",
+  "note": ""
+ },
+ "sci-chemfyz-b2-016": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "V=125 cm3; 250/125=2 g/cm3",
+  "note": ""
+ },
+ "sci-chemfyz-b2-017": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "V=100 cm3; 270/100=2.7 g/cm3",
+  "note": ""
+ },
+ "sci-chemfyz-b2-018": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "F=500 N; S=0.05 m2; p=10000 Pa=10 kPa",
+  "note": ""
+ },
+ "sci-chemfyz-b2-019": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "W=300*10*10=30000 J; P=1500 W",
+  "note": ""
+ },
+ "sci-chemfyz-b2-020": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "s=200+400=600 m; t=30 s",
+  "note": ""
+ },
+ "sci-chemfyz-b2-021": {
+  "ans": "b",
+  "how": "rule",
+  "src": "definition",
+  "evidence": "Zotrvačnosť tela",
+  "note": ""
+ },
+ "sci-chemfyz-b2-022": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "340*6=2040 m",
+  "note": ""
+ },
+ "sci-chemfyz-b2-023": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Sublimation_(phase_transition)",
+  "evidence": "Solid carbon dioxide (dry ice) sublimes rapidly",
+  "note": ""
+ },
+ "sci-chemfyz-b2-024": {
+  "ans": "c",
+  "how": "rule",
+  "src": "definition",
+  "evidence": "Nucleus: protons and neutrons",
+  "note": ""
+ },
+ "sci-chemfyz-b2-025": {
+  "ans": "d",
+  "how": "rule",
+  "src": "definition",
+  "evidence": "Chlorine and bromine are halogens (group 17); argon group 18, S group 16, Na group 1",
+  "note": ""
+ },
+ "sci-chemfyz-b2-026": {
+  "ans": "d",
+  "how": "rule",
+  "src": "definition",
+  "evidence": "2Mg + O2 -> 2MgO",
+  "note": ""
+ },
+ "sci-chemfyz-b2-027": {
+  "ans": "a",
+  "how": "rule",
+  "src": "definition",
+  "evidence": "Zn + 2HCl -> ZnCl2 + H2",
+  "note": ""
+ },
+ "sci-chemfyz-b2-028": {
+  "ans": "c",
+  "how": "rule",
+  "src": "definition",
+  "evidence": "Red litmus turns blue in alkaline solution (pH>7)",
+  "note": ""
+ },
+ "sci-chemfyz-b2-029": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "360/400=0.9 g/cm3 < 1 => floats",
+  "note": ""
+ },
+ "sci-chemfyz-b2-030": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "120 km / 3 h = 40 km/h",
+  "note": ""
+ },
+ "sci-chemfyz-b2-031": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "30-12=18 N",
+  "note": ""
+ },
+ "sci-chemfyz-b2-032": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "a=20/4=5 m/s2",
+  "note": ""
+ },
+ "sci-chemfyz-b2-033": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "0.5*0.5*4^2=4 J",
+  "note": ""
+ },
+ "sci-chemfyz-b2-034": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "6*3/(6+3)=2 ohm",
+  "note": ""
+ },
+ "sci-chemfyz-b2-035": {
+  "ans": "c",
+  "how": "rule",
+  "src": "definition",
+  "evidence": "Voltmeter is connected in parallel with the component",
+  "note": ""
+ },
+ "sci-chemfyz-b2-036": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "I=36/12=3 A",
+  "note": ""
+ },
+ "sci-chemfyz-b2-037": {
+  "ans": "d",
+  "how": "rule",
+  "src": "definition",
+  "evidence": "Violet has shortest wavelength, refracted most",
+  "note": ""
+ },
+ "sci-chemfyz-b2-038": {
+  "ans": "d",
+  "how": "rule",
+  "src": "definition",
+  "evidence": "Loudness depends on amplitude",
+  "note": ""
+ },
+ "sci-chemfyz-b2-039": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Magnetic_field",
+  "evidence": "Magnetic field lines are directed from the north pole to the south pole.",
+  "note": ""
+ }
+}

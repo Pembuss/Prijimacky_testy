@@ -1,0 +1,113 @@
+{
+ "pack": "civ-b2-1",
+ "cat": "civ",
+ "passages": {
+  "civ-b2:p1": "Slovenská ústava ustanovuje, že voľby do Národnej rady sa konajú tajným hlasovaním. Občan vloží vyplnený hlasovací lístok do obálky v uzavretej kabínke, takže nikto nevie, koho volil. Vďaka tomu sa nemusí obávať nátlaku ani pomsty za svoj názor. Všeobecnosť volieb znamená, že voliť môže každý občan, ktorý dovŕšil určený vek, bez ohľadu na pohlavie, vierovyznanie či majetok. Rovnosť volieb znamená, že hlas každého voliča má rovnakú váhu.",
+  "civ-b2:p3": "The European Union is a partnership of countries that cooperate in many areas. Citizens of member states may live, study and work in another member state without needing a visa. Goods also move across borders freely, which is why this area is called the single market. However, not all members use the same currency: some use the euro, while others keep their national money. New laws are decided together, so no country can simply force its will on the others."
+ },
+ "questions": [
+  {
+   "id": "civ-b2-002",
+   "q": "Kto môže podľa Ústavy SR na návrh vlády vyhlásiť vojnový stav?",
+   "opts": [
+    "vláda Slovenskej republiky",
+    "Národná rada SR",
+    "prezident Slovenskej republiky",
+    "Ústavný súd Slovenskej republiky"
+   ]
+  },
+  {
+   "id": "civ-b2-009",
+   "q": "Ako sa nazýva osoba, ktorá podniká vo vlastnom mene a na vlastné riziko na základe živnostenského oprávnenia?",
+   "opts": [
+    "živnostník",
+    "úradník",
+    "akcionár",
+    "zamestnanec"
+   ]
+  },
+  {
+   "id": "civ-b2-012",
+   "q": "Čo znamená predpona https v adrese webovej stránky?",
+   "opts": [
+    "stránka neobsahuje žiadne vírusy ani reklamy",
+    "spojenie so stránkou je šifrované",
+    "stránka patrí overenému obchodníkovi",
+    "stránku schválil štátny úrad ako bezpečnú"
+   ]
+  },
+  {
+   "id": "civ-b2-014",
+   "q": "Ktorý z uvedených štátov nepatril medzi šesť zakladajúcich štátov Európskeho hospodárskeho spoločenstva z roku 1957?",
+   "opts": [
+    "Dánsko",
+    "Luxembursko",
+    "Belgicko",
+    "Taliansko"
+   ]
+  },
+  {
+   "id": "civ-b2-019",
+   "q": "Proti čomu namieral Martin Luther svojimi 95 tézami z roku 1517?",
+   "opts": [
+    "zdaňovaniu cirkevných pozemkov",
+    "prekladu Biblie do národných jazykov",
+    "predaju odpustkov",
+    "zavedeniu knihtlače v kláštoroch"
+   ]
+  },
+  {
+   "id": "civ-b2-022",
+   "pid": "civ-b2:p1",
+   "q": "Ktoré tvrdenie vyplýva z textu?",
+   "opts": [
+    "Bohatší občania môžu mať vo voľbách viac hlasov.",
+    "Nátlak na voliča je možný len v uzavretej kabínke.",
+    "Ukázaním lístka iným by sa tajnosť porušila.",
+    "Všeobecnosť volieb znamená, že voliť smú aj deti."
+   ]
+  },
+  {
+   "id": "civ-b2-031",
+   "q": "Which habit most directly protects a phone from malware that uses known security weaknesses?",
+   "opts": [
+    "installing software updates regularly",
+    "turning off the screen lock to save time",
+    "using one strong password everywhere",
+    "deleting the browser history every week"
+   ]
+  },
+  {
+   "id": "civ-b2-032",
+   "q": "Which movement, which began in Italy in the 14th century, is known for renewed interest in ancient Greek and Roman art and learning?",
+   "opts": [
+    "the Baroque",
+    "the Renaissance",
+    "the Industrial Revolution",
+    "the Enlightenment"
+   ]
+  },
+  {
+   "id": "civ-b2-037",
+   "pid": "civ-b2:p3",
+   "q": "What is the main idea of the text?",
+   "opts": [
+    "Large EU countries decide laws for the smaller ones.",
+    "The EU decides only about trade between countries.",
+    "All EU countries use the euro and one government.",
+    "EU countries cooperate and share one market."
+   ]
+  },
+  {
+   "id": "civ-b2-039",
+   "pid": "civ-b2:p3",
+   "q": "A Slovak company wants to sell its furniture in other EU countries. What does the text suggest?",
+   "opts": [
+    "It may sell only in countries that use the euro.",
+    "Its goods can move freely across EU borders.",
+    "It must ask each country’s government for permission.",
+    "It must change its prices to euro everywhere."
+   ]
+  }
+ ]
+}

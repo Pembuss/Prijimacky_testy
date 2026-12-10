@@ -1,0 +1,603 @@
+{
+ "pack": "sci-chemfyz-b2-1",
+ "passages": {
+  "sci-chemfyz-b2:p1": "Žiak vložil do banky 5 g jedlej sódy (hydrogenuhličitanu sodného) a nalial 50 ml octu, čo je roztok kyseliny octovej. Na hrdlo banky hneď nasadil balón. Zmes zašumela, vznikali bublinky a balón sa nafúkol. Žiak položil banku s balónom na váhu a zistil, že pred pokusom aj po ňom ukazovala rovnakú hmotnosť. Potom plyn z balóna pustil na horiacu sviečku a plameň zhasol.",
+  "sci-chemfyz-b2:p2": "A student heated crushed ice in a beaker and recorded the temperature every minute. At first the temperature rose from −10 °C to 0 °C. Then it stayed at 0 °C for six minutes while the ice melted, although the burner kept heating. When all the ice had melted, the temperature rose again until it reached 100 °C. There it stayed constant while the water boiled.",
+  "sci-chemfyz-b2:p3": "Žiačka zapojila do obvodu zdroj napätia 6 V, rezistor s odporom 12 Ω a ampérmeter. Ampérmeter ukázal prúd 0,5 A. Potom zapojila za prvý rezistor ďalší rezistor s odporom 12 Ω tak, že boli v obvode za sebou. Napätie zdroja ostalo rovnaké."
+ },
+ "questions": [
+  {
+   "id": "sci-chemfyz-b2-001",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "sci-chemfyz-b2:p1",
+   "q": "Čo spôsobilo nafúknutie balóna?",
+   "opts": [
+    "Zmes sa zahriala a ocot sa vyparil.",
+    "Sóda sa rozpustila a uvoľnila vzduch.",
+    "Pri chemickej reakcii vznikol nový plyn.",
+    "Ocot sa premenil na vodnú paru."
+   ],
+   "correct": "c",
+   "why": "Šumenie a bublinky ukazujú, že pri reakcii kyseliny octovej so sódou vznikol nový plyn (oxid uhličitý)."
+  },
+  {
+   "id": "sci-chemfyz-b2-002",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "sci-chemfyz-b2:p1",
+   "q": "Prečo váha ukázala pred pokusom aj po ňom rovnakú hmotnosť?",
+   "opts": [
+    "Plyn ostal zachytený v balóne, takže zo sústavy nič neuniklo.",
+    "Plyn nemá hmotnosť, preto sa celková hmotnosť nemohla zmeniť.",
+    "Reakcia neprebehla, látky sa iba premiešali.",
+    "Pri reakcii hmotnosť látok vždy rastie, ale váha to nezaznamená."
+   ],
+   "correct": "a",
+   "why": "Banka s balónom bola uzavretá sústava; hmotnosť látok sa pri reakcii nemení, ak nič neunikne."
+  },
+  {
+   "id": "sci-chemfyz-b2-003",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "sci-chemfyz-b2:p1",
+   "q": "Čo z toho, že plameň sviečky zhasol, vyplýva o plyne z balóna?",
+   "opts": [
+    "Podporuje horenie ako kyslík.",
+    "Je horľavý ako vodík.",
+    "Je to vodná para.",
+    "Nepodporuje horenie."
+   ],
+   "correct": "d",
+   "why": "Plyn zhasil plameň, teda nepodporuje horenie; vzniká oxid uhličitý."
+  },
+  {
+   "id": "sci-chemfyz-b2-004",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "pid": "sci-chemfyz-b2:p2",
+   "q": "Why did the temperature stay at 0 °C for six minutes?",
+   "opts": [
+    "The burner was not giving out any heat at that time.",
+    "The heat was used to melt the ice, not to raise the temperature.",
+    "The thermometer could not measure above 0 °C.",
+    "The ice stopped absorbing heat because it was too cold."
+   ],
+   "correct": "b",
+   "why": "During melting, the supplied energy changes the state of the water, so the temperature stays constant."
+  },
+  {
+   "id": "sci-chemfyz-b2-005",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "pid": "sci-chemfyz-b2:p2",
+   "q": "What was happening to the water while the temperature stayed at 100 °C?",
+   "opts": [
+    "It was changing from solid to liquid.",
+    "It was changing from liquid to gas.",
+    "It was changing from gas to liquid.",
+    "It was getting hotter, but slowly."
+   ],
+   "correct": "b",
+   "why": "At 100 °C the water boils: liquid water changes into water vapour at constant temperature."
+  },
+  {
+   "id": "sci-chemfyz-b2-006",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 3,
+   "pid": "sci-chemfyz-b2:p2",
+   "q": "The student repeats the experiment with twice as much ice at the same starting temperature and the same burner. What will most likely change?",
+   "opts": [
+    "The time at 0 °C will be shorter.",
+    "The ice will melt at a higher temperature.",
+    "The water will boil at a lower temperature.",
+    "The time at 0 °C will be longer."
+   ],
+   "correct": "d",
+   "why": "More ice needs more heat to melt, so the plateau at 0 °C lasts longer; the melting point stays 0 °C."
+  },
+  {
+   "id": "sci-chemfyz-b2-007",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "sci-chemfyz-b2:p3",
+   "q": "Aký prúd ukáže ampérmeter po zapojení druhého rezistora?",
+   "opts": [
+    "0,25 A",
+    "0,5 A",
+    "1 A",
+    "0,125 A"
+   ],
+   "correct": "a",
+   "why": "Celkový odpor je 12 + 12 = 24 Ω, takže I = 6 V : 24 Ω = 0,25 A."
+  },
+  {
+   "id": "sci-chemfyz-b2-008",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "sci-chemfyz-b2:p3",
+   "q": "Aké napätie je po zapojení druhého rezistora na prvom rezistore?",
+   "opts": [
+    "6 V",
+    "1,5 V",
+    "3 V",
+    "12 V"
+   ],
+   "correct": "c",
+   "why": "Prúd je 0,25 A, takže U = 0,25 A · 12 Ω = 3 V; napätie zdroja sa delí na dva rovnaké rezistory."
+  },
+  {
+   "id": "sci-chemfyz-b2-009",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Neutrálny atóm sodíka má protónové číslo 11. Koľko elektrónov má v obale?",
+   "opts": [
+    "11",
+    "12",
+    "23",
+    "10"
+   ],
+   "correct": "a",
+   "why": "V neutrálnom atóme je počet elektrónov rovnaký ako počet protónov, teda 11."
+  },
+  {
+   "id": "sci-chemfyz-b2-010",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Atóm chlóru má 17 protónov a 18 neutrónov. Aké je jeho nukleónové číslo?",
+   "opts": [
+    "17",
+    "18",
+    "35",
+    "34"
+   ],
+   "correct": "c",
+   "why": "Nukleónové číslo je súčet protónov a neutrónov: 17 + 18 = 35."
+  },
+  {
+   "id": "sci-chemfyz-b2-011",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Prvky v tej istej skupine periodickej tabuľky majú podobné chemické vlastnosti, pretože ich atómy majú rovnaký počet:",
+   "opts": [
+    "neutrónov v jadre",
+    "valenčných elektrónov",
+    "elektrónových vrstiev",
+    "protónov v jadre"
+   ],
+   "correct": "b",
+   "why": "Chemické vlastnosti určuje počet valenčných elektrónov, ktorý je v skupine rovnaký."
+  },
+  {
+   "id": "sci-chemfyz-b2-012",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Vodík horí podľa rovnice 2 H₂ + O₂ → 2 H₂O. Koľko molekúl kyslíka sa spotrebuje na úplné zhorenie 6 molekúl vodíka?",
+   "opts": [
+    "6",
+    "2",
+    "12",
+    "3"
+   ],
+   "correct": "d",
+   "why": "Na 2 molekuly vodíka pripadá 1 molekula kyslíka, preto na 6 molekúl vodíka treba 3 molekuly kyslíka."
+  },
+  {
+   "id": "sci-chemfyz-b2-013",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Pri neutralizácii kyseliny chlorovodíkovej hydroxidom sodným vzniká:",
+   "opts": [
+    "chlorid sodný a vodík",
+    "síran sodný a voda",
+    "chlorid sodný a oxid uhličitý",
+    "chlorid sodný a voda"
+   ],
+   "correct": "d",
+   "why": "HCl + NaOH → NaCl + H₂O; vzniká soľ (chlorid sodný) a voda."
+  },
+  {
+   "id": "sci-chemfyz-b2-014",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorá z uvedených látok je uhľovodík?",
+   "opts": [
+    "etanol C₂H₅OH",
+    "propán C₃H₈",
+    "glukóza C₆H₁₂O₆",
+    "oxid uhličitý CO₂"
+   ],
+   "correct": "b",
+   "why": "Uhľovodíky obsahujú iba uhlík a vodík; propán C₃H₈ je jediný taký z uvedených."
+  },
+  {
+   "id": "sci-chemfyz-b2-015",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Zmes oleja a vody, ktoré sa nemiešajú, oddelíme:",
+   "opts": [
+    "filtráciou",
+    "odparovaním",
+    "oddeľovacím lievikom",
+    "sublimáciou"
+   ],
+   "correct": "c",
+   "why": "Olej a voda sa vrstvia podľa hustoty, preto ich oddelíme oddeľovacím lievikom."
+  },
+  {
+   "id": "sci-chemfyz-b2-016",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Kocka s hranou 5 cm má hmotnosť 250 g. Aká je hustota látky, z ktorej je kocka?",
+   "opts": [
+    "2 g/cm³",
+    "10 g/cm³",
+    "50 g/cm³",
+    "0,5 g/cm³"
+   ],
+   "correct": "a",
+   "why": "V = 5·5·5 = 125 cm³; ρ = 250 g : 125 cm³ = 2 g/cm³."
+  },
+  {
+   "id": "sci-chemfyz-b2-017",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "V odmernom valci je 80 ml vody. Po ponorení kovového telesa s hmotnosťou 270 g hladina stúpla na 180 ml. Aká je hustota telesa?",
+   "opts": [
+    "1,5 g/cm³",
+    "3,4 g/cm³",
+    "2,7 g/cm³",
+    "0,37 g/cm³"
+   ],
+   "correct": "c",
+   "why": "Objem telesa je 180 − 80 = 100 cm³; ρ = 270 g : 100 cm³ = 2,7 g/cm³."
+  },
+  {
+   "id": "sci-chemfyz-b2-018",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Žiak s hmotnosťou 50 kg stojí na oboch nohách. Plocha podrážky každej topánky je 250 cm². Aký tlak žiak vyvíja na podlahu? (g = 10 N/kg)",
+   "opts": [
+    "10 kPa",
+    "20 kPa",
+    "2 kPa",
+    "1 kPa"
+   ],
+   "correct": "a",
+   "why": "F = 500 N, S = 2 · 250 cm² = 500 cm² = 0,05 m²; p = 500 N : 0,05 m² = 10 000 Pa = 10 kPa."
+  },
+  {
+   "id": "sci-chemfyz-b2-019",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Žeriav zdvihne bremeno s hmotnosťou 300 kg do výšky 10 m za 20 s. Aký je jeho výkon? (g = 10 N/kg)",
+   "opts": [
+    "150 W",
+    "3 000 W",
+    "15 000 W",
+    "1 500 W"
+   ],
+   "correct": "d",
+   "why": "F = 3 000 N, W = 3 000 N · 10 m = 30 000 J; P = 30 000 J : 20 s = 1 500 W."
+  },
+  {
+   "id": "sci-chemfyz-b2-020",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Vlak dlhý 200 m ide stálou rýchlosťou 20 m/s. Za aký čas celý prejde tunelom dlhým 400 m (od vstupu čela vlaku po výstup konca)?",
+   "opts": [
+    "20 s",
+    "30 s",
+    "10 s",
+    "40 s"
+   ],
+   "correct": "b",
+   "why": "Vlak prejde dráhu 400 m + 200 m = 600 m; t = 600 m : 20 m/s = 30 s."
+  },
+  {
+   "id": "sci-chemfyz-b2-021",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Autobus náhle zabrzdil a stojaci cestujúci sa naklonil dopredu. Príčinou je:",
+   "opts": [
+    "trenie",
+    "zotrvačnosť",
+    "gravitácia",
+    "vztlak"
+   ],
+   "correct": "b",
+   "why": "Telo cestujúceho zotrváva v pohybe, kým autobus spomalí."
+  },
+  {
+   "id": "sci-chemfyz-b2-022",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Blesk uvidíš a hrom počuješ o 6 s neskôr. Zvuk sa šíri rýchlosťou 340 m/s. Ako ďaleko udrel blesk?",
+   "opts": [
+    "1 020 m",
+    "57 m",
+    "20 400 m",
+    "2 040 m"
+   ],
+   "correct": "d",
+   "why": "Svetlo prichádza takmer okamžite, preto s = 340 m/s · 6 s = 2 040 m."
+  },
+  {
+   "id": "sci-chemfyz-b2-023",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Suchý ľad (pevný oxid uhličitý) pri izbovej teplote mizne bez toho, aby sa objavila kvapalina. Tento dej sa nazýva:",
+   "opts": [
+    "sublimácia",
+    "desublimácia",
+    "kondenzácia",
+    "topenie"
+   ],
+   "correct": "a",
+   "why": "Priama premena pevnej látky na plyn je sublimácia."
+  },
+  {
+   "id": "sci-chemfyz-b2-024",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which particles are found in the nucleus of an atom?",
+   "opts": [
+    "protons and electrons",
+    "neutrons and electrons",
+    "protons and neutrons",
+    "electrons only"
+   ],
+   "correct": "c",
+   "why": "The nucleus contains protons and neutrons; electrons move around it."
+  },
+  {
+   "id": "sci-chemfyz-b2-025",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which of these elements is in the same group of the periodic table as chlorine?",
+   "opts": [
+    "bromine",
+    "sulfur",
+    "argon",
+    "sodium"
+   ],
+   "correct": "a",
+   "why": "Chlorine and bromine are both halogens (group 17)."
+  },
+  {
+   "id": "sci-chemfyz-b2-026",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which word equation correctly describes magnesium burning in air?",
+   "opts": [
+    "magnesium + oxygen → magnesium chloride",
+    "magnesium + oxygen → magnesium dioxide",
+    "magnesium + hydrogen → magnesium hydroxide",
+    "magnesium + oxygen → magnesium oxide"
+   ],
+   "correct": "d",
+   "why": "Burning a metal in oxygen forms its oxide."
+  },
+  {
+   "id": "sci-chemfyz-b2-027",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "q": "Zinc reacts with dilute hydrochloric acid. Which gas is given off?",
+   "opts": [
+    "oxygen",
+    "carbon dioxide",
+    "hydrogen",
+    "chlorine"
+   ],
+   "correct": "c",
+   "why": "Metal + acid → salt + hydrogen; hydrogen burns with a squeaky pop."
+  },
+  {
+   "id": "sci-chemfyz-b2-028",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 1,
+   "q": "Red litmus paper turns blue in a solution. What does this show about the solution?",
+   "opts": [
+    "It is acidic.",
+    "It is alkaline.",
+    "It is neutral.",
+    "It has a pH below 7."
+   ],
+   "correct": "b",
+   "why": "Red litmus turns blue in alkaline solutions (pH above 7)."
+  },
+  {
+   "id": "sci-chemfyz-b2-029",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 3,
+   "q": "A 400 cm³ sample of oil has a mass of 360 g. The oil and water do not mix, and water has a density of 1 g/cm³. What happens when the oil is poured onto water?",
+   "opts": [
+    "It sinks, because its density is 0.9 g/cm³.",
+    "It floats, because its density is 1.1 g/cm³.",
+    "It sinks, because its mass is 360 g.",
+    "It floats, because its density is 0.9 g/cm³."
+   ],
+   "correct": "d",
+   "why": "Density = 360 g ÷ 400 cm³ = 0.9 g/cm³, which is less than water, so the oil floats."
+  },
+  {
+   "id": "sci-chemfyz-b2-030",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 3,
+   "q": "A cyclist rides 60 km in 1 hour and then 60 km in 2 hours. What is the average speed for the whole journey?",
+   "opts": [
+    "45 km/h",
+    "40 km/h",
+    "50 km/h",
+    "30 km/h"
+   ],
+   "correct": "b",
+   "why": "Total distance 120 km, total time 3 h, so 120 ÷ 3 = 40 km/h (not the mean of 60 and 30)."
+  },
+  {
+   "id": "sci-chemfyz-b2-031",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "q": "A box is pushed along a table with a force of 30 N. Friction of 12 N acts against the motion. What is the resultant force on the box?",
+   "opts": [
+    "18 N",
+    "42 N",
+    "30 N",
+    "12 N"
+   ],
+   "correct": "a",
+   "why": "The forces act in opposite directions, so 30 N − 12 N = 18 N."
+  },
+  {
+   "id": "sci-chemfyz-b2-032",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 3,
+   "q": "A resultant force of 20 N acts on a trolley of mass 4 kg. What is its acceleration?",
+   "opts": [
+    "80 m/s²",
+    "0.2 m/s²",
+    "5 m/s²",
+    "16 m/s²"
+   ],
+   "correct": "c",
+   "why": "a = F ÷ m = 20 N ÷ 4 kg = 5 m/s²."
+  },
+  {
+   "id": "sci-chemfyz-b2-033",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 3,
+   "q": "A ball of mass 0.5 kg moves at a speed of 4 m/s. What is its kinetic energy?",
+   "opts": [
+    "8 J",
+    "2 J",
+    "4 J",
+    "1 J"
+   ],
+   "correct": "c",
+   "why": "E = ½ m v² = ½ · 0.5 · 16 = 4 J."
+  },
+  {
+   "id": "sci-chemfyz-b2-034",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 3,
+   "q": "Two resistors, 6 Ω and 3 Ω, are connected in parallel. What is their total resistance?",
+   "opts": [
+    "2 Ω",
+    "9 Ω",
+    "4.5 Ω",
+    "18 Ω"
+   ],
+   "correct": "a",
+   "why": "1/R = 1/6 + 1/3 = 1/2, so R = 2 Ω."
+  },
+  {
+   "id": "sci-chemfyz-b2-035",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "q": "How should a voltmeter be connected to measure the voltage across a bulb?",
+   "opts": [
+    "in series with the bulb",
+    "in parallel with the bulb",
+    "in series with the battery only",
+    "in parallel with the ammeter"
+   ],
+   "correct": "b",
+   "why": "A voltmeter is always connected in parallel with the component being measured."
+  },
+  {
+   "id": "sci-chemfyz-b2-036",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "q": "A 12 V lamp has a power of 36 W. What current flows through it?",
+   "opts": [
+    "0.33 A",
+    "432 A",
+    "24 A",
+    "3 A"
+   ],
+   "correct": "d",
+   "why": "P = U · I, so I = 36 W ÷ 12 V = 3 A."
+  },
+  {
+   "id": "sci-chemfyz-b2-037",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "q": "When white light passes through a glass prism, which colour is bent (refracted) the most?",
+   "opts": [
+    "red",
+    "violet",
+    "green",
+    "yellow"
+   ],
+   "correct": "b",
+   "why": "Violet light has the shortest wavelength and is refracted the most."
+  },
+  {
+   "id": "sci-chemfyz-b2-038",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 1,
+   "q": "The loudness of a sound depends mainly on the:",
+   "opts": [
+    "frequency of the vibration",
+    "speed of the sound",
+    "amplitude of the vibration",
+    "wavelength of the sound"
+   ],
+   "correct": "c",
+   "why": "A larger amplitude gives a louder sound; frequency determines pitch."
+  },
+  {
+   "id": "sci-chemfyz-b2-039",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 3,
+   "q": "Which statement about the magnetic field lines outside a bar magnet is correct?",
+   "opts": [
+    "They run from the south pole to the north pole.",
+    "They cross each other near the middle of the magnet.",
+    "They begin and end at the same pole.",
+    "They run from the north pole to the south pole."
+   ],
+   "correct": "d",
+   "why": "By convention, field lines outside a magnet point from north to south and never cross."
+  }
+ ]
+}

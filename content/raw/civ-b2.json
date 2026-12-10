@@ -1,0 +1,643 @@
+{
+ "batch": "civ-b2",
+ "passages": {
+  "p1": "Slovenská ústava ustanovuje, že voľby do Národnej rady sa konajú tajným hlasovaním. Občan vloží vyplnený hlasovací lístok do obálky v uzavretej kabínke, takže nikto nevie, koho volil. Vďaka tomu sa nemusí obávať nátlaku ani pomsty za svoj názor. Všeobecnosť volieb znamená, že voliť môže každý občan, ktorý dovŕšil určený vek, bez ohľadu na pohlavie, vierovyznanie či majetok. Rovnosť volieb znamená, že hlas každého voliča má rovnakú váhu.",
+  "p2": "Štátny rozpočet je plán príjmov a výdavkov štátu na jeden rok. Hlavnými príjmami sú dane a odvody, ktoré platia občania a firmy. Z rozpočtu sa financujú napríklad školstvo, zdravotníctvo, cesty či obrana. Ak sú výdavky vyššie ako príjmy, hovoríme o schodku rozpočtu. Štát ho zvyčajne pokrýva požičiavaním, čím vzniká dlh, ktorý treba neskôr splácať aj s úrokmi. Rozpočet schvaľuje parlament.",
+  "p3": "The European Union is a partnership of countries that cooperate in many areas. Citizens of member states may live, study and work in another member state without needing a visa. Goods also move across borders freely, which is why this area is called the single market. However, not all members use the same currency: some use the euro, while others keep their national money. New laws are decided together, so no country can simply force its will on the others."
+ },
+ "questions": [
+  {
+   "id": "civ-b2-001",
+   "cat": "civ",
+   "sub": "ústava",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Kto podľa Ústavy Slovenskej republiky vymenúva predsedu vlády?",
+   "opts": [
+    "predseda Národnej rady SR",
+    "prezident Slovenskej republiky",
+    "predseda Ústavného súdu SR",
+    "Národná rada hlasovaním poslancov"
+   ],
+   "a": 1,
+   "why": "Predsedu vlády vymenúva a odvoláva prezident republiky; ostatných členov vlády na jeho návrh."
+  },
+  {
+   "id": "civ-b2-002",
+   "cat": "civ",
+   "sub": "ústava",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Kto môže podľa Ústavy SR na návrh vlády vyhlásiť vojnový stav?",
+   "opts": [
+    "prezident Slovenskej republiky",
+    "vláda Slovenskej republiky",
+    "Ústavný súd Slovenskej republiky",
+    "Národná rada Slovenskej republiky"
+   ],
+   "a": 0,
+   "why": "Vojnový stav vyhlasuje prezident SR na návrh vlády; Národná rada SR sa uznáša o vypovedaní vojny."
+  },
+  {
+   "id": "civ-b2-003",
+   "cat": "civ",
+   "sub": "ľudské práva",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Podľa Dohovoru o právach dieťaťa je dieťaťom spravidla každá ľudská bytosť mladšia ako:",
+   "opts": [
+    "18 rokov",
+    "15 rokov",
+    "16 rokov",
+    "14 rokov"
+   ],
+   "a": 0,
+   "why": "Dohovor definuje dieťa ako osobu do 18 rokov, ak sa plnoletosť podľa vnútroštátneho práva nenadobúda skôr."
+  },
+  {
+   "id": "civ-b2-004",
+   "cat": "civ",
+   "sub": "právo",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktoré poradie právnych predpisov je zoradené od najvyššej právnej sily po najnižšiu?",
+   "opts": [
+    "zákon, ústava, nariadenie vlády, všeobecne záväzné nariadenie obce",
+    "ústava, nariadenie vlády, zákon, všeobecne záväzné nariadenie obce",
+    "ústava, zákon, nariadenie vlády, všeobecne záväzné nariadenie obce",
+    "ústava, zákon, všeobecne záväzné nariadenie obce, nariadenie vlády"
+   ],
+   "a": 2,
+   "why": "Najvyššiu silu má ústava, potom zákon, nariadenie vlády a najnižšiu všeobecne záväzné nariadenie obce."
+  },
+  {
+   "id": "civ-b2-005",
+   "cat": "civ",
+   "sub": "štátne orgány",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý štátny orgán v Slovenskej republike kontroluje hospodárenie so štátnym majetkom a verejnými financiami?",
+   "opts": [
+    "Ústavný súd Slovenskej republiky",
+    "Najvyšší kontrolný úrad SR",
+    "Národná banka Slovenska",
+    "Generálna prokuratúra Slovenskej republiky"
+   ],
+   "a": 1,
+   "why": "Kontrolu hospodárenia so štátnym majetkom a verejnými prostriedkami vykonáva Najvyšší kontrolný úrad SR."
+  },
+  {
+   "id": "civ-b2-006",
+   "cat": "civ",
+   "sub": "rodina",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Od akého veku možno na Slovensku uzavrieť manželstvo bez povolenia súdu?",
+   "opts": [
+    "od 15 rokov",
+    "od 16 rokov",
+    "od 21 rokov",
+    "od 18 rokov"
+   ],
+   "a": 3,
+   "why": "Manželstvo môže uzavrieť plnoletý človek (18 rokov); mladšiemu od 16 rokov len so súhlasom súdu."
+  },
+  {
+   "id": "civ-b2-007",
+   "cat": "civ",
+   "sub": "ekonomika",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá z uvedených daní patrí medzi priame dane?",
+   "opts": [
+    "daň z príjmov zamestnanca",
+    "daň z pridanej hodnoty (DPH)",
+    "spotrebná daň z liehu",
+    "spotrebná daň z tabakových výrobkov"
+   ],
+   "a": 0,
+   "why": "Priame dane platí poplatník z vlastného príjmu alebo majetku; DPH a spotrebné dane sú nepriame."
+  },
+  {
+   "id": "civ-b2-008",
+   "cat": "civ",
+   "sub": "ekonomika",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Rodina mesačne získa 2 400 eur a utratí 2 650 eur. Aký je jej mesačný rozpočet?",
+   "opts": [
+    "prebytkový, zostane 250 eur",
+    "vyrovnaný, príjmy sa rovnajú výdavkom",
+    "schodkový, chýba 250 eur",
+    "prebytkový, zostane 5 050 eur"
+   ],
+   "a": 2,
+   "why": "2 650 − 2 400 = 250; výdavky sú vyššie ako príjmy, rozpočet je schodkový."
+  },
+  {
+   "id": "civ-b2-009",
+   "cat": "civ",
+   "sub": "podnikanie",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ako sa nazýva fyzická osoba, ktorá po ohlásení svojej činnosti na úrade podniká vo vlastnom mene a na vlastné riziko?",
+   "opts": [
+    "zamestnanec",
+    "živnostník",
+    "akcionár",
+    "úradník"
+   ],
+   "a": 1,
+   "why": "Živnostník podniká samostatne na základe živnostenského oprávnenia, vo vlastnom mene a na vlastné riziko."
+  },
+  {
+   "id": "civ-b2-010",
+   "cat": "civ",
+   "sub": "médiá",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ako sa nazýva zámerne šírená nepravdivá informácia, ktorej cieľom je ovplyvniť názory ľudí?",
+   "opts": [
+    "dezinformácia",
+    "reportáž",
+    "komentár",
+    "tlačová správa"
+   ],
+   "a": 0,
+   "why": "Dezinformácia je úmyselne šírená nepravdivá informácia; ostatné sú bežné novinárske žánre."
+  },
+  {
+   "id": "civ-b2-011",
+   "cat": "civ",
+   "sub": "kyberbezpečnosť",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Čo je kybergrooming?",
+   "opts": [
+    "úprava vzhľadu profilu na sociálnej sieti",
+    "hromadné rozosielanie nevyžiadanej reklamy",
+    "zneužívanie internetu na lámanie cudzích hesiel",
+    "manipulovanie dieťaťa online s cieľom zneužitia"
+   ],
+   "a": 3,
+   "why": "Kybergrooming je získavanie dôvery dieťaťa cez internet s cieľom ho zneužiť."
+  },
+  {
+   "id": "civ-b2-012",
+   "cat": "civ",
+   "sub": "kyberbezpečnosť",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Čo znamená predpona https v adrese webovej stránky?",
+   "opts": [
+    "stránku schválil štátny úrad ako bezpečnú",
+    "stránka neobsahuje žiadne vírusy ani reklamy",
+    "spojenie so stránkou je šifrované",
+    "stránka patrí overenému obchodníkovi"
+   ],
+   "a": 2,
+   "why": "https znamená šifrované spojenie; nezaručuje však, že je stránka dôveryhodná."
+  },
+  {
+   "id": "civ-b2-013",
+   "cat": "civ",
+   "sub": "EÚ",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý orgán Európskej únie navrhuje nové právne predpisy EÚ?",
+   "opts": [
+    "Európsky parlament",
+    "Európska komisia",
+    "Súdny dvor EÚ",
+    "Európska centrálna banka"
+   ],
+   "a": 1,
+   "why": "Právo legislatívnej iniciatívy má v EÚ spravidla Európska komisia."
+  },
+  {
+   "id": "civ-b2-014",
+   "cat": "civ",
+   "sub": "EÚ",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý z uvedených štátov nepatril medzi šesť zakladajúcich štátov Európskeho hospodárskeho spoločenstva z roku 1957?",
+   "opts": [
+    "Dánsko",
+    "Belgicko",
+    "Taliansko",
+    "Luxembursko"
+   ],
+   "a": 0,
+   "why": "Zakladateľmi boli Belgicko, Francúzsko, Taliansko, Luxembursko, Nemecko a Nizozemsko; Dánsko vstúpilo roku 1973."
+  },
+  {
+   "id": "civ-b2-015",
+   "cat": "civ",
+   "sub": "EÚ",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Čo umožňuje schengenský priestor jeho občanom?",
+   "opts": [
+    "platiť dane v ktoromkoľvek členskom štáte",
+    "využívať spoločnú armádu členských štátov",
+    "študovať podľa jednotných osnov v celej EÚ",
+    "cestovať cez vnútorné hranice bez kontrol"
+   ],
+   "a": 3,
+   "why": "V schengenskom priestore sa na vnútorných hraniciach pravidelne nevykonávajú hraničné kontroly."
+  },
+  {
+   "id": "civ-b2-016",
+   "cat": "civ",
+   "sub": "OSN",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý orgán OSN má päť stálych členov s právom veta?",
+   "opts": [
+    "Valné zhromaždenie",
+    "Hospodárska a sociálna rada",
+    "Bezpečnostná rada",
+    "Medzinárodný súdny dvor"
+   ],
+   "a": 2,
+   "why": "Stálymi členmi Bezpečnostnej rady OSN s právom veta je päť štátov."
+  },
+  {
+   "id": "civ-b2-017",
+   "cat": "civ",
+   "sub": "dejiny",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Aké bolo hlavné heslo Veľkej francúzskej revolúcie z konca 18. storočia?",
+   "opts": [
+    "Sloboda, rovnosť, bratstvo",
+    "Boh, česť, vlasť a kráľ",
+    "Chlieb, mier a pôda pre ľud",
+    "Poriadok, práca a pokrok"
+   ],
+   "a": 0,
+   "why": "Heslom revolúcie bolo Liberté, égalité, fraternité."
+  },
+  {
+   "id": "civ-b2-018",
+   "cat": "civ",
+   "sub": "vynálezcovia",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Kto zostrojil v 18. storočí šachový automat známy ako Turek?",
+   "opts": [
+    "Jozef Maximilián Petzval",
+    "Wolfgang Kempelen",
+    "Jozef Murgaš",
+    "Aurel Stodola"
+   ],
+   "a": 1,
+   "why": "Šachový automat Turek zostrojil v roku 1770 Wolfgang Kempelen, rodák z Bratislavy."
+  },
+  {
+   "id": "civ-b2-019",
+   "cat": "civ",
+   "sub": "dejiny",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Proti čomu namieral Martin Luther svojimi 95 tézami z roku 1517?",
+   "opts": [
+    "zdaňovaniu cirkevných pozemkov",
+    "prekladu Biblie do národných jazykov",
+    "zavedeniu knihtlače v kláštoroch",
+    "predaju odpustkov"
+   ],
+   "a": 3,
+   "why": "Luther kritizoval predaj odpustkov; tým odštartoval reformáciu."
+  },
+  {
+   "id": "civ-b2-020",
+   "cat": "civ",
+   "sub": "voľby",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p1",
+   "q": "Prečo je podľa textu dôležité tajné hlasovanie?",
+   "opts": [
+    "aby výsledky volieb zostali utajené aj po sčítaní",
+    "aby voliť mohli len občania s vyšším vzdelaním",
+    "aby sa volič nemusel báť nátlaku za svoj názor",
+    "aby sa sčítanie hlasov zrýchlilo"
+   ],
+   "a": 2,
+   "why": "Text uvádza, že volič sa vďaka tajnosti nemusí obávať nátlaku ani pomsty."
+  },
+  {
+   "id": "civ-b2-021",
+   "cat": "civ",
+   "sub": "voľby",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "p1",
+   "q": "Čo podľa textu znamená rovnosť volieb?",
+   "opts": [
+    "hlas každého voliča má rovnakú váhu",
+    "všetci kandidáti majú rovnaký majetok",
+    "každý volič musí voliť rovnakú stranu",
+    "voliť môžu iba občania s rovnakým vzdelaním"
+   ],
+   "a": 0,
+   "why": "Text: hlas každého voliča má rovnakú váhu."
+  },
+  {
+   "id": "civ-b2-022",
+   "cat": "civ",
+   "sub": "voľby",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p1",
+   "q": "Ktoré tvrdenie vyplýva z textu?",
+   "opts": [
+    "Bohatší občania môžu mať vo voľbách viac hlasov.",
+    "Ukázaním lístka iným by sa tajnosť porušila.",
+    "Nátlak na voliča je možný len v uzavretej kabínke.",
+    "Všeobecnosť volieb znamená, že voliť smú aj deti."
+   ],
+   "a": 1,
+   "why": "Tajnosť znamená, že nikto nevie, koho volič volil; ukázaním lístka by sa porušila."
+  },
+  {
+   "id": "civ-b2-023",
+   "cat": "civ",
+   "sub": "rozpočet",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "p2",
+   "q": "Čo je podľa textu schodok rozpočtu?",
+   "opts": [
+    "stav, keď štát nemá vôbec žiadne dane",
+    "stav, keď štát míňa menej, než získa",
+    "dlh, ktorý štát splatil v minulom roku",
+    "stav, keď výdavky presiahnu príjmy"
+   ],
+   "a": 3,
+   "why": "Schodok vzniká, ak sú výdavky vyššie ako príjmy."
+  },
+  {
+   "id": "civ-b2-024",
+   "cat": "civ",
+   "sub": "rozpočet",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p2",
+   "q": "Ako štát zvyčajne pokrýva schodok rozpočtu podľa textu?",
+   "opts": [
+    "zvýšením platov úradníkov",
+    "vytlačením nových peňazí pre občanov",
+    "požičiavaním peňazí, čím vzniká dlh",
+    "zrušením rozpočtu na ďalší rok"
+   ],
+   "a": 2,
+   "why": "Text: štát ho zvyčajne pokrýva požičiavaním, čím vzniká dlh."
+  },
+  {
+   "id": "civ-b2-025",
+   "cat": "civ",
+   "sub": "rozpočet",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "p2",
+   "q": "Čo z textu vyplýva o schodku rozpočtu?",
+   "opts": [
+    "Schodok zvyšuje budúce výdavky o úroky.",
+    "Dane platia iba firmy, občania ich neplatia.",
+    "Schodok vzniká vtedy, keď parlament rozpočet neschváli.",
+    "Z rozpočtu sa financuje iba obrana štátu."
+   ],
+   "a": 0,
+   "why": "Dlh treba splácať aj s úrokmi, takže budúce výdavky rastú."
+  },
+  {
+   "id": "civ-b2-026",
+   "cat": "civ",
+   "sub": "UN",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which international organisation uses a flag with a white world map surrounded by olive branches on a light blue background?",
+   "opts": [
+    "NATO",
+    "the United Nations",
+    "the Council of Europe",
+    "the Red Cross"
+   ],
+   "a": 1,
+   "why": "This is the flag of the United Nations."
+  },
+  {
+   "id": "civ-b2-027",
+   "cat": "civ",
+   "sub": "human rights",
+   "lang": "en",
+   "diff": 1,
+   "q": "According to the UN Convention on the Rights of the Child, which of the following is a right of every child?",
+   "opts": [
+    "the right to leave school at any age",
+    "the right to vote in elections",
+    "the right to choose their own teachers",
+    "the right to education"
+   ],
+   "a": 3,
+   "why": "The Convention guarantees every child the right to education."
+  },
+  {
+   "id": "civ-b2-028",
+   "cat": "civ",
+   "sub": "state",
+   "lang": "en",
+   "diff": 3,
+   "q": "Which Slovak institution decides whether a law is in line with the Constitution?",
+   "opts": [
+    "the Supreme Court of Slovakia",
+    "the National Council (parliament)",
+    "the Constitutional Court",
+    "the Government of Slovakia"
+   ],
+   "a": 2,
+   "why": "The Constitutional Court reviews the constitutionality of laws."
+  },
+  {
+   "id": "civ-b2-029",
+   "cat": "civ",
+   "sub": "economy",
+   "lang": "en",
+   "diff": 3,
+   "q": "A company is the only seller of a product and can therefore set the price almost freely. What is such a market called?",
+   "opts": [
+    "a monopoly",
+    "an oligopoly",
+    "a free market",
+    "a cooperative"
+   ],
+   "a": 0,
+   "why": "One seller without competitors is a monopoly; an oligopoly has a few sellers."
+  },
+  {
+   "id": "civ-b2-030",
+   "cat": "civ",
+   "sub": "economy",
+   "lang": "en",
+   "diff": 2,
+   "q": "What is interest on a bank loan?",
+   "opts": [
+    "a tax the borrower pays to the state",
+    "an extra payment for borrowed money",
+    "the part of the loan already repaid",
+    "a fee for opening a bank account"
+   ],
+   "a": 1,
+   "why": "Interest is the price paid for borrowing money."
+  },
+  {
+   "id": "civ-b2-031",
+   "cat": "civ",
+   "sub": "cybersecurity",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which habit most directly protects a phone from malware that uses known security weaknesses?",
+   "opts": [
+    "using one strong password everywhere",
+    "turning off the screen lock to save time",
+    "deleting the browser history every week",
+    "installing software updates regularly"
+   ],
+   "a": 3,
+   "why": "Updates fix known security weaknesses that malware could exploit."
+  },
+  {
+   "id": "civ-b2-032",
+   "cat": "civ",
+   "sub": "history",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which movement, which began in Italy in the 14th century, is known for renewed interest in ancient Greek and Roman art and learning?",
+   "opts": [
+    "the Industrial Revolution",
+    "the Enlightenment",
+    "the Renaissance",
+    "the Baroque"
+   ],
+   "a": 2,
+   "why": "The Renaissance means 'rebirth' of classical learning and art."
+  },
+  {
+   "id": "civ-b2-033",
+   "cat": "civ",
+   "sub": "science",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which scientist formulated the laws of motion and the law of universal gravitation?",
+   "opts": [
+    "Isaac Newton",
+    "Galileo Galilei",
+    "Albert Einstein",
+    "Charles Darwin"
+   ],
+   "a": 0,
+   "why": "Isaac Newton formulated them in the 17th century."
+  },
+  {
+   "id": "civ-b2-034",
+   "cat": "civ",
+   "sub": "history",
+   "lang": "en",
+   "diff": 2,
+   "q": "In which country did the Industrial Revolution begin in the 18th century?",
+   "opts": [
+    "the Netherlands",
+    "Great Britain",
+    "the Russian Empire",
+    "the United States"
+   ],
+   "a": 1,
+   "why": "It started in Great Britain."
+  },
+  {
+   "id": "civ-b2-035",
+   "cat": "civ",
+   "sub": "state",
+   "lang": "en",
+   "diff": 2,
+   "q": "What is the main purpose of a constitution?",
+   "opts": [
+    "to set the prices of goods in a country",
+    "to list every crime and its punishment",
+    "to decide who owns the land in a country",
+    "to set the basic rules of the state"
+   ],
+   "a": 3,
+   "why": "A constitution sets the basic rules of the state and citizens' rights."
+  },
+  {
+   "id": "civ-b2-036",
+   "cat": "civ",
+   "sub": "media",
+   "lang": "en",
+   "diff": 1,
+   "q": "What is plagiarism?",
+   "opts": [
+    "sharing a news story without checking it",
+    "creating a fake profile of another person",
+    "copying another's work as your own",
+    "downloading a file without permission"
+   ],
+   "a": 2,
+   "why": "Plagiarism is passing off another person's work as your own."
+  },
+  {
+   "id": "civ-b2-037",
+   "cat": "civ",
+   "sub": "EU",
+   "lang": "en",
+   "diff": 2,
+   "pid": "p3",
+   "q": "What is the main idea of the text?",
+   "opts": [
+    "EU countries cooperate and share one market.",
+    "All EU countries use the euro and one government.",
+    "The EU decides only about trade between countries.",
+    "Large EU countries decide laws for the smaller ones."
+   ],
+   "a": 0,
+   "why": "The text describes cooperation, the single market and differences such as currency."
+  },
+  {
+   "id": "civ-b2-038",
+   "cat": "civ",
+   "sub": "EU",
+   "lang": "en",
+   "diff": 2,
+   "pid": "p3",
+   "q": "Which statement is TRUE according to the text?",
+   "opts": [
+    "Every member state must use the euro.",
+    "Citizens need a visa to study in another member state.",
+    "Member states decide on new laws together.",
+    "One large country can decide for all the others."
+   ],
+   "a": 2,
+   "why": "Text: new laws are decided together."
+  },
+  {
+   "id": "civ-b2-039",
+   "cat": "civ",
+   "sub": "EU",
+   "lang": "en",
+   "diff": 2,
+   "pid": "p3",
+   "q": "A Slovak company wants to sell its furniture in other EU countries. What does the text suggest?",
+   "opts": [
+    "It must change its prices to euro everywhere.",
+    "It may sell only in countries that use the euro.",
+    "It must ask each country’s government for permission.",
+    "Its goods can move freely across EU borders."
+   ],
+   "a": 3,
+   "why": "The text says that goods move across borders freely in the single market."
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+[
+ {
+  "id": "sci-geo-b2-013",
+  "current": {
+   "q": "Čo vyjadruje magnitúda zemetrasenia určená Richterovou stupnicou?",
+   "opts": [
+    "hĺbku ohniska pod povrchom",
+    "rozsah škôd na budovách",
+    "energiu uvoľnenú v ohnisku",
+    "dĺžku trvania otrasov"
+   ],
+   "a": "c",
+   "diff": 2,
+   "why": "Magnitúda je miera energie uvoľnenej v ohnisku. Škody opisuje makroseizmická stupnica."
+  },
+  "issues": [
+   {
+    "type": "cosmetic",
+    "sev": 1,
+    "note": "Richterova stupnica pôvodne meria amplitúdu vĺn (lokálna magnitúda); väzba na energiu je učebnicové zjednodušenie, no ostatné možnosti sú jasne nesprávne.",
+    "fix": "Voliteľne: \"Čo vyjadruje magnitúda zemetrasenia?\" bez zmienky o Richterovej stupnici."
+   }
+  ]
+ },
+ {
+  "id": "sci-geo-b2-022",
+  "current": {
+   "q": "Ktorý z uvedených štátov patril medzi šesť zakladajúcich členov Európskeho hospodárskeho spoločenstva z roku 1957?",
+   "opts": [
+    "Španielsko",
+    "Dánsko",
+    "Írsko",
+    "Taliansko"
+   ],
+   "a": "d",
+   "diff": 3,
+   "why": "Zakladajúcimi štátmi boli Belgicko, Francúzsko, Nemecko, Taliansko, Luxembursko a Holandsko. Dánsko a Írsko vstúpili 1973, Španielsko 1986."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Vo vysvetlení je \"Holandsko\"; správny názov štátu je Nizozemsko (Holandsko je len región).",
+    "fix": "Nahradiť \"Holandsko\" slovom \"Nizozemsko\"."
+   }
+  ]
+ }
+]

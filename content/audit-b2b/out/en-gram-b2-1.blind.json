@@ -1,0 +1,184 @@
+{
+ "en-gram-b2-001": {
+  "ans": "d",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "2nd conditional: if + past (were)",
+  "note": ""
+ },
+ "en-gram-b2-002": {
+  "ans": "d",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "mixed conditional: if + past perfect, would + infinitive (now)",
+  "note": ""
+ },
+ "en-gram-b2-003": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://learnenglishteens.britishcouncil.org/grammar/b1-b2-grammar/conditionals",
+  "evidence": "You can borrow my surfboard as long as you get it back to me by five o'clock.",
+  "note": ""
+ },
+ "en-gram-b2-004": {
+  "ans": "c",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "wish + past simple for a present situation",
+  "note": ""
+ },
+ "en-gram-b2-005": {
+  "ans": "a",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "if only + past perfect for past regret",
+  "note": ""
+ },
+ "en-gram-b2-006": {
+  "ans": "a",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "state found on arrival: past perfect passive",
+  "note": "weak point: \"The window broke when I got home\" is grammatical but odd in meaning; consider replacing that distractor"
+ },
+ "en-gram-b2-007": {
+  "ans": "b",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "hate + being + past participle (passive gerund)",
+  "note": ""
+ },
+ "en-gram-b2-008": {
+  "ans": "b",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "must be + past participle (passive)",
+  "note": ""
+ },
+ "en-gram-b2-009": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/reported-speech",
+  "evidence": "Sometimes we can choose between a past tense form and a present tense form.",
+  "note": "backshift is generally optional, but \"that night\" signals a later reporting time, so \"is going\" does not fit; borderline"
+ },
+ "en-gram-b2-010": {
+  "ans": "a",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "reported question: statement word order + past perfect",
+  "note": "\"did/had/have I\" have question word order"
+ },
+ "en-gram-b2-011": {
+  "ans": "c",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "suggest + gerund",
+  "note": ""
+ },
+ "en-gram-b2-012": {
+  "ans": "c",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "deduction about the past: must have + participle",
+  "note": ""
+ },
+ "en-gram-b2-013": {
+  "ans": "a",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "past possibility: might have + participle",
+  "note": ""
+ },
+ "en-gram-b2-014": {
+  "ans": "b",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "criticism of past: should have + participle",
+  "note": ""
+ },
+ "en-gram-b2-015": {
+  "ans": "a",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "needn't have + participle = done unnecessarily",
+  "note": ""
+ },
+ "en-gram-b2-016": {
+  "ans": "b",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "obligation: have to",
+  "note": ""
+ },
+ "en-gram-b2-017": {
+  "ans": "c",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "subject relative for a person: who",
+  "note": ""
+ },
+ "en-gram-b2-018": {
+  "ans": "c",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "non-defining clause, person as subject: who (not that)",
+  "note": ""
+ },
+ "en-gram-b2-019": {
+  "ans": "c",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "superlative takes \"the\"",
+  "note": ""
+ },
+ "en-gram-b2-020": {
+  "ans": "a",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "the Netherlands",
+  "note": ""
+ },
+ "en-gram-b2-021": {
+  "ans": "c",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "little + uncountable (not enough)",
+  "note": ""
+ },
+ "en-gram-b2-022": {
+  "ans": "a",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "few + countable, negative sense (hall almost empty)",
+  "note": ""
+ },
+ "en-gram-b2-023": {
+  "ans": "c",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "twice as + adjective + as",
+  "note": ""
+ },
+ "en-gram-b2-024": {
+  "ans": "b",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "comparative and comparative",
+  "note": ""
+ },
+ "en-gram-b2-025": {
+  "ans": "a",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "look forward to + gerund",
+  "note": ""
+ },
+ "en-gram-b2-026": {
+  "ans": "c",
+  "how": "rule",
+  "src": "standard grammar rule (no page loaded)",
+  "evidence": "remember + to-infinitive = do not forget to do",
+  "note": ""
+ }
+}

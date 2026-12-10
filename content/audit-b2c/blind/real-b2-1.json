@@ -1,0 +1,91 @@
+{
+ "pack": "real-b2-1",
+ "cat": "real",
+ "passages": {
+  "real-b2:p2": "Tatranský národný park, skrátene TANAP, vznikol v roku 1949 a je najstarším národným parkom na Slovensku. Rozprestiera sa v najvyššom pohorí Karpát pri hranici s Poľskom. Na poľskej strane Tatier leží Tatrzański Park Narodowy, a tak spolu tvoria jedno prírodné územie rozdelené štátnou hranicou. Žije tu množstvo vzácnych živočíchov, napríklad svište, medvede a kamzíky, pričom kamzík tatranský sa vyskytuje iba v Tatrách. Ochrancovia prírody preto prísne obmedzujú pohyb turistov mimo vyznačených chodníkov, aby sa zvieratá nerušili."
+ },
+ "questions": [
+  {
+   "id": "real-b2-004",
+   "pid": "real-b2:p2",
+   "q": "Ktorý živočích sa podľa textu vyskytuje iba v Tatrách?",
+   "opts": [
+    "Rys ostrovid",
+    "Kamzík tatranský",
+    "Medveď hnedý karpatský",
+    "Jeleň lesný"
+   ]
+  },
+  {
+   "id": "real-b2-006",
+   "pid": "real-b2:p2",
+   "q": "Ktoré tvrdenie o TANAP vyplýva z textu?",
+   "opts": [
+    "Svište žijú iba na slovenskej strane Tatier",
+    "Pred rokom 1949 nemalo Slovensko žiadny národný park",
+    "Turisti smú vstupovať iba mimo vyznačených chodníkov",
+    "Medvede sa vyskytujú iba v Tatrách"
+   ]
+  },
+  {
+   "id": "real-b2-014",
+   "q": "Ktorá z uvedených obcí je vďaka svojmu drevenému artikulárnemu kostolu súčasťou lokality UNESCO Drevené kostoly v slovenskej časti karpatského oblúka?",
+   "opts": [
+    "Hronsek",
+    "Terchová",
+    "Podolínec",
+    "Svätý Jur"
+   ]
+  },
+  {
+   "id": "real-b2-018",
+   "q": "Ktoré mesto dalo názov dohode z 30. mája 1918, v ktorej sa predstavitelia amerických Slovákov a Čechov dohodli na spoločnom štáte so slovenskou samosprávou?",
+   "opts": [
+    "Chicago",
+    "Pittsburgh",
+    "Cleveland",
+    "Washington"
+   ]
+  },
+  {
+   "id": "real-b2-020",
+   "q": "Ktorý výsledok reforiem z roku 1968 zostal v platnosti aj po nástupe normalizácie?",
+   "opts": [
+    "Premena Československa na federáciu",
+    "Zrušenie cenzúry tlače",
+    "Rehabilitácia obetí politických procesov",
+    "Zavedenie viacstranického systému"
+   ]
+  },
+  {
+   "id": "real-b2-023",
+   "q": "V ktorej vinohradníckej oblasti Slovenska leží obec Malá Tŕňa?",
+   "opts": [
+    "Tokajská",
+    "Nitrianska",
+    "Malokarpatská",
+    "Južnoslovenská"
+   ]
+  },
+  {
+   "id": "real-b2-025",
+   "q": "Kto je autorom opery Krútňava?",
+   "opts": [
+    "Ján Levoslav Bella",
+    "Eugen Suchoň",
+    "Ján Cikker",
+    "Alexander Moyzes"
+   ]
+  },
+  {
+   "id": "real-b2-030",
+   "q": "Which Slovak inventor, born in Neštich (today part of Smolenice), patented a parachute in the USA in 1914?",
+   "opts": [
+    "Aurel Stodola",
+    "Jozef Maximilián Petzval",
+    "Jozef Murgaš",
+    "Štefan Banič"
+   ]
+  }
+ ]
+}

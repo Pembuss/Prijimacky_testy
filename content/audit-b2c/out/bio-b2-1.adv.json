@@ -1,0 +1,50 @@
+{
+ "bio-b2-002": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-007": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Možnosti miešajú vid (\"stiahne sa a splošťuje sa\", \"uvoľní sa a splošťuje sa\"), vysvetlenie má správne \"sa sťahuje a splošťuje\". Kľúč c je správny.",
+  "fix": "c: \"stiahne sa a sploští sa, objem hrudníka sa zväčší\"; d: \"uvoľní sa a sploští sa, objem hrudníka sa zväčší\"."
+ },
+ "bio-b2-018": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-019": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-032": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-035": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-038": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b2-039": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

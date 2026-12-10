@@ -1,0 +1,275 @@
+{
+ "mat-b2-001": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "mean of totals 31,34,43,20 = 32 => 32",
+  "note": ""
+ },
+ "mat-b2-002": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "sorted 20,31,34,43 median 32.5 => 32.5",
+  "note": ""
+ },
+ "mat-b2-003": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "32*1.125*4 => 144",
+  "note": ""
+ },
+ "mat-b2-004": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "3*3.2+4*1.2 = 14.40 (<=25, no extra discount)",
+  "note": ""
+ },
+ "mat-b2-005": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "A=14.40, B=13.60, together 28.00 >25 -> further 2 off = 26.00",
+  "note": "predpokladá sa jeden spoločný nákup (zľava 2 € platí); ak by sa platili osobitne, 28.00. Zadanie je mierne nejednoznačné."
+ },
+ "mat-b2-006": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "max n with bill(n*3.2)<=30; 10 notebooks: 32-2=30 => 10",
+  "note": "pasca: 9 zošitov = 28.80-2 = 26.80; 10 zošitov = 32.00-2 = 30.00 <= 30, takže 10 (nie 9)"
+ },
+ "mat-b2-007": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "264/22 + 15*2 + 9*3 => 69",
+  "note": ""
+ },
+ "mat-b2-008": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "22*30*0.1 => 66",
+  "note": ""
+ },
+ "mat-b2-009": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "60*0.65 => 39",
+  "note": ""
+ },
+ "mat-b2-010": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "gcd(84,126) => 42",
+  "note": ""
+ },
+ "mat-b2-011": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "sorted 3,5,7,9,12 median 7 => 7",
+  "note": ""
+ },
+ "mat-b2-012": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "3x=21 => 7",
+  "note": ""
+ },
+ "mat-b2-013": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "25-24 => 1",
+  "note": ""
+ },
+ "mat-b2-014": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "2(3x-4)-3(x-2)-5 = 3x-7; verified numerically at x=2 (-1) and x=5 (8)",
+  "note": ""
+ },
+ "mat-b2-015": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "15/9*21 => 35",
+  "note": ""
+ },
+ "mat-b2-016": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "search => 11",
+  "note": ""
+ },
+ "mat-b2-017": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "search => 12",
+  "note": ""
+ },
+ "mat-b2-018": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "integers sum => 10",
+  "note": ""
+ },
+ "mat-b2-019": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "sqrt(6.5^2-2.5^2) => 6",
+  "note": ""
+ },
+ "mat-b2-020": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "8*sqrt(289-64) => 120",
+  "note": ""
+ },
+ "mat-b2-021": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "100-3.14*25 => 21.5",
+  "note": ""
+ },
+ "mat-b2-022": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "3.14*25*12 => 942",
+  "note": ""
+ },
+ "mat-b2-023": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "[[\"Dana\",\"Anna\",\"Bruno\",\"Cyril\"]] => Bruno",
+  "note": ""
+ },
+ "mat-b2-024": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "3276/36=91 exact; 3272,3726,3264 not divisible",
+  "note": ""
+ },
+ "mat-b2-025": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "multiples of 6 in 101..199 => 17",
+  "note": ""
+ },
+ "mat-b2-026": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "360/0.8 => 450",
+  "note": ""
+ },
+ "mat-b2-027": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "1/(1/6+1/12+1/4) => 2",
+  "note": ""
+ },
+ "mat-b2-028": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "4 + (120-48)/8 => 13",
+  "note": ""
+ },
+ "mat-b2-029": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "notebook price (pen=1.2) => 1.8",
+  "note": ""
+ },
+ "mat-b2-030": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "4/10*3/9 = 12/90 = 2/15",
+  "note": ""
+ },
+ "mat-b2-031": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "exhaustive truth-count: only culprit=Adam gives exactly one true statement (Cyril)",
+  "note": ""
+ },
+ "mat-b2-032": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "40*25*2 => 2000",
+  "note": ""
+ },
+ "mat-b2-033": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "(25-10)/20*20 => 15",
+  "note": ""
+ },
+ "mat-b2-034": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "gap 80 km at 9:00, closing speed 40 km/h -> 2 h -> 11:00",
+  "note": ""
+ },
+ "mat-b2-035": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "20*(1.5)^2 => 45",
+  "note": ""
+ },
+ "mat-b2-036": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "count three-digit no repeat => 48",
+  "note": ""
+ },
+ "mat-b2-037": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "6/(2/3*1/4) => 36",
+  "note": ""
+ },
+ "mat-b2-038": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "60/5 => 12",
+  "note": ""
+ },
+ "mat-b2-039": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "0.6+3 => 3.6",
+  "note": ""
+ }
+}

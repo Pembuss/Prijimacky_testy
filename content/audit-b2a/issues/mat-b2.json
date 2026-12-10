@@ -1,0 +1,32 @@
+[
+ {
+  "id": "mat-b2-005",
+  "current": {
+   "q": "How much do Pack A and Pack B together cost on Friday?",
+   "opts": [
+    "€28.00",
+    "€26.00",
+    "€33.00",
+    "€19.00"
+   ],
+   "a": "b",
+   "diff": 3,
+   "why": "Normal price: €18 + €17 = €35. After 20% off: €28. This is more than €25, so €2 more is taken off: €26.",
+   "passage": "From Friday, a bookshop reduces all prices by 20%. A notebook normally costs €4 and a pen €1.50. A customer who pays more than €25 after this 20% reduction gets a further €2 off the final bill. Pack A contains 3 notebooks and 4 pens. Pack B contains 2 notebooks and 6 pens."
+  },
+  "issues": [
+   {
+    "type": "ambiguous",
+    "sev": 1,
+    "note": "Key 26.00 is right if both packs are one bill (verified 35*0.8=28>25 -> 26). Bought as two separate purchases, each is under/at the threshold: 14.40+13.60 = 28.00, which is distractor a, so the stem is not fully explicit.",
+    "fix": "Rephrase: \"A customer buys Pack A and Pack B in a single purchase. How much does the final bill come to on Friday?\""
+   },
+   {
+    "type": "DIRECTIVE",
+    "sev": 3,
+    "note": "ROZHODNUTIE: zadanie upresni podľa návrhu: obaja balíky sa kupujú v jednom nákupe (single purchase); výsledok prepočítaj programom a over, že žiadny dištraktor nie je správny.",
+    "fix": ""
+   }
+  ]
+ }
+]

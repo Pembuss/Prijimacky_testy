@@ -1,0 +1,267 @@
+{
+ "pack": "en-gram-b2-1",
+ "cat": "en",
+ "passages": {},
+ "questions": [
+  {
+   "id": "en-gram-b2-001",
+   "q": "Complete: If it ...... so cold, we would go for a walk.",
+   "opts": [
+    "weren't",
+    "isn't",
+    "wouldn't be",
+    "hadn't been"
+   ]
+  },
+  {
+   "id": "en-gram-b2-002",
+   "q": "Complete: If I had taken the earlier train, I ...... in Prague now.",
+   "opts": [
+    "had been",
+    "would have been",
+    "will be",
+    "would be"
+   ]
+  },
+  {
+   "id": "en-gram-b2-003",
+   "q": "Complete: You can borrow my bike ...... you bring it back tomorrow.",
+   "opts": [
+    "in case",
+    "as long as",
+    "unless",
+    "even if"
+   ]
+  },
+  {
+   "id": "en-gram-b2-004",
+   "q": "Complete: I wish I ...... more free time. I am always busy.",
+   "opts": [
+    "had",
+    "had had",
+    "would have",
+    "have"
+   ]
+  },
+  {
+   "id": "en-gram-b2-005",
+   "q": "Complete: If only I ...... the answer yesterday!",
+   "opts": [
+    "would know",
+    "knew",
+    "have known",
+    "had known"
+   ]
+  },
+  {
+   "id": "en-gram-b2-006",
+   "q": "Complete: The window ...... when I got home.",
+   "opts": [
+    "has been broken",
+    "had been broken",
+    "was breaking",
+    "broke"
+   ]
+  },
+  {
+   "id": "en-gram-b2-007",
+   "q": "Complete: She hates ...... what to do.",
+   "opts": [
+    "to be telling",
+    "told",
+    "being told",
+    "telling"
+   ]
+  },
+  {
+   "id": "en-gram-b2-008",
+   "q": "Complete: The report ...... by Friday.",
+   "opts": [
+    "must be finished",
+    "must be finishing",
+    "must have finished",
+    "must finish"
+   ]
+  },
+  {
+   "id": "en-gram-b2-009",
+   "q": "Complete: \"I am going to the cinema tonight,\" said Eva. -> Eva said she ...... to the cinema that night.",
+   "opts": [
+    "is going",
+    "will go",
+    "was going",
+    "goes"
+   ]
+  },
+  {
+   "id": "en-gram-b2-010",
+   "q": "Complete: \"Where did you buy that jacket?\" Tom asked me. -> Tom asked me where ...... that jacket.",
+   "opts": [
+    "had I bought",
+    "have I bought",
+    "I had bought",
+    "did I buy"
+   ]
+  },
+  {
+   "id": "en-gram-b2-011",
+   "q": "Complete: \"Let's go to the lake,\" said Mark. -> Mark suggested ...... to the lake.",
+   "opts": [
+    "we going",
+    "us to go",
+    "going",
+    "to go"
+   ]
+  },
+  {
+   "id": "en-gram-b2-012",
+   "q": "Complete: The ground is wet. It ...... during the night.",
+   "opts": [
+    "must rain",
+    "must be raining",
+    "can have rained",
+    "must have rained"
+   ]
+  },
+  {
+   "id": "en-gram-b2-013",
+   "q": "Complete: I can't find my phone. I ...... it on the bus.",
+   "opts": [
+    "must leave",
+    "should leave",
+    "might have left",
+    "might leave"
+   ]
+  },
+  {
+   "id": "en-gram-b2-014",
+   "q": "Complete: You ...... told me about the problem earlier! Now it is too late.",
+   "opts": [
+    "may have",
+    "must have",
+    "would",
+    "should have"
+   ]
+  },
+  {
+   "id": "en-gram-b2-015",
+   "q": "Complete: We took umbrellas, but it did not rain. We ...... them.",
+   "opts": [
+    "couldn't take",
+    "needn't have taken",
+    "needn't take",
+    "mustn't have taken"
+   ]
+  },
+  {
+   "id": "en-gram-b2-016",
+   "q": "Complete: At our school students ...... wear a uniform.",
+   "opts": [
+    "need",
+    "ought",
+    "have to",
+    "should to"
+   ]
+  },
+  {
+   "id": "en-gram-b2-017",
+   "q": "Complete: The girl ...... sits next to me is from Poland.",
+   "opts": [
+    "who",
+    "whom",
+    "which",
+    "whose"
+   ]
+  },
+  {
+   "id": "en-gram-b2-018",
+   "q": "Complete: My brother, ...... lives in Brno, is a dentist.",
+   "opts": [
+    "that",
+    "whom",
+    "who",
+    "which"
+   ]
+  },
+  {
+   "id": "en-gram-b2-019",
+   "q": "Complete: She is ...... most talented singer in our school.",
+   "opts": [
+    "the",
+    "no article",
+    "an",
+    "a"
+   ]
+  },
+  {
+   "id": "en-gram-b2-020",
+   "q": "Complete: ...... Netherlands is famous for its tulips.",
+   "opts": [
+    "The",
+    "A",
+    "An",
+    "No article"
+   ]
+  },
+  {
+   "id": "en-gram-b2-021",
+   "q": "Complete: We have ...... time left, so let us hurry.",
+   "opts": [
+    "many",
+    "few",
+    "little",
+    "a few"
+   ]
+  },
+  {
+   "id": "en-gram-b2-022",
+   "q": "Complete: There were ...... people at the concert, so the hall was almost empty.",
+   "opts": [
+    "a few",
+    "little",
+    "few",
+    "a little"
+   ]
+  },
+  {
+   "id": "en-gram-b2-023",
+   "q": "Complete: My new phone is twice ...... my old one.",
+   "opts": [
+    "as expensive as",
+    "expensive than",
+    "more expensive as",
+    "the most expensive of"
+   ]
+  },
+  {
+   "id": "en-gram-b2-024",
+   "q": "Complete: The weather is getting ...... every day.",
+   "opts": [
+    "coldest and coldest",
+    "more cold and more cold",
+    "cold and cold",
+    "colder and colder"
+   ]
+  },
+  {
+   "id": "en-gram-b2-025",
+   "q": "Complete: I am looking forward to ...... you next week.",
+   "opts": [
+    "see",
+    "be seeing",
+    "seeing",
+    "saw"
+   ]
+  },
+  {
+   "id": "en-gram-b2-026",
+   "q": "Complete: Remember ...... the door before you leave.",
+   "opts": [
+    "lock",
+    "to lock",
+    "locking",
+    "locked"
+   ]
+  }
+ ]
+}

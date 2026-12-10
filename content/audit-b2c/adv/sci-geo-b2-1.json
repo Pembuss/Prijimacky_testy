@@ -1,0 +1,36 @@
+{
+ "pack": "sci-geo-b2-1",
+ "passages": {},
+ "questions": [
+  {
+   "id": "sci-geo-b2-013",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Čo vyjadruje magnitúda zemetrasenia?",
+   "opts": [
+    "hĺbku ohniska pod povrchom",
+    "rozsah škôd na budovách",
+    "energiu uvoľnenú v ohnisku",
+    "dĺžku trvania otrasov"
+   ],
+   "correct": "c",
+   "why": "Magnitúda je miera energie uvoľnenej v ohnisku. Škody opisuje makroseizmická stupnica."
+  },
+  {
+   "id": "sci-geo-b2-022",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý z uvedených štátov patril medzi šesť zakladajúcich členov Európskeho hospodárskeho spoločenstva z roku 1957?",
+   "opts": [
+    "Španielsko",
+    "Dánsko",
+    "Írsko",
+    "Taliansko"
+   ],
+   "correct": "d",
+   "why": "Zakladajúcimi štátmi boli Belgicko, Francúzsko, Nemecko, Taliansko, Luxembursko a Nizozemsko. Dánsko a Írsko vstúpili 1973, Španielsko 1986."
+  }
+ ]
+}

@@ -1,0 +1,330 @@
+[
+ {
+  "id": "sj-lex-b2-002",
+  "current": {
+   "q": "Prečo podľa textu slovo kolomaž dnes pozná málokto?",
+   "opts": [
+    "Vec, ktorú pomenúvalo, sa prestala bežne používať.",
+    "Nahradil ho cudzí výraz z počítačovej oblasti.",
+    "Je to nárečový výraz, ktorý spisovný jazyk neprijal.",
+    "Slovenčina má už priveľa pomenovaní pre mazivá."
+   ],
+   "a": "a",
+   "diff": 3,
+   "why": "Text výslovne uvádza, že mazivo na osi drevených vozov sa prestalo používať.",
+   "passage": "Slovná zásoba sa neustále mení. Keď sa v domácnostiach rozšírili počítače, jazyk potreboval nové pomenovania: slovo myš získalo popri zvieratku nový význam a pribudli výrazy ako sťahovať alebo pripojiť sa. Naopak, slovo kolomaž dnes pozná málokto, lebo mazivo na osi drevených vozov sa prestalo používať. Jazykovedci preto hovoria, že slovná zásoba je akýsi odtlačok života spoločnosti: s novými vecami prichádzajú nové slová a so zánikom vecí mizne aj ich názov."
+  },
+  "issues": [
+   {
+    "type": "level",
+    "sev": 1,
+    "note": "Odpoveď je v texte doslovne (\"mazivo ... sa prestalo používať\"), čo je skôr diff 1–2 než 3.",
+    "fix": "Znížiť diff na 2."
+   }
+  ]
+ },
+ {
+  "id": "sj-lex-b2-004",
+  "current": {
+   "q": "Aký postoj zaujíma autor textu k cudzím slovám?",
+   "opts": [
+    "Nie sú zlé, no kritizuje ich bezdôvodné používanie.",
+    "Odmieta akékoľvek cudzie slovo ako zbytočné.",
+    "Považuje ich za nevyhnutné v každom obchode.",
+    "Je mu ľahostajné, aké slová sa používajú."
+   ],
+   "a": "a",
+   "diff": 2,
+   "why": "Autor píše, že cudzie slová nie sú hriech, no hriechom je používať ich len pre dojem modernosti.",
+   "passage": "Pred obchodom visí tabuľa: „Fresh coffee to go – akcia dňa!“ Nemám nič proti angličtine, no pýtam sa, komu je takýto nápis určený. Obchod stojí v malej dedine, kde cudzinec nezablúdi ani za mesiac, a väčšinu zákazníkov tvoria dôchodkyne. Slovenčina má na kávu, ktorú si odnesiete so sebou, celkom dobrý výraz: káva so sebou. Cudzie slová nie sú hriech; hriechom je používať ich len preto, aby sme pôsobili moderne."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "Správna možnosť je jediná vyvážená a najdlhšia; dištraktory obsahujú absolútne výrazy (akékoľvek, každom, ľahostajné).",
+    "fix": "Zmierniť dištraktory a skrátiť správnu: \"Nie sú zlé, ale kritizuje ich zbytočné používanie.\""
+   }
+  ]
+ },
+ {
+  "id": "sj-lex-b2-005",
+  "current": {
+   "q": "Prečo autor spomína, že obchod stojí v malej dedine a zákazníčkami sú väčšinou dôchodkyne?",
+   "opts": [
+    "Aby dokázal, že starší ľudia sa nechcú učiť jazyky.",
+    "Aby vysvetlil, prečo je káva v obchode lacná.",
+    "Aby ukázal, že nápis nesedí ľuďom, ktorým je určený.",
+    "Aby upozornil na nedostatok obchodov na vidieku."
+   ],
+   "a": "c",
+   "diff": 3,
+   "why": "Autor sa pýta, komu je nápis určený, a zdôrazňuje, že skutočné publikum je iné než to, na ktoré nápis pôsobí.",
+   "passage": "Pred obchodom visí tabuľa: „Fresh coffee to go – akcia dňa!“ Nemám nič proti angličtine, no pýtam sa, komu je takýto nápis určený. Obchod stojí v malej dedine, kde cudzinec nezablúdi ani za mesiac, a väčšinu zákazníkov tvoria dôchodkyne. Slovenčina má na kávu, ktorú si odnesiete so sebou, celkom dobrý výraz: káva so sebou. Cudzie slová nie sú hriech; hriechom je používať ich len preto, aby sme pôsobili moderne."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Vysvetlenie (why) je kostrbaté a nepresné (\"skutočné publikum je iné než to, na ktoré nápis pôsobí\"). Text hovorí, že anglický nápis nezodpovedá zákazníkom (dôchodkyniam v dedine).",
+    "fix": "why: \"Autor ukazuje, že anglický nápis nezodpovedá ľuďom, ktorí v obchode nakupujú.\""
+   }
+  ]
+ },
+ {
+  "id": "sj-lex-b2-008",
+  "current": {
+   "q": "Ako sa podľa textu vyvíjal význam slova atlas?",
+   "opts": [
+    "Od mýtickej postavy cez zbierku máp ku obrázkovým knihám.",
+    "Od zbierky máp cez mýtického obra ku knihám o rastlinách.",
+    "Od knihy o ľudskom tele cez mapy k mýtickému obrovi.",
+    "Od nebeskej klenby cez knihy o rastlinách ku zbierke máp."
+   ],
+   "a": "a",
+   "diff": 2,
+   "why": "Text uvádza poradie: mýtický obor, zbierka máp, knihy s obrázkami venované odboru.",
+   "passage": "Slovo atlas pôvodne pomenúvalo mýtického obra, ktorý podľa starých Grékov nesie na pleciach nebeskú klenbu. Flámsky kartograf Gerardus Mercator dal toto meno zbierke svojich máp a odvtedy sa takto volá každá kniha máp. Neskôr sa názov rozšíril aj na knihy s obrázkami venované jednému odboru, napríklad rastlinám alebo ľudskému telu. Zbierka máp tak dnes už nie je jediným významom slova atlas."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Gramatika v správnej možnosti: \"ku obrázkovým knihám\" – pred samohláskou sa používa \"k\", nie \"ku\" (pravidlá pravopisu).",
+    "fix": "\"Od mýtickej postavy cez zbierku máp k obrázkovým knihám.\" (rovnako upraviť ku v ostatných možnostiach)"
+   }
+  ]
+ },
+ {
+  "id": "sj-lex-b2-011",
+  "current": {
+   "q": "Ktoré tvrdenie text NEpodporuje?",
+   "opts": [
+    "Niektorí ľudia vidia v úradnom štýle výhodu presnosti.",
+    "Jasne napísaný úradný text môže byť aj presný.",
+    "Niektoré úrady sa usilujú písať zrozumiteľnejšie.",
+    "Úradný text musí byť zložitý, aby bol presný."
+   ],
+   "a": "d",
+   "diff": 3,
+   "why": "Autor práve tvrdí, že presnosť nevyžaduje ťažkopádnosť, preto prvé tvrdenie text nepodporuje.",
+   "passage": "Úradný jazyk často pôsobí odtrhnuto od života. Namiesto vety „Dajte si pozor, šmýka sa“ čítame „Upozorňuje sa občanov na možnosť vzniku šmyku“. Niektorí v tom vidia výhodu: úradný štýl má byť presný a nezameniteľný. Presnosť však nemusí znamenať ťažkopádnosť. V mnohých krajinách sa preto úrady snažia písať jasne a stručne, aby im občan porozumel na prvé prečítanie."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 2,
+    "note": "why je chybné: hovorí \"preto prvé tvrdenie text nepodporuje\", hoci správna je možnosť d (štvrtá), nie prvá.",
+    "fix": "why: \"Autor tvrdí, že presnosť nevyžaduje ťažkopádnosť, preto tvrdenie, že text musí byť zložitý, text nepodporuje.\""
+   }
+  ]
+ },
+ {
+  "id": "sj-lex-b2-014",
+  "current": {
+   "q": "Čo znamená spojenie „beriem jeho slová s rezervou“?",
+   "opts": [
+    "zapisujem si ich do zošita",
+    "považujem ich za vždy pravdivé",
+    "rád ich opakujem ostatným",
+    "neverím im bez pochybností"
+   ],
+   "a": "d",
+   "diff": 1,
+   "why": "Brať slová s rezervou znamená pristupovať k nim s nedôverou.",
+   "passage": "Keď sused Imrich predával auto, chválil ho do nebies. „Ide ako hodinky,“ tvrdil. Kúpil som ho a o týždeň sa mi pod kapotou rozdymilo. Imrich len pokrčil plecami: „Veď som vravel, že ide ako hodinky. Nepovedal som, že dlho.“ Odvtedy beriem jeho slová s rezervou a pri každom jeho „poctivo“ si pozorne prečítam aj drobné písmo."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Správna možnosť \"neverím im bez pochybností\" je dvojzmyselná (môže znamenať aj \"verím s pochybnosťami\") a je zle štylizovaná.",
+    "fix": "\"neverím im celkom\" alebo \"pristupujem k nim s nedôverou\"."
+   }
+  ]
+ },
+ {
+  "id": "sj-lex-b2-015",
+  "current": {
+   "q": "Ktorý frazeologizmus vyjadruje, že hľadanie je takmer beznádejné?",
+   "opts": [
+    "ísť od čerta k beelzebubovi",
+    "hľadať ihlu v kope sena",
+    "držať sa ako kliešť",
+    "tŕpnuť ako osika"
+   ],
+   "a": "b",
+   "diff": 2,
+   "why": "Ihla je v kope sena takmer nenájditeľná, preto frazeologizmus označuje hľadanie s minimálnou nádejou."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 2,
+    "note": "Zadanie obsahuje \"hľadanie\" a jediná možnosť s lexémou hľadať je b; ostatné frazeologizmy (kliešť, osika, čert) sa s hľadaním nespájajú, odpoveď sa dá odhadnúť bez znalosti frazeologizmu.",
+    "fix": "Zmeniť zadanie na opis významu bez zhodného slova, napr. \"vyjadruje úsilie o niečo takmer nenájditeľné\" a pridať dištraktor s podobnou témou (napr. \"naháňať vietor\")."
+   }
+  ]
+ },
+ {
+  "id": "sj-lex-b2-016",
+  "current": {
+   "q": "Čo znamená frazeologizmus „držať jazyk za zubami“?",
+   "opts": [
+    "hovoriť potichu",
+    "zle sa vyjadrovať",
+    "hovoriť veľmi rýchlo",
+    "nič neprezradiť"
+   ],
+   "a": "d",
+   "diff": 2,
+   "why": "Držať jazyk za zubami znamená mlčať, nehovoriť, čo sa vie."
+  },
+  "issues": [
+   {
+    "type": "level",
+    "sev": 1,
+    "note": "Veľmi známe spojenie a dištraktory sú nepravdepodobné; skôr diff 1 než 2.",
+    "fix": "Znížiť diff na 1, alebo pridať vierohodnejší dištraktor (\"hovoriť nezrozumiteľne\")."
+   }
+  ]
+ },
+ {
+  "id": "sj-lex-b2-018",
+  "current": {
+   "q": "Marek sa na spolužiakov často osopoval. Keď potreboval pomoc s úlohou, nikto mu ju nechcel dať. Ktoré príslovie sa k situácii hodí najlepšie?",
+   "opts": [
+    "Koho chleba jješ, toho pieseň spievaj.",
+    "Aká matka, taká Katka.",
+    "Ako sa do hory volá, tak sa z hory ozýva.",
+    "Tak dlho sa chodí s krčahom po vodu, kým sa ucho neodtrhne."
+   ],
+   "a": "c",
+   "diff": 3,
+   "why": "Príslovie hovorí, že správanie k iným sa nám vracia v rovnakej podobe."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 2,
+    "note": "Dištraktor a: \"Koho chleba jješ\" je pravopisne/tvaroslovne podozrivý (2. os. sg. slovesa jesť je \"ješ\"; ustálené slovenské znenie je skôr \"Koho chlieb ješ, toho pieseň spievaj\", forma \"chleba jješ\" pripomína české \"Koho chleba jíš\"). Kľúč c je správny, ale chybný dištraktor môže pôsobiť ako preklep.",
+    "fix": "\"Koho chlieb ješ, toho pieseň spievaj.\" Overiť v Slovníku prísloví. Zvážiť aj dištraktor d (krčah) – je správny, ale mimo témy."
+   }
+  ]
+ },
+ {
+  "id": "sj-lex-b2-023",
+  "current": {
+   "q": "Slovo „los“ môže označovať zviera aj lístok do lotérie. Čo platí o týchto dvoch významoch?",
+   "opts": [
+    "Ide o polysémiu, významy sú príbuzné.",
+    "Ide o synonymá, lebo majú rovnaký tvar.",
+    "Ide o prenesený význam podľa podobnosti.",
+    "Ide o homonymá, významy spolu nesúvisia."
+   ],
+   "a": "d",
+   "diff": 3,
+   "why": "Významy nemajú spoločný pôvod ani obsahovú súvislosť, ide teda o homonymiu."
+  },
+  "issues": [
+   {
+    "type": "cosmetic",
+    "sev": 1,
+    "note": "Kľúč platí (los zviera slov. pôvodu / los=lístok z nem. Los – rôzny pôvod), no v slovníkoch môže byť klasifikácia odlišná; zadanie je ošetrené slovom \"súvisia\". Prekrytie s existujúcimi homonymami v banke neviem posúdiť (nesmiem čítať banku); tematicky sa prekrýva len s č. 22 (polysémia hlava).",
+    "fix": "Kozmeticky: \"Ide o homonymá, významy spolu nesúvisia\" -> \"...majú rôzny pôvod a nesúvisia\"."
+   }
+  ]
+ },
+ {
+  "id": "sj-lex-b2-030",
+  "current": {
+   "q": "V ktorej vete je cudzie slovo použité správne?",
+   "opts": [
+    "Jej efektívne vystúpenie na pódiu zaujalo všetkých divákov.",
+    "Tá sukňa bola mimoriadne efektívna a pútala pohľady.",
+    "Efektívne triedenie odpadu nám ušetrilo polovicu času.",
+    "Večerné šaty boli príliš efektívne na obyčajnú návštevu."
+   ],
+   "a": "c",
+   "diff": 3,
+   "why": "Efektívny znamená účinný, výkonný; pôsobivý výzor vyjadruje slovo efektný."
+  },
+  "issues": [
+   {
+    "type": "ambiguous",
+    "sev": 2,
+    "note": "Možnosť a (\"efektívne vystúpenie ... zaujalo divákov\") je obhájiteľná: efektívny = účinný, dosahujúci výsledok, a vystúpenie, ktoré zaujalo divákov, ho dosiahlo. Autor mal na mysli efektné; dištraktor teda nie je jednoznačne chybný (b, d sú jasné).",
+    "fix": "Prepísať a, aby bolo nesporne chybné: \"Jej efektívny kostým na pódiu zaujal všetkých divákov.\" (kostým, nie vystúpenie)."
+   }
+  ]
+ },
+ {
+  "id": "sj-lex-b2-031",
+  "current": {
+   "q": "Slová telefón, mikrofón a saxofón majú spoločnú časť -fón. Čo táto časť pôvodne znamená?",
+   "opts": [
+    "zvuk, hlas",
+    "diaľka, vzdialenosť",
+    "prístroj, zariadenie",
+    "vlna, vlnenie"
+   ],
+   "a": "a",
+   "diff": 3,
+   "why": "Grécke phoné znamená zvuk, hlas."
+  },
+  "issues": [
+   {
+    "type": "cosmetic",
+    "sev": 1,
+    "note": "Kľúč platí (gr. phōnḗ = zvuk, hlas), ale náročnosť je vysoká pre 9. ročník (etymológia gréckych koreňov mimo učiva); b (diaľka) je tele-, takže ide o poctivý dištraktor. Odporúčam ponechať len ak je diff 3 zámerný.",
+    "fix": "Ponechať, prípadne dať do 15 % najťažších položiek."
+   }
+  ]
+ },
+ {
+  "id": "sj-lex-b2-035",
+  "current": {
+   "q": "Ktoré slovo nepatrí do slovotvornej rodiny slova „kvet“?",
+   "opts": [
+    "kvetináč",
+    "kvitnúť",
+    "kvitancia",
+    "kvetnatý"
+   ],
+   "a": "c",
+   "diff": 3,
+   "why": "Kvitancia (potvrdenka) pochádza z latinčiny; ostatné slová súvisia s kvetom."
+  },
+  "issues": [
+   {
+    "type": "cosmetic",
+    "sev": 1,
+    "note": "Kľúč platí (kvitancia < stredoveká lat. quietantia, cez nem./fr.), no tvrdenie \"pochádza z latinčiny\" je zjednodušené (do slovenčiny cez nemčinu). Rodina slova kvet neobsahuje kvitancia, takže jednoznačné. Podobnosť s kvitnúť robí otázku lingvisticky zaujímavú, ale pre žiaka je to etymologická znalosť.",
+    "fix": "why: \"Kvitancia (potvrdenka) je cudzie slovo (pôvodom z latinčiny cez nemčinu); ostatné súvisia s kvetom.\""
+   }
+  ]
+ },
+ {
+  "id": "sj-lex-b2-039",
+  "current": {
+   "q": "V ktorom spojení vzniklo prenesené pomenovanie na základe podobnosti (metafora)?",
+   "opts": [
+    "prečítať celého Kukučína",
+    "Celá škola oslavovala.",
+    "vypiť tri poháre",
+    "ucho hrnca"
+   ],
+   "a": "d",
+   "diff": 3,
+   "why": "Ucho hrnca sa nazýva podľa podobnosti s uchom; ostatné sú metonymie (autor – dielo, budova – ľudia, nádoba – obsah)."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Možnosť b je celá veta s veľkým písmenom a bodkou, ostatné sú spojenia; formálne vyčnieva (a otázka pýta \"spojenie\").",
+    "fix": "\"celá škola oslavovala\""
+   }
+  ]
+ }
+]

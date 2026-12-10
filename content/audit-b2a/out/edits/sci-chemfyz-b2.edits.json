@@ -1,0 +1,50 @@
+{
+ "sci-chemfyz-b2-003": {
+  "changed": [
+   "q"
+  ],
+  "note": "Plynulejšie znenie zadania."
+ },
+ "sci-chemfyz-b2-004": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Správna možnosť skrátená, dĺžky vyrovnané."
+ },
+ "sci-chemfyz-b2-008": {
+  "changed": [
+   "q"
+  ],
+  "note": "Prirodzenejšie znenie."
+ },
+ "sci-chemfyz-b2-032": {
+  "changed": [
+   "sub",
+   "q",
+   "opts",
+   "a",
+   "why"
+  ],
+  "note": "DIRECTIVE: F=m·a nahradené úlohou na mechanickú prácu (80 N · 15 m = 1 200 J)."
+ },
+ "sci-chemfyz-b2-033": {
+  "changed": [
+   "sub",
+   "q",
+   "opts",
+   "a",
+   "why"
+  ],
+  "note": "DIRECTIVE: E_k nahradená tlakom p=F/S s prevodom cm² na m² (30 kPa)."
+ },
+ "sci-chemfyz-b2-034": {
+  "changed": [
+   "sub",
+   "q",
+   "opts",
+   "a",
+   "why"
+  ],
+  "note": "DIRECTIVE: paralelné zapojenie nahradené Ohmovým zákonom R=U/I (30 Ω)."
+ }
+}

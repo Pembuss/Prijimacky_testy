@@ -1,0 +1,604 @@
+{
+ "pack": "real-b2-1",
+ "passages": {
+  "real-b2:p1": "Na jar 1848 sa revolučné vlny dotkli aj Uhorska. Maďarskí politici presadzovali v krajine maďarský štát a nechceli uznať práva ostatných národov. Slováci sa preto 10. mája 1848 zišli v Liptovskom Mikuláši a spísali Žiadosti slovenského národa, v ktorých žiadali napríklad používanie slovenčiny v školách a úradoch. Uhorská vláda ich požiadavky odmietla a vodcov Slovákov obvinila zo zrady. V septembri 1848 preto vo Viedni vznikla Slovenská národná rada, na ktorej čele stáli Ľudovít Štúr, Jozef Miloslav Hurban a Michal Miloslav Hodža. Spolu s dobrovoľníkmi sa postavila na stranu cisára, aby si vynútila splnenie slovenských požiadaviek. Ich nádeje sa však nenaplnili.",
+  "real-b2:p2": "Tatranský národný park, skrátene TANAP, vznikol v roku 1949 a je najstarším národným parkom na Slovensku. Rozprestiera sa v najvyššom pohorí Karpát pri hranici s Poľskom. Na poľskej strane Tatier leží Tatrzański Park Narodowy, a tak spolu tvoria jedno prírodné územie rozdelené štátnou hranicou. Žije tu množstvo vzácnych živočíchov, napríklad svište, medvede a kamzíky, pričom kamzík tatranský sa vyskytuje iba v Tatrách. Ochrancovia prírody preto prísne obmedzujú pohyb turistov mimo vyznačených chodníkov, aby sa zvieratá nerušili.",
+  "real-b2:p3": "Piešťany is the best-known spa town in Slovakia. It lies on the river Váh in the west of the country. The town is famous for its hot springs and healing mud, which doctors have used for many decades to treat joint and muscle problems. A statue of a man breaking his crutch, which stands on the bridge leading to the Spa Island, has become the symbol of the town. It shows that patients arrive on crutches but leave healthy. Many visitors come in spring or autumn, when the park on the island is at its most colourful and the weather is not as hot as in July."
+ },
+ "questions": [
+  {
+   "id": "real-b2-001",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "real-b2:p1",
+   "q": "Ktorá požiadavka bola podľa textu súčasťou Žiadostí slovenského národa?",
+   "opts": [
+    "Zrušenie cisárskej vlády v Uhorsku",
+    "Používanie slovenčiny v školách a úradoch",
+    "Vytvorenie samostatného slovenského kráľovstva",
+    "Presun hlavného mesta Uhorska do Bratislavy"
+   ],
+   "correct": "b",
+   "why": "Text výslovne uvádza, že Slováci žiadali používanie slovenčiny v školách a úradoch; ostatné požiadavky sa v texte nenachádzajú."
+  },
+  {
+   "id": "real-b2-002",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "real-b2:p1",
+   "q": "Prečo sa Slovenská národná rada podľa textu postavila na stranu cisára?",
+   "opts": [
+    "Cisár jej sľúbil vlastné slovenské vojsko",
+    "Chcela sa zbaviť vplyvu Viedne na Slovensku",
+    "Cisár už predtým uznal Žiadosti slovenského národa",
+    "Chcela si vynútiť splnenie slovenských požiadaviek"
+   ],
+   "correct": "d",
+   "why": "Uhorská vláda požiadavky odmietla, preto Slováci hľadali oporu u cisára, aby si ich vynútili."
+  },
+  {
+   "id": "real-b2-003",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "real-b2:p1",
+   "q": "Čo možno z textu vyvodiť o postoji uhorskej vlády k Slovákom?",
+   "opts": [
+    "Nepovažovala ich za rovnoprávnych partnerov a ich vodcov obvinila zo zrady",
+    "Podporovala ich snahu o samostatnosť, no chýbali jej na to financie",
+    "Prijala všetky ich požiadavky, ale neskôr ich stiahla",
+    "Rokovala s nimi vo Viedni o rozdelení Uhorska na dva štáty"
+   ],
+   "correct": "a",
+   "why": "Vláda požiadavky odmietla a vodcov obvinila zo zrady, čo ukazuje, že Slovákov nepovažovala za rovnoprávnych partnerov."
+  },
+  {
+   "id": "real-b2-004",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "real-b2:p2",
+   "q": "Ktorý živočích sa podľa textu vyskytuje iba v Tatrách?",
+   "opts": [
+    "Svišť vrchovský",
+    "Medveď hnedý karpatský",
+    "Kamzík tatranský",
+    "Rys ostrovid"
+   ],
+   "correct": "c",
+   "why": "Text výslovne uvádza, že kamzík tatranský sa vyskytuje iba v Tatrách."
+  },
+  {
+   "id": "real-b2-005",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "real-b2:p2",
+   "q": "Čo vyplýva z textu o slovenskej a poľskej časti Tatier?",
+   "opts": [
+    "Spolu tvoria jedno prírodné územie rozdelené štátnou hranicou",
+    "Poľský park bol vyhlásený skôr ako slovenský",
+    "Na poľskej strane sa vyskytujú iné druhy zvierat",
+    "Obe časti spravuje spoločná slovensko-poľská organizácia"
+   ],
+   "correct": "a",
+   "why": "Text hovorí, že oba parky spolu tvoria jedno prírodné územie rozdelené štátnou hranicou; ostatné tvrdenia v texte nie sú."
+  },
+  {
+   "id": "real-b2-006",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "real-b2:p2",
+   "q": "Ktoré tvrdenie o TANAP vyplýva z textu?",
+   "opts": [
+    "Svište žijú iba na slovenskej strane Tatier",
+    "Pred rokom 1949 nebol na Slovensku vyhlásený žiadny národný park",
+    "Turisti smú vstupovať iba mimo vyznačených chodníkov",
+    "Medvede sa vyskytujú iba v Tatrách"
+   ],
+   "correct": "b",
+   "why": "TANAP vznikol v roku 1949 ako najstarší národný park na Slovensku, teda skôr žiadny nebol. Ostatné tvrdenia text nepotvrdzuje alebo ho popierajú."
+  },
+  {
+   "id": "real-b2-007",
+   "cat": "real",
+   "lang": "en",
+   "diff": 1,
+   "pid": "real-b2:p3",
+   "q": "What do the hot springs and healing mud help with, according to the text?",
+   "opts": [
+    "Skin and eye diseases",
+    "Heart and lung problems",
+    "Stomach and liver problems",
+    "Joint and muscle problems"
+   ],
+   "correct": "d",
+   "why": "The text says doctors have used them to treat joint and muscle problems."
+  },
+  {
+   "id": "real-b2-008",
+   "cat": "real",
+   "lang": "en",
+   "diff": 2,
+   "pid": "real-b2:p3",
+   "q": "What does the statue of the man breaking his crutch express?",
+   "opts": [
+    "That the town makes crutches for patients",
+    "That doctors in the town are very strict",
+    "That patients are cured at the spa",
+    "That the bridge was built by a patient"
+   ],
+   "correct": "c",
+   "why": "The text says it shows that patients arrive on crutches but leave healthy."
+  },
+  {
+   "id": "real-b2-009",
+   "cat": "real",
+   "lang": "en",
+   "diff": 3,
+   "pid": "real-b2:p3",
+   "q": "What can be inferred from the text about the weather in Piešťany in July?",
+   "opts": [
+    "It can be very hot",
+    "It is rainy and cold",
+    "It is the best time for the park",
+    "It is the same as in autumn"
+   ],
+   "correct": "a",
+   "why": "Visitors prefer spring or autumn because the weather is not as hot as in July, so July can be very hot."
+  },
+  {
+   "id": "real-b2-010",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorý štít je najvyšším vrchom Slovenska aj celých Karpát?",
+   "opts": [
+    "Lomnický štít",
+    "Gerlachovský štít",
+    "Slavkovský štít",
+    "Kriváň"
+   ],
+   "correct": "b",
+   "why": "Gerlachovský štít (2 655 m n. m.) vo Vysokých Tatrách je najvyšším vrchom Slovenska aj Karpát."
+  },
+  {
+   "id": "real-b2-011",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá rieka preteká cez mesto Košice?",
+   "opts": [
+    "Torysa",
+    "Ondava",
+    "Hornád",
+    "Laborec"
+   ],
+   "correct": "c",
+   "why": "Košicami preteká Hornád. Torysa preteká Prešovom, Ondava Svidníkom a Laborec Humenným."
+  },
+  {
+   "id": "real-b2-012",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá z uvedených jaskýň leží v Slovenskom krase a je spolu s maďarskými jaskyňami zapísaná na Zozname svetového dedičstva UNESCO?",
+   "opts": [
+    "Belianska jaskyňa",
+    "Demänovská ľadová jaskyňa",
+    "Harmanecká jaskyňa",
+    "Domica"
+   ],
+   "correct": "d",
+   "why": "Domica je súčasťou lokality Jaskyne Aggtelekského a Slovenského krasu. Ostatné jaskyne sú v iných pohoriach a nie sú v tejto lokalite."
+  },
+  {
+   "id": "real-b2-013",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré východoslovenské mesto je pre zachované stredoveké námestie s meštianskymi domami a opevnením zapísané na Zozname svetového dedičstva UNESCO?",
+   "opts": [
+    "Bardejov",
+    "Prešov",
+    "Humenné",
+    "Michalovce"
+   ],
+   "correct": "a",
+   "why": "Bardejov (Bardejovská pamiatková rezervácia) je od roku 2000 na Zozname UNESCO."
+  },
+  {
+   "id": "real-b2-014",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorá z uvedených obcí je vďaka svojmu drevenému artikulárnemu kostolu súčasťou lokality UNESCO Drevené kostoly v slovenskej časti karpatského oblúka?",
+   "opts": [
+    "Terchová",
+    "Podolínec",
+    "Svätý Jur",
+    "Hronsek"
+   ],
+   "correct": "d",
+   "why": "Artikulárny kostol v Hronseku je jedným z ôsmich drevených kostolov zapísaných do UNESCO; ostatné obce takú pamiatku v zozname nemajú."
+  },
+  {
+   "id": "real-b2-015",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Kto dal okolo roku 828 v Nitre postaviť prvý známy kresťanský kostol na našom území?",
+   "opts": [
+    "Rastislav",
+    "Pribina",
+    "Svätopluk",
+    "Mojmír I."
+   ],
+   "correct": "b",
+   "why": "Nitrianske knieža Pribina dal postaviť kostol, ktorý vysvätil salzburský arcibiskup Adalram."
+  },
+  {
+   "id": "real-b2-016",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý panovník vyhnal v roku 833 Pribinu z Nitry a zjednotil Moravské a Nitrianske kniežatstvo?",
+   "opts": [
+    "Rastislav",
+    "Svätopluk",
+    "Koceľ",
+    "Mojmír I."
+   ],
+   "correct": "d",
+   "why": "Mojmír I. v roku 833 vyhnal Pribinu a spojil obe kniežatstvá do Veľkej Moravy. Koceľ bol Pribinov syn a Rastislav a Svätopluk vládli neskôr."
+  },
+  {
+   "id": "real-b2-017",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorú slovenskú kultúrnu inštitúciu zrušila uhorská vláda v roku 1875, krátko po zatvorení troch slovenských gymnázií?",
+   "opts": [
+    "Spolok svätého Vojtecha",
+    "Maticu slovenskú",
+    "Slovenské národné divadlo",
+    "Slovenské národné múzeum"
+   ],
+   "correct": "b",
+   "why": "Matica slovenská bola zrušená v roku 1875 po zatvorení slovenských gymnázií v Revúcej, Kláštore pod Znievom a Martine. Divadlo a múzeum vtedy ešte neexistovali v dnešnej podobe."
+  },
+  {
+   "id": "real-b2-018",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktoré mesto dalo názov dohode z 30. mája 1918, v ktorej sa predstavitelia amerických Slovákov a Čechov dohodli na spoločnom štáte so slovenskou samosprávou?",
+   "opts": [
+    "Cleveland",
+    "Chicago",
+    "Washington",
+    "Pittsburgh"
+   ],
+   "correct": "d",
+   "why": "Ide o Pittsburghskú dohodu z roku 1918. Clevelandská dohoda z roku 1915 bola staršia a týkala sa iba spolupráce slovenských a českých spolkov."
+  },
+  {
+   "id": "real-b2-019",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktoré hnutie vzniklo 19. novembra 1989 v Bratislave a stalo sa hlavnou politickou silou Nežnej revolúcie na Slovensku?",
+   "opts": [
+    "Verejnosť proti násiliu",
+    "Občianske fórum",
+    "Charta 77",
+    "Hnutie za demokratické Slovensko"
+   ],
+   "correct": "a",
+   "why": "Verejnosť proti násiliu vznikla 19. novembra 1989 v Bratislave. Občianske fórum bolo jej českým náprotivkom a HZDS vzniklo až v roku 1991."
+  },
+  {
+   "id": "real-b2-020",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý výsledok reforiem z roku 1968 zostal v platnosti aj po nástupe normalizácie?",
+   "opts": [
+    "Zrušenie cenzúry tlače",
+    "Zavedenie viacstranického systému",
+    "Premena Československa na federáciu",
+    "Rehabilitácia obetí politických procesov"
+   ],
+   "correct": "c",
+   "why": "Československo sa od 1. januára 1969 stalo federáciou dvoch republík. Ostatné zmeny normalizácia zrušila alebo obmedzila."
+  },
+  {
+   "id": "real-b2-021",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý samosprávny kraj Slovenska má najväčšiu rozlohu?",
+   "opts": [
+    "Prešovský",
+    "Žilinský",
+    "Košický",
+    "Banskobystrický"
+   ],
+   "correct": "d",
+   "why": "Banskobystrický kraj má približne 9 450 km², Prešovský okolo 8 970 km²; ostatné sú výrazne menšie."
+  },
+  {
+   "id": "real-b2-022",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý zvyk sa tradične spája so sviatkom svätého Ondreja, 30. novembrom?",
+   "opts": [
+    "Liatie olova a veštenie budúcnosti",
+    "Zdobenie kraslíc voskom",
+    "Stavanie ozdobeného mája pred domom",
+    "Zapaľovanie jánskych ohňov na kopci"
+   ],
+   "correct": "a",
+   "why": "V Ondrejovu noc dievčatá tradične veštili budúcnosť, napríklad z liateho olova alebo vosku."
+  },
+  {
+   "id": "real-b2-023",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "q": "V ktorej vinohradníckej oblasti Slovenska leží obec Malá Tŕňa?",
+   "opts": [
+    "Malokarpatská",
+    "Južnoslovenská",
+    "Nitrianska",
+    "Tokajská"
+   ],
+   "correct": "d",
+   "why": "Malá Tŕňa leží v Slovenskej tokajskej vinohradníckej oblasti na juhovýchode Slovenska."
+  },
+  {
+   "id": "real-b2-024",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý básnik je autorom básnickej skladby Hájnikova žena?",
+   "opts": [
+    "Andrej Sládkovič",
+    "Ján Kollár",
+    "Ján Botto",
+    "Pavol Országh Hviezdoslav"
+   ],
+   "correct": "d",
+   "why": "Hájnikovu ženu napísal Hviezdoslav. Sládkovič je autorom Maríny, Kollár Slávy dcéry a Botto Smrti Jánošíkovej."
+  },
+  {
+   "id": "real-b2-025",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Kto je autorom opery Krútňava?",
+   "opts": [
+    "Ján Cikker",
+    "Eugen Suchoň",
+    "Ján Levoslav Bella",
+    "Alexander Moyzes"
+   ],
+   "correct": "b",
+   "why": "Operu Krútňava (1949) skomponoval Eugen Suchoň. Cikker je autorom opery Juro Jánošík a Bella opery Kováč Wieland."
+  },
+  {
+   "id": "real-b2-026",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Na ktorom kopci stojí mohyla M. R. Štefánika, ktorú navrhol architekt Dušan Jurkovič?",
+   "opts": [
+    "Zobor",
+    "Straník",
+    "Skalka",
+    "Bradlo"
+   ],
+   "correct": "d",
+   "why": "Mohyla Štefánika stojí na vrchu Bradlo pri Brezovej pod Bradlom."
+  },
+  {
+   "id": "real-b2-027",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorá pieseň tvorila spolu s prvou slohou piesne Nad Tatrou sa blýska československú štátnu hymnu?",
+   "opts": [
+    "Hej, Slované",
+    "Ach synku, synku",
+    "Kde domov můj",
+    "Svatý Václave"
+   ],
+   "correct": "c",
+   "why": "Československá štátna hymna pozostávala z českej piesne Kde domov můj a prvej slohy slovenskej piesne Nad Tatrou sa blýska."
+  },
+  {
+   "id": "real-b2-028",
+   "cat": "real",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktoré z uvedených jazier nevzniklo činnosťou ľadovca, ale zosuvom pôdy, ktorý zahradil dolinu?",
+   "opts": [
+    "Hincovo pleso",
+    "Morské oko",
+    "Popradské pleso",
+    "Štrbské pleso"
+   ],
+   "correct": "b",
+   "why": "Morské oko vo Vihorlatských vrchoch vzniklo zosuvom pôdy; všetky tri plesá vo Vysokých Tatrách sú ľadovcového pôvodu."
+  },
+  {
+   "id": "real-b2-029",
+   "cat": "real",
+   "lang": "en",
+   "diff": 3,
+   "q": "Which Slovak city is home to the Art Nouveau Church of St Elizabeth, known as the Blue Church?",
+   "opts": [
+    "Košice",
+    "Nitra",
+    "Bratislava",
+    "Trnava"
+   ],
+   "correct": "c",
+   "why": "The Blue Church was built in Bratislava in the early 20th century. The cathedral of St Elizabeth in Košice is a Gothic building and is not blue."
+  },
+  {
+   "id": "real-b2-030",
+   "cat": "real",
+   "lang": "en",
+   "diff": 3,
+   "q": "Which architect, born in Banská Bystrica, designed the Park Hotel in Shanghai?",
+   "opts": [
+    "Dušan Jurkovič",
+    "Emil Belluš",
+    "Jože Plečnik",
+    "László Hudec"
+   ],
+   "correct": "d",
+   "why": "László (Ladislav) Hudec was born in Banská Bystrica and worked in Shanghai, where he designed the Park Hotel."
+  },
+  {
+   "id": "real-b2-031",
+   "cat": "real",
+   "lang": "en",
+   "diff": 2,
+   "q": "What is the order of colours on the Slovak flag, from top to bottom?",
+   "opts": [
+    "White, blue, red",
+    "Blue, white, red",
+    "Red, white, blue",
+    "White, red, blue"
+   ],
+   "correct": "a",
+   "why": "The Slovak flag has three horizontal stripes: white, blue and red, with the coat of arms on the left."
+  },
+  {
+   "id": "real-b2-032",
+   "cat": "real",
+   "lang": "en",
+   "diff": 1,
+   "q": "What did the Velvet Revolution of November 1989 end in Czechoslovakia?",
+   "opts": [
+    "The rule of the Habsburg monarchy",
+    "The communist one-party rule",
+    "The Second World War occupation",
+    "The membership of the Warsaw Pact"
+   ],
+   "correct": "b",
+   "why": "The peaceful Velvet Revolution ended the rule of the Communist Party in Czechoslovakia."
+  },
+  {
+   "id": "real-b2-033",
+   "cat": "real",
+   "lang": "en",
+   "diff": 1,
+   "q": "How many self-governing regions (kraje) does Slovakia have?",
+   "opts": [
+    "Six",
+    "Seven",
+    "Nine",
+    "Eight"
+   ],
+   "correct": "d",
+   "why": "Slovakia is divided into eight self-governing regions."
+  },
+  {
+   "id": "real-b2-034",
+   "cat": "real",
+   "lang": "en",
+   "diff": 3,
+   "q": "Which castle, rebuilt in a romantic style around 1900, stands near the town of Prievidza?",
+   "opts": [
+    "Bojnice Castle",
+    "Trenčín Castle",
+    "Beckov Castle",
+    "Červený Kameň Castle"
+   ],
+   "correct": "a",
+   "why": "Bojnice Castle near Prievidza was rebuilt in the romantic historicist style by Count Pálffy."
+  },
+  {
+   "id": "real-b2-035",
+   "cat": "real",
+   "lang": "en",
+   "diff": 2,
+   "q": "In which year did Slovakia introduce the euro?",
+   "opts": [
+    "2004",
+    "2007",
+    "2011",
+    "2009"
+   ],
+   "correct": "d",
+   "why": "Slovakia joined the EU in 2004, the Schengen area in 2007 and adopted the euro on 1 January 2009."
+  },
+  {
+   "id": "real-b2-036",
+   "cat": "real",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which small town near Bratislava is famous for its majolica ceramics?",
+   "opts": [
+    "Pezinok",
+    "Modra",
+    "Senec",
+    "Stupava"
+   ],
+   "correct": "b",
+   "why": "Modra is known for its traditional majolica (Modranská majolika)."
+  },
+  {
+   "id": "real-b2-037",
+   "cat": "real",
+   "lang": "en",
+   "diff": 2,
+   "q": "What are Slovak lokše?",
+   "opts": [
+    "Small dumplings boiled in sheep's milk",
+    "Sweet buns filled with plum jam",
+    "Thin potato pancakes baked on a hot plate",
+    "Fried pastries covered with poppy seeds"
+   ],
+   "correct": "c",
+   "why": "Lokše are thin potato pancakes baked on a hot plate and served with sweet or savoury fillings."
+  },
+  {
+   "id": "real-b2-038",
+   "cat": "real",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which mountain range covers a large part of Slovakia?",
+   "opts": [
+    "The Alps",
+    "The Carpathians",
+    "The Ural Mountains",
+    "The Pyrenees"
+   ],
+   "correct": "b",
+   "why": "Most of Slovakia's mountains, including the Tatras, belong to the Carpathians."
+  },
+  {
+   "id": "real-b2-039",
+   "cat": "real",
+   "lang": "en",
+   "diff": 2,
+   "q": "In which year did the Slovak national team win the Ice Hockey World Championship?",
+   "opts": [
+    "2002",
+    "1999",
+    "2006",
+    "2010"
+   ],
+   "correct": "a",
+   "why": "Slovakia won the World Championship in 2002 in Gothenburg, beating Russia in the final."
+  }
+ ]
+}

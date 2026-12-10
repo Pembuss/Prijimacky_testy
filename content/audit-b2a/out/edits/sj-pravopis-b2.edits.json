@@ -1,0 +1,73 @@
+{
+  "sj-pravopis-b2-001": {
+    "changed": [
+      "passage"
+    ],
+    "note": "V texte nahradené „úzke lavice“ za „úzke lávky“ (lávky pri rebríkoch dávajú zmysel); kľúč aj ostatné otázky viazané na p1 ostávajú správne."
+  },
+  "sj-pravopis-b2-005": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Dištraktory prepísané bez absolútnych tvrdení „vždy/všetkých“, rovnako opatrné a podobne dlhé ako správna možnosť, no jednoznačne nepravdivé (rytmický zákon, neživotný rod -é, 4. pád malých)."
+  },
+  "sj-pravopis-b2-008": {
+    "changed": [
+      "why"
+    ],
+    "note": "Český termín „vyjmenované slovo“ nahradený slovenským „vybrané slovo“."
+  },
+  "sj-pravopis-b2-009": {
+    "changed": [
+      "opts",
+      "why"
+    ],
+    "note": "Podľa DIRECTIVE nahradené české „pytel“ slovom „pytliak“ vo všetkých možnostiach (nesprávna verzia „pitliak“) a upravené why."
+  },
+  "sj-pravopis-b2-010": {
+    "changed": [
+      "why"
+    ],
+    "note": "Český termín „vyjmenované slová“ nahradený slovenským „vybrané slová“."
+  },
+  "sj-pravopis-b2-016": {
+    "changed": [
+      "diff"
+    ],
+    "note": "Úroveň čestne znížená na diff 2 (veľmi frekventovaný, bežne zvládaný tvar so mnou); obsah nezmenený."
+  },
+  "sj-pravopis-b2-018": {
+    "changed": [
+      "q",
+      "opts",
+      "a",
+      "why"
+    ],
+    "note": "Podľa DIRECTIVE a PSP je správny zápis dovedna „stodvadsaťpäť“ (index a=0); zadanie spresnené na základný zápis, why opravené."
+  },
+  "sj-pravopis-b2-021": {
+    "changed": [
+      "why"
+    ],
+    "note": "Why spresnené: spojka a pripája ďalšiu hlavnú vetu, nie vetu k vedľajšej."
+  },
+  "sj-pravopis-b2-022": {
+    "changed": [
+      "opts",
+      "why"
+    ],
+    "note": "Podľa DIRECTIVE nahradené „slnce“ bežným slovom vzoru srdce „vajce“; why upravené, index a=1 zostáva."
+  },
+  "sj-pravopis-b2-023": {
+    "changed": [
+      "why"
+    ],
+    "note": "Odstránené neexistujúce slovo „dlžeň“; why vysvetľuje striedanie e/ie v koreni."
+  },
+  "sj-pravopis-b2-027": {
+    "changed": [
+      "diff"
+    ],
+    "note": "Úroveň čestne znížená na diff 2 (rozlíšenie vzťažného zámena je učivo 7.–8. ročníka); obsah nezmenený."
+  }
+}

@@ -1,0 +1,268 @@
+{
+ "sj-literatura-b2-001": {
+  "ans": "a",
+  "how": "rule",
+  "src": "text balíka / literárna teória",
+  "evidence": "rýmy tichá–vzdychá, dni–sny = abab",
+  "note": ""
+ },
+ "sj-literatura-b2-002": {
+  "ans": "a",
+  "how": "rule",
+  "src": "text balíka / literárna teória",
+  "evidence": "",
+  "note": ""
+ },
+ "sj-literatura-b2-003": {
+  "ans": "b",
+  "how": "rule",
+  "src": "text balíka / literárna teória",
+  "evidence": "",
+  "note": ""
+ },
+ "sj-literatura-b2-004": {
+  "ans": "c",
+  "how": "rule",
+  "src": "text balíka / literárna teória",
+  "evidence": "",
+  "note": ""
+ },
+ "sj-literatura-b2-005": {
+  "ans": "d",
+  "how": "rule",
+  "src": "text balíka / literárna teória",
+  "evidence": "",
+  "note": ""
+ },
+ "sj-literatura-b2-006": {
+  "ans": "a",
+  "how": "rule",
+  "src": "text balíka / literárna teória",
+  "evidence": "",
+  "note": ""
+ },
+ "sj-literatura-b2-007": {
+  "ans": "a",
+  "how": "rule",
+  "src": "text balíka / literárna teória",
+  "evidence": "",
+  "note": ""
+ },
+ "sj-literatura-b2-008": {
+  "ans": "a",
+  "how": "rule",
+  "src": "text balíka / literárna teória",
+  "evidence": "",
+  "note": ""
+ },
+ "sj-literatura-b2-009": {
+  "ans": "b",
+  "how": "rule",
+  "src": "text balíka / literárna teória",
+  "evidence": "",
+  "note": ""
+ },
+ "sj-literatura-b2-010": {
+  "ans": "a",
+  "how": "rule",
+  "src": "text balíka / literárna teória",
+  "evidence": "",
+  "note": ""
+ },
+ "sj-literatura-b2-011": {
+  "ans": "a",
+  "how": "rule",
+  "src": "text balíka / literárna teória",
+  "evidence": "",
+  "note": ""
+ },
+ "sj-literatura-b2-012": {
+  "ans": "b",
+  "how": "rule",
+  "src": "text balíka / literárna teória",
+  "evidence": "",
+  "note": ""
+ },
+ "sj-literatura-b2-013": {
+  "ans": "d",
+  "how": "rule",
+  "src": "",
+  "evidence": "otázky bez očakávanej odpovede = rečnícke otázky; začiatky veršov (Kto/Kam/kde) sa neopakujú rovnako, anafora nie je",
+  "note": "Aj apostrofa (Mama...) sa vyskytuje, ale nie je medzi možnosťami."
+ },
+ "sj-literatura-b2-014": {
+  "ans": "b",
+  "how": "rule",
+  "src": "text balíka / literárna teória",
+  "evidence": "",
+  "note": ""
+ },
+ "sj-literatura-b2-015": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Andrej_Sl%C3%A1dkovi%C4%8D",
+  "evidence": "Detvan je lyricko-epická skladba Andreja Sládkoviča (1853); ostatné tri diela napísal Hviezdoslav",
+  "note": ""
+ },
+ "sj-literatura-b2-016": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://www.britannica.com/biography/Ivan-Krasko",
+  "evidence": "Nox et solitudo – prvá zbierka Ivana Kraska, 1909",
+  "note": ""
+ },
+ "sj-literatura-b2-017": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://katalog.snk.sk/vufind/Record/994672/Description",
+  "evidence": "Čin-čin: veršovaná rozprávka pre deti, Ľudmila Podjavorinská",
+  "note": "Čin čin je veršovaná rozprávka (nie zbierka); autorka je jednoznačná, zadanie je terminologicky nepresné."
+ },
+ "sj-literatura-b2-018": {
+  "ans": "b",
+  "how": "rule",
+  "src": "text balíka / literárna teória",
+  "evidence": "",
+  "note": ""
+ },
+ "sj-literatura-b2-019": {
+  "ans": "a",
+  "how": "rule",
+  "src": "text balíka / literárna teória",
+  "evidence": "",
+  "note": ""
+ },
+ "sj-literatura-b2-020": {
+  "ans": "c",
+  "how": "rule",
+  "src": "text balíka / literárna teória",
+  "evidence": "",
+  "note": ""
+ },
+ "sj-literatura-b2-021": {
+  "ans": "a",
+  "how": "rule",
+  "src": "text balíka / literárna teória",
+  "evidence": "",
+  "note": ""
+ },
+ "sj-literatura-b2-022": {
+  "ans": "b",
+  "how": "rule",
+  "src": "text balíka / literárna teória",
+  "evidence": "",
+  "note": ""
+ },
+ "sj-literatura-b2-023": {
+  "ans": "d",
+  "how": "rule",
+  "src": "text balíka / literárna teória",
+  "evidence": "",
+  "note": ""
+ },
+ "sj-literatura-b2-024": {
+  "ans": "b",
+  "how": "rule",
+  "src": "text balíka / literárna teória",
+  "evidence": "",
+  "note": ""
+ },
+ "sj-literatura-b2-025": {
+  "ans": "a",
+  "how": "rule",
+  "src": "text balíka / literárna teória",
+  "evidence": "",
+  "note": ""
+ },
+ "sj-literatura-b2-026": {
+  "ans": "d",
+  "how": "rule",
+  "src": "text balíka / literárna teória",
+  "evidence": "celú večnosť = zveličenie",
+  "note": ""
+ },
+ "sj-literatura-b2-027": {
+  "ans": "d",
+  "how": "rule",
+  "src": "text balíka / literárna teória",
+  "evidence": "zle, veľmi zle, nesmierne zle = stupňovanie; prvá možnosť je len výpočet dejov",
+  "note": ""
+ },
+ "sj-literatura-b2-028": {
+  "ans": "a",
+  "how": "rule",
+  "src": "text balíka / literárna teória",
+  "evidence": "",
+  "note": ""
+ },
+ "sj-literatura-b2-029": {
+  "ans": "d",
+  "how": "rule",
+  "src": "text balíka / literárna teória",
+  "evidence": "",
+  "note": ""
+ },
+ "sj-literatura-b2-030": {
+  "ans": "c",
+  "how": "rule",
+  "src": "text balíka / literárna teória",
+  "evidence": "",
+  "note": ""
+ },
+ "sj-literatura-b2-031": {
+  "ans": "a",
+  "how": "rule",
+  "src": "text balíka / literárna teória",
+  "evidence": "",
+  "note": ""
+ },
+ "sj-literatura-b2-032": {
+  "ans": "c",
+  "how": "rule",
+  "src": "text balíka / literárna teória",
+  "evidence": "",
+  "note": ""
+ },
+ "sj-literatura-b2-033": {
+  "ans": "d",
+  "how": "rule",
+  "src": "text balíka / literárna teória",
+  "evidence": "",
+  "note": ""
+ },
+ "sj-literatura-b2-034": {
+  "ans": "a",
+  "how": "rule",
+  "src": "text balíka / literárna teória",
+  "evidence": "",
+  "note": ""
+ },
+ "sj-literatura-b2-035": {
+  "ans": "b",
+  "how": "rule",
+  "src": "text balíka / literárna teória",
+  "evidence": "",
+  "note": ""
+ },
+ "sj-literatura-b2-036": {
+  "ans": "d",
+  "how": "rule",
+  "src": "text balíka / literárna teória",
+  "evidence": "",
+  "note": ""
+ },
+ "sj-literatura-b2-037": {
+  "ans": "d",
+  "how": "rule",
+  "src": "text balíka / literárna teória",
+  "evidence": "",
+  "note": ""
+ },
+ "sj-literatura-b2-038": {
+  "ans": "c",
+  "how": "rule",
+  "src": "text balíka / literárna teória",
+  "evidence": "",
+  "note": ""
+ }
+}

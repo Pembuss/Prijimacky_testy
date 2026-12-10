@@ -1,0 +1,50 @@
+{
+ "real-b2-004": {
+  "v": "bad_stem",
+  "sev": 2,
+  "note": "Text pasáže tvrdí, že kamzík tatranský sa vyskytuje iba v Tatrách, čo nie je pravda: v rokoch 1969–1976 bol vysadený do Nízkych Tatier, kde populácia žije dodnes (publikace.nm.cz, Bačkor a Velič; teraz.sk, sčítanie v NAPANT). Navyše sa dá odpoveď uhádnuť zo zhody 'tatranský' – 'v Tatrách'.",
+  "fix": "V pasáži: 'pričom kamzík tatranský pôvodne žil iba v Tatrách' (príp. doplniť 'neskôr ho vysadili aj do Nízkych Tatier'). Otázka: 'Ktorý živočích podľa textu pôvodne žil iba v Tatrách?' a why upraviť rovnako."
+ },
+ "real-b2-006": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-014": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-018": {
+  "v": "bad_stem",
+  "sev": 2,
+  "note": "Kľúč je správny, ale why je vecne nepravdivé: Clevelandská dohoda (1915) sa netýkala iba spolupráce spolkov, ale žiadala spoločný federatívny štát Čechov a Slovákov s národnou autonómiou Slovenska (en.wikipedia.org/wiki/Cleveland_Agreement).",
+  "fix": "why: 'Ide o Pittsburskú dohodu z 30. mája 1918. Clevelandská dohoda z roku 1915 bola staršia a navrhovala federatívne spojenie Čechov a Slovákov.'"
+ },
+ "real-b2-020": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-023": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-025": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b2-030": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

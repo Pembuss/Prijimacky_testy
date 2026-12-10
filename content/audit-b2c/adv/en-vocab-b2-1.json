@@ -1,0 +1,81 @@
+{
+ "pack": "en-vocab-b2-1",
+ "passages": {},
+ "questions": [
+  {
+   "id": "en-vocab-b2-032",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  The idiom 'bite the bullet' means ......",
+   "opts": [
+    "to hide an unpleasant truth for ever",
+    "to run away from a difficult problem",
+    "to face something unpleasant bravely",
+    "to blame somebody else for a mistake"
+   ],
+   "correct": "c",
+   "why": "bite the bullet = zahryznúť do kyslého jablka (odvážne sa pustiť do niečoho nepríjemného)."
+  },
+  {
+   "id": "en-vocab-b2-044",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Doplň.  I would like to congratulate you ...... your excellent results.",
+   "opts": [
+    "at",
+    "on",
+    "with",
+    "to"
+   ],
+   "correct": "b",
+   "why": "congratulate somebody on something = blahoželať k niečomu; predložky at, with ani to sa po congratulate nepoužívajú."
+  },
+  {
+   "id": "en-vocab-b2-047",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  Her trousers ...... too long, so she took them to be shortened.",
+   "opts": [
+    "was",
+    "were",
+    "is",
+    "has been"
+   ],
+   "correct": "b",
+   "why": "trousers sa používa v množnom čísle; dej je v minulosti."
+  },
+  {
+   "id": "en-vocab-b2-049",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  I have an ...... with the doctor at four o'clock.",
+   "opts": [
+    "appointment",
+    "arrangement",
+    "engagement",
+    "reservation"
+   ],
+   "correct": "a",
+   "why": "appointment = dohodnutý termín (u lekára)."
+  },
+  {
+   "id": "en-vocab-b2-050",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Doplň.  My grandfather has received a small ...... every month since he retired.",
+   "opts": [
+    "salary",
+    "pension",
+    "tax",
+    "ticket"
+   ],
+   "correct": "b",
+   "why": "pension = dôchodok."
+  }
+ ]
+}

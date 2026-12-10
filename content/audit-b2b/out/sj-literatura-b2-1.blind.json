@@ -1,0 +1,268 @@
+{
+ "sj-literatura-b2-001": {
+  "ans": "d",
+  "how": "rule",
+  "src": "priložený text",
+  "evidence": "tichá/dni/vzdychá/sny = abab; dni-sny nepresný rým",
+  "note": ""
+ },
+ "sj-literatura-b2-002": {
+  "ans": "c",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "vzdychá jeseň = personifikácia",
+  "note": ""
+ },
+ "sj-literatura-b2-003": {
+  "ans": "b",
+  "how": "rule",
+  "src": "priložený text",
+  "evidence": "tonú letné sny, plynutie času",
+  "note": ""
+ },
+ "sj-literatura-b2-004": {
+  "ans": "a",
+  "how": "rule",
+  "src": "priložený text",
+  "evidence": "Do obchodu som vstúpil... (ich-forma)",
+  "note": ""
+ },
+ "sj-literatura-b2-005": {
+  "ans": "a",
+  "how": "rule",
+  "src": "priložený text",
+  "evidence": "prirovnanie vyjadruje hodnotu daru",
+  "note": ""
+ },
+ "sj-literatura-b2-006": {
+  "ans": "d",
+  "how": "rule",
+  "src": "priložený text",
+  "evidence": "chcel včas splatiť dlh",
+  "note": ""
+ },
+ "sj-literatura-b2-007": {
+  "ans": "c",
+  "how": "rule",
+  "src": "priložený text",
+  "evidence": "potichu, so skloneným pohľadom = neistota",
+  "note": ""
+ },
+ "sj-literatura-b2-008": {
+  "ans": "a",
+  "how": "rule",
+  "src": "priložený text",
+  "evidence": "otec si všimol a chápavo reaguje",
+  "note": ""
+ },
+ "sj-literatura-b2-009": {
+  "ans": "d",
+  "how": "rule",
+  "src": "priložený text",
+  "evidence": "Celý čas si držala ruky za chrbtom",
+  "note": ""
+ },
+ "sj-literatura-b2-010": {
+  "ans": "a",
+  "how": "rule",
+  "src": "priložený text",
+  "evidence": "ako starému priateľovi = srdečný vzťah",
+  "note": ""
+ },
+ "sj-literatura-b2-011": {
+  "ans": "b",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "expozícia = úvod, predstavenie miesta a postavy",
+  "note": ""
+ },
+ "sj-literatura-b2-012": {
+  "ans": "a",
+  "how": "rule",
+  "src": "priložený text",
+  "evidence": "Meškanie je len čas navyše",
+  "note": ""
+ },
+ "sj-literatura-b2-013": {
+  "ans": "c",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "otázky bez očakávanej odpovede = rečnícke otázky",
+  "note": ""
+ },
+ "sj-literatura-b2-014": {
+  "ans": "d",
+  "how": "rule",
+  "src": "priložený text",
+  "evidence": "prinesiem ti ho späť",
+  "note": ""
+ },
+ "sj-literatura-b2-015": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Detvan",
+  "evidence": "Detvan: Sládkovičova epická skladba",
+  "note": ""
+ },
+ "sj-literatura-b2-016": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Ivan_Krasko",
+  "evidence": "Nox et solitudo (Noc a samota) 1909 - Krasko",
+  "note": ""
+ },
+ "sj-literatura-b2-017": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Ľudmila_Podjavorinská",
+  "evidence": "Čin-čin ... veršovaná rozprávka (v zozname jej diel)",
+  "note": "wiki uvádza Čin-čin ako veršovanú rozprávku (1943), nie zbierku; autorka je jednoznačná"
+ },
+ "sj-literatura-b2-018": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Treasure_Island",
+  "evidence": "novel by Scottish novelist Robert Louis Stevenson",
+  "note": ""
+ },
+ "sj-literatura-b2-019": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "Lewis Carroll",
+  "note": "zdroj sa nenačítal, odpoveď z jazykovej znalosti"
+ },
+ "sj-literatura-b2-020": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "Don Quijote",
+  "note": "zdroj sa nenačítal, odpoveď z jazykovej znalosti"
+ },
+ "sj-literatura-b2-021": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "Verona",
+  "note": "zdroj sa nenačítal, odpoveď z jazykovej znalosti"
+ },
+ "sj-literatura-b2-022": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "Odysea = návrat Odysea na Ithaku",
+  "note": "zdroj sa nenačítal, odpoveď z jazykovej znalosti"
+ },
+ "sj-literatura-b2-023": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "K. J. Erben, Kytice 1853",
+  "note": "zdroj sa nenačítal, odpoveď z jazykovej znalosti"
+ },
+ "sj-literatura-b2-024": {
+  "ans": "c",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "komédia",
+  "note": ""
+ },
+ "sj-literatura-b2-025": {
+  "ans": "a",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "tragikomédia spája tragické a komické",
+  "note": ""
+ },
+ "sj-literatura-b2-026": {
+  "ans": "d",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "celú večnosť = hyperbola",
+  "note": ""
+ },
+ "sj-literatura-b2-027": {
+  "ans": "a",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "stupňovanie intenzity",
+  "note": ""
+ },
+ "sj-literatura-b2-028": {
+  "ans": "c",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "hlasné ticho = oxymoron",
+  "note": ""
+ },
+ "sj-literatura-b2-029": {
+  "ans": "b",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "zvukomaľba",
+  "note": ""
+ },
+ "sj-literatura-b2-030": {
+  "ans": "b",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "irónia",
+  "note": ""
+ },
+ "sj-literatura-b2-031": {
+  "ans": "c",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "ich-forma = 1. osoba",
+  "note": ""
+ },
+ "sj-literatura-b2-032": {
+  "ans": "d",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "expozícia-zápletka-vyvrcholenie-rozuzlenie",
+  "note": ""
+ },
+ "sj-literatura-b2-033": {
+  "ans": "d",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "voľný verš",
+  "note": ""
+ },
+ "sj-literatura-b2-034": {
+  "ans": "a",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "lyrický subjekt",
+  "note": ""
+ },
+ "sj-literatura-b2-035": {
+  "ans": "a",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "rekvizity",
+  "note": ""
+ },
+ "sj-literatura-b2-036": {
+  "ans": "c",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "strihač (filmový strih)",
+  "note": ""
+ },
+ "sj-literatura-b2-037": {
+  "ans": "c",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "adaptácia",
+  "note": ""
+ },
+ "sj-literatura-b2-038": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "Hviezdoslav, Kukučín, Timrava = realizmus",
+  "note": "Sládkovič/Botto/Kráľ romantizmus; Krasko/Smrek/Novomeský modernizmus/DAV"
+ }
+}

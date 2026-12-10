@@ -1,0 +1,267 @@
+{
+ "pack": "en-vocab-b2-1",
+ "cat": "en",
+ "passages": {},
+ "questions": [
+  {
+   "id": "en-vocab-b2-001",
+   "q": "Doplň.  The concert was ...... because the singer was ill, and all tickets were refunded.",
+   "opts": [
+    "called off",
+    "called in",
+    "called up",
+    "called on"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-002",
+   "q": "Doplň.  It took her months to ...... her fear of flying.",
+   "opts": [
+    "get off",
+    "get on",
+    "get along",
+    "get over"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-003",
+   "q": "Doplň.  I cannot ...... why he behaved so rudely at the party.",
+   "opts": [
+    "carry out",
+    "turn out",
+    "set out",
+    "work out"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-004",
+   "q": "Doplň.  Our car ran ...... of petrol on the motorway.",
+   "opts": [
+    "away",
+    "off",
+    "out",
+    "down"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-005",
+   "q": "Doplň.  The pupils must ...... their projects by Friday, so the teacher can mark them.",
+   "opts": [
+    "hand in",
+    "hand round",
+    "hand down",
+    "hand out"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-006",
+   "q": "Doplň.  The plane ...... at 7.45 and landed in Rome at 9.10.",
+   "opts": [
+    "put off",
+    "went off",
+    "took off",
+    "got off"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-007",
+   "q": "Doplň.  I cannot hear the film. Could you ...... the volume, please?",
+   "opts": [
+    "turn down",
+    "turn off",
+    "turn up",
+    "turn over"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-008",
+   "q": "Doplň.  The new law will ...... effect from the first of January.",
+   "opts": [
+    "give",
+    "take",
+    "run",
+    "get"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-009",
+   "q": "Doplň.  I need a ...... cup of coffee to wake me up.",
+   "opts": [
+    "strong",
+    "deep",
+    "heavy",
+    "tall"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-010",
+   "q": "Doplň.  She was ...... asleep when the phone rang, so she did not hear it.",
+   "opts": [
+    "hard",
+    "fast",
+    "quick",
+    "soon"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-011",
+   "q": "Doplň.  The police are ...... an investigation into the robbery.",
+   "opts": [
+    "setting",
+    "making",
+    "carrying out",
+    "taking"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-012",
+   "q": "Doplň.  The scientists made an important ...... last year. (discover)",
+   "opts": [
+    "discovered",
+    "discoverer",
+    "discovery",
+    "discovering"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-013",
+   "q": "Doplň.  His ...... to learn new things made him a successful student. (willing)",
+   "opts": [
+    "unwillingness",
+    "willingly",
+    "willingness",
+    "willing"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-014",
+   "q": "Doplň.  The opposite of 'legal' is ......",
+   "opts": [
+    "dislegal",
+    "inlegal",
+    "illegal",
+    "unlegal"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-015",
+   "q": "Doplň.  The opposite of 'responsible' is ......",
+   "opts": [
+    "inresponsible",
+    "unresponsible",
+    "disresponsible",
+    "irresponsible"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-016",
+   "q": "Doplň.  A person who takes part in a competition is a ......",
+   "opts": [
+    "competition",
+    "competer",
+    "competitive",
+    "competitor"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-017",
+   "q": "Doplň.  The opposite of 'useful' is ......",
+   "opts": [
+    "disuseful",
+    "unuseful",
+    "nonuseful",
+    "useless"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-018",
+   "q": "Doplň.  The loud music had a bad ...... on my concentration.",
+   "opts": [
+    "affection",
+    "affect",
+    "defect",
+    "effect"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-019",
+   "q": "Doplň.  Air pollution can seriously ...... people's health.",
+   "opts": [
+    "effect",
+    "affect",
+    "reflect",
+    "infect"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-020",
+   "q": "Doplň.  A small car is usually more ...... than a big one because it uses less petrol.",
+   "opts": [
+    "economy",
+    "economics",
+    "economic",
+    "economical"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-021",
+   "q": "Doplň.  Be ......! The forecast says it will rain, so take an umbrella.",
+   "opts": [
+    "sensible",
+    "senseless",
+    "sensational",
+    "sensitive"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-022",
+   "q": "Doplň.  The signing of the treaty was a ...... moment for the whole country.",
+   "opts": [
+    "history",
+    "historian",
+    "historic",
+    "historical"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-023",
+   "q": "Doplň.  The teacher asked us to ...... our hands if we knew the answer.",
+   "opts": [
+    "rise",
+    "raise",
+    "arise",
+    "grow"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-024",
+   "q": "Doplň.  Two men ...... a bank in the city centre yesterday.",
+   "opts": [
+    "robbed",
+    "stole",
+    "cheated",
+    "kidnapped"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-025",
+   "q": "Doplň.  Please ...... me to call the dentist tomorrow. I always forget.",
+   "opts": [
+    "remind",
+    "memorise",
+    "remember",
+    "recall"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-026",
+   "q": "Doplň.  I could ...... hear what he said because of the noise.",
+   "opts": [
+    "harder",
+    "hardness",
+    "hardly",
+    "hard"
+   ]
+  }
+ ]
+}

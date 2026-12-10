@@ -1,0 +1,282 @@
+{
+ "sci-geo-b2-001": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "Alfa 15E, Beta 60E: 45°/15 = 3 h -> 12+3 = 15:00",
+  "note": ""
+ },
+ "sci-geo-b2-002": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "Alfa 15E, Gama 30W: 45°/15 = 3 h -> 20-3 = 17:00",
+  "note": ""
+ },
+ "sci-geo-b2-003": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "Beta 60E, Gama 30W: 90°/15 = 6 h -> 03:00-6h = 21:00 on 9 May",
+  "note": ""
+ },
+ "sci-geo-b2-004": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "12 cm * 50000 = 600000 cm = 6 km",
+  "note": ""
+ },
+ "sci-geo-b2-005": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "9 km = 900000 cm / 50000 = 18 cm",
+  "note": ""
+ },
+ "sci-geo-b2-006": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "14 - 0.6*(600/100) = 10.4 °C",
+  "note": ""
+ },
+ "sci-geo-b2-007": {
+  "ans": "c",
+  "how": "source",
+  "src": "passage p3",
+  "evidence": "July 112 mm is the highest of 8, 40, 112, 60",
+  "note": ""
+ },
+ "sci-geo-b2-008": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "112/8 = 14",
+  "note": ""
+ },
+ "sci-geo-b2-009": {
+  "ans": "b",
+  "how": "source",
+  "src": "passage p3",
+  "evidence": "Temperate zone, far from sea; -4 to 19 °C range (23 °C) = continental; other options contradict the text",
+  "note": ""
+ },
+ "sci-geo-b2-010": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/V%C3%A1h",
+  "evidence": "Váh ~403 km, entire course in Slovakia; Hron ~271-298 km, Nitra 166 km",
+  "note": ""
+ },
+ "sci-geo-b2-011": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://www.britannica.com/place/Lake-Baikal",
+  "evidence": "Baikal ~1,642 m (Guinness), deepest lake",
+  "note": ""
+ },
+ "sci-geo-b2-012": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Ankara",
+  "evidence": "Ankara is the capital of Turkey",
+  "note": ""
+ },
+ "sci-geo-b2-013": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Richter_magnitude_scale",
+  "evidence": "Magnitude relates to energy released at the source; not duration, damage or depth",
+  "note": ""
+ },
+ "sci-geo-b2-014": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/P_wave",
+  "evidence": "P waves are the fastest seismic waves, arrive first",
+  "note": ""
+ },
+ "sci-geo-b2-015": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Mount_Etna",
+  "evidence": "Etna on the east coast of Sicily",
+  "note": ""
+ },
+ "sci-geo-b2-016": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "35 km = 3500000 cm / 500000 = 7 cm",
+  "note": ""
+ },
+ "sci-geo-b2-017": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Tropic_of_Cancer",
+  "evidence": "Tropic of Cancer ~23°26' N",
+  "note": ""
+ },
+ "sci-geo-b2-018": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/International_Date_Line",
+  "evidence": "Roughly follows 180° meridian",
+  "note": ""
+ },
+ "sci-geo-b2-019": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Leap_year",
+  "evidence": "Tropical year ~365.2422 days; leap day compensates ~6 h",
+  "note": ""
+ },
+ "sci-geo-b2-020": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "11-14 = -3 per mille -> natural decrease 3 ‰",
+  "note": ""
+ },
+ "sci-geo-b2-021": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Secondary_sector_of_the_economy",
+  "evidence": "Manufacturing (car production) is secondary; tourism/transport tertiary; cattle primary",
+  "note": ""
+ },
+ "sci-geo-b2-022": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Treaty_of_Rome",
+  "evidence": "Founders: Belgium, France, Italy, Luxembourg, Netherlands, West Germany",
+  "note": ""
+ },
+ "sci-geo-b2-023": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Nitra_(river)",
+  "evidence": "Nitra is a left tributary of the Váh",
+  "note": ""
+ },
+ "sci-geo-b2-024": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://www.britannica.com/place/Mariana-Trench",
+  "evidence": "Mariana Trench deepest known oceanic trench (~10,984-11,034 m)",
+  "note": ""
+ },
+ "sci-geo-b2-025": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/North_Atlantic_Current",
+  "evidence": "Gulf Stream/North Atlantic Drift and westerlies warm NW Europe; Labrador Current is cold",
+  "note": ""
+ },
+ "sci-geo-b2-026": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Panama_Canal",
+  "evidence": "Connects Atlantic and Pacific",
+  "note": ""
+ },
+ "sci-geo-b2-027": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Himalayas",
+  "evidence": "Formed by collision of Indian and Eurasian plates",
+  "note": ""
+ },
+ "sci-geo-b2-028": {
+  "ans": "a",
+  "how": "rule",
+  "src": "https://en.wikipedia.org/wiki/Anticyclone",
+  "evidence": "Anticyclone: subsiding air, clear skies, calm weather in summer",
+  "note": ""
+ },
+ "sci-geo-b2-029": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Adriatic_Sea",
+  "evidence": "Adriatic between Italian and Balkan peninsulas",
+  "note": ""
+ },
+ "sci-geo-b2-030": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Wellington",
+  "evidence": "Wellington is capital of NZ",
+  "note": ""
+ },
+ "sci-geo-b2-031": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Bern",
+  "evidence": "Bern is de facto capital (federal city) of Switzerland",
+  "note": ""
+ },
+ "sci-geo-b2-032": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Greenland",
+  "evidence": "Greenland largest island (Australia is a continent)",
+  "note": ""
+ },
+ "sci-geo-b2-033": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Great_Barrier_Reef",
+  "evidence": "Off Queensland, Australia",
+  "note": ""
+ },
+ "sci-geo-b2-034": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://dictionary.cambridge.org/dictionary/english/drought",
+  "evidence": "drought: a long period with little or no rain",
+  "note": ""
+ },
+ "sci-geo-b2-035": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Contour_line",
+  "evidence": "Isobar: line of equal pressure",
+  "note": ""
+ },
+ "sci-geo-b2-036": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Igneous_rock",
+  "evidence": "Granite (intrusive) and basalt (extrusive) are igneous",
+  "note": ""
+ },
+ "sci-geo-b2-037": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Ozone_layer",
+  "evidence": "Ozone layer is in the stratosphere",
+  "note": ""
+ },
+ "sci-geo-b2-038": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Pyrenees",
+  "evidence": "Pyrenees form most of the France-Spain border",
+  "note": ""
+ },
+ "sci-geo-b2-039": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Suez_Canal",
+  "evidence": "Opened 1869, links Mediterranean and Red Sea",
+  "note": ""
+ },
+ "sci-geo-b2-040": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Divergent_boundary",
+  "evidence": "Plates move apart = divergent boundary",
+  "note": ""
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "en-reading-b2-012": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-014": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-027": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-029": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-031": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "\"Instead of his ear\" je nepresné, lebo Laennec ucho použil (na druhom konci rúrky). Dištraktor b \"His own ear placed directly on the chest\" je v rozpore so zadaním a hneď sa dá vylúčiť.",
+  "fix": "Zadanie: \"What did Laennec use so that he did not have to put his ear on the young woman's chest?\"; b: \"A small metal bell from his bag\"."
+ },
+ "en-reading-b2-037": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-038": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Dištraktor \"The brothers' argument about the beds\" predpokladá, že rozprávač je chlapec; text hovorí len \"my brother and I\" a pohlavie neuvádza.",
+  "fix": "b: \"The argument about who would sleep in the top bed\"."
+ },
+ "en-reading-b2-039": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-041": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-043": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

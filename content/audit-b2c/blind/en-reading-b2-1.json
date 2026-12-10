@@ -1,0 +1,126 @@
+{
+ "pack": "en-reading-b2-1",
+ "cat": "en",
+ "passages": {
+  "en-reading-b2:p4": "To: Ms Novak\nSubject: Science project\n\nDear Ms Novak,\nI am writing about the science project that is due on Friday. My partner, Daniel, has been ill since Monday, so we have not been able to finish the experiment together. I have taken the measurements on my own, but we planned to present the results as a pair, and I do not think it would be fair to Daniel to present without him. Would it be possible to move our presentation to next Wednesday? In the meantime, I will write the report and send it to you by Friday as planned, so that you can see we have not been wasting time. I am sorry for any inconvenience this may cause.\nYours sincerely,\nEva",
+  "en-reading-b2:p5": "SATURDAY BIKE DOCTOR\nIs your bike making strange noises? Does the chain keep falling off? Bring it to the old bus depot behind the library on the first Saturday of every month, between 9 a.m. and 1 p.m. Our volunteers will check your brakes, tyres and gears free of charge. You only pay for new parts, and we sell those at cost price, so we make no profit. Children under twelve must come with an adult. We are unable to repair electric bikes, because they need special tools. If you would like to learn how to fix your own bike, ask for one of our short lessons, which start every hour. Places are limited, so please arrive early.",
+  "en-reading-b2:p9": "Many students feel sleepy in the afternoon and blame their lessons, but the real cause may be much simpler: they have not drunk enough water. The human body is about sixty per cent water, and even a small loss can affect how we think. In one study, pupils who drank a glass of water before a test did slightly better than those who did not. However, researchers warn that the results should be treated carefully, as the study involved only a small group. Doctors do not recommend a fixed number of glasses for everyone, because how much you need depends on your size, the weather and how active you are. A good habit is to keep a bottle of water on your desk and take small sips throughout the day.",
+  "en-reading-b2:p10": "A recent survey asked students whether they prefer reading on screens or on paper. Surprisingly, most of the 200 teenagers chose paper. Many said that a printed book is easier to concentrate on, since a tablet constantly tempts you to check your messages. Others simply enjoy the smell of pages and the feeling of finishing a thick book. Yet screens have their advantages: one device can carry hundreds of books, and the text size can be changed for people with weak eyesight. The researcher who ran the survey, Dr Lang, does not think paper will disappear. 'The question isn't which is better,' she says. 'It's which is better for a particular purpose. A long novel on holiday? Perhaps an e-reader. A textbook you need to study? Maybe paper.'",
+  "en-reading-b2:p11": "Before 1816, doctors who wanted to listen to a patient's heart had to place an ear directly on the patient's chest. This was often embarrassing and not very effective. One day in Paris, a doctor named René Laennec had to examine a young woman, and he felt uncomfortable about doing it in the usual way. He remembered that sound travels clearly along a solid object, so he rolled several sheets of paper into a tube, put one end on her chest and the other against his ear. To his surprise, he could hear her heartbeat more clearly than ever before. He later made a wooden tube, the first stethoscope. Although some colleagues laughed at the new instrument, it soon became one of the most important tools in medicine.",
+  "en-reading-b2:p13": "I had always thought that night trains were only for adventurous backpackers, but last month my family took one to the coast and I changed my mind. We had a small compartment with three beds, one above another, which my brother and I fought over (I won the top one). At first I could not sleep, because the train swayed and made a rhythmic clacking noise. Then, somehow, that very noise put me to sleep. When I woke up, the sun was rising over the sea, and we had saved a whole day of travel and the cost of a hotel. The only disadvantage was that there was no shower on board, so we arrived feeling a little untidy. Still, I would definitely do it again.",
+  "en-reading-b2:p14": "Last spring, our school turned an unused corner of the playground into a vegetable garden. At first, few pupils were interested. They thought that gardening was boring and that nothing would grow in such poor soil. But Mr Horak, our biology teacher, did not give up. He asked each class to look after one bed and to keep a diary of what happened. Soon a competition began over which class could grow the biggest pumpkin. By June, the garden was full of lettuce, carrots and beans, and even the pupils who had laughed at the idea were watering the plants during breaks. The school canteen now uses the vegetables in its lunches. 'The best result,' says Mr Horak, 'is not the food but the fact that pupils now understand where food comes from.'",
+  "en-reading-b2:p15": "Sam had promised to bake a cake for his grandmother's birthday, and he was determined to do it without any help. He found her old recipe book, which had stains on every page, and chose the page with the most stains, assuming it must be the best recipe. The instructions were handwritten and some words had faded. 'Bake until golden, but not too long,' he read. How long was 'not too long'? He guessed forty minutes. When he opened the oven, a smell of burning filled the kitchen. His sister Nina appeared in the doorway, took one look and burst out laughing. Sam felt his face turn red, but when Nina offered to help him start again, he said yes. By the evening, a slightly lopsided but delicious cake stood on the table, and nobody noticed the tiny burnt edge on one side except Sam."
+ },
+ "questions": [
+  {
+   "id": "en-reading-b2-012",
+   "pid": "en-reading-b2:p4",
+   "q": "How would you describe Eva's tone in the e-mail?",
+   "opts": [
+    "Careless and relaxed",
+    "Nervous and confused",
+    "Polite and responsible",
+    "Angry and demanding"
+   ]
+  },
+  {
+   "id": "en-reading-b2-014",
+   "pid": "en-reading-b2:p5",
+   "q": "What does 'at cost price' mean in the text?",
+   "opts": [
+    "For a price that each customer chooses and pays themselves",
+    "For half the price that ordinary bicycle shops usually charge",
+    "For the same amount that the organisers paid for the parts",
+    "For the price of one repair together with one short lesson"
+   ]
+  },
+  {
+   "id": "en-reading-b2-027",
+   "pid": "en-reading-b2:p9",
+   "q": "Which of the following statements is NOT supported by the text?",
+   "opts": [
+    "Drinking water before a test may help pupils to do slightly better",
+    "The amount of water a person needs varies from one person to another",
+    "Tiredness in the afternoon can sometimes be caused by a lack of water",
+    "Everybody needs the same number of glasses of water a day"
+   ]
+  },
+  {
+   "id": "en-reading-b2-029",
+   "pid": "en-reading-b2:p10",
+   "q": "In the text, 'tempts' is closest in meaning to",
+   "opts": [
+    "warns you about a possible danger",
+    "makes you want to do something else",
+    "forces you to read much more quickly",
+    "helps you to remember what you read"
+   ]
+  },
+  {
+   "id": "en-reading-b2-031",
+   "pid": "en-reading-b2:p11",
+   "q": "What did Laennec use instead of his ear when he examined the young woman?",
+   "opts": [
+    "His own ear placed directly on the chest",
+    "A wooden tube made by a craftsman",
+    "A bottle of thick glass from the hospital",
+    "A tube made of rolled paper"
+   ]
+  },
+  {
+   "id": "en-reading-b2-037",
+   "pid": "en-reading-b2:p13",
+   "q": "What did the writer think about night trains before the journey?",
+   "opts": [
+    "They were noisy and uncomfortable, and often unsafe too",
+    "They were far too expensive for ordinary families to afford",
+    "They were quicker than any ordinary train in the daytime",
+    "They were suitable only for adventurous travellers"
+   ]
+  },
+  {
+   "id": "en-reading-b2-038",
+   "pid": "en-reading-b2:p13",
+   "q": "What does 'that very noise' refer to?",
+   "opts": [
+    "The brothers' argument about the beds",
+    "The sound of the sea in the morning",
+    "The rhythmic sound made by the train",
+    "The voices of other passengers"
+   ]
+  },
+  {
+   "id": "en-reading-b2-039",
+   "pid": "en-reading-b2:p13",
+   "q": "Which of these was a disadvantage of the trip?",
+   "opts": [
+    "Saving a day of travelling",
+    "Seeing the sunrise over the sea",
+    "Not having to pay for a hotel",
+    "The lack of a shower on board"
+   ]
+  },
+  {
+   "id": "en-reading-b2-041",
+   "pid": "en-reading-b2:p14",
+   "q": "Which word best describes Mr Horak in the text?",
+   "opts": [
+    "Forgetful",
+    "Careless",
+    "Persistent",
+    "Strict"
+   ]
+  },
+  {
+   "id": "en-reading-b2-043",
+   "pid": "en-reading-b2:p15",
+   "q": "Why did Sam choose the page with the most stains?",
+   "opts": [
+    "He assumed it must be the best recipe in the book",
+    "His grandmother had marked it for him with a pencil",
+    "It had the shortest and simplest instructions in the book",
+    "It was the easiest page to read among all the pages"
+   ]
+  }
+ ]
+}

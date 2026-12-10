@@ -1,0 +1,147 @@
+[
+ {
+  "kind": "blind",
+  "pack": "bio-b2-1",
+  "n": 39
+ },
+ {
+  "kind": "blind",
+  "pack": "civ-b2-1",
+  "n": 39
+ },
+ {
+  "kind": "blind",
+  "pack": "en-gram-b2-1",
+  "n": 26
+ },
+ {
+  "kind": "blind",
+  "pack": "en-gram-b2-2",
+  "n": 26
+ },
+ {
+  "kind": "blind",
+  "pack": "en-reading-b2-1",
+  "n": 27
+ },
+ {
+  "kind": "blind",
+  "pack": "en-reading-b2-2",
+  "n": 27
+ },
+ {
+  "kind": "blind",
+  "pack": "en-vocab-b2-1",
+  "n": 26
+ },
+ {
+  "kind": "blind",
+  "pack": "en-vocab-b2-2",
+  "n": 26
+ },
+ {
+  "kind": "blind",
+  "pack": "mat-b2-1",
+  "n": 39
+ },
+ {
+  "kind": "blind",
+  "pack": "real-b2-1",
+  "n": 39
+ },
+ {
+  "kind": "blind",
+  "pack": "sci-chemfyz-b2-1",
+  "n": 39
+ },
+ {
+  "kind": "blind",
+  "pack": "sci-geo-b2-1",
+  "n": 40
+ },
+ {
+  "kind": "blind",
+  "pack": "sj-lex-b2-1",
+  "n": 40
+ },
+ {
+  "kind": "blind",
+  "pack": "sj-literatura-b2-1",
+  "n": 38
+ },
+ {
+  "kind": "blind",
+  "pack": "sj-pravopis-b2-1",
+  "n": 40
+ },
+ {
+  "kind": "blind",
+  "pack": "sj-skladba-b2-1",
+  "n": 39
+ },
+ {
+  "kind": "adv",
+  "pack": "bio-b2-1",
+  "n": 39
+ },
+ {
+  "kind": "adv",
+  "pack": "civ-b2-1",
+  "n": 39
+ },
+ {
+  "kind": "adv",
+  "pack": "en-gram-b2-1",
+  "n": 52
+ },
+ {
+  "kind": "adv",
+  "pack": "en-reading-b2-1",
+  "n": 54
+ },
+ {
+  "kind": "adv",
+  "pack": "en-vocab-b2-1",
+  "n": 52
+ },
+ {
+  "kind": "adv",
+  "pack": "mat-b2-1",
+  "n": 39
+ },
+ {
+  "kind": "adv",
+  "pack": "real-b2-1",
+  "n": 39
+ },
+ {
+  "kind": "adv",
+  "pack": "sci-chemfyz-b2-1",
+  "n": 39
+ },
+ {
+  "kind": "adv",
+  "pack": "sci-geo-b2-1",
+  "n": 40
+ },
+ {
+  "kind": "adv",
+  "pack": "sj-lex-b2-1",
+  "n": 40
+ },
+ {
+  "kind": "adv",
+  "pack": "sj-literatura-b2-1",
+  "n": 38
+ },
+ {
+  "kind": "adv",
+  "pack": "sj-pravopis-b2-1",
+  "n": 40
+ },
+ {
+  "kind": "adv",
+  "pack": "sj-skladba-b2-1",
+  "n": 39
+ }
+]

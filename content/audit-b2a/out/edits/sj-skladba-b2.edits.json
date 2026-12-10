@@ -1,0 +1,20 @@
+{
+  "sj-skladba-b2-007": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Správna odpoveď skrátená (bez doslovného opakovania definície) a dištraktor c nahradený vierohodnejším."
+  },
+  "sj-skladba-b2-033": {
+    "changed": [
+      "opts"
+    ],
+    "note": "Vyrovnaná dĺžka možností (správna skrátená, dištraktory predĺžené)."
+  },
+  "sj-skladba-b2-037": {
+    "changed": [
+      "diff"
+    ],
+    "note": "Zadanie obsahuje rok aj západoslovenský základ, preto diff znížená na 2."
+  }
+}

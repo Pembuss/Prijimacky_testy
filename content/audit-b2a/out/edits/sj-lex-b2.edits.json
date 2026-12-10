@@ -1,0 +1,84 @@
+{
+ "sj-lex-b2-002": {
+  "changed": [
+   "diff"
+  ],
+  "note": "Odpoveď je v texte takmer doslovne, preto diff znížený z 3 na 2."
+ },
+ "sj-lex-b2-004": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Skrátená správna možnosť a vierohodné, podobne dlhé dištraktory bez absolútnych výrazov."
+ },
+ "sj-lex-b2-005": {
+  "changed": [
+   "why"
+  ],
+  "note": "Presnejšie a zrozumiteľnejšie vysvetlenie."
+ },
+ "sj-lex-b2-008": {
+  "changed": [
+   "opts",
+   "why"
+  ],
+  "note": "Správne „k“ pred samohláskou (ostatné „ku“ pred spoluhláskovou skupinou ostali správne); v why „obor“ opravené na „obr“."
+ },
+ "sj-lex-b2-011": {
+  "changed": [
+   "why"
+  ],
+  "note": "Vysvetlenie odkazovalo na nesprávnu možnosť; teraz sedí s kľúčom d."
+ },
+ "sj-lex-b2-014": {
+  "changed": [
+   "opts",
+   "why"
+  ],
+  "note": "Nejednoznačná správna možnosť nahradená jasnejšou formuláciou."
+ },
+ "sj-lex-b2-015": {
+  "changed": [
+   "q",
+   "opts",
+   "why"
+  ],
+  "note": "Zadanie bez zhodného slova „hľadať“; dištraktor kliešť nahradený vierohodnejším (mlátiť prázdnu slamu)."
+ },
+ "sj-lex-b2-016": {
+  "changed": [
+   "diff"
+  ],
+  "note": "Veľmi známe spojenie, diff znížený z 2 na 1."
+ },
+ "sj-lex-b2-018": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Dištraktor upravený na slovenské znenie príslovia (chlieb ješ)."
+ },
+ "sj-lex-b2-023": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Kozmetické spresnenie správnej možnosti podľa audítora."
+ },
+ "sj-lex-b2-030": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Dištraktor a prepísaný tak, aby bol nesporne chybný (efektívny kostým)."
+ },
+ "sj-lex-b2-035": {
+  "changed": [
+   "why"
+  ],
+  "note": "Presnejší pôvod slova vo vysvetlení."
+ },
+ "sj-lex-b2-039": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Formálne zjednotená možnosť b so spojeniami (bez veľkého písmena a bodky)."
+ }
+}

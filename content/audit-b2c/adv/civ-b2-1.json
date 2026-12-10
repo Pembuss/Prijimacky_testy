@@ -1,0 +1,162 @@
+{
+ "pack": "civ-b2-1",
+ "passages": {
+  "civ-b2:p1": "Slovenská ústava ustanovuje, že voľby do Národnej rady sa konajú tajným hlasovaním. Občan vloží vyplnený hlasovací lístok do obálky v uzavretej kabínke, takže nikto nevie, koho volil. Vďaka tomu sa nemusí obávať nátlaku ani pomsty za svoj názor. Všeobecnosť volieb znamená, že voliť môže každý občan, ktorý dovŕšil určený vek, bez ohľadu na pohlavie, vierovyznanie či majetok. Rovnosť volieb znamená, že hlas každého voliča má rovnakú váhu.",
+  "civ-b2:p3": "The European Union is a partnership of countries that cooperate in many areas. Citizens of member states may live, study and work in another member state without needing a visa. Goods also move across borders freely, which is why this area is called the single market. However, not all members use the same currency: some use the euro, while others keep their national money. New laws are decided together, so no country can simply force its will on the others."
+ },
+ "questions": [
+  {
+   "id": "civ-b2-002",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Kto môže podľa Ústavy SR na návrh vlády vyhlásiť vojnový stav?",
+   "opts": [
+    "prezident Slovenskej republiky",
+    "vláda Slovenskej republiky",
+    "Ústavný súd Slovenskej republiky",
+    "Národná rada SR"
+   ],
+   "correct": "a",
+   "why": "Vojnový stav vyhlasuje prezident SR na návrh vlády; Národná rada SR sa uznáša o vypovedaní vojny."
+  },
+  {
+   "id": "civ-b2-009",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ako sa nazýva osoba, ktorá podniká vo vlastnom mene a na vlastné riziko na základe živnostenského oprávnenia?",
+   "opts": [
+    "zamestnanec",
+    "živnostník",
+    "akcionár",
+    "úradník"
+   ],
+   "correct": "b",
+   "why": "Živnostník podniká samostatne na základe živnostenského oprávnenia, vo vlastnom mene a na vlastné riziko."
+  },
+  {
+   "id": "civ-b2-012",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Čo znamená predpona https v adrese webovej stránky?",
+   "opts": [
+    "stránku schválil štátny úrad ako bezpečnú",
+    "stránka neobsahuje žiadne vírusy ani reklamy",
+    "spojenie so stránkou je šifrované",
+    "stránka patrí overenému obchodníkovi"
+   ],
+   "correct": "c",
+   "why": "https znamená šifrované spojenie; nezaručuje však, že je stránka dôveryhodná."
+  },
+  {
+   "id": "civ-b2-014",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý z uvedených štátov nepatril medzi šesť zakladajúcich štátov Európskeho hospodárskeho spoločenstva z roku 1957?",
+   "opts": [
+    "Dánsko",
+    "Belgicko",
+    "Taliansko",
+    "Luxembursko"
+   ],
+   "correct": "a",
+   "why": "Zakladateľmi boli Belgicko, Francúzsko, Taliansko, Luxembursko, Nemecko a Nizozemsko; Dánsko vstúpilo roku 1973."
+  },
+  {
+   "id": "civ-b2-019",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Proti čomu namieral Martin Luther svojimi 95 tézami z roku 1517?",
+   "opts": [
+    "zdaňovaniu cirkevných pozemkov",
+    "prekladu Biblie do národných jazykov",
+    "zavedeniu knihtlače v kláštoroch",
+    "predaju odpustkov"
+   ],
+   "correct": "d",
+   "why": "Luther kritizoval predaj odpustkov; tým odštartoval reformáciu."
+  },
+  {
+   "id": "civ-b2-022",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "civ-b2:p1",
+   "q": "Ktoré tvrdenie vyplýva z textu?",
+   "opts": [
+    "Bohatší občania môžu mať vo voľbách viac hlasov.",
+    "Ukázaním lístka iným by sa tajnosť porušila.",
+    "Nátlak na voliča je možný len v uzavretej kabínke.",
+    "Všeobecnosť volieb znamená, že voliť smú aj deti."
+   ],
+   "correct": "b",
+   "why": "Tajnosť znamená, že nikto nevie, koho volič volil; ukázaním lístka by sa porušila."
+  },
+  {
+   "id": "civ-b2-031",
+   "cat": "civ",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which habit most directly protects a phone from malware that uses known security weaknesses?",
+   "opts": [
+    "using one strong password everywhere",
+    "turning off the screen lock to save time",
+    "deleting the browser history every week",
+    "installing software updates regularly"
+   ],
+   "correct": "d",
+   "why": "Updates fix known security weaknesses that malware could exploit."
+  },
+  {
+   "id": "civ-b2-032",
+   "cat": "civ",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which movement, which began in Italy in the 14th century, is known for renewed interest in ancient Greek and Roman art and learning?",
+   "opts": [
+    "the Industrial Revolution",
+    "the Enlightenment",
+    "the Renaissance",
+    "the Baroque"
+   ],
+   "correct": "c",
+   "why": "The Renaissance means 'rebirth' of classical learning and art."
+  },
+  {
+   "id": "civ-b2-037",
+   "cat": "civ",
+   "lang": "en",
+   "diff": 2,
+   "pid": "civ-b2:p3",
+   "q": "What is the main idea of the text?",
+   "opts": [
+    "EU countries cooperate and share one market.",
+    "All EU countries use the euro and one government.",
+    "The EU decides only about trade between countries.",
+    "Large EU countries decide laws for the smaller ones."
+   ],
+   "correct": "a",
+   "why": "The text describes cooperation, the single market and differences such as currency."
+  },
+  {
+   "id": "civ-b2-039",
+   "cat": "civ",
+   "lang": "en",
+   "diff": 2,
+   "pid": "civ-b2:p3",
+   "q": "A Slovak company wants to sell its furniture in other EU countries. What does the text suggest?",
+   "opts": [
+    "It must change its prices to euro everywhere.",
+    "It may sell only in countries that use the euro.",
+    "It must ask each country’s government for permission.",
+    "Its goods can move freely across EU borders."
+   ],
+   "correct": "d",
+   "why": "The text says that goods move across borders freely in the single market."
+  }
+ ]
+}

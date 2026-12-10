@@ -1,0 +1,72 @@
+[
+ {
+  "id": "sj-skladba-b2-007",
+  "current": {
+   "q": "Ktorý znak textu najlepšie ukazuje, že ide o odborný (náučný) štýl?",
+   "opts": [
+    "Používa básnické prirovnania a zvolania.",
+    "Rozpráva príbeh včely s dialógmi postáv.",
+    "Oslovuje čitateľa a vyzýva ho k ohľaduplnosti.",
+    "Vecne a presne opisuje jav bez obrazných výrazov."
+   ],
+   "a": "d",
+   "diff": 2,
+   "why": "Odborný štýl je vecný, presný a objektívny, bez emocionálnych a obrazných prostriedkov.",
+   "passage": "Včela zberačka, ktorá objaví bohatý zdroj nektáru, sa vráti do úľa a tancom oznámi ostatným, kde zdroj leží. Ak je zdroj blízko, tancuje v kruhu. Pri vzdialenejšom zdroji tancuje v tvare osmičky a uhol tanca prezrádza smer vzhľadom na slnko."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "Správna možnosť d je najdlhšia a doslova opakuje definíciu odborného štýlu z vysvetlenia; a–c sú zjavné slamené panáky (c je navyše nezmyselná pre text o včelách).",
+    "fix": "Skrátiť d (napr. „Vecne a presne opisuje jav.“) a upraviť c na vierohodnejší dištraktor, napr. „Používa expresívne a hovorové výrazy.“"
+   }
+  ]
+ },
+ {
+  "id": "sj-skladba-b2-033",
+  "current": {
+   "q": "V ktorej vete je použitá gradácia (stupňovanie)?",
+   "opts": [
+    "Vietor zosilnel, strhol sa vichor a nakoniec sa rozpútala búrka.",
+    "Na lúke kvitli sedmokrásky, margarétky a ďatelina.",
+    "Dnes ráno bola zima a poobede teplo.",
+    "Včera pršalo a dnes svieti slnko."
+   ],
+   "a": "a",
+   "diff": 2,
+   "why": "Výrazy vietor – vichor – búrka sú zoradené podľa rastúcej sily, čo je gradácia."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "sj-skladba-b2-037",
+  "current": {
+   "q": "Kto roku 1787 položil základy prvej kodifikácie spisovnej slovenčiny na báze západoslovenského nárečia?",
+   "opts": [
+    "Ľudovít Štúr",
+    "Ján Kollár",
+    "Anton Bernolák",
+    "Martin Hattala"
+   ],
+   "a": "c",
+   "diff": 3,
+   "why": "Prvú kodifikáciu (bernolákovčinu) vypracoval Anton Bernolák, jej základy položil v roku 1787."
+  },
+  "issues": [
+   {
+    "type": "level",
+    "sev": 1,
+    "note": "Označená diff 3, ale zadanie dáva rok 1787 aj západoslovenský základ, takže odpoveď (Bernolák) je dobre známa a otázka je ľahšia ako 038 (diff 2) bez týchto indícií. Fakt overený (Dissertatio philologico-critica de litteris Slavorum, 1787; Wikipédia/Britannica).",
+    "fix": "Zmeniť diff na 2 (alebo zvýšiť náročnosť odstránením roka zo zadania)."
+   }
+  ]
+ }
+]

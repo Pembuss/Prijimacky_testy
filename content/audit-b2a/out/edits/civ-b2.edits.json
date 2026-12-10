@@ -1,0 +1,71 @@
+{
+ "civ-b2-002": {
+  "changed": [
+   "q",
+   "opts",
+   "a",
+   "why"
+  ],
+  "note": "Podľa DIRECTIVE prepísané zadanie, správna odpoveď je prezident (a=0), why aktualizované."
+ },
+ "civ-b2-009": {
+  "changed": [
+   "why"
+  ],
+  "note": "Netautologické vysvetlenie."
+ },
+ "civ-b2-012": {
+  "changed": [
+   "q",
+   "diff"
+  ],
+  "note": "Zadanie bez zámku (ikona sa mení), diff znížený na 2."
+ },
+ "civ-b2-014": {
+  "changed": [
+   "why"
+  ],
+  "note": "Holandsko opravené na Nizozemsko."
+ },
+ "civ-b2-019": {
+  "changed": [
+   "diff"
+  ],
+  "note": "Štandardné učivo, diff znížený na 2."
+ },
+ "civ-b2-022": {
+  "changed": [
+   "diff"
+  ],
+  "note": "Dištraktory sú zjavne nepravdivé, diff znížený na 2."
+ },
+ "civ-b2-031": {
+  "changed": [
+   "diff",
+   "q"
+  ],
+  "note": "Zadanie spresnené („most directly“), diff znížený na 2."
+ },
+ "civ-b2-032": {
+  "changed": [
+   "diff"
+  ],
+  "note": "Dobre známy pojem, diff znížený na 2."
+ },
+ "civ-b2-037": {
+  "changed": [
+   "diff"
+  ],
+  "note": "Otázka na hlavnú myšlienku, diff znížený na 2."
+ },
+ "civ-b2-039": {
+  "changed": [
+   "diff",
+   "q",
+   "opts",
+   "a",
+   "why"
+  ],
+  "note": "Prekryv s 038 odstránený: nový záver z textu o voľnom pohybe tovaru; diff 2."
+ }
+}

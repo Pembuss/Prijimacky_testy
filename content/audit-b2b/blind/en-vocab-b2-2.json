@@ -1,0 +1,267 @@
+{
+ "pack": "en-vocab-b2-2",
+ "cat": "en",
+ "passages": {},
+ "questions": [
+  {
+   "id": "en-vocab-b2-027",
+   "q": "Doplň.  What does the idiom 'to be over the moon' mean?",
+   "opts": [
+    "to be extremely happy",
+    "to be extremely angry",
+    "to be extremely tired",
+    "to be extremely confused"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-028",
+   "q": "Doplň.  What does 'It is not my cup of tea' mean?",
+   "opts": [
+    "I do not really like it.",
+    "I cannot afford to buy it.",
+    "It is too hot for me now.",
+    "I have never tried it yet."
+   ]
+  },
+  {
+   "id": "en-vocab-b2-029",
+   "q": "Doplň.  What does the idiom 'to hit the nail on the head' mean?",
+   "opts": [
+    "to start your job too early",
+    "to hurt yourself with a tool",
+    "to describe something exactly right",
+    "to make a very loud noise at work"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-030",
+   "q": "Doplň.  What does 'Do not count your chickens before they hatch' mean?",
+   "opts": [
+    "Do not wait too long to make a decision.",
+    "Do not spend money on farm animals.",
+    "Do not cheat when you are counting.",
+    "Do not be sure of success too early."
+   ]
+  },
+  {
+   "id": "en-vocab-b2-031",
+   "q": "Doplň.  What does 'to get cold feet' mean?",
+   "opts": [
+    "to feel very cold in the winter",
+    "to refuse to walk any further",
+    "to become nervous before a planned action",
+    "to make a quick decision at once"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-032",
+   "q": "Doplň.  The idiom 'bite the bullet' means ......",
+   "opts": [
+    "to hide an unpleasant truth for ever",
+    "to blame somebody else for a mistake",
+    "to run away from a difficult problem",
+    "to face something unpleasant bravely"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-033",
+   "q": "Doplň.  It is no use crying over spilt ......",
+   "opts": [
+    "tea",
+    "juice",
+    "milk",
+    "water"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-034",
+   "q": "Doplň.  Which word is closest in meaning to 'reluctant'?",
+   "opts": [
+    "certain",
+    "unwilling",
+    "eager",
+    "anxious"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-035",
+   "q": "Doplň.  Which word means the opposite of 'scarce'?",
+   "opts": [
+    "plentiful",
+    "rare",
+    "precious",
+    "tiny"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-036",
+   "q": "Doplň.  Which word means the opposite of 'temporary'?",
+   "opts": [
+    "sudden",
+    "flexible",
+    "permanent",
+    "brief"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-037",
+   "q": "Doplň.  Which word is closest in meaning to the verb 'abandon'?",
+   "opts": [
+    "gather",
+    "desert",
+    "guard",
+    "rescue"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-038",
+   "q": "Doplň.  Which word is the odd one out?  (furious, delighted, irritated, annoyed)",
+   "opts": [
+    "delighted",
+    "annoyed",
+    "furious",
+    "irritated"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-039",
+   "q": "Doplň.  Which word is the odd one out?  (drizzle, shower, downpour, breeze)",
+   "opts": [
+    "breeze",
+    "drizzle",
+    "downpour",
+    "shower"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-040",
+   "q": "Doplň.  Which word is the odd one out?  (bake, boil, fry, chop)",
+   "opts": [
+    "fry",
+    "bake",
+    "boil",
+    "chop"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-041",
+   "q": "Doplň.  She is very proud ...... her son's success.",
+   "opts": [
+    "for",
+    "with",
+    "about",
+    "of"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-042",
+   "q": "Doplň.  I am not very keen ...... horror films.",
+   "opts": [
+    "to",
+    "of",
+    "at",
+    "on"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-043",
+   "q": "Doplň.  She insisted ...... paying for the meal.",
+   "opts": [
+    "on",
+    "for",
+    "to",
+    "at"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-044",
+   "q": "Doplň.  I would like to congratulate you ...... your excellent results.",
+   "opts": [
+    "on",
+    "to",
+    "with",
+    "at"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-045",
+   "q": "Doplň.  Which sentence is correct?",
+   "opts": [
+    "The news about the match was surprising.",
+    "The news about the match were surprising.",
+    "The newses about the match were surprising.",
+    "A news about the match was surprising."
+   ]
+  },
+  {
+   "id": "en-vocab-b2-046",
+   "q": "Doplň.  There is too much ...... on the roads in the morning.",
+   "opts": [
+    "lorries",
+    "traffic",
+    "buses",
+    "vehicles"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-047",
+   "q": "Doplň.  Her trousers ...... too long, so she took them to be shortened.",
+   "opts": [
+    "were",
+    "is",
+    "has been",
+    "was"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-048",
+   "q": "Doplň.  He looks young, but ...... he is nearly fifty.",
+   "opts": [
+    "lately",
+    "recently",
+    "currently",
+    "actually"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-049",
+   "q": "Doplň.  I have an ...... with the doctor at four o'clock.",
+   "opts": [
+    "appointment",
+    "engagement",
+    "reservation",
+    "arrangement"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-050",
+   "q": "Doplň.  My grandfather has received a small ...... every month since he retired.",
+   "opts": [
+    "ticket",
+    "tax",
+    "salary",
+    "pension"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-051",
+   "q": "Doplň.  My mother works in a car ......, where they make engine parts.",
+   "opts": [
+    "farm",
+    "factor",
+    "fabric",
+    "factory"
+   ]
+  },
+  {
+   "id": "en-vocab-b2-052",
+   "q": "Doplň.  The little boy takes ...... his grandfather: they have the same smile and the same walk.",
+   "opts": [
+    "over",
+    "up",
+    "in",
+    "after"
+   ]
+  }
+ ]
+}

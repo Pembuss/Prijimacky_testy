@@ -6,3 +6,6 @@ content/blind
 content/audit/out/tmp-*
 content/audit/rv/out/tmp-*
 content/audit/v1/out/tmp-*
+content/audit-b2*/out/tmp-*
+content/gen/tmp
+export/

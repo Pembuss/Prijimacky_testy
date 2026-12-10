@@ -1,0 +1,275 @@
+{
+ "sj-skladba-b2-001": {
+  "ans": "d",
+  "how": "rule",
+  "src": "gramatické/literárne pravidlo (zdroj nenačítaný)",
+  "evidence": "Keď sa zotmelo – odpovedá na otázku kedy: časová.",
+  "note": ""
+ },
+ "sj-skladba-b2-002": {
+  "ans": "d",
+  "how": "rule",
+  "src": "gramatické/literárne pravidlo (zdroj nenačítaný)",
+  "evidence": "ktorý poznal stovky príbehov rozvíja podmet (Starý) otec.",
+  "note": ""
+ },
+ "sj-skladba-b2-003": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://www.juls.savba.sk/ediela/psp2000/psp.pdf",
+  "evidence": "„Ak je vedľajšia veta vsunutá do hlavnej ... vyčleňuje sa čiarkami pred podraďovacou spojkou ... a na konci“",
+  "note": ""
+ },
+ "sj-skladba-b2-004": {
+  "ans": "d",
+  "how": "rule",
+  "src": "gramatické/literárne pravidlo (zdroj nenačítaný)",
+  "evidence": "Mestu (neživé) sa pripisuje ľudská činnosť prebúdzať sa.",
+  "note": "Prebúdzať sa je aj lexikalizovaný obrat, no ostatné možnosti personifikáciou nie sú."
+ },
+ "sj-skladba-b2-005": {
+  "ans": "b",
+  "how": "rule",
+  "src": "gramatické/literárne pravidlo (zdroj nenačítaný)",
+  "evidence": "Prirovnanie spája dva javy spojkou ako; metafora prenáša význam bez nej.",
+  "note": ""
+ },
+ "sj-skladba-b2-006": {
+  "ans": "d",
+  "how": "rule",
+  "src": "gramatické/literárne pravidlo (zdroj nenačítaný)",
+  "evidence": "Meno autora namiesto jeho diela – metonymia.",
+  "note": ""
+ },
+ "sj-skladba-b2-007": {
+  "ans": "a",
+  "how": "rule",
+  "src": "gramatické/literárne pravidlo (zdroj nenačítaný)",
+  "evidence": "Odborný štýl: vecnosť, presnosť, opis javu.",
+  "note": ""
+ },
+ "sj-skladba-b2-008": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "Vedľajšie vety: (1) ktorá objaví bohatý zdroj nektáru, (2) kde zdroj leží = 2.",
+  "note": "Spočítané ručne podľa prísudkov."
+ },
+ "sj-skladba-b2-009": {
+  "ans": "b",
+  "how": "rule",
+  "src": "gramatické/literárne pravidlo (zdroj nenačítaný)",
+  "evidence": "Ak ... – podmienka, za ktorej tancuje v kruhu.",
+  "note": ""
+ },
+ "sj-skladba-b2-010": {
+  "ans": "a",
+  "how": "rule",
+  "src": "gramatické/literárne pravidlo (zdroj nenačítaný)",
+  "evidence": "Kto/čo prezrádza? uhol (tanca je nezhodný prívlastok).",
+  "note": ""
+ },
+ "sj-skladba-b2-011": {
+  "ans": "c",
+  "how": "rule",
+  "src": "gramatické/literárne pravidlo (zdroj nenačítaný)",
+  "evidence": "Krátka správa o udalosti s miestom na začiatku: publicistický štýl.",
+  "note": ""
+ },
+ "sj-skladba-b2-012": {
+  "ans": "d",
+  "how": "rule",
+  "src": "gramatické/literárne pravidlo (zdroj nenačítaný)",
+  "evidence": "Správa vecne a stručne informuje; reportáž má dojmy a opisy.",
+  "note": ""
+ },
+ "sj-skladba-b2-013": {
+  "ans": "b",
+  "how": "rule",
+  "src": "gramatické/literárne pravidlo (zdroj nenačítaný)",
+  "evidence": "Starať sa o koho: o brata je predmet.",
+  "note": ""
+ },
+ "sj-skladba-b2-014": {
+  "ans": "a",
+  "how": "rule",
+  "src": "gramatické/literárne pravidlo (zdroj nenačítaný)",
+  "evidence": "unavená sa vzťahuje na podmet aj prísudok: doplnok.",
+  "note": ""
+ },
+ "sj-skladba-b2-015": {
+  "ans": "b",
+  "how": "rule",
+  "src": "gramatické/literárne pravidlo (zdroj nenačítaný)",
+  "evidence": "Slovesno-menný prísudok: spona bolo + menná časť daždivé.",
+  "note": ""
+ },
+ "sj-skladba-b2-016": {
+  "ans": "a",
+  "how": "rule",
+  "src": "gramatické/literárne pravidlo (zdroj nenačítaný)",
+  "evidence": "Zvolacia veta vyjadruje citový postoj a končí výkričníkom.",
+  "note": ""
+ },
+ "sj-skladba-b2-017": {
+  "ans": "a",
+  "how": "rule",
+  "src": "gramatické/literárne pravidlo (zdroj nenačítaný)",
+  "evidence": "aby je podraďovacia; alebo, ale, preto sú priraďovacie výrazy.",
+  "note": ""
+ },
+ "sj-skladba-b2-018": {
+  "ans": "a",
+  "how": "rule",
+  "src": "gramatické/literárne pravidlo (zdroj nenačítaný)",
+  "evidence": "aby nezmrzol vyjadruje účel.",
+  "note": ""
+ },
+ "sj-skladba-b2-019": {
+  "ans": "c",
+  "how": "rule",
+  "src": "gramatické/literárne pravidlo (zdroj nenačítaný)",
+  "evidence": "Zistila (čo?) že ...: predmetová.",
+  "note": ""
+ },
+ "sj-skladba-b2-020": {
+  "ans": "b",
+  "how": "rule",
+  "src": "gramatické/literárne pravidlo (zdroj nenačítaný)",
+  "evidence": "Kto skôr príde zastupuje podmet (ten) vety hlavnej: podmetová.",
+  "note": "Zámeno ten je v hlavnej vete odkazovacie slovo."
+ },
+ "sj-skladba-b2-021": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://www.juls.savba.sk/ediela/psp2000/psp.pdf",
+  "evidence": "„priraďovacími spojkami a, i, aj, ani, alebo, či, nepožaduje sa už písať pred týmito spojkami čiarku“",
+  "note": ""
+ },
+ "sj-skladba-b2-022": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "Keď sme prišli domov, mama nám oznámila, že ujo Peter, ktorý býva v Brne, zavolal. => počet čiarok = 4",
+  "note": ""
+ },
+ "sj-skladba-b2-023": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "písmená/hlásky: mráz 4/4, lúka 4/4, džbán 5/4, štít 4/4 (dž je jedna hláska)",
+  "note": ""
+ },
+ "sj-skladba-b2-024": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "štvr-tok: počet slabík = 2 (slabičné r + o)",
+  "note": ""
+ },
+ "sj-skladba-b2-025": {
+  "ans": "d",
+  "how": "rule",
+  "src": "gramatické/literárne pravidlo (zdroj nenačítaný)",
+  "evidence": "vŕba obsahuje dlhé slabikotvorné ŕ; v krv, smrk, vlk sú r, l krátke.",
+  "note": ""
+ },
+ "sj-skladba-b2-026": {
+  "ans": "d",
+  "how": "rule",
+  "src": "gramatické/literárne pravidlo (zdroj nenačítaný)",
+  "evidence": "Prízvuk je na prvej slabike prízvukového celku, teda na predložke na.",
+  "note": ""
+ },
+ "sj-skladba-b2-027": {
+  "ans": "b",
+  "how": "rule",
+  "src": "gramatické/literárne pravidlo (zdroj nenačítaný)",
+  "evidence": "Znelé ď na konci sa vyslovuje ako ť a ž sa mu prispôsobí na š: [dášť].",
+  "note": ""
+ },
+ "sj-skladba-b2-028": {
+  "ans": "d",
+  "how": "rule",
+  "src": "gramatické/literárne pravidlo (zdroj nenačítaný)",
+  "evidence": "Sonóry: m, n, ň, l, ľ, r, j, v; rad m, n, l, j obsahuje len tieto (a má d, b má p, c má z).",
+  "note": ""
+ },
+ "sj-skladba-b2-029": {
+  "ans": "b",
+  "how": "rule",
+  "src": "gramatické/literárne pravidlo (zdroj nenačítaný)",
+  "evidence": "Administratívny štýl: ustálené formulácie, stručnosť, úradný tón.",
+  "note": ""
+ },
+ "sj-skladba-b2-030": {
+  "ans": "b",
+  "how": "rule",
+  "src": "gramatické/literárne pravidlo (zdroj nenačítaný)",
+  "evidence": "Pozvánka nepatrí do odborného štýlu (administratívny, príp. hovorový prejav).",
+  "note": ""
+ },
+ "sj-skladba-b2-031": {
+  "ans": "d",
+  "how": "rule",
+  "src": "gramatické/literárne pravidlo (zdroj nenačítaný)",
+  "evidence": "Úvod – zápletka – vyvrcholenie – rozuzlenie.",
+  "note": ""
+ },
+ "sj-skladba-b2-032": {
+  "ans": "d",
+  "how": "rule",
+  "src": "gramatické/literárne pravidlo (zdroj nenačítaný)",
+  "evidence": "Subjektívny opis obsahuje dojmy a pocity (pripadal smutný, akoby čakal).",
+  "note": ""
+ },
+ "sj-skladba-b2-033": {
+  "ans": "b",
+  "how": "rule",
+  "src": "gramatické/literárne pravidlo (zdroj nenačítaný)",
+  "evidence": "zosilnel – strhol sa vichor – rozpútala sa búrka: stupňovanie.",
+  "note": ""
+ },
+ "sj-skladba-b2-034": {
+  "ans": "d",
+  "how": "rule",
+  "src": "gramatické/literárne pravidlo (zdroj nenačítaný)",
+  "evidence": "navždy nás opustil je zjemnené pomenovanie smrti.",
+  "note": ""
+ },
+ "sj-skladba-b2-035": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Slovansk%C3%A9_jazyky",
+  "evidence": "Chorvátčina je medzi západnými juhoslovanskými jazykmi (nie západoslovanskými).",
+  "note": "Parafráza zo zhrnutia stránky."
+ },
+ "sj-skladba-b2-036": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Slovansk%C3%A9_jazyky",
+  "evidence": "Lotyština nie je v klasifikácii slovanských jazykov uvedená; ostatné tri áno.",
+  "note": "Parafráza zo zhrnutia stránky."
+ },
+ "sj-skladba-b2-037": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Anton_Bernol%C3%A1k",
+  "evidence": "\"In the very same year, he codified the first Slovak language standard.\"",
+  "note": ""
+ },
+ "sj-skladba-b2-038": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Hod%C5%BEovsko-hattalovsk%C3%A1_reforma",
+  "evidence": "„kompromisná dohoda z októbra 1851 medzi štúrovcami a bernolákovcami“",
+  "note": ""
+ },
+ "sj-skladba-b2-039": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Old_Church_Slavonic",
+  "evidence": "\"for the development of Slavonic liturgy\"",
+  "note": "Old Church Slavonic = staroslovienčina."
+ }
+}

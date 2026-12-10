@@ -1,0 +1,74 @@
+{
+ "pack": "sci-chemfyz-b2-1",
+ "cat": "sci",
+ "passages": {
+  "sci-chemfyz-b2:p1": "Žiak vložil do banky 5 g jedlej sódy (hydrogenuhličitanu sodného) a nalial 50 ml octu, čo je roztok kyseliny octovej. Na hrdlo banky hneď nasadil balón. Zmes zašumela, vznikali bublinky a balón sa nafúkol. Žiak položil banku s balónom na váhu a zistil, že pred pokusom aj po ňom ukazovala rovnakú hmotnosť. Potom plyn z balóna pustil na horiacu sviečku a plameň zhasol.",
+  "sci-chemfyz-b2:p2": "A student heated crushed ice in a beaker and recorded the temperature every minute. At first the temperature rose from −10 °C to 0 °C. Then it stayed at 0 °C for six minutes while the ice melted, although the burner kept heating. When all the ice had melted, the temperature rose again until it reached 100 °C. There it stayed constant while the water boiled.",
+  "sci-chemfyz-b2:p3": "Žiačka zapojila do obvodu zdroj napätia 6 V, rezistor s odporom 12 Ω a ampérmeter. Ampérmeter ukázal prúd 0,5 A. Potom zapojila za prvý rezistor ďalší rezistor s odporom 12 Ω tak, že boli v obvode za sebou. Napätie zdroja ostalo rovnaké."
+ },
+ "questions": [
+  {
+   "id": "sci-chemfyz-b2-003",
+   "pid": "sci-chemfyz-b2:p1",
+   "q": "Čo vyplýva zo zhasnutia plameňa o plyne z balóna?",
+   "opts": [
+    "Je to vodná para.",
+    "Podporuje horenie ako kyslík.",
+    "Je horľavý ako vodík.",
+    "Nepodporuje horenie."
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-004",
+   "pid": "sci-chemfyz-b2:p2",
+   "q": "Why did the temperature stay at 0 °C for six minutes?",
+   "opts": [
+    "The ice stopped absorbing heat because it was too cold.",
+    "The thermometer could not measure above 0 °C.",
+    "The burner was not giving out any heat at that time.",
+    "The heat melts the ice instead of warming it."
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-008",
+   "pid": "sci-chemfyz-b2:p3",
+   "q": "Aké napätie bude na prvom rezistore po zapojení druhého rezistora?",
+   "opts": [
+    "3 V",
+    "12 V",
+    "1,5 V",
+    "6 V"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-032",
+   "q": "A man pushes a box along a floor with a force of 80 N. The box moves 15 m in the direction of the force. How much work does he do?",
+   "opts": [
+    "5.3 J",
+    "1 200 J",
+    "1 200 W",
+    "95 J"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-033",
+   "q": "A force of 60 N acts evenly and at right angles on an area of 20 cm². What is the pressure?",
+   "opts": [
+    "3 Pa",
+    "30 kPa",
+    "3 kPa",
+    "300 Pa"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-034",
+   "q": "A resistor is connected to a 9 V battery and the ammeter shows a current of 0.3 A. What is the resistance of the resistor?",
+   "opts": [
+    "0.03 Ω",
+    "30 Ω",
+    "2.7 Ω",
+    "3 Ω"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,634 @@
+{
+  "batch": "sj-literatura-b2",
+  "passages": {
+    "p1": "Čas plynie ako rieka tichá,\nodnáša hodiny a dni,\na jeseň v korune stromu vzdychá,\nv nej tonú letné sny.",
+    "p2": "Do dedinského obchodu som vstúpil s mincou zovretou v dlani. Predavačka práve ukladala chlieb do políc a ani sa neotočila. „Dobrý deň,“ povedal som potichu. Mlčala. Pozdravil som hlasnejšie a vtedy sa strhla. „Prepáč, chlapče, od rána sa len naháňam,“ vydýchla a usmiala sa. Podala mi rožok a pridala k nemu druhý. „Za ten druhý mi zajtra prinesieš dvadsať centov.“ Cestou domov som oba rožky niesol ako vzácny náklad a rozhodol som sa, že zajtra prídem hneď ráno.",
+    "p3": "Kuchyňa. Otec lúpe zemiaky, dcéra Lenka stojí vo dverách.\nLENKA: (potichu, so skloneným pohľadom) Ocko, môžem sa niečo opýtať?\nOTEC: (nepozrie sa na ňu, lúpe ďalej) Pýtaj sa.\nLENKA: Čo by si povedal, keby si mal dcéru, ktorá nie je z matematiky najlepšia?\nOTEC: (odloží nôž a usmeje sa) Povedal by som, že vysvedčenie už máš za chrbtom a že mi ho treba ukázať.\nLENKA: (vytiahne papier spoza chrbta) Ako si to vedel?\nOTEC: Celý čas si držala ruky za chrbtom.",
+    "p4": "Na železničnej stanici v malom meste bol vždy poriadok. Výpravca Imrich, vysoký ako semafor, pozeral na hodinky každú minútu a každému vlaku zamával ako starému priateľovi. Keď raz vlak meškal celú hodinu, cestujúci hundrali, no Imrich ich obchádzal s plechovým pohárom čaju a rozdával ho zadarmo. „Meškanie je len čas, ktorý sa nám dostal navyše,“ vravel. Odvtedy sa na jeho perón tešili aj tí, ktorí necestovali.",
+    "p5": "Mama, kto ti vzal ten smiech,\nktorý si mala ako dievča?\nKam sa podela tvoja pieseň,\nkde je tvoje leto?\nJa ti ho prinesiem späť,\nvyrobím ho z mojich dlaní,\nzo svojho najtichšieho slova.\nLen mi ešte raz zaspievaj."
+  },
+  "questions": [
+    {
+      "id": "sj-literatura-b2-001",
+      "cat": "sj",
+      "sub": "rým v básni",
+      "lang": "sk",
+      "diff": 1,
+      "pid": "p1",
+      "q": "Aký rým majú verše básne?",
+      "opts": [
+        "združený (aabb)",
+        "obkročný (abba)",
+        "striedavý (abab)",
+        "báseň je nerýmovaná"
+      ],
+      "a": 2,
+      "why": "Rýmuje sa 1. s 3. veršom (tichá – vzdychá) a 2. so 4. veršom (dni – sny), teda abab."
+    },
+    {
+      "id": "sj-literatura-b2-002",
+      "cat": "sj",
+      "sub": "trópy v básni",
+      "lang": "sk",
+      "diff": 2,
+      "pid": "p1",
+      "q": "Ktorý básnický prostriedok je vo verši „a jeseň v korune stromu vzdychá“?",
+      "opts": [
+        "prirovnanie",
+        "personifikácia",
+        "hyperbola",
+        "zvukomaľba"
+      ],
+      "a": 1,
+      "why": "Jeseň, teda neživý jav, vzdychá ako človek. To je personifikácia."
+    },
+    {
+      "id": "sj-literatura-b2-003",
+      "cat": "sj",
+      "sub": "hlavná myšlienka básne",
+      "lang": "sk",
+      "diff": 3,
+      "pid": "p1",
+      "q": "Čo báseň vyjadruje ako celok?",
+      "opts": [
+        "radosť z príchodu jari po dlhej zime",
+        "obdiv k sile a rýchlosti horskej rieky",
+        "túžbu po nových dobrodružstvách a cestách",
+        "smútok z plynutia času a konca leta"
+      ],
+      "a": 3,
+      "why": "Plynutie času (rieka), jeseň a „tonúce letné sny“ vyjadrujú melancholický pocit z odchádzajúceho leta a času."
+    },
+    {
+      "id": "sj-literatura-b2-004",
+      "cat": "sj",
+      "sub": "rozprávač",
+      "lang": "sk",
+      "diff": 1,
+      "pid": "p2",
+      "q": "Z pohľadu koho je príbeh rozprávaný?",
+      "opts": [
+        "chlapca, ktorý o sebe hovorí v 1. osobe",
+        "predavačky, ktorá hovorí v 3. osobe",
+        "nezúčastneného rozprávača v 3. osobe",
+        "chlapcovej matky, ktorá ho poslala nakupovať"
+      ],
+      "a": 0,
+      "why": "Rozprávač používa tvary „vstúpil som“, „povedal som“, teda rozpráva ako účastník deja v 1. osobe."
+    },
+    {
+      "id": "sj-literatura-b2-005",
+      "cat": "sj",
+      "sub": "prirovnanie v texte",
+      "lang": "sk",
+      "diff": 3,
+      "pid": "p2",
+      "q": "Čo vyjadruje prirovnanie „oba rožky niesol ako vzácny náklad“?",
+      "opts": [
+        "vážil si dar a staral sa, aby ho nepoškodil",
+        "rožky boli ťažké a nosil ich s námahou",
+        "chcel sa pochváliť pred spolužiakmi",
+        "rožky boli také drahé, že ich sotva zaplatil"
+      ],
+      "a": 0,
+      "why": "Vzácny náklad nesieme opatrne. Prirovnanie ukazuje, že si chlapec láskavý dar vážil."
+    },
+    {
+      "id": "sj-literatura-b2-006",
+      "cat": "sj",
+      "sub": "inferencia",
+      "lang": "sk",
+      "diff": 3,
+      "pid": "p2",
+      "q": "Prečo sa chlapec rozhodol prísť zajtra hneď ráno?",
+      "opts": [
+        "bál sa, že rožky zajtra ráno vypredajú",
+        "chcel predavačke pomôcť s ukladaním chleba",
+        "chcel čo najskôr splatiť dlh a nesklamať ju",
+        "chcel sa ospravedlniť, že pozdravil až na druhý raz"
+      ],
+      "a": 2,
+      "why": "Predavačka mu dôverovala a dala rožok na úver; ráno chce dlh vrátiť. Ostatné dôvody text nespomína."
+    },
+    {
+      "id": "sj-literatura-b2-007",
+      "cat": "sj",
+      "sub": "scénické poznámky",
+      "lang": "sk",
+      "diff": 2,
+      "pid": "p3",
+      "q": "Čo naznačuje poznámka „potichu, so skloneným pohľadom“ pri Lenkinej prvej replike?",
+      "opts": [
+        "hnev, ktorý sa snaží skryť",
+        "neistotu a obavu z reakcie",
+        "ľahostajnosť k rozhovoru",
+        "radosť z dobrej správy"
+      ],
+      "a": 1,
+      "why": "Tichý hlas a sklonený pohľad prezrádzajú, že sa Lenka bojí, ako otec zareaguje."
+    },
+    {
+      "id": "sj-literatura-b2-008",
+      "cat": "sj",
+      "sub": "charakteristika postavy",
+      "lang": "sk",
+      "diff": 3,
+      "pid": "p3",
+      "q": "Aký je otec podľa ukážky?",
+      "opts": [
+        "prísny a výbušný",
+        "ľahostajný a roztržitý",
+        "zhovorčivý a neposedný",
+        "všímavý a chápavý"
+      ],
+      "a": 3,
+      "why": "Otec si všimne Lenkine správanie, nehnevá sa a zareaguje s úsmevom, čo ukazuje pozornosť a pochopenie."
+    },
+    {
+      "id": "sj-literatura-b2-009",
+      "cat": "sj",
+      "sub": "inferencia",
+      "lang": "sk",
+      "diff": 1,
+      "pid": "p3",
+      "q": "Ako otec zistil, že Lenka skrýva vysvedčenie?",
+      "opts": [
+        "videl papier cez okno kuchyne",
+        "povedala mu o ňom učiteľka",
+        "Lenka mu to povedala hneď na začiatku",
+        "všimol si, že drží ruky za chrbtom"
+      ],
+      "a": 3,
+      "why": "V poslednej replike otec uvádza, že Lenka celý čas držala ruky za chrbtom."
+    },
+    {
+      "id": "sj-literatura-b2-010",
+      "cat": "sj",
+      "sub": "prirovnanie v texte",
+      "lang": "sk",
+      "diff": 2,
+      "pid": "p4",
+      "q": "Čo vyjadruje spojenie „každému vlaku zamával ako starému priateľovi“?",
+      "opts": [
+        "k vlakom mal srdečný, osobný vzťah",
+        "vlaky sa na stanici zastavovali pridlho",
+        "Imrich poznal všetkých rušňovodičov osobne",
+        "Imrich mával len pri meškajúcich vlakoch"
+      ],
+      "a": 0,
+      "why": "Prirovnanie ukazuje, že sa Imrich k vlakom správa vrúcne, ako k blízkym ľuďom."
+    },
+    {
+      "id": "sj-literatura-b2-011",
+      "cat": "sj",
+      "sub": "kompozícia",
+      "lang": "sk",
+      "diff": 3,
+      "pid": "p4",
+      "q": "Ktorá časť textu plní funkciu expozície?",
+      "opts": [
+        "veta o tom, ako cestujúci hundrali pri meškaní vlaku",
+        "Imrichov výrok o čase, ktorý sa nám dostal navyše",
+        "úvodné vety o stanici a o Imrichovi",
+        "záverečná veta o tom, kto sa tešil na jeho perón"
+      ],
+      "a": 2,
+      "why": "Expozícia uvádza do miesta a postáv. Robia to prvé vety (stanica, Imrich). Zápletku tvorí meškanie."
+    },
+    {
+      "id": "sj-literatura-b2-012",
+      "cat": "sj",
+      "sub": "postoj postavy",
+      "lang": "sk",
+      "diff": 3,
+      "pid": "p4",
+      "q": "Aký postoj k nepríjemným situáciám vyjadruje Imrichov výrok o meškaní?",
+      "opts": [
+        "nepríjemné situácie podľa neho nemožno ovplyvniť",
+        "v nepríjemnej situácii hľadá niečo pozitívne",
+        "za meškanie podľa neho môžu vždy cestujúci",
+        "dôležité sú pre neho len pravidlá a poriadok"
+      ],
+      "a": 1,
+      "why": "Imrich meškanie označí za „čas navyše“, teda vidí v ňom aj dobré stránky."
+    },
+    {
+      "id": "sj-literatura-b2-013",
+      "cat": "sj",
+      "sub": "rečnícka otázka",
+      "lang": "sk",
+      "diff": 2,
+      "pid": "p5",
+      "q": "Ktorý umelecký prostriedok tvoria otázky v prvých štyroch veršoch?",
+      "opts": [
+        "anafora",
+        "rečnícka otázka",
+        "antitéza",
+        "zvukomaľba"
+      ],
+      "a": 1,
+      "why": "Subjekt sa pýta, ale odpoveď nečaká (v ďalších veršoch hneď sľubuje, že smiech vráti). Ide o rečnícke otázky."
+    },
+    {
+      "id": "sj-literatura-b2-014",
+      "cat": "sj",
+      "sub": "lyrický subjekt",
+      "lang": "sk",
+      "diff": 3,
+      "pid": "p5",
+      "q": "Aký je lyrický subjekt voči mame?",
+      "opts": [
+        "nahnevaný, vyčíta jej, že prestala spievať",
+        "ľahostajný, len konštatuje zmenu",
+        "bojazlivý, bojí sa jej prísnosti",
+        "láskavý, chce jej vrátiť radosť"
+      ],
+      "a": 3,
+      "why": "Subjekt sľubuje, že mame smiech prinesie späť, a žiada ju o spev, čo svedčí o láske a túžbe vrátiť jej radosť."
+    },
+    {
+      "id": "sj-literatura-b2-015",
+      "cat": "sj",
+      "sub": "slovenská literatúra",
+      "lang": "sk",
+      "diff": 3,
+      "q": "Ktoré dielo nenapísal Pavol Országh Hviezdoslav?",
+      "opts": [
+        "Detvan",
+        "Krvavé sonety",
+        "Ežo Vlkolinský",
+        "Hájnikova žena"
+      ],
+      "a": 0,
+      "why": "Detvan je skladba Andreja Sládkoviča. Ostatné diela napísal Hviezdoslav."
+    },
+    {
+      "id": "sj-literatura-b2-016",
+      "cat": "sj",
+      "sub": "slovenská literatúra",
+      "lang": "sk",
+      "diff": 3,
+      "q": "Kto je autorom básnickej zbierky Nox et solitudo (Noc a samota)?",
+      "opts": [
+        "Milan Rúfus",
+        "Ján Smrek",
+        "Ivan Krasko",
+        "Pavol Országh Hviezdoslav"
+      ],
+      "a": 2,
+      "why": "Zbierku Nox et solitudo vydal roku 1909 Ivan Krasko."
+    },
+    {
+      "id": "sj-literatura-b2-017",
+      "cat": "sj",
+      "sub": "slovenská literatúra",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Ktorá autorka napísala veršovanú rozprávku pre deti Čin-Čin?",
+      "opts": [
+        "Božena Slančíková-Timrava",
+        "Margita Figuli",
+        "Ľudmila Podjavorinská",
+        "Mária Rázusová-Martáková"
+      ],
+      "a": 2,
+      "why": "Veršovanú rozprávku Čin-Čin napísala Ľudmila Podjavorinská."
+    },
+    {
+      "id": "sj-literatura-b2-018",
+      "cat": "sj",
+      "sub": "svetová literatúra",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Ktorá dvojica autor – dielo je nesprávna?",
+      "opts": [
+        "Carlo Collodi – Pinocchio",
+        "Mark Twain – Ostrov pokladov",
+        "Astrid Lindgrenová – Pippi Dlhá Pančucha",
+        "J. R. R. Tolkien – Hobit"
+      ],
+      "a": 1,
+      "why": "Ostrov pokladov napísal Robert Louis Stevenson. Mark Twain je autorom Dobrodružstiev Toma Sawyera."
+    },
+    {
+      "id": "sj-literatura-b2-019",
+      "cat": "sj",
+      "sub": "svetová literatúra",
+      "lang": "sk",
+      "diff": 1,
+      "q": "Ktorý spisovateľ napísal rozprávku Alica v krajine zázrakov?",
+      "opts": [
+        "Rudyard Kipling",
+        "Robert Louis Stevenson",
+        "Mark Twain",
+        "Lewis Carroll"
+      ],
+      "a": 3,
+      "why": "Alicu v krajine zázrakov napísal anglický spisovateľ Lewis Carroll."
+    },
+    {
+      "id": "sj-literatura-b2-020",
+      "cat": "sj",
+      "sub": "svetová literatúra",
+      "lang": "sk",
+      "diff": 1,
+      "q": "Ktorý literárny hrdina bojuje s veternými mlynmi, lebo ich považuje za obrov?",
+      "opts": [
+        "Don Quijote",
+        "Gulliver",
+        "Robinson Crusoe",
+        "Hamlet"
+      ],
+      "a": 0,
+      "why": "Hrdinom románu Miguela de Cervantesa je Don Quijote, ktorý sa pustí do boja s veternými mlynmi."
+    },
+    {
+      "id": "sj-literatura-b2-021",
+      "cat": "sj",
+      "sub": "svetová literatúra",
+      "lang": "sk",
+      "diff": 2,
+      "q": "V ktorom meste sa odohráva dej Shakespearovej tragédie Rómeo a Júlia?",
+      "opts": [
+        "vo Verone",
+        "v Benátkach",
+        "vo Florencii",
+        "v Ríme"
+      ],
+      "a": 0,
+      "why": "Dej tragédie sa odohráva predovšetkým vo Verone, kde žijú rodiny Montekovcov a Kapuletovcov."
+    },
+    {
+      "id": "sj-literatura-b2-022",
+      "cat": "sj",
+      "sub": "svetová literatúra",
+      "lang": "sk",
+      "diff": 3,
+      "q": "O čom je Homérova Odysea?",
+      "opts": [
+        "o plavbe Argonautov po zlaté rúno",
+        "o hneve Achilla počas obliehania Tróje",
+        "o Odyseovej ceste domov na Ithaku",
+        "o ceste Aenea z horiacej Tróje do Itálie"
+      ],
+      "a": 2,
+      "why": "Odysea rozpráva o Odyseovom návrate domov. Hnev Achilla je námetom Iliady, plavba Aenea je v Aeneide."
+    },
+    {
+      "id": "sj-literatura-b2-023",
+      "cat": "sj",
+      "sub": "svetová literatúra",
+      "lang": "sk",
+      "diff": 3,
+      "q": "Ktorý český autor napísal baladickú zbierku Kytice?",
+      "opts": [
+        "Karel Hynek Mácha",
+        "Karel Jaromír Erben",
+        "Božena Němcová",
+        "Jan Neruda"
+      ],
+      "a": 1,
+      "why": "Kytice je zbierka balád Karla Jaromíra Erbena. Mácha je autorom Mája, Němcová Babičky."
+    },
+    {
+      "id": "sj-literatura-b2-024",
+      "cat": "sj",
+      "sub": "žánre divadla",
+      "lang": "sk",
+      "diff": 1,
+      "q": "Ktorý dramatický žáner zosmiešňuje ľudské chyby a spravidla sa končí šťastne?",
+      "opts": [
+        "tragédia",
+        "balada",
+        "pantomíma",
+        "komédia"
+      ],
+      "a": 3,
+      "why": "Komédia je vtipná dramatická hra, ktorá zosmiešňuje ľudské slabosti a zvyčajne má šťastný koniec."
+    },
+    {
+      "id": "sj-literatura-b2-025",
+      "cat": "sj",
+      "sub": "žánre divadla",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Ako sa nazýva dramatický žáner, ktorý v jednom diele spája vážne a smiešne prvky?",
+      "opts": [
+        "melodráma",
+        "fraška",
+        "pantomíma",
+        "tragikomédia"
+      ],
+      "a": 3,
+      "why": "Tragikomédia spája vážne a komické prvky v jednom diele."
+    },
+    {
+      "id": "sj-literatura-b2-026",
+      "cat": "sj",
+      "sub": "trópy a figúry",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Ktorá veta obsahuje hyperbolu (zveličenie)?",
+      "opts": [
+        "Čakal som na teba celú večnosť.",
+        "Čakal som na teba tri hodiny.",
+        "Čakal som na teba ako na autobus.",
+        "Čakal som na teba pred školou."
+      ],
+      "a": 0,
+      "why": "„Celú večnosť“ je zjavné zveličenie. Ostatné vety hyperbolu neobsahujú."
+    },
+    {
+      "id": "sj-literatura-b2-027",
+      "cat": "sj",
+      "sub": "trópy a figúry",
+      "lang": "sk",
+      "diff": 3,
+      "q": "Ktorá veta obsahuje gradáciu (stupňovanie)?",
+      "opts": [
+        "Prišiel, sadol si, pozrel si ho a odišiel.",
+        "Ráno bolo chladné, poobedie teplé.",
+        "Bolo mu zle, veľmi zle, nesmierne zle.",
+        "Slnko sa smialo na celú dolinu."
+      ],
+      "a": 2,
+      "why": "Vo vete sa význam postupne stupňuje (zle – veľmi zle – nesmierne zle). Prvá veta je len výpočet dejov a druhá je kontrast (chladné ráno – teplé poobedie)."
+    },
+    {
+      "id": "sj-literatura-b2-028",
+      "cat": "sj",
+      "sub": "trópy a figúry",
+      "lang": "sk",
+      "diff": 3,
+      "q": "Ktoré spojenie je oxymoron (spojenie protikladných významov)?",
+      "opts": [
+        "hlboké ticho",
+        "hlasné ticho",
+        "tichý hlas",
+        "ticho ako v hrobe"
+      ],
+      "a": 1,
+      "why": "Slová hlasné a ticho si protirečia, preto ide o oxymoron."
+    },
+    {
+      "id": "sj-literatura-b2-029",
+      "cat": "sj",
+      "sub": "trópy a figúry",
+      "lang": "sk",
+      "diff": 1,
+      "q": "Ako sa nazýva napodobňovanie zvukov hláskami, napríklad „bum, bác, šuš“?",
+      "opts": [
+        "anafora",
+        "zvukomaľba",
+        "gradácia",
+        "apostrofa"
+      ],
+      "a": 1,
+      "why": "Napodobnenie zvukov pomocou hlások sa nazýva zvukomaľba (onomatopoja)."
+    },
+    {
+      "id": "sj-literatura-b2-030",
+      "cat": "sj",
+      "sub": "trópy a figúry",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Ako sa nazýva zámerné vyjadrenie opaku toho, čo sa myslí, napríklad „No, ty si ale šikovný!“ po rozbití taniera?",
+      "opts": [
+        "hyperbola",
+        "gradácia",
+        "personifikácia",
+        "irónia"
+      ],
+      "a": 3,
+      "why": "Pri irónii hovoríme opak toho, čo myslíme, aby sme vyjadrili výsmech alebo kritiku."
+    },
+    {
+      "id": "sj-literatura-b2-031",
+      "cat": "sj",
+      "sub": "rozprávač",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Čo je typické pre rozprávača v ich-forme?",
+      "opts": [
+        "hovorí o sebe v 1. osobe ako postava príbehu",
+        "stojí mimo deja a o všetkých postavách hovorí v 3. osobe",
+        "vie aj to, čo si myslia všetky postavy, a opisuje dej zhora",
+        "zachytáva len dialógy postáv bez akéhokoľvek opisu"
+      ],
+      "a": 0,
+      "why": "Rozprávač v ich-forme je zároveň postavou príbehu a o sebe hovorí v 1. osobe."
+    },
+    {
+      "id": "sj-literatura-b2-032",
+      "cat": "sj",
+      "sub": "kompozícia",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Ktoré poradie častí kompozície epického diela je správne?",
+      "opts": [
+        "zápletka – expozícia – vyvrcholenie – rozuzlenie",
+        "expozícia – vyvrcholenie – zápletka – rozuzlenie",
+        "expozícia – zápletka – vyvrcholenie – rozuzlenie",
+        "zápletka – vyvrcholenie – expozícia – rozuzlenie"
+      ],
+      "a": 2,
+      "why": "Dej sa najprv predstaví (expozícia), potom sa zauzlí (zápletka), vyvrcholí a nakoniec sa rozuzlí."
+    },
+    {
+      "id": "sj-literatura-b2-033",
+      "cat": "sj",
+      "sub": "verš",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Ako sa nazýva báseň bez rýmu, v ktorej majú verše rôznu dĺžku a nepravidelný rytmus?",
+      "opts": [
+        "báseň vo viazanom verši",
+        "sonet",
+        "báseň vo voľnom verši",
+        "báseň v hexametri"
+      ],
+      "a": 2,
+      "why": "Voľný verš nemá pravidelný rým, rytmus ani rovnakú dĺžku veršov."
+    },
+    {
+      "id": "sj-literatura-b2-034",
+      "cat": "sj",
+      "sub": "lyrický subjekt",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Ktoré tvrdenie o lyrickom subjekte je správne?",
+      "opts": [
+        "je to hlavná postava dejovej línie v románe",
+        "je to hlas básne, nemusí byť totožný s autorom",
+        "je to adresát básne, ku ktorému sa autor prihovára",
+        "je to miesto, kde sa odohráva dej básne"
+      ],
+      "a": 1,
+      "why": "Lyrický subjekt je ten, kto v básni „hovorí“. Nemusí byť zhodný s osobou autora."
+    },
+    {
+      "id": "sj-literatura-b2-035",
+      "cat": "sj",
+      "sub": "divadlo",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Ako sa nazývajú predmety, ktoré herci používajú na javisku počas hry, napríklad kufor, list alebo meč?",
+      "opts": [
+        "kulisy",
+        "kostýmy",
+        "repliky",
+        "rekvizity"
+      ],
+      "a": 3,
+      "why": "Predmety, s ktorými herec manipuluje, sú rekvizity. Kulisy sú dekorácie javiska."
+    },
+    {
+      "id": "sj-literatura-b2-036",
+      "cat": "sj",
+      "sub": "film",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Kto vo filmovej tvorbe zostavuje nakrútené zábery do výslednej podoby filmu?",
+      "opts": [
+        "strihač",
+        "kameraman",
+        "scenárista",
+        "zvukový majster"
+      ],
+      "a": 0,
+      "why": "Zostavovanie záberov do finálneho filmu je úlohou strihača. Kameraman obraz nakrúca."
+    },
+    {
+      "id": "sj-literatura-b2-037",
+      "cat": "sj",
+      "sub": "divadlo, film",
+      "lang": "sk",
+      "diff": 2,
+      "q": "Ako sa nazýva spracovanie literárneho diela do podoby filmu alebo inej umeleckej formy?",
+      "opts": [
+        "adaptácia",
+        "recenzia",
+        "parodia",
+        "citácia"
+      ],
+      "a": 0,
+      "why": "Adaptácia je prepracovanie literárnej predlohy napríklad do filmu alebo divadelnej hry."
+    },
+    {
+      "id": "sj-literatura-b2-038",
+      "cat": "sj",
+      "sub": "literárne obdobia",
+      "lang": "sk",
+      "diff": 3,
+      "q": "Ktorá trojica autorov patrí do obdobia slovenského realizmu?",
+      "opts": [
+        "Sládkovič, Botto, Kráľ",
+        "Krasko, Smrek, Novomeský",
+        "Hviezdoslav, Kukučín, Timrava",
+        "Ťažký, Švantner, Rúfus"
+      ],
+      "a": 2,
+      "why": "Hviezdoslav, Kukučín aj Timrava tvorili v období realizmu. Sládkovič, Botto a Kráľ patria k romantizmu."
+    }
+  ]
+}

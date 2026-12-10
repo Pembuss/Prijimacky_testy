@@ -1,0 +1,184 @@
+{
+ "en-vocab-b2-027": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "none",
+  "evidence": "over the moon = extremely happy",
+  "note": "zdroj (Cambridge/Oxford) vracal 403; odpoved z jazykovej znalosti"
+ },
+ "en-vocab-b2-028": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "none",
+  "evidence": "not my cup of tea = not something I like",
+  "note": "zdroj (Cambridge/Oxford) vracal 403; odpoved z jazykovej znalosti"
+ },
+ "en-vocab-b2-029": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "none",
+  "evidence": "hit the nail on the head = describe exactly what is causing a situation",
+  "note": "zdroj (Cambridge/Oxford) vracal 403; odpoved z jazykovej znalosti"
+ },
+ "en-vocab-b2-030": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "none",
+  "evidence": "do not count your chickens before they hatch = do not assume success before it is certain",
+  "note": "zdroj (Cambridge/Oxford) vracal 403; odpoved z jazykovej znalosti"
+ },
+ "en-vocab-b2-031": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "none",
+  "evidence": "get cold feet = become nervous before a planned action",
+  "note": "zdroj (Cambridge/Oxford) vracal 403; odpoved z jazykovej znalosti"
+ },
+ "en-vocab-b2-032": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "none",
+  "evidence": "bite the bullet = force yourself to do something unpleasant",
+  "note": "zdroj (Cambridge/Oxford) vracal 403; odpoved z jazykovej znalosti"
+ },
+ "en-vocab-b2-033": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "none",
+  "evidence": "no use crying over spilt milk",
+  "note": "zdroj (Cambridge/Oxford) vracal 403; odpoved z jazykovej znalosti"
+ },
+ "en-vocab-b2-034": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wiktionary.org/wiki/reluctant",
+  "evidence": "hesitant or unwilling to do something; synonyms: disinclined, loath, grudging",
+  "note": ""
+ },
+ "en-vocab-b2-035": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "none",
+  "evidence": "scarce = insufficient; opposite plentiful",
+  "note": "zdroj (Cambridge/Oxford) vracal 403; odpoved z jazykovej znalosti"
+ },
+ "en-vocab-b2-036": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "none",
+  "evidence": "temporary vs permanent",
+  "note": "zdroj (Cambridge/Oxford) vracal 403; odpoved z jazykovej znalosti"
+ },
+ "en-vocab-b2-037": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wiktionary.org/wiki/abandon",
+  "evidence": "Synonyms section lists desert; sense: to leave behind, desert",
+  "note": ""
+ },
+ "en-vocab-b2-038": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "none",
+  "evidence": "furious/irritated/annoyed = anger; delighted = joy",
+  "note": "zdroj (Cambridge/Oxford) vracal 403; odpoved z jazykovej znalosti"
+ },
+ "en-vocab-b2-039": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "none",
+  "evidence": "drizzle/shower/downpour = rain; breeze = wind",
+  "note": "zdroj (Cambridge/Oxford) vracal 403; odpoved z jazykovej znalosti"
+ },
+ "en-vocab-b2-040": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "none",
+  "evidence": "bake/boil/fry = cooking with heat; chop = cutting",
+  "note": "zdroj (Cambridge/Oxford) vracal 403; odpoved z jazykovej znalosti"
+ },
+ "en-vocab-b2-041": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "none",
+  "evidence": "proud of",
+  "note": "zdroj (Cambridge/Oxford) vracal 403; odpoved z jazykovej znalosti"
+ },
+ "en-vocab-b2-042": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "none",
+  "evidence": "keen on",
+  "note": "zdroj (Cambridge/Oxford) vracal 403; odpoved z jazykovej znalosti"
+ },
+ "en-vocab-b2-043": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "none",
+  "evidence": "insist on + -ing",
+  "note": "zdroj (Cambridge/Oxford) vracal 403; odpoved z jazykovej znalosti"
+ },
+ "en-vocab-b2-044": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wiktionary.org/wiki/congratulate",
+  "evidence": "We must congratulate Dave and Lisa on getting married.",
+  "note": ""
+ },
+ "en-vocab-b2-045": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "none",
+  "evidence": "news is uncountable, takes singular verb",
+  "note": "zdroj (Cambridge/Oxford) vracal 403; odpoved z jazykovej znalosti"
+ },
+ "en-vocab-b2-046": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "none",
+  "evidence": "traffic is uncountable; lorries/vehicles/buses plural countable, wrong with much",
+  "note": "zdroj (Cambridge/Oxford) vracal 403; odpoved z jazykovej znalosti"
+ },
+ "en-vocab-b2-047": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "none",
+  "evidence": "trousers is plural noun -> were",
+  "note": "zdroj (Cambridge/Oxford) vracal 403; odpoved z jazykovej znalosti"
+ },
+ "en-vocab-b2-048": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "none",
+  "evidence": "looks young, but actually = in fact",
+  "note": "zdroj (Cambridge/Oxford) vracal 403; odpoved z jazykovej znalosti"
+ },
+ "en-vocab-b2-049": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "none",
+  "evidence": "appointment with the doctor",
+  "note": "zdroj (Cambridge/Oxford) vracal 403; odpoved z jazykovej znalosti"
+ },
+ "en-vocab-b2-050": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "none",
+  "evidence": "pension paid after retirement",
+  "note": "zdroj (Cambridge/Oxford) vracal 403; odpoved z jazykovej znalosti; zadanie: \"gets ... since he retired\" gramaticky by malo byt \"has got/has been getting\" (sev 1, nemeni kluc)"
+ },
+ "en-vocab-b2-051": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "none",
+  "evidence": "car factory, where they make parts",
+  "note": "zdroj (Cambridge/Oxford) vracal 403; odpoved z jazykovej znalosti"
+ },
+ "en-vocab-b2-052": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "none",
+  "evidence": "take after = resemble a family member",
+  "note": "zdroj (Cambridge/Oxford) vracal 403; odpoved z jazykovej znalosti"
+ }
+}

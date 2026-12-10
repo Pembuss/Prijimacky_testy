@@ -1,0 +1,314 @@
+{
+ "pack": "en-reading-b2-2",
+ "cat": "en",
+ "passages": {
+  "en-reading-b2:p10": "A recent survey asked students whether they prefer reading on screens or on paper. Surprisingly, most of the 200 teenagers chose paper. Many said that a printed book is easier to concentrate on, since a tablet constantly tempts you to check your messages. Others simply enjoy the smell of pages and the feeling of finishing a thick book. Yet screens have their advantages: one device can carry hundreds of books, and the text size can be changed for people with weak eyesight. The researcher who ran the survey, Dr Lang, does not think paper will disappear. 'The question isn't which is better,' she says. 'It's which is better for a particular purpose. A long novel on holiday? Perhaps an e-reader. A textbook you need to study? Maybe paper.'",
+  "en-reading-b2:p11": "Before 1816, doctors who wanted to listen to a patient's heart had to place an ear directly on the patient's chest. This was often embarrassing and not very effective. One day in Paris, a doctor named René Laennec had to examine a young woman, and he felt uncomfortable about doing it in the usual way. He remembered that sound travels clearly along a solid object, so he rolled several sheets of paper into a tube, put one end on her chest and the other against his ear. To his surprise, he could hear her heartbeat more clearly than ever before. He later made a wooden tube, the first stethoscope. Although some colleagues laughed at the new instrument, it soon became one of the most important tools in medicine.",
+  "en-reading-b2:p12": "Every spring, white storks return to Central Europe from Africa, and many people welcome them as a sign that warm weather is coming. The journey is long: some birds fly several thousand kilometres each way. Storks do not flap their wings all the time. Instead, they look for columns of warm rising air, called thermals, and glide upwards on them with very little effort. Because thermals form mainly over land, storks avoid crossing wide seas and choose routes through the Middle East or across the Strait of Gibraltar. Scientists attach small tracking devices to the birds to learn about their routes. These studies show that some young storks now stop in Spain and do not continue to Africa, because they can find food at rubbish dumps. This is changing the habits of the species and worries some experts.",
+  "en-reading-b2:p13": "I had always thought that night trains were only for adventurous backpackers, but last month my family took one to the coast and I changed my mind. We had a small compartment with three beds, one above another, which my brother and I fought over (I won the top one). At first I could not sleep, because the train swayed and made a rhythmic clacking noise. Then, somehow, that very noise put me to sleep. When I woke up, the sun was rising over the sea, and we had saved a whole day of travel and the cost of a hotel. The only disadvantage was that there was no shower on board, so we arrived feeling a little untidy. Still, I would definitely do it again.",
+  "en-reading-b2:p14": "Last spring, our school turned an unused corner of the playground into a vegetable garden. At first, few pupils were interested. They thought that gardening was boring and that nothing would grow in such poor soil. But Mr Horak, our biology teacher, did not give up. He asked each class to look after one bed and to keep a diary of what happened. Soon a competition began over which class could grow the biggest pumpkin. By June, the garden was full of lettuce, carrots and beans, and even the pupils who had laughed at the idea were watering the plants during breaks. The school canteen now uses the vegetables in its lunches. 'The best result,' says Mr Horak, 'is not the food but the fact that pupils now understand where food comes from.'",
+  "en-reading-b2:p15": "Sam had promised to bake a cake for his grandmother's birthday, and he was determined to do it without any help. He found her old recipe book, which had stains on every page, and chose the page with the most stains, assuming it must be the best recipe. The instructions were handwritten and some words had faded. 'Bake until golden, but not too long,' he read. How long was 'not too long'? He guessed forty minutes. When he opened the oven, a smell of burning filled the kitchen. His sister Nina appeared in the doorway, took one look and burst out laughing. Sam felt his face turn red, but when Nina offered to help him start again, he said yes. By the evening, a slightly lopsided but delicious cake stood on the table, and nobody noticed the tiny burnt edge on one side except Sam.",
+  "en-reading-b2:p16": "Lightning is a giant spark of electricity. Inside a storm cloud, tiny pieces of ice rub against each other, and this friction builds up an electrical charge. When the charge becomes strong enough, it jumps to the ground or to another cloud, and this is the flash we see. Lightning heats the air around it to a temperature several times hotter than the surface of the Sun, so the air expands violently and produces the sound we call thunder. Light travels much faster than sound, which is why we see the flash first. To estimate how far away a storm is, count the seconds between the flash and the thunder and divide by three: the result is the distance in kilometres. If you are outside during a storm, never shelter under a lone tree, since lightning often strikes the highest object nearby.",
+  "en-reading-b2:p17": "YOUNG ACTORS WANTED!\nThe Green Door Theatre Group is looking for teenagers aged 13 to 17 to take part in our spring production of a new play. You do not need any previous experience; we are interested in enthusiasm, not in a long list of roles on your CV. Auditions will take place on Saturday at 10 a.m. in the main hall. Please prepare a one-minute speech from any book or film you like. No singing is necessary. Rehearsals will be held twice a week, on Tuesday and Thursday evenings, and the play will be performed over two weekends in April. We also need helpers for scenery, costumes and lighting, so if you would rather stay behind the scenes, come along as well. Taking part is free, but we ask all members to promise to attend every rehearsal.",
+  "en-reading-b2:p18": "Dear Editor,\nI read with interest the article in last month's issue, which claimed that homework should be abolished. While I agree that some teachers give too much, I believe that removing it completely would be a mistake. Homework teaches us to organise our time and to work independently, skills which we shall need at university and in a job. Moreover, it gives parents a chance to see what we are learning. However, I would suggest that teachers talk to each other, so that we do not get four big tasks on the same day. Quality is more important than quantity: twenty minutes of thoughtful work is worth more than two hours of copying.\nYours faithfully,\nMartin Kral, Year 9"
+ },
+ "questions": [
+  {
+   "id": "en-reading-b2-028",
+   "pid": "en-reading-b2:p10",
+   "q": "What did most of the teenagers in the survey prefer?",
+   "opts": [
+    "Reading on mobile phones",
+    "Reading on paper",
+    "Reading on tablets",
+    "Listening to audio books"
+   ]
+  },
+  {
+   "id": "en-reading-b2-029",
+   "pid": "en-reading-b2:p10",
+   "q": "In the text, 'tempts' is closest in meaning to",
+   "opts": [
+    "warns you about a possible danger",
+    "makes you want to do something else",
+    "forces you to read much more quickly",
+    "helps you to remember what you read"
+   ]
+  },
+  {
+   "id": "en-reading-b2-030",
+   "pid": "en-reading-b2:p10",
+   "q": "What is Dr Lang's attitude towards paper and screens?",
+   "opts": [
+    "Each has uses, depending on the situation",
+    "Neither is useful for serious study",
+    "Paper is better than screens in every case",
+    "Screens will soon replace books completely"
+   ]
+  },
+  {
+   "id": "en-reading-b2-031",
+   "pid": "en-reading-b2:p11",
+   "q": "What did Laennec use instead of his ear when he examined the young woman?",
+   "opts": [
+    "His own ear placed directly on the chest",
+    "A wooden tube made by a craftsman",
+    "A bottle of thick glass from the hospital",
+    "A tube made of rolled paper"
+   ]
+  },
+  {
+   "id": "en-reading-b2-032",
+   "pid": "en-reading-b2:p11",
+   "q": "Why did Laennec try a new method of listening?",
+   "opts": [
+    "The patient asked him to finish the examination quickly",
+    "The usual method made him feel uncomfortable",
+    "He wanted to impress his colleagues with a new invention",
+    "His old instrument had been broken during the previous examination"
+   ]
+  },
+  {
+   "id": "en-reading-b2-033",
+   "pid": "en-reading-b2:p11",
+   "q": "What can be concluded from the text about the paper tube?",
+   "opts": [
+    "It was soon replaced by a tube made of thin metal",
+    "It carried the sound better than the ear alone",
+    "It was more comfortable for the patient but no clearer",
+    "It was quieter than the heart sounds that it was meant to carry"
+   ]
+  },
+  {
+   "id": "en-reading-b2-034",
+   "pid": "en-reading-b2:p12",
+   "q": "Why do storks avoid flying over wide seas?",
+   "opts": [
+    "There is no food for them above the sea",
+    "They are afraid of the open water",
+    "Seas are always colder than land",
+    "Rising warm air forms mainly over land"
+   ]
+  },
+  {
+   "id": "en-reading-b2-035",
+   "pid": "en-reading-b2:p12",
+   "q": "How do storks save energy during the migration?",
+   "opts": [
+    "By sleeping during the flight",
+    "By gliding on columns of warm rising air",
+    "By following the coast of Africa",
+    "By flapping their wings more slowly"
+   ]
+  },
+  {
+   "id": "en-reading-b2-036",
+   "pid": "en-reading-b2:p12",
+   "q": "Which conclusion is best supported by the last sentences of the text?",
+   "opts": [
+    "Young storks are able to fly faster than the older birds",
+    "Tracking devices cause the birds to fly shorter distances",
+    "Human waste can change the migration of animals",
+    "Storks can no longer find enough food anywhere in Africa"
+   ]
+  },
+  {
+   "id": "en-reading-b2-037",
+   "pid": "en-reading-b2:p13",
+   "q": "What did the writer think about night trains before the journey?",
+   "opts": [
+    "They were noisy and uncomfortable, and often unsafe too",
+    "They were far too expensive for ordinary families to afford",
+    "They were quicker than any ordinary train in the daytime",
+    "They were suitable only for adventurous travellers"
+   ]
+  },
+  {
+   "id": "en-reading-b2-038",
+   "pid": "en-reading-b2:p13",
+   "q": "What does 'that very noise' refer to?",
+   "opts": [
+    "The brothers' argument about the beds",
+    "The sound of the sea in the morning",
+    "The rhythmic sound made by the train",
+    "The voices of other passengers"
+   ]
+  },
+  {
+   "id": "en-reading-b2-039",
+   "pid": "en-reading-b2:p13",
+   "q": "Which of these was a disadvantage of the trip?",
+   "opts": [
+    "Saving a day of travelling",
+    "Seeing the sunrise over the sea",
+    "Not having to pay for a hotel",
+    "The lack of a shower on board"
+   ]
+  },
+  {
+   "id": "en-reading-b2-040",
+   "pid": "en-reading-b2:p14",
+   "q": "What made pupils more interested in the garden?",
+   "opts": [
+    "A competition between the classes",
+    "The good quality of the soil",
+    "Free vegetables for every pupil",
+    "Extra marks for gardening"
+   ]
+  },
+  {
+   "id": "en-reading-b2-041",
+   "pid": "en-reading-b2:p14",
+   "q": "Which word best describes Mr Horak in the text?",
+   "opts": [
+    "Forgetful",
+    "Careless",
+    "Persistent",
+    "Strict"
+   ]
+  },
+  {
+   "id": "en-reading-b2-042",
+   "pid": "en-reading-b2:p14",
+   "q": "According to Mr Horak, what is the most valuable result of the garden?",
+   "opts": [
+    "The size of the biggest pumpkin grown by any class",
+    "The vegetables that are now used in the school canteen",
+    "Pupils' understanding of how food is produced",
+    "The improved appearance of the unused corner of the playground"
+   ]
+  },
+  {
+   "id": "en-reading-b2-043",
+   "pid": "en-reading-b2:p15",
+   "q": "Why did Sam choose the page with the most stains?",
+   "opts": [
+    "He assumed it must be the best recipe in the book",
+    "His grandmother had marked it for him with a pencil",
+    "It had the shortest and simplest instructions in the book",
+    "It was the easiest page to read among all the pages"
+   ]
+  },
+  {
+   "id": "en-reading-b2-044",
+   "pid": "en-reading-b2:p15",
+   "q": "Why did Sam's cake burn?",
+   "opts": [
+    "His sister Nina turned the temperature up without telling him",
+    "The oven was too old to keep a stable temperature",
+    "The recipe did not say exactly how long to bake it",
+    "He used the wrong ingredients from the recipe book"
+   ]
+  },
+  {
+   "id": "en-reading-b2-045",
+   "pid": "en-reading-b2:p15",
+   "q": "What does the last sentence of the text suggest about Sam?",
+   "opts": [
+    "He still saw his mistake, though nobody else did",
+    "He wanted to hide the cake from his grandmother's guests",
+    "He did not care about how the cake looked at all",
+    "He was angry with Nina for helping him with the cake"
+   ]
+  },
+  {
+   "id": "en-reading-b2-046",
+   "pid": "en-reading-b2:p16",
+   "q": "You count nine seconds between a flash and the thunder. How far away is the storm, according to the text?",
+   "opts": [
+    "About 9 kilometres",
+    "About 27 kilometres",
+    "About 3 kilometres",
+    "About 1 kilometre"
+   ]
+  },
+  {
+   "id": "en-reading-b2-047",
+   "pid": "en-reading-b2:p16",
+   "q": "Why do we see lightning before we hear thunder?",
+   "opts": [
+    "The flash is made closer to us than the thunder",
+    "Light moves much faster than sound",
+    "Thunder is produced after the flash has gone",
+    "Our eyes work faster than our ears"
+   ]
+  },
+  {
+   "id": "en-reading-b2-048",
+   "pid": "en-reading-b2:p16",
+   "q": "Which of these statements is NOT supported by the passage?",
+   "opts": [
+    "A lone tree is a dangerous place to shelter",
+    "Lightning only travels from a cloud to the ground",
+    "Friction between ice pieces creates electrical charge",
+    "Thunder is caused by the sudden expansion of hot air"
+   ]
+  },
+  {
+   "id": "en-reading-b2-049",
+   "pid": "en-reading-b2:p17",
+   "q": "What should applicants prepare for the audition?",
+   "opts": [
+    "A song that they know well and enjoy singing",
+    "A short speech from a book or film",
+    "A costume that they could wear in the new play",
+    "A list of all the previous roles in their CV"
+   ]
+  },
+  {
+   "id": "en-reading-b2-050",
+   "pid": "en-reading-b2:p17",
+   "q": "What does 'behind the scenes' mean in the advert?",
+   "opts": [
+    "Rehearsing in a separate hall away from the actors",
+    "Acting in the main role of the new play",
+    "Sitting among the audience during the show",
+    "Working out of sight of the audience"
+   ]
+  },
+  {
+   "id": "en-reading-b2-051",
+   "pid": "en-reading-b2:p17",
+   "q": "Why does the advert say 'No singing is necessary'?",
+   "opts": [
+    "To tell people that singers are not wanted in the group",
+    "To explain that the main hall does not have microphones",
+    "To warn the audience that the play contains no music at all",
+    "To reassure those who might be afraid of the audition"
+   ]
+  },
+  {
+   "id": "en-reading-b2-052",
+   "pid": "en-reading-b2:p18",
+   "q": "Why did Martin write the letter?",
+   "opts": [
+    "To give his opinion on an article he had read",
+    "To announce a new school rule about the homework",
+    "To ask the editor of the magazine for a summer job",
+    "To complain about one particular teacher at his school"
+   ]
+  },
+  {
+   "id": "en-reading-b2-053",
+   "pid": "en-reading-b2:p18",
+   "q": "What does Martin suggest that teachers should do?",
+   "opts": [
+    "Let parents check and correct all the work at home",
+    "Give homework only at weekends and during holidays",
+    "Coordinate the tasks they set with one another",
+    "Set fewer but much longer tasks for each pupil"
+   ]
+  },
+  {
+   "id": "en-reading-b2-054",
+   "pid": "en-reading-b2:p18",
+   "q": "Which sentence best summarises Martin's view of homework?",
+   "opts": [
+    "It is already perfect in the form that it has now",
+    "It is helpful only for the weakest pupils in a class",
+    "It is useless and should be abolished at all schools",
+    "It is useful, but it needs to be better organised"
+   ]
+  }
+ ]
+}

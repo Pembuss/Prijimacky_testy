@@ -1,0 +1,409 @@
+{
+ "pack": "sci-chemfyz-b2-1",
+ "cat": "sci",
+ "passages": {
+  "sci-chemfyz-b2:p1": "Žiak vložil do banky 5 g jedlej sódy (hydrogenuhličitanu sodného) a nalial 50 ml octu, čo je roztok kyseliny octovej. Na hrdlo banky hneď nasadil balón. Zmes zašumela, vznikali bublinky a balón sa nafúkol. Žiak položil banku s balónom na váhu a zistil, že pred pokusom aj po ňom ukazovala rovnakú hmotnosť. Potom plyn z balóna pustil na horiacu sviečku a plameň zhasol.",
+  "sci-chemfyz-b2:p2": "A student heated crushed ice in a beaker and recorded the temperature every minute. At first the temperature rose from −10 °C to 0 °C. Then it stayed at 0 °C for six minutes while the ice melted, although the burner kept heating. When all the ice had melted, the temperature rose again until it reached 100 °C. There it stayed constant while the water boiled.",
+  "sci-chemfyz-b2:p3": "Žiačka zapojila do obvodu zdroj napätia 6 V, rezistor s odporom 12 Ω a ampérmeter. Ampérmeter ukázal prúd 0,5 A. Potom zapojila za prvý rezistor ďalší rezistor s odporom 12 Ω tak, že boli v obvode za sebou. Napätie zdroja ostalo rovnaké."
+ },
+ "questions": [
+  {
+   "id": "sci-chemfyz-b2-001",
+   "pid": "sci-chemfyz-b2:p1",
+   "q": "Čo spôsobilo nafúknutie balóna?",
+   "opts": [
+    "Pri chemickej reakcii vznikol nový plyn.",
+    "Zmes sa zahriala a ocot sa vyparil.",
+    "Sóda sa rozpustila a uvoľnila vzduch.",
+    "Ocot sa premenil na vodnú paru."
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-002",
+   "pid": "sci-chemfyz-b2:p1",
+   "q": "Prečo váha ukázala pred pokusom aj po ňom rovnakú hmotnosť?",
+   "opts": [
+    "Reakcia neprebehla, látky sa iba premiešali.",
+    "Plyn nemá hmotnosť, preto sa celková hmotnosť nemohla zmeniť.",
+    "Pri reakcii hmotnosť látok vždy rastie, ale váha to nezaznamená.",
+    "Plyn ostal zachytený v balóne, takže zo sústavy nič neuniklo."
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-003",
+   "pid": "sci-chemfyz-b2:p1",
+   "q": "Čo vyplýva zo zhasnutia plameňa o plyne z balóna?",
+   "opts": [
+    "Je to vodná para.",
+    "Podporuje horenie ako kyslík.",
+    "Je horľavý ako vodík.",
+    "Nepodporuje horenie."
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-004",
+   "pid": "sci-chemfyz-b2:p2",
+   "q": "Why did the temperature stay at 0 °C for six minutes?",
+   "opts": [
+    "The ice stopped absorbing heat because it was too cold.",
+    "The thermometer could not measure above 0 °C.",
+    "The burner was not giving out any heat at that time.",
+    "The heat melts the ice instead of warming it."
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-005",
+   "pid": "sci-chemfyz-b2:p2",
+   "q": "What was happening to the water while the temperature stayed at 100 °C?",
+   "opts": [
+    "It was changing from gas to liquid.",
+    "It was getting hotter, but slowly.",
+    "It was changing from solid to liquid.",
+    "It was changing from liquid to gas."
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-006",
+   "pid": "sci-chemfyz-b2:p2",
+   "q": "The student repeats the experiment with twice as much ice at the same starting temperature and the same burner. What will most likely change?",
+   "opts": [
+    "The time at 0 °C will be longer.",
+    "The water will boil at a lower temperature.",
+    "The time at 0 °C will be shorter.",
+    "The ice will melt at a higher temperature."
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-007",
+   "pid": "sci-chemfyz-b2:p3",
+   "q": "Aký prúd ukáže ampérmeter po zapojení druhého rezistora?",
+   "opts": [
+    "0,125 A",
+    "1 A",
+    "0,25 A",
+    "0,5 A"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-008",
+   "pid": "sci-chemfyz-b2:p3",
+   "q": "Aké napätie bude na prvom rezistore po zapojení druhého rezistora?",
+   "opts": [
+    "3 V",
+    "12 V",
+    "1,5 V",
+    "6 V"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-009",
+   "q": "Neutrálny atóm sodíka má protónové číslo 11. Koľko elektrónov má v obale?",
+   "opts": [
+    "11",
+    "12",
+    "23",
+    "10"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-010",
+   "q": "Atóm chlóru má 17 protónov a 18 neutrónov. Aké je jeho nukleónové číslo?",
+   "opts": [
+    "18",
+    "35",
+    "17",
+    "34"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-011",
+   "q": "Prvky v tej istej skupine periodickej tabuľky majú podobné chemické vlastnosti, pretože ich atómy majú rovnaký počet:",
+   "opts": [
+    "valenčných elektrónov",
+    "neutrónov v jadre",
+    "elektrónových vrstiev",
+    "protónov v jadre"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-012",
+   "q": "Vodík horí podľa rovnice 2 H₂ + O₂ → 2 H₂O. Koľko molekúl kyslíka sa spotrebuje na úplné zhorenie 6 molekúl vodíka?",
+   "opts": [
+    "6",
+    "3",
+    "12",
+    "2"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-013",
+   "q": "Pri neutralizácii kyseliny chlorovodíkovej hydroxidom sodným vzniká:",
+   "opts": [
+    "chlorid sodný a voda",
+    "chlorid sodný a oxid uhličitý",
+    "síran sodný a voda",
+    "chlorid sodný a vodík"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-014",
+   "q": "Ktorá z uvedených látok je uhľovodík?",
+   "opts": [
+    "etanol C₂H₅OH",
+    "oxid uhličitý CO₂",
+    "propán C₃H₈",
+    "glukóza C₆H₁₂O₆"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-015",
+   "q": "Zmes oleja a vody, ktoré sa nemiešajú, oddelíme:",
+   "opts": [
+    "sublimáciou",
+    "odparovaním",
+    "filtráciou",
+    "oddeľovacím lievikom"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-016",
+   "q": "Kocka s hranou 5 cm má hmotnosť 250 g. Aká je hustota látky, z ktorej je kocka?",
+   "opts": [
+    "10 g/cm³",
+    "0,5 g/cm³",
+    "50 g/cm³",
+    "2 g/cm³"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-017",
+   "q": "V odmernom valci je 80 ml vody. Po ponorení kovového telesa s hmotnosťou 270 g hladina stúpla na 180 ml. Aká je hustota telesa?",
+   "opts": [
+    "0,37 g/cm³",
+    "2,7 g/cm³",
+    "1,5 g/cm³",
+    "3,4 g/cm³"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-018",
+   "q": "Žiak s hmotnosťou 50 kg stojí na oboch nohách. Plocha podrážky každej topánky je 250 cm². Aký tlak žiak vyvíja na podlahu? (g = 10 N/kg)",
+   "opts": [
+    "1 kPa",
+    "2 kPa",
+    "20 kPa",
+    "10 kPa"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-019",
+   "q": "Žeriav zdvihne bremeno s hmotnosťou 300 kg do výšky 10 m za 20 s. Aký je jeho výkon? (g = 10 N/kg)",
+   "opts": [
+    "15 000 W",
+    "150 W",
+    "3 000 W",
+    "1 500 W"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-020",
+   "q": "Vlak dlhý 200 m ide stálou rýchlosťou 20 m/s. Za aký čas celý prejde tunelom dlhým 400 m (od vstupu čela vlaku po výstup konca)?",
+   "opts": [
+    "20 s",
+    "30 s",
+    "40 s",
+    "10 s"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-021",
+   "q": "Autobus náhle zabrzdil a stojaci cestujúci sa naklonil dopredu. Príčinou je:",
+   "opts": [
+    "gravitácia",
+    "zotrvačnosť",
+    "vztlak",
+    "trenie"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-022",
+   "q": "Blesk uvidíš a hrom počuješ o 6 s neskôr. Zvuk sa šíri rýchlosťou 340 m/s. Ako ďaleko udrel blesk?",
+   "opts": [
+    "1 020 m",
+    "2 040 m",
+    "57 m",
+    "20 400 m"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-023",
+   "q": "Suchý ľad (pevný oxid uhličitý) pri izbovej teplote mizne bez toho, aby sa objavila kvapalina. Tento dej sa nazýva:",
+   "opts": [
+    "topenie",
+    "sublimácia",
+    "desublimácia",
+    "kondenzácia"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-024",
+   "q": "Which particles are found in the nucleus of an atom?",
+   "opts": [
+    "protons and electrons",
+    "electrons only",
+    "protons and neutrons",
+    "neutrons and electrons"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-025",
+   "q": "Which of these elements is in the same group of the periodic table as chlorine?",
+   "opts": [
+    "sulfur",
+    "argon",
+    "sodium",
+    "bromine"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-026",
+   "q": "Which word equation correctly describes magnesium burning in air?",
+   "opts": [
+    "magnesium + oxygen → magnesium chloride",
+    "magnesium + hydrogen → magnesium hydroxide",
+    "magnesium + oxygen → magnesium dioxide",
+    "magnesium + oxygen → magnesium oxide"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-027",
+   "q": "Zinc reacts with dilute hydrochloric acid. Which gas is given off?",
+   "opts": [
+    "carbon dioxide",
+    "chlorine",
+    "hydrogen",
+    "oxygen"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-028",
+   "q": "Red litmus paper turns blue in a solution. What does this show about the solution?",
+   "opts": [
+    "It is acidic.",
+    "It is neutral.",
+    "It is alkaline.",
+    "It has a pH below 7."
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-029",
+   "q": "A 400 cm³ sample of oil has a mass of 360 g. The oil and water do not mix, and water has a density of 1 g/cm³. What happens when the oil is poured onto water?",
+   "opts": [
+    "It sinks, because its density is 0.9 g/cm³.",
+    "It sinks, because its mass is 360 g.",
+    "It floats, because its density is 1.1 g/cm³.",
+    "It floats, because its density is 0.9 g/cm³."
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-030",
+   "q": "A cyclist rides 60 km in 1 hour and then 60 km in 2 hours. What is the average speed for the whole journey?",
+   "opts": [
+    "30 km/h",
+    "45 km/h",
+    "50 km/h",
+    "40 km/h"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-031",
+   "q": "A box is pushed along a table with a force of 30 N. Friction of 12 N acts against the motion. What is the resultant force on the box?",
+   "opts": [
+    "42 N",
+    "18 N",
+    "12 N",
+    "30 N"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-032",
+   "q": "A man pushes a box along a floor with a force of 80 N. The box moves 15 m in the direction of the force. How much work does he do?",
+   "opts": [
+    "5.3 J",
+    "1 200 J",
+    "1 200 W",
+    "95 J"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-033",
+   "q": "A force of 60 N acts evenly and at right angles on an area of 20 cm². What is the pressure?",
+   "opts": [
+    "3 Pa",
+    "30 kPa",
+    "3 kPa",
+    "300 Pa"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-034",
+   "q": "A resistor is connected to a 9 V battery and the ammeter shows a current of 0.3 A. What is the resistance of the resistor?",
+   "opts": [
+    "0.03 Ω",
+    "30 Ω",
+    "2.7 Ω",
+    "3 Ω"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-035",
+   "q": "How should a voltmeter be connected to measure the voltage across a bulb?",
+   "opts": [
+    "in parallel with the ammeter",
+    "in series with the bulb",
+    "in series with the battery only",
+    "in parallel with the bulb"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-036",
+   "q": "A 12 V lamp has a power of 36 W. What current flows through it?",
+   "opts": [
+    "24 A",
+    "0.33 A",
+    "3 A",
+    "432 A"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-037",
+   "q": "When white light passes through a glass prism, which colour is bent (refracted) the most?",
+   "opts": [
+    "red",
+    "yellow",
+    "violet",
+    "green"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-038",
+   "q": "The loudness of a sound depends mainly on the:",
+   "opts": [
+    "frequency of the vibration",
+    "wavelength of the sound",
+    "amplitude of the vibration",
+    "speed of the sound"
+   ]
+  },
+  {
+   "id": "sci-chemfyz-b2-039",
+   "q": "Which statement about the magnetic field lines outside a bar magnet is correct?",
+   "opts": [
+    "They run from the south pole to the north pole.",
+    "They run from the north pole to the south pole.",
+    "They cross each other near the middle of the magnet.",
+    "They begin and end at the same pole."
+   ]
+  }
+ ]
+}

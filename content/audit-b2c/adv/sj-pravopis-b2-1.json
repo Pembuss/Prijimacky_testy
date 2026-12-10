@@ -1,0 +1,176 @@
+{
+ "pack": "sj-pravopis-b2-1",
+ "passages": {
+  "sj-pravopis-b2:p1": "V sobotu sme sa vybrali na výlet do Slovenského raja. Chodník viedol popri potoku, cez drevené rebríky a úzke lávky. Kamaráti Tomáš a Mirka sa bály výšky, ale nakoniec zvládli aj najstrmší úsek. Na vrchole sme si pochutili na chlebe s maslom a pili sme čaj z termosky.",
+  "sj-pravopis-b2:p2": "Pekár vstal skoro ráno, rozkrojil chlieb a rozhodol sa upiecť koláče. Po obede zazvonil zvonček a pred pekárňou čakali traja malí zákazníci."
+ },
+ "questions": [
+  {
+   "id": "sj-pravopis-b2-001",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "sj-pravopis-b2:p1",
+   "q": "Ktoré slovo v texte je napísané nesprávne?",
+   "opts": [
+    "Kamaráti",
+    "drevené",
+    "pochutili",
+    "bály"
+   ],
+   "correct": "d",
+   "why": "Podmet tvorí chlapec a dievča (Tomáš a Mirka), preto sa príčastie zhoduje v mužskom rode životnom: báli, nie bály."
+  },
+  {
+   "id": "sj-pravopis-b2-005",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "sj-pravopis-b2:p2",
+   "q": "Prečo sa v texte píše „traja malí zákazníci“, a nie „traja malý zákazníci“?",
+   "opts": [
+    "Ide o mužský rod životný v nominatíve množného čísla, ktorý má koncovku -í.",
+    "Po dlhej slabike sa podľa rytmického zákona v koncovke zvyčajne píše dlhé -í.",
+    "Prídavné mená vzoru pekný majú v množnom čísle koncovku -í aj pri neživotných menách.",
+    "Slovo malí je v 4. páde množného čísla, v ktorom majú prídavné mená koncovku -í."
+   ],
+   "correct": "a",
+   "why": "Prídavné meno malý sa skloňuje podľa vzoru pekný; v nominatíve množného čísla mužského rodu životného má koncovku -í (malí zákazníci)."
+  },
+  {
+   "id": "sj-pravopis-b2-008",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktoré slovo sa píše s y po spoluhláske b?",
+   "opts": [
+    "biskup",
+    "bicykel",
+    "bizón",
+    "obyvateľ"
+   ],
+   "correct": "d",
+   "why": "Slovo obyvateľ patrí do rodiny vybraného slova byť (bývať); ostatné sú cudzie slová s i."
+  },
+  {
+   "id": "sj-pravopis-b2-009",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "V ktorom riadku sú všetky slová napísané správne?",
+   "opts": [
+    "pyšný, kopito, pytliak, pýtať sa",
+    "pyšný, kopyto, pytliak, pýtať sa",
+    "pišný, kopyto, pytliak, pýtať sa",
+    "pyšný, kopyto, pitliak, pýtať sa"
+   ],
+   "correct": "b",
+   "why": "Po spoluhláske p sa v týchto slovách píše y: pyšný, kopyto, pytliak, pýtať sa."
+  },
+  {
+   "id": "sj-pravopis-b2-010",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré slovo sa píše s y po spoluhláske v?",
+   "opts": [
+    "vydra",
+    "vidlica",
+    "víťaz",
+    "vitamín"
+   ],
+   "correct": "a",
+   "why": "Vydra patrí medzi vybrané slová po v; vidlica, víťaz a vitamín sa píšu s i."
+  },
+  {
+   "id": "sj-pravopis-b2-016",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá veta je napísaná správne?",
+   "opts": [
+    "Do Košíc cestovala s mnou.",
+    "Do Košíc cestovala zo mnou.",
+    "Do Košíc cestovala vo mnou.",
+    "Do Košíc cestovala so mnou."
+   ],
+   "correct": "d",
+   "why": "Pred zámenom mnou sa predložka s vždy píše so (so mnou)."
+  },
+  {
+   "id": "sj-pravopis-b2-018",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý je správny základný (neskloňovaný) zápis čísla 125 slovom?",
+   "opts": [
+    "stodvadsaťpäť",
+    "stodvadsať päť",
+    "sto a dvadsaťpäť",
+    "stodvadsaťpät"
+   ],
+   "correct": "a",
+   "why": "Základné číslovky sa píšu dovedna: stodvadsaťpäť."
+  },
+  {
+   "id": "sj-pravopis-b2-021",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorá veta je interpunkčne správna?",
+   "opts": [
+    "Povedal že príde, a odišiel.",
+    "Povedal, že príde a odišiel.",
+    "Povedal, že príde, a odišiel.",
+    "Povedal že príde a odišiel."
+   ],
+   "correct": "c",
+   "why": "Vsunutá vedľajšia veta (že príde) sa uzatvára čiarkou aj vtedy, keď po nej nasleduje spojka a pripájajúca ďalšiu hlavnú vetu (odišiel)."
+  },
+  {
+   "id": "sj-pravopis-b2-022",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré podstatné meno sa skloňuje podľa vzoru srdce?",
+   "opts": [
+    "okno",
+    "vajce",
+    "dievča",
+    "vysvedčenie"
+   ],
+   "correct": "b",
+   "why": "Vajce (vajca, vajcu…) sa skloňuje podľa vzoru srdce; okno podľa mesto, dievča podľa dievča, vysvedčenie podľa vysvedčenie."
+  },
+  {
+   "id": "sj-pravopis-b2-023",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Aký je genitív množného čísla slova mesto?",
+   "opts": [
+    "mestov",
+    "miesta",
+    "mestí",
+    "miest"
+   ],
+   "correct": "d",
+   "why": "Vzor mesto má v genitíve množného čísla nulovú koncovku a v koreni sa mení e na ie: mesto – miest."
+  },
+  {
+   "id": "sj-pravopis-b2-027",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Aký druh zámena je slovo „ktorú“ vo vete „Kniha, ktorú som čítal, bola napínavá“?",
+   "opts": [
+    "opytovacie zámeno",
+    "neurčité zámeno",
+    "vzťažné zámeno",
+    "ukazovacie zámeno"
+   ],
+   "correct": "c",
+   "why": "Zámeno ktorú nadväzuje na slovo kniha a uvádza vedľajšiu vetu, ide o vzťažné zámeno."
+  }
+ ]
+}

@@ -1,5 +1,9 @@
 # Zmeny
 
+## 1.6.0
+- **Banka rozšírená o 549 otázok** (spolu 1 657), s väčším podielom náročných: ľahké 16 %, stredné 49 %, ťažké 35 % v novej dávke.
+- Nové otázky prešli dvoma kolami riešenia naslepo, adverzárnou kontrolou, kontrolou opravených otázok a automatickými kontrolami.
+
 ## 1.5.0
 - Administrácia: **celkový čas testovania** každého žiaka (prehľad, detail aj export do Excelu).
 - Administrátor môže test **vyradiť zo štatistiky** (dá sa vrátiť) alebo **natrvalo vymazať**; obe akcie vyžadujú dvojité potvrdenie.

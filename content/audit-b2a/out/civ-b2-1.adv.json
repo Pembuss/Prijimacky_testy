@@ -1,0 +1,236 @@
+{
+ "civ-b2-001": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-002": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-003": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-004": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-005": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-006": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-007": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-008": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-009": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Vysvetlenie \"Takto podniká živnostník.\" je tautologické a nič nevysvetľuje.",
+  "fix": "why: \"Živnostník podniká samostatne na základe živnostenského oprávnenia, vo vlastnom mene a na vlastné riziko.\""
+ },
+ "civ-b2-010": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-011": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-012": {
+  "v": "level",
+  "sev": 1,
+  "note": "Zámok/https je bežná vedomosť; diff 3 je prisilné. Ikona zámku sa v moderných prehliadačoch (Chrome od 2023) nahrádza inou ikonou, zadanie môže zastarať.",
+  "fix": "Znížiť diff na 2 a formulovať: \"Čo znamená predpona https v adrese stránky?\""
+ },
+ "civ-b2-013": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-014": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Vo vysvetlení \"Holandsko\" – správny názov štátu je Nizozemsko.",
+  "fix": "why: ...Luxembursko, Nemecko a Nizozemsko..."
+ },
+ "civ-b2-015": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-016": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-017": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-018": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-019": {
+  "v": "level",
+  "sev": 1,
+  "note": "Luther a odpustky je štandardné učivo a dištraktory sú málo vierohodné; diff 3 je prisilné (skôr 2).",
+  "fix": "Znížiť diff na 2."
+ },
+ "civ-b2-020": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-021": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-022": {
+  "v": "level",
+  "sev": 1,
+  "note": "Dištraktory a, c, d sú zjavne nepravdivé; správna b nie je v texte priamo, ide o jej uvoľnený záver. Diff 3 je skôr 2.",
+  "fix": "Znížiť diff na 2 alebo spraviť dištraktory vierohodnejšími."
+ },
+ "civ-b2-023": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-024": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-025": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-026": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-027": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-028": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-029": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-030": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-031": {
+  "v": "level",
+  "sev": 1,
+  "note": "Dištraktory sú zjavne zlé praktiky (vypnúť zámok obrazovky, jedno heslo všade), správna odpoveď je ľahko odhaliteľná; diff 3 je prisilné. Tiež \"best\" je nepresné.",
+  "fix": "Znížiť diff na 2 alebo nahradiť dištraktory vierohodnejšími (napr. \"using public Wi-Fi only\")."
+ },
+ "civ-b2-032": {
+  "v": "level",
+  "sev": 1,
+  "note": "Renesancia je veľmi známa a dištraktory sú ľahko vylúčiteľné (Industrial Revolution je 18. stor.); diff 3 prisilné.",
+  "fix": "Znížiť diff na 2."
+ },
+ "civ-b2-033": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-034": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-035": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-036": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-037": {
+  "v": "level",
+  "sev": 1,
+  "note": "Otázka na hlavnú myšlienku s tromi zjavne nepravdivými dištraktormi (jedna vláda, iba obchod, veľké štáty rozhodujú) je ľahká; diff 3 neprimerané.",
+  "fix": "Znížiť diff na 2."
+ },
+ "civ-b2-038": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "civ-b2-039": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Obsahovo prekrýva 038 (možnosť o víze pri štúdiu), takže odpoveď sa dá prenášať z jednej otázky na druhú. Diff 3 prisilné.",
+  "fix": "Zmeniť 039 na iný záver z textu (napr. voľný pohyb tovaru) alebo znížiť diff na 2."
+ }
+}

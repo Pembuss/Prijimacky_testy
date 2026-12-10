@@ -1,0 +1,282 @@
+{
+ "sj-lex-b2-001": {
+  "ans": "a",
+  "how": "rule",
+  "src": "priložený text",
+  "evidence": "Slovná zásoba je akýsi odtlačok života spoločnosti",
+  "note": ""
+ },
+ "sj-lex-b2-002": {
+  "ans": "b",
+  "how": "rule",
+  "src": "priložený text",
+  "evidence": "mazivo na osi drevených vozov sa prestalo používať",
+  "note": ""
+ },
+ "sj-lex-b2-003": {
+  "ans": "c",
+  "how": "rule",
+  "src": "priložený text",
+  "evidence": "slovo myš získalo popri zvieratku nový význam",
+  "note": ""
+ },
+ "sj-lex-b2-004": {
+  "ans": "c",
+  "how": "rule",
+  "src": "priložený text",
+  "evidence": "Cudzie slová nie sú hriech; hriechom je používať ich len preto, aby sme pôsobili moderne",
+  "note": ""
+ },
+ "sj-lex-b2-005": {
+  "ans": "d",
+  "how": "rule",
+  "src": "priložený text",
+  "evidence": "nápis nesedí cieľovej skupine (dedina, dôchodkyne)",
+  "note": ""
+ },
+ "sj-lex-b2-006": {
+  "ans": "b",
+  "how": "rule",
+  "src": "priložený text",
+  "evidence": "vyspevujúci žalúdok = hlad",
+  "note": ""
+ },
+ "sj-lex-b2-007": {
+  "ans": "a",
+  "how": "rule",
+  "src": "priložený text",
+  "evidence": "čas sa vliekol ako slimák, potom sa rozbehol",
+  "note": ""
+ },
+ "sj-lex-b2-008": {
+  "ans": "a",
+  "how": "rule",
+  "src": "priložený text",
+  "evidence": "mýtický obr -> zbierka máp -> knihy s obrázkami",
+  "note": ""
+ },
+ "sj-lex-b2-009": {
+  "ans": "c",
+  "how": "rule",
+  "src": "priložený text",
+  "evidence": "kniha s obrázkami venovaná jednému odboru (huby)",
+  "note": ""
+ },
+ "sj-lex-b2-010": {
+  "ans": "c",
+  "how": "rule",
+  "src": "priložený text",
+  "evidence": "Presnosť však nemusí znamenať ťažkopádnosť",
+  "note": ""
+ },
+ "sj-lex-b2-011": {
+  "ans": "b",
+  "how": "rule",
+  "src": "priložený text",
+  "evidence": "text tvrdí opak: presnosť nemusí znamenať ťažkopádnosť",
+  "note": ""
+ },
+ "sj-lex-b2-012": {
+  "ans": "a",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "ťažkopádny = neobratný, zložitý",
+  "note": ""
+ },
+ "sj-lex-b2-013": {
+  "ans": "b",
+  "how": "rule",
+  "src": "priložený text",
+  "evidence": "Nepovedal som, že dlho",
+  "note": ""
+ },
+ "sj-lex-b2-014": {
+  "ans": "c",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "s rezervou = s výhradou, nedôverčivo",
+  "note": ""
+ },
+ "sj-lex-b2-015": {
+  "ans": "c",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "hľadať ihlu v kope sena",
+  "note": ""
+ },
+ "sj-lex-b2-016": {
+  "ans": "d",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "držať jazyk za zubami = mlčať, nič neprezradiť",
+  "note": ""
+ },
+ "sj-lex-b2-017": {
+  "ans": "b",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "vziať nohy na plecia = utiecť",
+  "note": ""
+ },
+ "sj-lex-b2-018": {
+  "ans": "a",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "Ako sa do hory volá, tak sa z hory ozýva",
+  "note": ""
+ },
+ "sj-lex-b2-019": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "Achillova päta z mytológie = slabé miesto",
+  "note": "Damoklov meč označuje hroziace nebezpečenstvo, nie slabinu"
+ },
+ "sj-lex-b2-020": {
+  "ans": "d",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "mať v malíčku = dokonale ovládať; opak nemať potuchy",
+  "note": ""
+ },
+ "sj-lex-b2-021": {
+  "ans": "a",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "dať zelenú = dovoliť",
+  "note": ""
+ },
+ "sj-lex-b2-022": {
+  "ans": "b",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "hlava štátu",
+  "note": ""
+ },
+ "sj-lex-b2-023": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "los (zviera) vs los (lotéria): homonymá, rôzny pôvod",
+  "note": "nepodarilo sa overiť etymológiu vo Wiktionary (404)"
+ },
+ "sj-lex-b2-024": {
+  "ans": "a",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "podráždený < nahnevaný < rozzúrený",
+  "note": ""
+ },
+ "sj-lex-b2-025": {
+  "ans": "a",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "chudobný nie je antonymom skromného",
+  "note": ""
+ },
+ "sj-lex-b2-026": {
+  "ans": "a",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "povrchný x dôkladný",
+  "note": ""
+ },
+ "sj-lex-b2-027": {
+  "ans": "d",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "úsporný x márnotratný",
+  "note": ""
+ },
+ "sj-lex-b2-028": {
+  "ans": "c",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "fiktívny = vymyslený",
+  "note": ""
+ },
+ "sj-lex-b2-029": {
+  "ans": "a",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "adekvátny = zodpovedajúci",
+  "note": ""
+ },
+ "sj-lex-b2-030": {
+  "ans": "b",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "efektívny = účinný; ostatné vety sú zámena s efektný",
+  "note": ""
+ },
+ "sj-lex-b2-031": {
+  "ans": "b",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "gr. phōnē = zvuk, hlas",
+  "note": ""
+ },
+ "sj-lex-b2-032": {
+  "ans": "d",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "dominantný = prevládajúci, nie ustupujúci",
+  "note": ""
+ },
+ "sj-lex-b2-033": {
+  "ans": "a",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "kompromis = dohoda vzájomným ústupkom",
+  "note": ""
+ },
+ "sj-lex-b2-034": {
+  "ans": "b",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "podcast je nedávny neologizmus",
+  "note": ""
+ },
+ "sj-lex-b2-035": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "kvitancia z lat. quitantia, nie z kvet",
+  "note": "Wiktionary neprístupný (404)"
+ },
+ "sj-lex-b2-036": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "",
+  "evidence": "prípona -isko tvorí zväčšeniny, často expresívne hanlivé",
+  "note": "pri domisko môže byť odtiene neutrálne zväčšenie; d je najbližšie"
+ },
+ "sj-lex-b2-037": {
+  "ans": "b",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "mobil < mobilný telefón",
+  "note": ""
+ },
+ "sj-lex-b2-038": {
+  "ans": "b",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "mestečko zaspalo = metafora",
+  "note": ""
+ },
+ "sj-lex-b2-039": {
+  "ans": "d",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "ucho hrnca = metafora podľa podobnosti; ostatné metonymia",
+  "note": ""
+ },
+ "sj-lex-b2-040": {
+  "ans": "c",
+  "how": "rule",
+  "src": "Pravidlá/Krátky slovník SJ (z pamäti pravidla)",
+  "evidence": "niesť zodpovednosť (kolokácia)",
+  "note": ""
+ }
+}

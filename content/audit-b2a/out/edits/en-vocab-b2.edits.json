@@ -1,0 +1,35 @@
+{
+  "en-vocab-b2-032": {
+    "changed": [
+      "q",
+      "opts",
+      "why"
+    ],
+    "note": "Odstránený kontext prezrádzajúci odpoveď, možnosti vyrovnané dĺžkou a štýlom."
+  },
+  "en-vocab-b2-044": {
+    "changed": [
+      "opts",
+      "why"
+    ],
+    "note": "Sporný dištraktor \"for\" nahradený jednoznačne nesprávnym \"at\"."
+  },
+  "en-vocab-b2-047": {
+    "changed": [
+      "diff"
+    ],
+    "note": "trousers + were je B1, diff znížené na 2."
+  },
+  "en-vocab-b2-049": {
+    "changed": [
+      "diff"
+    ],
+    "note": "appointment je B1, diff znížené na 2."
+  },
+  "en-vocab-b2-050": {
+    "changed": [
+      "q"
+    ],
+    "note": "Opravený čas (since vyžaduje perfektum)."
+  }
+}

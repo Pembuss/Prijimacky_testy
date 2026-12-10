@@ -1,0 +1,326 @@
+{
+ "en-reading-b2-001": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-002": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-003": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-004": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-005": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-006": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-007": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-008": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-009": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-010": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-011": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-012": {
+  "v": "level",
+  "sev": 1,
+  "note": "Tone question with clearly wrong distractors (angry, careless); easier than diff 3.",
+  "fix": "Set diff to 2, or use closer distractors such as 'Apologetic but demanding'."
+ },
+ "en-reading-b2-013": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-014": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Option c 'a price that each customer chooses and pays himself' is gendered and awkward.",
+  "fix": "For a price that each customer chooses and pays themselves"
+ },
+ "en-reading-b2-015": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-016": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-017": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-018": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-019": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-020": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-021": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-022": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-023": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-024": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-025": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-026": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-027": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Option a ('help pupils to concentrate') is itself only loosely supported: the text says pupils did slightly better, not that they concentrated better. Key b is still clearly the only contradicted one.",
+  "fix": "Change a to: 'Drinking water before a test may help pupils to do slightly better'"
+ },
+ "en-reading-b2-028": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-029": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-030": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-031": {
+  "v": "ambiguous",
+  "sev": 2,
+  "note": "'First' is ambiguous: before 1816 doctors (and Laennec himself) used the ear on the chest, so b is defensible as what he used first in his career; key d means first in this episode.",
+  "fix": "What did Laennec use instead of his ear when he examined the young woman?  (options unchanged)"
+ },
+ "en-reading-b2-032": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-033": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-034": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-035": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-036": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-037": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "The why assumes the writer is female ('She had thought'); the text gives no gender.",
+  "fix": "why: 'The writer had thought they were only for adventurous backpackers.'"
+ },
+ "en-reading-b2-038": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "The why says 'kept her awake'; the writer's gender is not given in the text.",
+  "fix": "why: 'The noise that kept the writer awake at first was the clacking of the swaying train.'"
+ },
+ "en-reading-b2-039": {
+  "v": "ambiguous",
+  "sev": 1,
+  "note": "The sunrise is only narrated, not stated as an advantage, so a is also 'not mentioned as an advantage'; only the shower item is clearly the opposite.",
+  "fix": "Stem: 'Which of these was a disadvantage of the trip?' with b 'The lack of a shower on board' (or change a to a stated advantage)"
+ },
+ "en-reading-b2-040": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-041": {
+  "v": "level",
+  "sev": 1,
+  "note": "'Persistent' is a near-synonym of the quoted 'did not give up', so it is easier than diff 3 suggests.",
+  "fix": "Set diff to 2, or replace with a less direct paraphrase in the stem."
+ },
+ "en-reading-b2-042": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-043": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Text says Sam assumed it was the 'best recipe'; key c says 'used the most' - this is an inference not stated in the text.",
+  "fix": "c: 'He assumed it must be the best recipe because it was the most used'"
+ },
+ "en-reading-b2-044": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-045": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-046": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-047": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-048": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-049": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-050": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-051": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-052": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-053": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-reading-b2-054": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

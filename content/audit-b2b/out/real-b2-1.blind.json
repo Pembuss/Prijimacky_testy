@@ -1,0 +1,275 @@
+{
+ "real-b2-001": {
+  "ans": "c",
+  "how": "rule",
+  "src": "passage",
+  "evidence": "Text: \"žiadali napríklad používanie slovenčiny v školách a úradoch\"",
+  "note": ""
+ },
+ "real-b2-002": {
+  "ans": "b",
+  "how": "rule",
+  "src": "passage",
+  "evidence": "Text: \"aby si vynútila splnenie slovenských požiadaviek\"",
+  "note": ""
+ },
+ "real-b2-003": {
+  "ans": "a",
+  "how": "rule",
+  "src": "passage",
+  "evidence": "Text: nechceli uznať práva ostatných národov; vodcov obvinila zo zrady",
+  "note": ""
+ },
+ "real-b2-004": {
+  "ans": "b",
+  "how": "rule",
+  "src": "passage",
+  "evidence": "Text: \"kamzík tatranský sa vyskytuje iba v Tatrách\"",
+  "note": ""
+ },
+ "real-b2-005": {
+  "ans": "d",
+  "how": "rule",
+  "src": "passage",
+  "evidence": "Text: \"tvoria jedno prírodné územie rozdelené štátnou hranicou\"",
+  "note": ""
+ },
+ "real-b2-006": {
+  "ans": "b",
+  "how": "rule",
+  "src": "passage",
+  "evidence": "Text: TANAP je najstarší národný park na Slovensku, vznikol 1949 (z textu vyplýva, že skôr žiadny nebol)",
+  "note": ""
+ },
+ "real-b2-007": {
+  "ans": "b",
+  "how": "rule",
+  "src": "passage",
+  "evidence": "Text: \"to treat joint and muscle problems\"",
+  "note": ""
+ },
+ "real-b2-008": {
+  "ans": "b",
+  "how": "rule",
+  "src": "passage",
+  "evidence": "Text: \"patients arrive on crutches but leave healthy\"",
+  "note": ""
+ },
+ "real-b2-009": {
+  "ans": "b",
+  "how": "rule",
+  "src": "passage",
+  "evidence": "Text: weather is \"not as hot as in July\"",
+  "note": ""
+ },
+ "real-b2-010": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Gerlachovský_štít",
+  "evidence": "\"the highest peak in the High Tatras, in Slovakia, and in the Carpathian Mountains\"",
+  "note": ""
+ },
+ "real-b2-011": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Hornád",
+  "evidence": "\"preteká cez Košice\"",
+  "note": "Torysa sa do Hornádu vlieva pri Košiciach, cez mesto nepreteká (nenačítané)"
+ },
+ "real-b2-012": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Caves_of_Aggtelek_Karst_and_Slovak_Karst",
+  "evidence": "Domica Cave (Slovak part of the complex)",
+  "note": "Domica potvrdená; ostatné jaskyne (Demänovská, Belianska, Harmanecká) nie sú v Slovenskom krase – z pamäti"
+ },
+ "real-b2-013": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Bardejov",
+  "evidence": "selected by UNESCO as one of its World Heritage Sites (2000), ref 973",
+  "note": ""
+ },
+ "real-b2-014": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Wooden_Churches_of_the_Slovak_part_of_the_Carpathian_Mountain_Area",
+  "evidence": "sites: Hervartov, Tvrdošín, Kežmarok, Leštiny, Hronsek, Bodružal, Ruská Bystrá, Ladomirová",
+  "note": ""
+ },
+ "real-b2-015": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Pribina",
+  "evidence": "\"dal v každom prípade už okolo roku 828 postaviť kresťanský kostol\"",
+  "note": ""
+ },
+ "real-b2-016": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Pribina",
+  "evidence": "Mojmír \"dobyl\" Nitrianske kniežatstvo a \"Pribinu vyhnal\"",
+  "note": ""
+ },
+ "real-b2-017": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Matica_slovenská",
+  "evidence": "zrušená 12. novembra 1875",
+  "note": ""
+ },
+ "real-b2-018": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Pittsburgh_Agreement",
+  "evidence": "signed in Pittsburgh, Pennsylvania, 31 May 1918 (document dated 30 May)",
+  "note": "dátum 30. mája sa v zdroji líši (31.5. podpis/30.5. dokument), neovplyvňuje kľúč"
+ },
+ "real-b2-019": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Public_Against_Violence",
+  "evidence": "\"was established in Bratislava, Slovakia in November 1989\" (stretnutie večer 19.11.)",
+  "note": "sk.wikipedia (Verejnosť_proti_násiliu) uvádza formálne založenie až 20.11.1989; en.wikipedia 19.11. Zvážiť znenie dátumu; kľúč jednoznačný."
+ },
+ "real-b2-025": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Krútňava_(opera)",
+  "evidence": "\"slovenská opera v troch dejstvách a šiestich obrazoch Eugena Suchoňa\"",
+  "note": ""
+ },
+ "real-b2-020": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Prague_Spring",
+  "evidence": "federalizácia: \"the only significant change that survived\"",
+  "note": ""
+ },
+ "real-b2-021": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Regions_of_Slovakia",
+  "evidence": "\"9,454.8 km2 (3,650.5 sq mi) (Banská Bystrica)\" – najväčší",
+  "note": ""
+ },
+ "real-b2-022": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://www.modrykonik.sk/blog/aknaj/album/na-rok-2024-qahlnj/44778011/",
+  "evidence": "\"Na zistenie povolania budúceho muža slúžilo zas liatie roztaveného olova\" (Ondrej)",
+  "note": "zdroj je blog (slabší); ostatné možnosti patria k iným sviatkom"
+ },
+ "real-b2-023": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://www.e-obce.sk/obec/malatrna/2-historia.html",
+  "evidence": "\"srdce slovenskej časti Tokajskej vinohradníckej oblasti Malá Tŕňa\"",
+  "note": ""
+ },
+ "real-b2-024": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Pavol_Országh_Hviezdoslav",
+  "evidence": "\"Hájnikova žena (1884–1886)\" medzi jeho epickými skladbami",
+  "note": ""
+ },
+ "real-b2-026": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://register-architektury.sk/en/objekt/23-mohyla-m-r-stefanika",
+  "evidence": "\"the memorial of Stefanik at the hill of Bradlo\" (architekt D. Jurkovič)",
+  "note": ""
+ },
+ "real-b2-027": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Kde_domov_m%C5%AFj",
+  "evidence": "\"followed by the first stanza of the Slovak song Nad Tatrou sa blýska\"",
+  "note": ""
+ },
+ "real-b2-028": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Morské_oko_(Slovakia)",
+  "evidence": "\"dammed approximately three thousand years ago by a massive landslide\"",
+  "note": "Štrbské pleso je morénové (en.wikipedia: \"of glacial origin\")"
+ },
+ "real-b2-029": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Blue_Church",
+  "evidence": "\"Art Nouveau) Catholic church located in the eastern part of the Old Town\" (Bratislava)",
+  "note": ""
+ },
+ "real-b2-030": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Štefan_Banič",
+  "evidence": "\"was granted US patent, No. 1,108,484\" (25.8.1914), narodený v Neštichu",
+  "note": ""
+ },
+ "real-b2-031": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Flag_of_Slovakia",
+  "evidence": "\"A horizontal tricolor of white, blue, and red\"",
+  "note": ""
+ },
+ "real-b2-032": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Velvet_Revolution",
+  "evidence": "\"the end of 41 years of one-party rule in Czechoslovakia\"",
+  "note": ""
+ },
+ "real-b2-033": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Regions_of_Slovakia",
+  "evidence": "\"There are eight regions of Slovakia.\"",
+  "note": ""
+ },
+ "real-b2-034": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Bojnice_Castle",
+  "evidence": "\"a complex romantic reconstruction from 1888 to 1910\"",
+  "note": "Bojnice susedia s Prievidzou; vzdialenosť zdroj neuvádza"
+ },
+ "real-b2-035": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Slovak_euro_coins",
+  "evidence": "\"Slovakia adopted the euro on 1 January 2009\"",
+  "note": ""
+ },
+ "real-b2-036": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Modra",
+  "evidence": "\"The ceramic industry and majolica production started in the 19th century.\"",
+  "note": ""
+ },
+ "real-b2-037": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Lokša",
+  "evidence": "\"a type of potato pancake like flatbread\" (pečené nasucho na platni)",
+  "note": ""
+ },
+ "real-b2-038": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Carpathian_Mountains",
+  "evidence": "Slovensko má 21 % rozlohy Karpát (druhý najväčší podiel)",
+  "note": ""
+ },
+ "real-b2-039": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/2002_IIHF_World_Championship",
+  "evidence": "\"Slovakia (1st title)\"",
+  "note": ""
+ }
+}

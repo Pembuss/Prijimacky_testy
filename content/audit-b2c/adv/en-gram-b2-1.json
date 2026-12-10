@@ -1,0 +1,111 @@
+{
+ "pack": "en-gram-b2-1",
+ "passages": {},
+ "questions": [
+  {
+   "id": "en-gram-b2-007",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: She hates ...... what to do.",
+   "opts": [
+    "to be telling",
+    "telling",
+    "being told",
+    "told"
+   ],
+   "correct": "c",
+   "why": "Here a passive is needed because she is the person who is told what to do: \"being told\" is the passive gerund. \"To be telling\" and \"telling\" are active forms, and \"told\" alone does not fit after \"hates\"."
+  },
+  {
+   "id": "en-gram-b2-022",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: There were ...... people at the concert, so the hall was almost empty.",
+   "opts": [
+    "a few",
+    "few",
+    "little",
+    "a little"
+   ],
+   "correct": "b",
+   "why": "\"Few\" (countable, negative meaning) = hardly any; \"a few\" would mean some."
+  },
+  {
+   "id": "en-gram-b2-030",
+   "cat": "en",
+   "lang": "en",
+   "diff": 2,
+   "q": "Complete: They do not allow us ...... phones in class.",
+   "opts": [
+    "use",
+    "to use",
+    "using",
+    "for use"
+   ],
+   "correct": "b",
+   "why": "\"Allow somebody to do something\" - the to-infinitive follows the object."
+  },
+  {
+   "id": "en-gram-b2-038",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: Hardly had she sat down ...... the phone rang.",
+   "opts": [
+    "while",
+    "when",
+    "that",
+    "then"
+   ],
+   "correct": "b",
+   "why": "\"Hardly ... when\" is the correct pair; \"no sooner ... than\" is the parallel structure, and \"while\", \"that\" and \"then\" do not fit here."
+  },
+  {
+   "id": "en-gram-b2-040",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: ...... tired, he finished the race.",
+   "opts": [
+    "Despite of being",
+    "In spite being",
+    "In spite he was",
+    "Despite being"
+   ],
+   "correct": "d",
+   "why": "\"Despite\" is followed by a noun or gerund and is never used with \"of\"; \"in spite\" needs \"of\" (\"in spite of being\"), and neither \"despite\" nor \"in spite of\" is followed by a clause."
+  },
+  {
+   "id": "en-gram-b2-046",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Complete: By next June, she ...... at this university for exactly four years.",
+   "opts": [
+    "will study",
+    "will have studied",
+    "studies",
+    "is studying"
+   ],
+   "correct": "b",
+   "why": "Future perfect: the four years will be completed by a point in the future (\"by next June\"); the simple future and present forms cannot express this."
+  },
+  {
+   "id": "en-gram-b2-049",
+   "cat": "en",
+   "lang": "en",
+   "diff": 3,
+   "q": "Which sentence is NOT correct? (verb patterns)",
+   "opts": [
+    "He avoided to answer her.",
+    "She enjoys cooking.",
+    "They decided to leave.",
+    "I am looking forward to meeting you."
+   ],
+   "correct": "a",
+   "why": "\"Avoid\" is followed by a gerund (avoided answering), not by the to-infinitive."
+  }
+ ]
+}

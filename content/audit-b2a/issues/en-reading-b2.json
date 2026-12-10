@@ -1,0 +1,254 @@
+[
+ {
+  "id": "en-reading-b2-012",
+  "current": {
+   "q": "How would you describe Eva's tone in the e-mail?",
+   "opts": [
+    "Angry and demanding",
+    "Careless and relaxed",
+    "Polite and responsible",
+    "Nervous and confused"
+   ],
+   "a": "c",
+   "diff": 3,
+   "why": "She apologises, explains the reasons and offers a solution, which shows a polite and responsible attitude.",
+   "passage": "To: Ms Novak\nSubject: Science project\n\nDear Ms Novak,\nI am writing about the science project that is due on Friday. My partner, Daniel, has been ill since Monday, so we have not been able to finish the experiment together. I have taken the measurements on my own, but we planned to present the results as a pair, and I do not think it would be fair to Daniel to present without him. Would it be possible to move our presentation to next Wednesday? In the meantime, I will write the report and send it to you by Friday as planned, so that you can see we have not been wasting time. I am sorry for any inconvenience this may cause.\nYours sincerely,\nEva"
+  },
+  "issues": [
+   {
+    "type": "level",
+    "sev": 1,
+    "note": "Tone question with clearly wrong distractors (angry, careless); easier than diff 3.",
+    "fix": "Set diff to 2, or use closer distractors such as 'Apologetic but demanding'."
+   }
+  ]
+ },
+ {
+  "id": "en-reading-b2-014",
+  "current": {
+   "q": "What does 'at cost price' mean in the text?",
+   "opts": [
+    "For the same amount that the organisers paid for the parts",
+    "For half the price that ordinary bicycle shops usually charge",
+    "For a price that each customer chooses and pays himself",
+    "For the price of one repair together with one short lesson"
+   ],
+   "a": "a",
+   "diff": 2,
+   "why": "Selling at cost price means without adding any profit.",
+   "passage": "SATURDAY BIKE DOCTOR\nIs your bike making strange noises? Does the chain keep falling off? Bring it to the old bus depot behind the library on the first Saturday of every month, between 9 a.m. and 1 p.m. Our volunteers will check your brakes, tyres and gears free of charge. You only pay for new parts, and we sell those at cost price, so we make no profit. Children under twelve must come with an adult. We are unable to repair electric bikes, because they need special tools. If you would like to learn how to fix your own bike, ask for one of our short lessons, which start every hour. Places are limited, so please arrive early."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Option c 'a price that each customer chooses and pays himself' is gendered and awkward.",
+    "fix": "For a price that each customer chooses and pays themselves"
+   }
+  ]
+ },
+ {
+  "id": "en-reading-b2-027",
+  "current": {
+   "q": "Which of the following statements is NOT supported by the text?",
+   "opts": [
+    "Drinking water before a test may help pupils to concentrate a little",
+    "Everybody needs the same number of glasses of water a day",
+    "The amount of water a person needs varies from one person to another",
+    "Tiredness in the afternoon can sometimes be caused by a lack of water"
+   ],
+   "a": "b",
+   "diff": 3,
+   "why": "Doctors do not recommend a fixed number of glasses for everyone.",
+   "passage": "Many students feel sleepy in the afternoon and blame their lessons, but the real cause may be much simpler: they have not drunk enough water. The human body is about sixty per cent water, and even a small loss can affect how we think. In one study, pupils who drank a glass of water before a test did slightly better than those who did not. However, researchers warn that the results should be treated carefully, as the study involved only a small group. Doctors do not recommend a fixed number of glasses for everyone, because how much you need depends on your size, the weather and how active you are. A good habit is to keep a bottle of water on your desk and take small sips throughout the day."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Option a ('help pupils to concentrate') is itself only loosely supported: the text says pupils did slightly better, not that they concentrated better. Key b is still clearly the only contradicted one.",
+    "fix": "Change a to: 'Drinking water before a test may help pupils to do slightly better'"
+   }
+  ]
+ },
+ {
+  "id": "en-reading-b2-029",
+  "current": {
+   "q": "In the text, 'tempts' is closest in meaning to",
+   "opts": [
+    "forces you to read faster",
+    "helps you to remember",
+    "makes you want to do something else",
+    "warns you about a danger"
+   ],
+   "a": "c",
+   "diff": 2,
+   "why": "A tablet tempts you to check messages, meaning it attracts you away from the book.",
+   "passage": "A recent survey asked students whether they prefer reading on screens or on paper. Surprisingly, most of the 200 teenagers chose paper. Many said that a printed book is easier to concentrate on, since a tablet constantly tempts you to check your messages. Others simply enjoy the smell of pages and the feeling of finishing a thick book. Yet screens have their advantages: one device can carry hundreds of books, and the text size can be changed for people with weak eyesight. The researcher who ran the survey, Dr Lang, does not think paper will disappear. 'The question isn't which is better,' she says. 'It's which is better for a particular purpose. A long novel on holiday? Perhaps an e-reader. A textbook you need to study? Maybe paper.'"
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-b2-031",
+  "current": {
+   "q": "What did Laennec use first to listen to the heart?",
+   "opts": [
+    "A wooden tube made by a craftsman",
+    "His own ear placed directly on the chest",
+    "A bottle of thick glass from the hospital",
+    "A tube made of rolled paper"
+   ],
+   "a": "d",
+   "diff": 1,
+   "why": "The text says he rolled sheets of paper into a tube; the wooden tube came later.",
+   "passage": "Before 1816, doctors who wanted to listen to a patient's heart had to place an ear directly on the patient's chest. This was often embarrassing and not very effective. One day in Paris, a doctor named René Laennec had to examine a young woman, and he felt uncomfortable about doing it in the usual way. He remembered that sound travels clearly along a solid object, so he rolled several sheets of paper into a tube, put one end on her chest and the other against his ear. To his surprise, he could hear her heartbeat more clearly than ever before. He later made a wooden tube, the first stethoscope. Although some colleagues laughed at the new instrument, it soon became one of the most important tools in medicine."
+  },
+  "issues": [
+   {
+    "type": "ambiguous",
+    "sev": 2,
+    "note": "'First' is ambiguous: before 1816 doctors (and Laennec himself) used the ear on the chest, so b is defensible as what he used first in his career; key d means first in this episode.",
+    "fix": "What did Laennec use instead of his ear when he examined the young woman?  (options unchanged)"
+   },
+   {
+    "type": "blind_unclear",
+    "sev": 2,
+    "note": "Ambiguous: a (first instrument he used) and c (usual method before) both defensible; text does not state what he used first for this patient.",
+    "fix": ""
+   },
+   {
+    "type": "DIRECTIVE",
+    "sev": 3,
+    "note": "ROZHODNUTIE: zadanie preformuluj podľa návrhu audítora: „What did Laennec use instead of his ear when he examined the young woman?“ (možnosti zachovaj, kľúč ostáva „A tube made of rolled paper“); aktualizuj `why`.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "en-reading-b2-037",
+  "current": {
+   "q": "What did the writer think about night trains before the journey?",
+   "opts": [
+    "They were far too expensive for ordinary families to afford",
+    "They were suitable only for adventurous travellers",
+    "They were noisy and uncomfortable, and often unsafe too",
+    "They were quicker than any ordinary train in the daytime"
+   ],
+   "a": "b",
+   "diff": 1,
+   "why": "She had thought they were only for adventurous backpackers.",
+   "passage": "I had always thought that night trains were only for adventurous backpackers, but last month my family took one to the coast and I changed my mind. We had a small compartment with three beds, one above another, which my brother and I fought over (I won the top one). At first I could not sleep, because the train swayed and made a rhythmic clacking noise. Then, somehow, that very noise put me to sleep. When I woke up, the sun was rising over the sea, and we had saved a whole day of travel and the cost of a hotel. The only disadvantage was that there was no shower on board, so we arrived feeling a little untidy. Still, I would definitely do it again."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "The why assumes the writer is female ('She had thought'); the text gives no gender.",
+    "fix": "why: 'The writer had thought they were only for adventurous backpackers.'"
+   }
+  ]
+ },
+ {
+  "id": "en-reading-b2-038",
+  "current": {
+   "q": "What does 'that very noise' refer to?",
+   "opts": [
+    "The rhythmic sound made by the train",
+    "The brothers' argument about the beds",
+    "The voices of other passengers",
+    "The sound of the sea in the morning"
+   ],
+   "a": "a",
+   "diff": 2,
+   "why": "The noise that kept her awake at first was the clacking of the swaying train.",
+   "passage": "I had always thought that night trains were only for adventurous backpackers, but last month my family took one to the coast and I changed my mind. We had a small compartment with three beds, one above another, which my brother and I fought over (I won the top one). At first I could not sleep, because the train swayed and made a rhythmic clacking noise. Then, somehow, that very noise put me to sleep. When I woke up, the sun was rising over the sea, and we had saved a whole day of travel and the cost of a hotel. The only disadvantage was that there was no shower on board, so we arrived feeling a little untidy. Still, I would definitely do it again."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "The why says 'kept her awake'; the writer's gender is not given in the text.",
+    "fix": "why: 'The noise that kept the writer awake at first was the clacking of the swaying train.'"
+   }
+  ]
+ },
+ {
+  "id": "en-reading-b2-039",
+  "current": {
+   "q": "Which of these is NOT mentioned as an advantage of the trip?",
+   "opts": [
+    "Seeing the sunrise over the sea",
+    "A shower in the compartment",
+    "Saving a day of travelling",
+    "Not having to pay for a hotel"
+   ],
+   "a": "b",
+   "diff": 3,
+   "why": "The lack of a shower is mentioned as the only disadvantage.",
+   "passage": "I had always thought that night trains were only for adventurous backpackers, but last month my family took one to the coast and I changed my mind. We had a small compartment with three beds, one above another, which my brother and I fought over (I won the top one). At first I could not sleep, because the train swayed and made a rhythmic clacking noise. Then, somehow, that very noise put me to sleep. When I woke up, the sun was rising over the sea, and we had saved a whole day of travel and the cost of a hotel. The only disadvantage was that there was no shower on board, so we arrived feeling a little untidy. Still, I would definitely do it again."
+  },
+  "issues": [
+   {
+    "type": "ambiguous",
+    "sev": 1,
+    "note": "The sunrise is only narrated, not stated as an advantage, so a is also 'not mentioned as an advantage'; only the shower item is clearly the opposite.",
+    "fix": "Stem: 'Which of these was a disadvantage of the trip?' with b 'The lack of a shower on board' (or change a to a stated advantage)"
+   }
+  ]
+ },
+ {
+  "id": "en-reading-b2-041",
+  "current": {
+   "q": "Which word best describes Mr Horak in the text?",
+   "opts": [
+    "Strict",
+    "Forgetful",
+    "Careless",
+    "Persistent"
+   ],
+   "a": "d",
+   "diff": 3,
+   "why": "He 'did not give up' even though pupils were not interested at first.",
+   "passage": "Last spring, our school turned an unused corner of the playground into a vegetable garden. At first, few pupils were interested. They thought that gardening was boring and that nothing would grow in such poor soil. But Mr Horak, our biology teacher, did not give up. He asked each class to look after one bed and to keep a diary of what happened. Soon a competition began over which class could grow the biggest pumpkin. By June, the garden was full of lettuce, carrots and beans, and even the pupils who had laughed at the idea were watering the plants during breaks. The school canteen now uses the vegetables in its lunches. 'The best result,' says Mr Horak, 'is not the food but the fact that pupils now understand where food comes from.'"
+  },
+  "issues": [
+   {
+    "type": "level",
+    "sev": 1,
+    "note": "'Persistent' is a near-synonym of the quoted 'did not give up', so it is easier than diff 3 suggests.",
+    "fix": "Set diff to 2, or replace with a less direct paraphrase in the stem."
+   }
+  ]
+ },
+ {
+  "id": "en-reading-b2-043",
+  "current": {
+   "q": "Why did Sam choose the page with the most stains?",
+   "opts": [
+    "It was the easiest page to read among all the pages",
+    "His grandmother had marked it for him with a pencil",
+    "He assumed the recipe had been used the most",
+    "It had the shortest and simplest instructions in the book"
+   ],
+   "a": "c",
+   "diff": 2,
+   "why": "He thought the stains meant it must be the best recipe, i.e. the one used most often.",
+   "passage": "Sam had promised to bake a cake for his grandmother's birthday, and he was determined to do it without any help. He found her old recipe book, which had stains on every page, and chose the page with the most stains, assuming it must be the best recipe. The instructions were handwritten and some words had faded. 'Bake until golden, but not too long,' he read. How long was 'not too long'? He guessed forty minutes. When he opened the oven, a smell of burning filled the kitchen. His sister Nina appeared in the doorway, took one look and burst out laughing. Sam felt his face turn red, but when Nina offered to help him start again, he said yes. By the evening, a slightly lopsided but delicious cake stood on the table, and nobody noticed the tiny burnt edge on one side except Sam."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Text says Sam assumed it was the 'best recipe'; key c says 'used the most' - this is an inference not stated in the text.",
+    "fix": "c: 'He assumed it must be the best recipe because it was the most used'"
+   }
+  ]
+ }
+]

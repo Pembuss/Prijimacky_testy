@@ -1,0 +1,184 @@
+{
+ "en-gram-b2-001": {
+  "ans": "a",
+  "how": "rule",
+  "src": "grammar rule (Cambridge/English Grammar Today; Cambridge not fetchable, 403)",
+  "evidence": "2nd conditional: if + past subjunctive 'were' + would",
+  "note": ""
+ },
+ "en-gram-b2-002": {
+  "ans": "d",
+  "how": "rule",
+  "src": "grammar rule (Cambridge/English Grammar Today; Cambridge not fetchable, 403)",
+  "evidence": "mixed conditional: if + past perfect, would + base (present result)",
+  "note": ""
+ },
+ "en-gram-b2-003": {
+  "ans": "b",
+  "how": "rule",
+  "src": "grammar rule (Cambridge/English Grammar Today; Cambridge not fetchable, 403)",
+  "evidence": "'as long as' = on condition that",
+  "note": ""
+ },
+ "en-gram-b2-004": {
+  "ans": "a",
+  "how": "rule",
+  "src": "grammar rule (Cambridge/English Grammar Today; Cambridge not fetchable, 403)",
+  "evidence": "wish + past simple for present situations",
+  "note": ""
+ },
+ "en-gram-b2-005": {
+  "ans": "d",
+  "how": "rule",
+  "src": "grammar rule (Cambridge/English Grammar Today; Cambridge not fetchable, 403)",
+  "evidence": "if only + past perfect for past regret",
+  "note": ""
+ },
+ "en-gram-b2-006": {
+  "ans": "b",
+  "how": "rule",
+  "src": "grammar rule (Cambridge/English Grammar Today; Cambridge not fetchable, 403)",
+  "evidence": "past perfect passive: earlier state before 'got home'",
+  "note": "'broke' grammatical but changes meaning (breaking happened at arrival); key acceptable"
+ },
+ "en-gram-b2-007": {
+  "ans": "c",
+  "how": "rule",
+  "src": "grammar rule (Cambridge/English Grammar Today; Cambridge not fetchable, 403)",
+  "evidence": "hate + being + past participle (passive gerund)",
+  "note": ""
+ },
+ "en-gram-b2-008": {
+  "ans": "a",
+  "how": "rule",
+  "src": "grammar rule (Cambridge/English Grammar Today; Cambridge not fetchable, 403)",
+  "evidence": "must + passive infinitive for obligation",
+  "note": ""
+ },
+ "en-gram-b2-009": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/reported-speech",
+  "evidence": "backshift am going -> was going; tonight -> that night",
+  "note": ""
+ },
+ "en-gram-b2-010": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/reported-speech",
+  "evidence": "reported question: statement word order, past perfect",
+  "note": ""
+ },
+ "en-gram-b2-011": {
+  "ans": "c",
+  "how": "rule",
+  "src": "https://en.wiktionary.org/wiki/suggest",
+  "evidence": "suggest + -ing",
+  "note": ""
+ },
+ "en-gram-b2-012": {
+  "ans": "d",
+  "how": "rule",
+  "src": "grammar rule (Cambridge/English Grammar Today; Cambridge not fetchable, 403)",
+  "evidence": "must have + pp: deduction about the past",
+  "note": ""
+ },
+ "en-gram-b2-013": {
+  "ans": "c",
+  "how": "rule",
+  "src": "grammar rule (Cambridge/English Grammar Today; Cambridge not fetchable, 403)",
+  "evidence": "might have + pp: possibility about the past",
+  "note": ""
+ },
+ "en-gram-b2-014": {
+  "ans": "d",
+  "how": "rule",
+  "src": "grammar rule (Cambridge/English Grammar Today; Cambridge not fetchable, 403)",
+  "evidence": "should have + pp: criticism of past",
+  "note": ""
+ },
+ "en-gram-b2-015": {
+  "ans": "b",
+  "how": "rule",
+  "src": "grammar rule (Cambridge/English Grammar Today; Cambridge not fetchable, 403)",
+  "evidence": "needn't have + pp: did something unnecessary",
+  "note": ""
+ },
+ "en-gram-b2-016": {
+  "ans": "c",
+  "how": "rule",
+  "src": "grammar rule (Cambridge/English Grammar Today; Cambridge not fetchable, 403)",
+  "evidence": "have to: external obligation; 'need' needs a bare infinitive, 'ought' needs 'to', 'should to' is ungrammatical",
+  "note": ""
+ },
+ "en-gram-b2-017": {
+  "ans": "a",
+  "how": "rule",
+  "src": "grammar rule (Cambridge/English Grammar Today; Cambridge not fetchable, 403)",
+  "evidence": "who as subject relative pronoun for people",
+  "note": ""
+ },
+ "en-gram-b2-018": {
+  "ans": "c",
+  "how": "rule",
+  "src": "grammar rule (Cambridge/English Grammar Today; Cambridge not fetchable, 403)",
+  "evidence": "non-defining clause: who (that not allowed)",
+  "note": ""
+ },
+ "en-gram-b2-019": {
+  "ans": "a",
+  "how": "rule",
+  "src": "grammar rule (Cambridge/English Grammar Today; Cambridge not fetchable, 403)",
+  "evidence": "the + superlative",
+  "note": ""
+ },
+ "en-gram-b2-020": {
+  "ans": "a",
+  "how": "rule",
+  "src": "grammar rule (Cambridge/English Grammar Today; Cambridge not fetchable, 403)",
+  "evidence": "the Netherlands takes 'the'",
+  "note": ""
+ },
+ "en-gram-b2-021": {
+  "ans": "c",
+  "how": "rule",
+  "src": "grammar rule (Cambridge/English Grammar Today; Cambridge not fetchable, 403)",
+  "evidence": "little + uncountable (time), negative sense; 'a few' not with uncountable",
+  "note": ""
+ },
+ "en-gram-b2-022": {
+  "ans": "c",
+  "how": "rule",
+  "src": "grammar rule (Cambridge/English Grammar Today; Cambridge not fetchable, 403)",
+  "evidence": "few + countable, negative sense (hall almost empty)",
+  "note": ""
+ },
+ "en-gram-b2-023": {
+  "ans": "a",
+  "how": "rule",
+  "src": "grammar rule (Cambridge/English Grammar Today; Cambridge not fetchable, 403)",
+  "evidence": "twice as + adj + as",
+  "note": ""
+ },
+ "en-gram-b2-024": {
+  "ans": "d",
+  "how": "rule",
+  "src": "grammar rule (Cambridge/English Grammar Today; Cambridge not fetchable, 403)",
+  "evidence": "comparative and comparative",
+  "note": ""
+ },
+ "en-gram-b2-025": {
+  "ans": "c",
+  "how": "rule",
+  "src": "grammar rule (Cambridge/English Grammar Today; Cambridge not fetchable, 403)",
+  "evidence": "look forward to + -ing",
+  "note": ""
+ },
+ "en-gram-b2-026": {
+  "ans": "b",
+  "how": "rule",
+  "src": "grammar rule (Cambridge/English Grammar Today; Cambridge not fetchable, 403)",
+  "evidence": "remember + to-infinitive for a future duty",
+  "note": ""
+ }
+}

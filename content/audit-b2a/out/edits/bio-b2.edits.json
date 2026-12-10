@@ -1,0 +1,47 @@
+{
+ "bio-b2-002": {
+  "changed": [
+   "why"
+  ],
+  "note": "Opravené vecne chybné vysvetlenie (krížová kosť a kostrč)."
+ },
+ "bio-b2-007": {
+  "changed": [
+   "opts",
+   "why"
+  ],
+  "note": "Doplnené zvratné „sa“ pri „splošťuje“ v možnostiach aj vo vysvetlení."
+ },
+ "bio-b2-019": {
+  "changed": [
+   "q"
+  ],
+  "note": "„Byľ“ nahradená bežnejším pojmom „stonka“."
+ },
+ "bio-b2-032": {
+  "changed": [
+   "diff",
+   "opts"
+  ],
+  "note": "Vierohodnejšie dištraktory, presnejšia správna možnosť (nie „všetky podmienky“); diff znížený na 2, keďže pojem kontrolného pokusu je základný."
+ },
+ "bio-b2-035": {
+  "changed": [
+   "diff",
+   "opts"
+  ],
+  "note": "Dištraktor d nahradený vierohodným s mozgom v reflexnom oblúku (text ho vylučuje); poradie je v texte priamo opísané, preto diff 2."
+ },
+ "bio-b2-038": {
+  "changed": [
+   "opts"
+  ],
+  "note": "Vyrovnaná dĺžka a štýl možností."
+ },
+ "bio-b2-039": {
+  "changed": [
+   "q"
+  ],
+  "note": "„According to the text“ zmenené na „Based on the text“, keďže ide o vyvodenie záveru."
+ }
+}

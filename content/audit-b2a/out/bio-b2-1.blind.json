@@ -1,0 +1,275 @@
+{
+ "bio-b2-001": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Triceps_brachii_muscle",
+  "evidence": "The triceps is the antagonist of the biceps; extends the elbow",
+  "note": ""
+ },
+ "bio-b2-002": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Cervical_vertebrae",
+  "evidence": "There are seven cervical vertebrae",
+  "note": ""
+ },
+ "bio-b2-003": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Ribosome",
+  "evidence": "Ribosomes translate mRNA to synthesize proteins",
+  "note": ""
+ },
+ "bio-b2-004": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Epithelium",
+  "evidence": "Epithelium lines the surfaces of the skin and the digestive tract",
+  "note": ""
+ },
+ "bio-b2-005": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Mitral_valve",
+  "evidence": "The mitral (bicuspid) valve lies between left atrium and left ventricle",
+  "note": ""
+ },
+ "bio-b2-006": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Pulmonary_vein",
+  "evidence": "Pulmonary veins carry oxygenated blood from lungs to left atrium",
+  "note": ""
+ },
+ "bio-b2-007": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://www.jove.com/v/15697",
+  "evidence": "diaphragm contracts and flattens, thoracic volume increases",
+  "note": ""
+ },
+ "bio-b2-008": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Pepsin",
+  "evidence": "Pepsin is an endopeptidase that breaks down proteins in the stomach",
+  "note": ""
+ },
+ "bio-b2-009": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Urethra",
+  "evidence": "urethra conveys urine from bladder out of the body",
+  "note": ""
+ },
+ "bio-b2-010": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Cone_cell",
+  "evidence": "Cones function in relatively bright light and give color vision",
+  "note": ""
+ },
+ "bio-b2-011": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Near-sightedness",
+  "evidence": "light focuses in front of the retina",
+  "note": ""
+ },
+ "bio-b2-012": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Pituitary_gland",
+  "evidence": "pituitary at the base of the brain, controls other endocrine glands",
+  "note": ""
+ },
+ "bio-b2-013": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Uterus",
+  "evidence": "fetus develops in the uterus",
+  "note": ""
+ },
+ "bio-b2-014": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Virus",
+  "evidence": "viruses replicate only inside living cells of other organisms; not cellular",
+  "note": ""
+ },
+ "bio-b2-015": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/XY_sex-determination_system",
+  "evidence": "males have XY",
+  "note": ""
+ },
+ "bio-b2-016": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "Aa x Aa -> AA,Aa,aA,aa; aa=1/4=25 %",
+  "note": ""
+ },
+ "bio-b2-017": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Parasitism",
+  "evidence": "ticks are blood-feeding ectoparasites",
+  "note": ""
+ },
+ "bio-b2-018": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://is.muni.cz/el/sci/podzim2020/Bi1180/um/morfologie_7b_gyneceum_oplozeni.pdf",
+  "evidence": "semenník alebo celý pestík na plod (ovary becomes fruit)",
+  "note": "semenník = ovary v SK botanike; peľnica je časť tyčinky"
+ },
+ "bio-b2-019": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Xylem",
+  "evidence": "Xylem transports water and soluble mineral nutrients from roots to the rest of the plant",
+  "note": ""
+ },
+ "bio-b2-020": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Tick",
+  "evidence": "Ticks are arachnids",
+  "note": ""
+ },
+ "bio-b2-021": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Fish_anatomy",
+  "evidence": "fish heart has two chambers: one atrium, one ventricle",
+  "note": ""
+ },
+ "bio-b2-022": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://www.nhs.uk/conditions/nosebleed/treatment/",
+  "evidence": "sit down, lean forward, pinch nose 10 to 15 minutes",
+  "note": "možnosť a je jediná správna; a pri 10 min je v súlade s Red Cross/healthdirect"
+ },
+ "bio-b2-023": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://www.nhs.uk/conditions/first-aid/recovery-position/",
+  "evidence": "recovery position for unconscious, breathing person",
+  "note": "po úraze chrbtice/zranení sa nepoužíva, tu nie"
+ },
+ "bio-b2-024": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node",
+  "evidence": "72/(1.8*1.8)=22.2222 -> 22,2",
+  "note": ""
+ },
+ "bio-b2-025": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Nicotine",
+  "evidence": "Nicotine is the addictive component of tobacco",
+  "note": ""
+ },
+ "bio-b2-026": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Vein",
+  "evidence": "Veins have valves that prevent backflow of blood",
+  "note": ""
+ },
+ "bio-b2-027": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Intestinal_villus",
+  "evidence": "villi increase the surface area for absorption",
+  "note": ""
+ },
+ "bio-b2-028": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Cellular_respiration",
+  "evidence": "cellular respiration releases energy from glucose",
+  "note": ""
+ },
+ "bio-b2-029": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Root_hair",
+  "evidence": "Root hairs absorb water and minerals from soil",
+  "note": ""
+ },
+ "bio-b2-030": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Central_nervous_system",
+  "evidence": "CNS consists of the brain and spinal cord",
+  "note": ""
+ },
+ "bio-b2-031": {
+  "ans": "a",
+  "how": "source",
+  "src": "passage",
+  "evidence": "A (moist, 20 °C) 9; B (moist, 5 °C) 1; C (dry, 20 °C) 0",
+  "note": ""
+ },
+ "bio-b2-032": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage",
+  "evidence": "A has moisture and warmth = control; all test jars differ from A in one condition",
+  "note": ""
+ },
+ "bio-b2-033": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage",
+  "evidence": "Light was the same (all on windowsill); light not varied",
+  "note": ""
+ },
+ "bio-b2-034": {
+  "ans": "b",
+  "how": "source",
+  "src": "passage",
+  "evidence": "signál sa okamžite prepojí na motorický neurón [v mieche]... Mozog sa dozvie neskôr",
+  "note": ""
+ },
+ "bio-b2-035": {
+  "ans": "c",
+  "how": "source",
+  "src": "passage",
+  "evidence": "receptor, senzitívny neurón, miecha, motorický neurón, sval",
+  "note": ""
+ },
+ "bio-b2-036": {
+  "ans": "b",
+  "how": "source",
+  "src": "passage",
+  "evidence": "rýchla, nechcená odpoveď organizmu sa nazýva reflex; blink on dust",
+  "note": ""
+ },
+ "bio-b2-037": {
+  "ans": "b",
+  "how": "source",
+  "src": "passage",
+  "evidence": "waste in it is more concentrated, which makes it darker",
+  "note": ""
+ },
+ "bio-b2-038": {
+  "ans": "d",
+  "how": "source",
+  "src": "passage",
+  "evidence": "the blood becomes more concentrated (less water per dissolved substance)",
+  "note": ""
+ },
+ "bio-b2-039": {
+  "ans": "a",
+  "how": "source",
+  "src": "passage",
+  "evidence": "After the runner drinks enough water, his urine becomes pale again",
+  "note": ""
+ }
+}

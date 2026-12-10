@@ -1,0 +1,188 @@
+[
+ {
+  "id": "real-b2-004",
+  "current": {
+   "q": "Ktorý živočích sa podľa textu vyskytuje iba v Tatrách?",
+   "opts": [
+    "Svišť vrchovský",
+    "Medveď hnedý karpatský",
+    "Kamzík tatranský",
+    "Rys ostrovid"
+   ],
+   "a": "c",
+   "diff": 1,
+   "why": "Text výslovne uvádza, že kamzík tatranský sa vyskytuje iba v Tatrách.",
+   "passage": "Tatranský národný park, skrátene TANAP, vznikol v roku 1949 a je najstarším národným parkom na Slovensku. Rozprestiera sa v najvyššom pohorí Karpát pri hranici s Poľskom. Na poľskej strane Tatier leží Tatrzański Park Narodowy, a tak spolu tvoria jedno prírodné územie rozdelené štátnou hranicou. Žije tu množstvo vzácnych živočíchov, napríklad svište, medvede a kamzíky, pričom kamzík tatranský sa vyskytuje iba v Tatrách. Ochrancovia prírody preto prísne obmedzujú pohyb turistov mimo vyznačených chodníkov, aby sa zvieratá nerušili."
+  },
+  "issues": [
+   {
+    "type": "ambiguous",
+    "sev": 1,
+    "note": "Svišť vrchovský (Marmota marmota latirostris) je tiež tatranský endemit, takže znalý žiak môže váhať; text výslovne hovorí iba o kamzíkovi tatranskom.",
+    "fix": "Nahradiť dištraktor Svišť vrchovský napr. Jeleň lesný."
+   }
+  ]
+ },
+ {
+  "id": "real-b2-006",
+  "current": {
+   "q": "Ktoré tvrdenie o TANAP vyplýva z textu?",
+   "opts": [
+    "Svište žijú iba na slovenskej strane Tatier",
+    "Pred rokom 1949 nebol na Slovensku vyhlásený žiadny národný park",
+    "Turisti smú vstupovať iba mimo vyznačených chodníkov",
+    "Medvede sa vyskytujú iba v Tatrách"
+   ],
+   "a": "b",
+   "diff": 3,
+   "why": "TANAP vznikol v roku 1949 ako najstarší národný park na Slovensku, teda skôr žiadny nebol. Ostatné tvrdenia text nepotvrdzuje alebo ho popierajú.",
+   "passage": "Tatranský národný park, skrátene TANAP, vznikol v roku 1949 a je najstarším národným parkom na Slovensku. Rozprestiera sa v najvyššom pohorí Karpát pri hranici s Poľskom. Na poľskej strane Tatier leží Tatrzański Park Narodowy, a tak spolu tvoria jedno prírodné územie rozdelené štátnou hranicou. Žije tu množstvo vzácnych živočíchov, napríklad svište, medvede a kamzíky, pričom kamzík tatranský sa vyskytuje iba v Tatrách. Ochrancovia prírody preto prísne obmedzujú pohyb turistov mimo vyznačených chodníkov, aby sa zvieratá nerušili."
+  },
+  "issues": [
+   {
+    "type": "length_bias",
+    "sev": 1,
+    "note": "Správna odpoveď je výrazne najdlhšia – vyrovnaj dĺžku/štýl možností.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "real-b2-014",
+  "current": {
+   "q": "Ktorá z uvedených obcí je vďaka svojmu drevenému artikulárnemu kostolu súčasťou lokality UNESCO Drevené kostoly v slovenskej časti karpatského oblúka?",
+   "opts": [
+    "Terchová",
+    "Podolínec",
+    "Svätý Jur",
+    "Hronsek"
+   ],
+   "a": "d",
+   "diff": 3,
+   "why": "Artikulárny kostol v Hronseku je jedným z ôsmich drevených kostolov zapísaných do UNESCO; ostatné obce takú pamiatku v zozname nemajú."
+  },
+  "issues": [
+   {
+    "type": "level",
+    "sev": 1,
+    "note": "Hronsek (artikulárny kostol z 1726) je v UNESCO lokalite (8 lokalít, 2008) – kľúč správny, ale otázka je pre 14–15-ročných veľmi detailná regionálna znalosť.",
+    "fix": "Zvážiť zníženie na diff 2 alebo pridať nápovedu (stredné Slovensko, okres Banská Bystrica)."
+   }
+  ]
+ },
+ {
+  "id": "real-b2-018",
+  "current": {
+   "q": "Ktoré mesto dalo názov dohode z 30. mája 1918, v ktorej sa predstavitelia amerických Slovákov a Čechov dohodli na spoločnom štáte so slovenskou samosprávou?",
+   "opts": [
+    "Cleveland",
+    "Chicago",
+    "Washington",
+    "Pittsburgh"
+   ],
+   "a": "d",
+   "diff": 3,
+   "why": "Ide o Pittsburghskú dohodu z roku 1918. Clevelandská dohoda z roku 1915 bola staršia a týkala sa iba spolupráce slovenských a českých spolkov."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Kľúč správny (30. 5. 1918, Pittsburgh). Vo why je neštandardný tvar Pittsburghskú; slovenský názov je Pittsburská dohoda.",
+    "fix": "why: Ide o Pittsburskú dohodu z roku 1918."
+   }
+  ]
+ },
+ {
+  "id": "real-b2-020",
+  "current": {
+   "q": "Ktorý výsledok reforiem z roku 1968 zostal v platnosti aj po nástupe normalizácie?",
+   "opts": [
+    "Zrušenie cenzúry tlače",
+    "Zavedenie viacstranického systému",
+    "Premena Československa na federáciu",
+    "Rehabilitácia obetí politických procesov"
+   ],
+   "a": "c",
+   "diff": 3,
+   "why": "Československo sa od 1. januára 1969 stalo federáciou dvoch republík. Ostatné zmeny normalizácia zrušila alebo obmedzila."
+  },
+  "issues": [
+   {
+    "type": "level",
+    "sev": 1,
+    "note": "Kľúč správny (federalizácia od 1. 1. 1969 prežila normalizáciu; cenzúra, rehabilitácie sa zvrátili; viacstranícky systém sa v 1968 nezaviedol). Abstraktná téma nad rámec bežného 9. ročníka.",
+    "fix": "Zvážiť diff 3 -> iný, konkrétnejší dištraktorový set; alebo ponechať ako náročnú."
+   }
+  ]
+ },
+ {
+  "id": "real-b2-023",
+  "current": {
+   "q": "V ktorej vinohradníckej oblasti Slovenska leží obec Malá Tŕňa?",
+   "opts": [
+    "Malokarpatská",
+    "Južnoslovenská",
+    "Nitrianska",
+    "Tokajská"
+   ],
+   "a": "d",
+   "diff": 3,
+   "why": "Malá Tŕňa leží v Slovenskej tokajskej vinohradníckej oblasti na juhovýchode Slovenska."
+  },
+  "issues": [
+   {
+    "type": "level",
+    "sev": 1,
+    "note": "Malá Tŕňa leží v Slovenskej tokajskej oblasti – kľúč správny, ale ide o veľmi úzku znalosť.",
+    "fix": "Zvážiť doplnenie kontextu (napr. vínna oblasť pri hranici s Maďarskom) alebo nahradiť známejšou obcou."
+   }
+  ]
+ },
+ {
+  "id": "real-b2-025",
+  "current": {
+   "q": "Kto je autorom opery Krútňava?",
+   "opts": [
+    "Ján Cikker",
+    "Eugen Suchoň",
+    "Ján Levoslav Bella",
+    "Alexander Moyzes"
+   ],
+   "a": "b",
+   "diff": 3,
+   "why": "Operu Krútňava (1949) skomponoval Eugen Suchoň. Cikker je autorom opery Juro Jánošík a Bella opery Kováč Wieland."
+  },
+  "issues": [
+   {
+    "type": "level",
+    "sev": 1,
+    "note": "Krútňava (1949) je Suchoňova opera – kľúč správny, ale poznať operných skladateľov je pre 14–15-ročných náročné.",
+    "fix": "Zvážiť zníženie náročnosti alebo pridať kontext (prvá slovenská národná opera 20. storočia)."
+   }
+  ]
+ },
+ {
+  "id": "real-b2-030",
+  "current": {
+   "q": "Which architect, born in Banská Bystrica, designed the Park Hotel in Shanghai?",
+   "opts": [
+    "Dušan Jurkovič",
+    "Emil Belluš",
+    "Jože Plečnik",
+    "László Hudec"
+   ],
+   "a": "d",
+   "diff": 3,
+   "why": "László (Ladislav) Hudec was born in Banská Bystrica and worked in Shanghai, where he designed the Park Hotel."
+  },
+  "issues": [
+   {
+    "type": "level",
+    "sev": 1,
+    "note": "Hudec sa narodil v Banskej Bystrici (1893) a navrhol Park Hotel v Šanghaji (dokončený 1934); kľúč správny, no téma je nad bežný učebnicový rozsah. Hudec je opisovaný ako maďarsko-slovenský architekt.",
+    "fix": "Ponechať, prípadne zvýšiť diff alebo pridať nápovedu."
+   }
+  ]
+ }
+]

@@ -1,0 +1,163 @@
+[
+ {
+  "id": "en-gram-b2-007",
+  "current": {
+   "q": "Complete: She hates ...... what to do.",
+   "opts": [
+    "to be telling",
+    "telling",
+    "being told",
+    "told"
+   ],
+   "a": "c",
+   "diff": 3,
+   "why": "Hate is followed by a gerund; the passive gerund is \"being told\" (she is the person who is told)."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Why says hate is followed by a gerund, but hate also takes to-infinitive (hates to be told); the key is still the only grammatical option offered.",
+    "fix": "Why: \"Here the passive gerund being told is needed; to be telling and telling change the meaning/are ungrammatical.\""
+   }
+  ]
+ },
+ {
+  "id": "en-gram-b2-022",
+  "current": {
+   "q": "Complete: There were ...... people at the concert, so the hall was almost empty.",
+   "opts": [
+    "a few",
+    "few",
+    "little",
+    "a little"
+   ],
+   "a": "b",
+   "diff": 3,
+   "why": "\"Few\" (countable, negative meaning) = hardly any; \"a few\" would mean some."
+  },
+  "issues": [
+   {
+    "type": "level",
+    "sev": 1,
+    "note": "few vs a few is a B1 contrast; diff 3 is too high.",
+    "fix": "Set diff to 2."
+   }
+  ]
+ },
+ {
+  "id": "en-gram-b2-030",
+  "current": {
+   "q": "Complete: They do not allow us ...... phones in class.",
+   "opts": [
+    "use",
+    "to use",
+    "using",
+    "for use"
+   ],
+   "a": "b",
+   "diff": 3,
+   "why": "\"Allow somebody to do something\" - the to-infinitive follows the object."
+  },
+  "issues": [
+   {
+    "type": "level",
+    "sev": 1,
+    "note": "allow somebody to do is A2-B1, too easy for diff 3.",
+    "fix": "Set diff to 2."
+   }
+  ]
+ },
+ {
+  "id": "en-gram-b2-038",
+  "current": {
+   "q": "Complete: Hardly had she sat down ...... the phone rang.",
+   "opts": [
+    "than",
+    "when",
+    "that",
+    "then"
+   ],
+   "a": "b",
+   "diff": 3,
+   "why": "\"Hardly ... when\" is the correct pair; \"than\" is used with \"no sooner\"."
+  },
+  "issues": [
+   {
+    "type": "ambiguous",
+    "sev": 1,
+    "note": "Distractor \"than\" is listed by Merriam-Webster (hardly ... than), though Oxford, Dictionary.com and AHD say use \"when\"; key is standard but not unanimous.",
+    "fix": "Keep; optionally replace \"than\" with \"while\" or \"as\"."
+   }
+  ]
+ },
+ {
+  "id": "en-gram-b2-040",
+  "current": {
+   "q": "Complete: ...... tired, he finished the race.",
+   "opts": [
+    "Despite of being",
+    "Although being",
+    "In spite he was",
+    "Despite being"
+   ],
+   "a": "d",
+   "diff": 3,
+   "why": "\"Despite\" is followed by a noun or gerund and is never used with \"of\"."
+  },
+  "issues": [
+   {
+    "type": "ambiguous",
+    "sev": 1,
+    "note": "\"Although being tired\" is attested (reduced concessive clause) and only judged awkward/borderline by British Council, so distractor b is not clearly wrong.",
+    "fix": "Replace b with \"Although of being\" or \"Despite he was\"."
+   }
+  ]
+ },
+ {
+  "id": "en-gram-b2-046",
+  "current": {
+   "q": "Complete: By next June, she ...... her studies.",
+   "opts": [
+    "will finish",
+    "will have finished",
+    "finishes",
+    "is finishing"
+   ],
+   "a": "b",
+   "diff": 3,
+   "why": "Future perfect: an action completed before a future point in time."
+  },
+  "issues": [
+   {
+    "type": "ambiguous",
+    "sev": 2,
+    "note": "\"By next June, she will finish her studies\" is natural English; \"will finish\" is also defensible, so the key is not unique.",
+    "fix": "Make future perfect necessary, e.g. \"By next June, she ...... her studies for five years.\" (will have been studying) or replace distractor \"will finish\" with \"will be finishing\"."
+   }
+  ]
+ },
+ {
+  "id": "en-gram-b2-049",
+  "current": {
+   "q": "Which sentence is NOT correct? (verb patterns)",
+   "opts": [
+    "He suggested to go swimming.",
+    "She enjoys cooking.",
+    "They decided to leave.",
+    "I am looking forward to meeting you."
+   ],
+   "a": "a",
+   "diff": 3,
+   "why": "\"Suggest\" is followed by a gerund (suggested going), not by the to-infinitive."
+  },
+  "issues": [
+   {
+    "type": "cosmetic",
+    "sev": 1,
+    "note": "Near-duplicate of en-gram-b2-011 (suggest + gerund tested twice).",
+    "fix": "Replace with a different verb pattern, e.g. \"He avoided to answer\"."
+   }
+  ]
+ }
+]

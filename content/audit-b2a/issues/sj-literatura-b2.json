@@ -1,0 +1,72 @@
+[
+ {
+  "id": "sj-literatura-b2-009",
+  "current": {
+   "q": "Ako otec zistil, že Lenka skrýva vysvedčenie?",
+   "opts": [
+    "videl papier cez okno kuchyne",
+    "povedala mu o ňom učiteľka",
+    "Lenka mu to povedala hneď na začiatku",
+    "všimol si, že drží ruky za chrbtom"
+   ],
+   "a": "d",
+   "diff": 2,
+   "why": "V poslednej replike otec uvádza, že Lenka celý čas držala ruky za chrbtom.",
+   "passage": "Kuchyňa. Otec lúpe zemiaky, dcéra Lenka stojí vo dverách.\nLENKA: (potichu, so skloneným pohľadom) Ocko, môžem sa niečo opýtať?\nOTEC: (nepozrie sa na ňu, lúpe ďalej) Pýtaj sa.\nLENKA: Čo by si povedal, keby si mal dcéru, ktorá nie je z matematiky najlepšia?\nOTEC: (odloží nôž a usmeje sa) Povedal by som, že vysvedčenie už máš za chrbtom a že mi ho treba ukázať.\nLENKA: (vytiahne papier spoza chrbta) Ako si to vedel?\nOTEC: Celý čas si držala ruky za chrbtom."
+  },
+  "issues": [
+   {
+    "type": "level",
+    "sev": 1,
+    "note": "Odpoveď je doslovne v poslednej replike; obtiažnosť 2 je nadhodnotená (skôr 1).",
+    "fix": "Zmeniť diff na 1."
+   }
+  ]
+ },
+ {
+  "id": "sj-literatura-b2-025",
+  "current": {
+   "q": "Ako sa nazýva dramatický žáner, v ktorom sa prelína tragické s komickým?",
+   "opts": [
+    "fraška",
+    "tragédia",
+    "komédia",
+    "tragikomédia"
+   ],
+   "a": "d",
+   "diff": 3,
+   "why": "Tragikomédia spája vážne a komické prvky v jednom diele."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "Správna odpoveď „tragikomédia“ je zloženie dvoch ďalších možností (tragédia, komédia) a zhoduje sa so slovným opisom v zadaní; diff 3 je nadhodnotená (skôr 1–2).",
+    "fix": "Zmeniť diff na 1–2; dištraktory nahradiť napr. melodráma, groteska, fraška."
+   }
+  ]
+ },
+ {
+  "id": "sj-literatura-b2-027",
+  "current": {
+   "q": "Ktorá veta obsahuje gradáciu (stupňovanie)?",
+   "opts": [
+    "Prišiel, sadol si, pozrel si ho a odišiel.",
+    "Ráno bolo chladné, poobedie teplé.",
+    "Bolo mu zle, veľmi zle, nesmierne zle.",
+    "Slnko sa smialo na celú dolinu."
+   ],
+   "a": "c",
+   "diff": 3,
+   "why": "Vo vete sa význam postupne stupňuje (zle – veľmi zle – nesmierne zle). Druhá veta je len výpočet dejov."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Vysvetlenie („Druhá veta je len výpočet dejov“) nesedí: výpočet dejov je 1. možnosť, 2. možnosť je kontrast (ráno chladné, poobedie teplé).",
+    "fix": "Opraviť why: „Prvá veta je len výpočet dejov, druhá je kontrast.“"
+   }
+  ]
+ }
+]

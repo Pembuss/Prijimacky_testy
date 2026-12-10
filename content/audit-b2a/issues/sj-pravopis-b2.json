@@ -1,0 +1,275 @@
+[
+ {
+  "id": "sj-pravopis-b2-001",
+  "current": {
+   "q": "Ktoré slovo v texte je napísané nesprávne?",
+   "opts": [
+    "Kamaráti",
+    "drevené",
+    "pochutili",
+    "bály"
+   ],
+   "a": "d",
+   "diff": 2,
+   "why": "Podmet tvorí chlapec a dievča (Tomáš a Mirka), preto sa príčastie zhoduje v mužskom rode životnom: báli, nie bály.",
+   "passage": "V sobotu sme sa vybrali na výlet do Slovenského raja. Chodník viedol popri potoku, cez drevené rebríky a úzke lavice. Kamaráti Tomáš a Mirka sa bály výšky, ale nakoniec zvládli aj najstrmší úsek. Na vrchole sme si pochutili na chlebe s maslom a pili sme čaj z termosky."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Kľúč d (báli) je správny. V texte je však „úzke lavice“ (lavice = lavičky); pri chodníku s rebríkmi v Slovenskom raji ide o lávky, text pôsobí nezmyselne.",
+    "fix": "V texte zameniť „úzke lavice“ za „úzke lávky“."
+   }
+  ]
+ },
+ {
+  "id": "sj-pravopis-b2-005",
+  "current": {
+   "q": "Prečo sa v texte píše „traja malí zákazníci“, a nie „traja malý zákazníci“?",
+   "opts": [
+    "Ide o mužský rod životný v nominatíve množného čísla, ktorý má koncovku -í.",
+    "Po dlhej slabike sa podľa rytmického zákona v koncovke vždy píše dlhé -í.",
+    "Prídavné mená vzoru pekný majú v množnom čísle všetkých rodov koncovku -í.",
+    "Slovo malí je v 5. páde množného čísla, v ktorom sa vždy píše koncovka -í."
+   ],
+   "a": "a",
+   "diff": 3,
+   "why": "Prídavné meno malý sa skloňuje podľa vzoru pekný; v nominatíve množného čísla mužského rodu životného má koncovku -í (malí zákazníci).",
+   "passage": "Pekár vstal skoro ráno, rozkrojil chlieb a rozhodol sa upiecť koláče. Po obede zazvonil zvonček a pred pekárňou čakali traja malí zákazníci."
+  },
+  "issues": [
+   {
+    "type": "hint",
+    "sev": 1,
+    "note": "Dištraktory b, c, d obsahujú absolútne tvrdenia (vždy, všetkých rodov, vždy), a preto sú ľahko vylúčiteľné; správna možnosť a je jediná vecne opatrná.",
+    "fix": "Dištraktory formulovať rovnako opatrne, napr. „Po dlhej slabike sa v koncovke zvyčajne píše dlhé -í.“, „Prídavné mená vzoru pekný majú v množnom čísle koncovku -í aj pri neživotných podstatných menách.“"
+   }
+  ]
+ },
+ {
+  "id": "sj-pravopis-b2-008",
+  "current": {
+   "q": "Ktoré slovo sa píše s y po spoluhláske b?",
+   "opts": [
+    "biskup",
+    "bicykel",
+    "bizón",
+    "obyvateľ"
+   ],
+   "a": "d",
+   "diff": 1,
+   "why": "Slovo obyvateľ patrí do rodiny vyjmenovaného slova byť (bývať); ostatné sú cudzie slová s i."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "PSP (po b: obýva, obyvateľ, bývať) kľúč potvrdzujú. Termín „vyjmenované slová“ je český; v slovenčine sa používa „vybrané slová“.",
+    "fix": "V why: „Slovo obyvateľ patrí do rodiny vybraného slova byť (bývať); ostatné sú cudzie slová s i.“"
+   }
+  ]
+ },
+ {
+  "id": "sj-pravopis-b2-009",
+  "current": {
+   "q": "V ktorom riadku sú všetky slová napísané správne?",
+   "opts": [
+    "pyšný, kopito, pytel, pýtať sa",
+    "pyšný, kopyto, pytel, pýtať sa",
+    "pišný, kopyto, pytel, pýtať sa",
+    "pyšný, kopyto, pitel, pýtať sa"
+   ],
+   "a": "b",
+   "diff": 2,
+   "why": "Po spoluhláske p sa v týchto slovách píše y: pyšný, kopyto, pytel, pýtať sa."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 2,
+    "note": "Zoznam vybraných slov po p v PSP (2000) obsahuje pytliak, kopyto, pýtať sa, pyšný, ale nie pytel; pytel je český tvar (slovenské slovo je vrece, vak), takže správna možnosť b obsahuje slovo, ktoré nie je v slovenskom zozname.",
+    "fix": "Slovo pytel nahradiť slovom z PSP, napr. pytliak, a upraviť why: „pyšný, kopyto, pytliak, pýtať sa“ (možnosť d: pitliak)."
+   },
+   {
+    "type": "DIRECTIVE",
+    "sev": 3,
+    "note": "ROZHODNUTIE: slovo „pytel“ je český tvar – nahraď ho slovom „pytliak“ vo všetkých možnostiach (nesprávna verzia: „pitliak“) a uprav `why`.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "sj-pravopis-b2-010",
+  "current": {
+   "q": "Ktoré slovo sa píše s y po spoluhláske v?",
+   "opts": [
+    "vydra",
+    "vidlica",
+    "víťaz",
+    "vitamín"
+   ],
+   "a": "a",
+   "diff": 2,
+   "why": "Vydra patrí medzi vyjmenované slová po v; vidlica, víťaz a vitamín sa píšu s i."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Kľúč a je správny (PSP: po v – vydra). Why používa český termín „vyjmenované slová“; v slovenčine „vybrané slová“.",
+    "fix": "V why: „Vydra patrí medzi vybrané slová po v; vidlica, víťaz a vitamín sa píšu s i.“"
+   }
+  ]
+ },
+ {
+  "id": "sj-pravopis-b2-016",
+  "current": {
+   "q": "Ktorá veta je napísaná správne?",
+   "opts": [
+    "Do Košíc cestovala s mnou.",
+    "Do Košíc cestovala zo mnou.",
+    "Do Košíc cestovala vo mnou.",
+    "Do Košíc cestovala so mnou."
+   ],
+   "a": "d",
+   "diff": 3,
+   "why": "Pred zámenom mnou sa predložka s vždy píše so (so mnou)."
+  },
+  "issues": [
+   {
+    "type": "level",
+    "sev": 1,
+    "note": "PSP (kap. o spodobe) výslovne uvádza so mnou; kľúč je správny, ale ide o veľmi frekventovaný a bežne zvládaný tvar, ktorý nezodpovedá obtiažnosti 3 (zámer 40 %).",
+    "fix": "Zmeniť diff na 2."
+   }
+  ]
+ },
+ {
+  "id": "sj-pravopis-b2-018",
+  "current": {
+   "q": "Ktorý zápis čísla 125 slovom je správny?",
+   "opts": [
+    "sto dvadsať a päť",
+    "sto a dvadsaťpäť",
+    "sto dvadsaťpäť",
+    "sto dvadsaťpät"
+   ],
+   "a": "c",
+   "diff": 3,
+   "why": "Zložené číslovky 21 – 99 sa píšu spolu (dvadsaťpäť), stovky a tisícky zvlášť od nich (sto dvadsaťpäť)."
+  },
+  "issues": [
+   {
+    "type": "wrong_key",
+    "sev": 3,
+    "note": "PSP (2000, písanie čísloviek): základné číslovky sa píšu dovedna (stojeden, sedemstodvadsať, tisícpäť); oddeľovanie je dovolené len v zložitých prípadoch. Základný zápis čísla 125 je stodvadsaťpäť, ktorý nie je medzi možnosťami, a why („stovky zvlášť“) učí nepravdivé pravidlo.",
+    "fix": "Možnosti: a) sto dvadsať päť, b) sto a dvadsaťpäť, c) stodvadsaťpäť, d) stodvadsaťpät; správne c. Why: „Základné číslovky sa píšu dovedna: stodvadsaťpäť (zložité čísla možno pre prehľadnosť rozdeliť).“"
+   },
+   {
+    "type": "DIRECTIVE",
+    "sev": 3,
+    "note": "ROZHODNUTIE (overené: PSP – základné číslovky sa píšu dovedna, stovky aj desiatky): správny zápis čísla 125 je „stodvadsaťpäť“. Prepíš možnosti: stodvadsaťpäť (správna), sto dvadsaťpäť, sto a dvadsaťpäť, stodvadsaťpät (všetky ostatné nesprávne podľa PSP; „sto dvadsaťpäť“ je dovolené len pri zložitých číslach na zvýšenie prehľadnosti – v zadaní preto napíš ‚základný (neskloňovaný) zápis čísla slovom‘). Prepíš `why`: „Základné číslovky sa píšu dovedna: stodvadsaťpäť.“ Nastav správny index `a`.",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "sj-pravopis-b2-021",
+  "current": {
+   "q": "Ktorá veta je interpunkčne správna?",
+   "opts": [
+    "Povedal že príde, a odišiel.",
+    "Povedal, že príde a odišiel.",
+    "Povedal, že príde, a odišiel.",
+    "Povedal že príde a odišiel."
+   ],
+   "a": "c",
+   "diff": 3,
+   "why": "Vedľajšia veta (že príde) sa uzatvára čiarkou aj pred spojkou a, ktorá spája s ňou nadväzujúcu hlavnú vetu."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Kľúč c potvrdzuje PSP: čiarka sa za vsunutou vedľajšou vetou píše aj pred spojkou a pripájajúcou ďalšiu hlavnú vetu (Rozkázal, aby mu priviedli koňa, a vydal povely). Znenie why je však nepresné, lebo spojka a nepripája hlavnú vetu k vedľajšej, ale k hlavnej vete Povedal.",
+    "fix": "Why: „Vsunutá vedľajšia veta (že príde) sa uzatvára čiarkou aj vtedy, keď po nej nasleduje spojka a pripájajúca ďalšiu hlavnú vetu (odišiel).“"
+   }
+  ]
+ },
+ {
+  "id": "sj-pravopis-b2-022",
+  "current": {
+   "q": "Ktoré podstatné meno sa skloňuje podľa vzoru srdce?",
+   "opts": [
+    "okno",
+    "slnce",
+    "dievča",
+    "vysvedčenie"
+   ],
+   "a": "b",
+   "diff": 2,
+   "why": "Slnce (slnca, slncu…) sa skloňuje podľa vzoru srdce; okno podľa mesto, dievča podľa dievča, vysvedčenie podľa vysvedčenie."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 2,
+    "note": "Slnce je v súčasnej slovenčine básnický variant (štandardné je slnko, vzor mesto; vzor srdce patrí slnce len formálne). Žiak, ktorý pozná iba slnko, môže zvoliť zle alebo váhať.",
+    "fix": "Možnosť slnce nahradiť bežným slovom vzoru srdce, napr. vajce, pole alebo more, a upraviť why."
+   },
+   {
+    "type": "DIRECTIVE",
+    "sev": 3,
+    "note": "ROZHODNUTIE: nahraď slovo „slnce“ bežným slovom vzoru srdce (napr. „vajce“ alebo „more“); uprav `why` aj správnu možnosť; ostatné možnosti musia byť zjavne z iných vzorov (okno – mesto, dievča – dievča, vysvedčenie – vysvedčenie).",
+    "fix": ""
+   }
+  ]
+ },
+ {
+  "id": "sj-pravopis-b2-023",
+  "current": {
+   "q": "Aký je genitív množného čísla slova mesto?",
+   "opts": [
+    "mestov",
+    "miesta",
+    "mestí",
+    "miest"
+   ],
+   "a": "d",
+   "diff": 2,
+   "why": "Vzor mesto má v genitíve množného čísla nulovú koncovku s dlžňom: miest."
+  },
+  "issues": [
+   {
+    "type": "bad_stem",
+    "sev": 1,
+    "note": "Kľúč miest je správny. Why je jazykovo chybné: „nulovou koncovkou s dlžňom“ (slovo dlžeň neexistuje); nejde o dĺžeň, ale o striedanie e/ie v koreni.",
+    "fix": "Why: „Vzor mesto má v genitíve množného čísla nulovú koncovku a v koreni sa mení e na ie: mesto – miest.“"
+   }
+  ]
+ },
+ {
+  "id": "sj-pravopis-b2-027",
+  "current": {
+   "q": "Aký druh zámena je slovo „ktorú“ vo vete „Kniha, ktorú som čítal, bola napínavá“?",
+   "opts": [
+    "opytovacie zámeno",
+    "neurčité zámeno",
+    "vzťažné zámeno",
+    "ukazovacie zámeno"
+   ],
+   "a": "c",
+   "diff": 3,
+   "why": "Zámeno ktorú nadväzuje na slovo kniha a uvádza vedľajšiu vetu, ide o vzťažné zámeno."
+  },
+  "issues": [
+   {
+    "type": "level",
+    "sev": 1,
+    "note": "Rozlíšenie vzťažného a opytovacieho zámena v jednoduchej vete je štandardná učivo 7.-8. ročníka a nezodpovedá obtiažnosti 3.",
+    "fix": "Zmeniť diff na 2."
+   }
+  ]
+ }
+]

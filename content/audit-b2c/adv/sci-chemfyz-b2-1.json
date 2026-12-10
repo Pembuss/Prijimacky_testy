@@ -1,0 +1,103 @@
+{
+ "pack": "sci-chemfyz-b2-1",
+ "passages": {
+  "sci-chemfyz-b2:p1": "Žiak vložil do banky 5 g jedlej sódy (hydrogenuhličitanu sodného) a nalial 50 ml octu, čo je roztok kyseliny octovej. Na hrdlo banky hneď nasadil balón. Zmes zašumela, vznikali bublinky a balón sa nafúkol. Žiak položil banku s balónom na váhu a zistil, že pred pokusom aj po ňom ukazovala rovnakú hmotnosť. Potom plyn z balóna pustil na horiacu sviečku a plameň zhasol.",
+  "sci-chemfyz-b2:p2": "A student heated crushed ice in a beaker and recorded the temperature every minute. At first the temperature rose from −10 °C to 0 °C. Then it stayed at 0 °C for six minutes while the ice melted, although the burner kept heating. When all the ice had melted, the temperature rose again until it reached 100 °C. There it stayed constant while the water boiled.",
+  "sci-chemfyz-b2:p3": "Žiačka zapojila do obvodu zdroj napätia 6 V, rezistor s odporom 12 Ω a ampérmeter. Ampérmeter ukázal prúd 0,5 A. Potom zapojila za prvý rezistor ďalší rezistor s odporom 12 Ω tak, že boli v obvode za sebou. Napätie zdroja ostalo rovnaké."
+ },
+ "questions": [
+  {
+   "id": "sci-chemfyz-b2-003",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "sci-chemfyz-b2:p1",
+   "q": "Čo vyplýva zo zhasnutia plameňa o plyne z balóna?",
+   "opts": [
+    "Podporuje horenie ako kyslík.",
+    "Je horľavý ako vodík.",
+    "Je to vodná para.",
+    "Nepodporuje horenie."
+   ],
+   "correct": "d",
+   "why": "Plyn zhasil plameň, teda nepodporuje horenie; vzniká oxid uhličitý."
+  },
+  {
+   "id": "sci-chemfyz-b2-004",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 2,
+   "pid": "sci-chemfyz-b2:p2",
+   "q": "Why did the temperature stay at 0 °C for six minutes?",
+   "opts": [
+    "The burner was not giving out any heat at that time.",
+    "The heat melts the ice instead of warming it.",
+    "The thermometer could not measure above 0 °C.",
+    "The ice stopped absorbing heat because it was too cold."
+   ],
+   "correct": "b",
+   "why": "During melting, the supplied energy changes the state of the water, so the temperature stays constant."
+  },
+  {
+   "id": "sci-chemfyz-b2-008",
+   "cat": "sci",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "sci-chemfyz-b2:p3",
+   "q": "Aké napätie bude na prvom rezistore po zapojení druhého rezistora?",
+   "opts": [
+    "6 V",
+    "1,5 V",
+    "3 V",
+    "12 V"
+   ],
+   "correct": "c",
+   "why": "Prúd je 0,25 A, takže U = 0,25 A · 12 Ω = 3 V; napätie zdroja sa delí na dva rovnaké rezistory."
+  },
+  {
+   "id": "sci-chemfyz-b2-032",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 3,
+   "q": "A man pushes a box along a floor with a force of 80 N. The box moves 15 m in the direction of the force. How much work does he do?",
+   "opts": [
+    "95 J",
+    "5.3 J",
+    "1 200 J",
+    "1 200 W"
+   ],
+   "correct": "c",
+   "why": "W = F · s = 80 N · 15 m = 1 200 J. Dividing F by s or adding the numbers is wrong, and watts are the unit of power."
+  },
+  {
+   "id": "sci-chemfyz-b2-033",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 3,
+   "q": "A force of 60 N acts evenly and at right angles on an area of 20 cm². What is the pressure?",
+   "opts": [
+    "3 kPa",
+    "300 Pa",
+    "30 kPa",
+    "3 Pa"
+   ],
+   "correct": "c",
+   "why": "20 cm² = 0.002 m², so p = F ÷ S = 60 N ÷ 0.002 m² = 30 000 Pa = 30 kPa. The other values come from mistakes in converting cm² to m²."
+  },
+  {
+   "id": "sci-chemfyz-b2-034",
+   "cat": "sci",
+   "lang": "en",
+   "diff": 3,
+   "q": "A resistor is connected to a 9 V battery and the ammeter shows a current of 0.3 A. What is the resistance of the resistor?",
+   "opts": [
+    "30 Ω",
+    "2.7 Ω",
+    "3 Ω",
+    "0.03 Ω"
+   ],
+   "correct": "a",
+   "why": "R = U ÷ I = 9 V ÷ 0.3 A = 30 Ω. Multiplying U by I gives power, not resistance."
+  }
+ ]
+}

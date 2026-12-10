@@ -1,0 +1,275 @@
+{
+ "civ-b2-001": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://www.zakonypreludi.sk/zz/1992-460",
+  "evidence": "Čl. 102(1)(g): vymenúva a odvoláva predsedu a ostatných členov vlády Slovenskej republiky",
+  "note": ""
+ },
+ "civ-b2-002": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://www.zakonypreludi.sk/zz/1992-460",
+  "evidence": "Čl. 102(1)(m): môže na návrh vlády SR nariadiť mobilizáciu ozbrojených síl, vyhlásiť vojnový stav",
+  "note": "Pozn.: NR SR rozhoduje o vypovedaní vojny (čl. 86); otázka sa pýta na vojnový stav, preto prezident."
+ },
+ "civ-b2-003": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Convention_on_the_Rights_of_the_Child",
+  "evidence": "any human being under the age of eighteen, unless the age of majority is attained earlier under national legislation",
+  "note": ""
+ },
+ "civ-b2-004": {
+  "ans": "c",
+  "how": "source",
+  "src": "search summary: e-justice.europa.eu/topics/legislation-and-case-law/national-legislation/sk_sk, zákon 400/2015",
+  "evidence": "Ústava a zákony na vrchole, nariadenia vlády pod zákonmi, VZN obcí najnižšie",
+  "note": "Zhrnutie výsledkov vyhľadávania, nie doslovný citát."
+ },
+ "civ-b2-005": {
+  "ans": "d",
+  "how": "source",
+  "src": "search summary: nku.gov.sk publications, Ústava čl. 60",
+  "evidence": "NKÚ kontroluje hospodárenie s rozpočtovými prostriedkami, štátnym majetkom a majetkovými právami",
+  "note": ""
+ },
+ "civ-b2-006": {
+  "ans": "b",
+  "how": "source",
+  "src": "search summary of slov-lex/najpravo (zákon 36/2005)",
+  "evidence": "plnú spôsobilosť na uzavretie manželstva nadobúda osoba dovŕšením 18 rokov; od 16 rokov len s povolením súdu",
+  "note": ""
+ },
+ "civ-b2-007": {
+  "ans": "c",
+  "how": "source",
+  "src": "search summary: slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_dane",
+  "evidence": "priame dane sa platia z príjmu; nepriame (DPH, spotrebné) pri kúpe tovaru",
+  "note": ""
+ },
+ "civ-b2-008": {
+  "ans": "a",
+  "how": "computed",
+  "src": "arithmetic",
+  "evidence": "2400-2650 = -250",
+  "note": ""
+ },
+ "civ-b2-009": {
+  "ans": "a",
+  "how": "source",
+  "src": "search summary: zákon 455/1991 (lewik.org, zakonypreludi.sk)",
+  "evidence": "živnostník = fyzická osoba podnikajúca na základe živnostenského oprávnenia",
+  "note": "Doslovná definícia zo slovenského znenia nebola priamo zobrazená."
+ },
+ "civ-b2-010": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://sk.wikipedia.org/wiki/Dezinformácia",
+  "evidence": "nepravdivá, zavádzajúca alebo manipulatívne podaná informácia, ktorá je zámerne vytvorená",
+  "note": ""
+ },
+ "civ-b2-011": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Child_grooming",
+  "evidence": "befriending a child on the Internet, in preparation for future sexual abuse",
+  "note": ""
+ },
+ "civ-b2-012": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/HTTPS",
+  "evidence": "HTTPS encrypts all message contents",
+  "note": ""
+ },
+ "civ-b2-013": {
+  "ans": "d",
+  "how": "source",
+  "src": "search summary: commission.europa.eu/law/law-making-process/planning-and-proposing-law_sk",
+  "evidence": "Európska komisia navrhuje nové právne predpisy",
+  "note": ""
+ },
+ "civ-b2-014": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/European_Economic_Community",
+  "evidence": "Belgium, France, Italy, Luxembourg, the Netherlands, and West Germany",
+  "note": ""
+ },
+ "civ-b2-015": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Schengen_Area",
+  "evidence": "Group of European states without mutual border controls",
+  "note": ""
+ },
+ "civ-b2-016": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/United_Nations_Security_Council",
+  "evidence": "All five permanent members have veto power: China, France, Russia, UK, US",
+  "note": ""
+ },
+ "civ-b2-017": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Liberté,_égalité,_fraternité",
+  "evidence": "Liberté, égalité, fraternité; origins lie in the French Revolution",
+  "note": "Heslo bolo jedným z viacerých revolučných hesiel; v možnostiach jediné správne."
+ },
+ "civ-b2-018": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Mechanical_Turk",
+  "evidence": "Wolfgang von Kempelen built the Turk ... completed in early 1770",
+  "note": ""
+ },
+ "civ-b2-019": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Ninety-five_Theses",
+  "evidence": "protested the Church's sale of indulgences",
+  "note": ""
+ },
+ "civ-b2-020": {
+  "ans": "b",
+  "how": "rule",
+  "src": "",
+  "evidence": "",
+  "note": "logic from passage/stem"
+ },
+ "civ-b2-021": {
+  "ans": "c",
+  "how": "rule",
+  "src": "",
+  "evidence": "",
+  "note": "logic from passage/stem"
+ },
+ "civ-b2-022": {
+  "ans": "c",
+  "how": "rule",
+  "src": "",
+  "evidence": "",
+  "note": "logic from passage/stem"
+ },
+ "civ-b2-023": {
+  "ans": "b",
+  "how": "rule",
+  "src": "",
+  "evidence": "",
+  "note": "logic from passage/stem"
+ },
+ "civ-b2-024": {
+  "ans": "b",
+  "how": "rule",
+  "src": "",
+  "evidence": "",
+  "note": "logic from passage/stem"
+ },
+ "civ-b2-025": {
+  "ans": "a",
+  "how": "rule",
+  "src": "",
+  "evidence": "",
+  "note": "logic from passage/stem"
+ },
+ "civ-b2-026": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Flag_of_the_United_Nations",
+  "evidence": "light blue banner with white UN emblem: world map ... two crossed olive branches",
+  "note": ""
+ },
+ "civ-b2-027": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://www.unicef.org/child-rights-convention/convention-text-childrens-version",
+  "evidence": "Every child has the right to an education.",
+  "note": ""
+ },
+ "civ-b2-028": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://www.zakonypreludi.sk/zz/1992-460",
+  "evidence": "Čl. 125(1): Ústavný súd rozhoduje o súlade zákonov s ústavou",
+  "note": ""
+ },
+ "civ-b2-029": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Monopoly",
+  "evidence": "a market in which one person or company is the only supplier",
+  "note": ""
+ },
+ "civ-b2-030": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Interest",
+  "evidence": "payment from a borrower to a lender of an amount above repayment of the amount borrowed",
+  "note": ""
+ },
+ "civ-b2-031": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Patch_(computing)",
+  "evidence": "to fix bugs and security vulnerabilities",
+  "note": ""
+ },
+ "civ-b2-032": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Renaissance",
+  "evidence": "rediscovery and revival of the literary, philosophical, and artistic achievements of classical antiquity",
+  "note": "Začiatok: Taliansko, 14. storočie."
+ },
+ "civ-b2-033": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Isaac_Newton",
+  "evidence": "formulated the laws of motion and universal gravitation",
+  "note": ""
+ },
+ "civ-b2-034": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Industrial_Revolution",
+  "evidence": "Beginning in Great Britain around 1760",
+  "note": ""
+ },
+ "civ-b2-035": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Constitution",
+  "evidence": "fundamental principles or established precedents that constitute the legal basis of a polity",
+  "note": ""
+ },
+ "civ-b2-036": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Plagiarism",
+  "evidence": "representation of another person's language, thoughts, ideas, or expressions as one's own original work",
+  "note": ""
+ },
+ "civ-b2-037": {
+  "ans": "d",
+  "how": "rule",
+  "src": "",
+  "evidence": "",
+  "note": "logic from passage/stem"
+ },
+ "civ-b2-038": {
+  "ans": "c",
+  "how": "rule",
+  "src": "",
+  "evidence": "",
+  "note": "logic from passage/stem"
+ },
+ "civ-b2-039": {
+  "ans": "b",
+  "how": "rule",
+  "src": "",
+  "evidence": "",
+  "note": "logic from passage/stem"
+ }
+}
