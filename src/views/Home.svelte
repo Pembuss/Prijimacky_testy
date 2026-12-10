@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { onMount } from 'svelte';
-  import { app, startArea, startMistakes, startTest } from '../lib/state.svelte';
-  import { flushPending, listMyAttempts, myHistory, pendingCount } from '../lib/api';
+  import { onMount, untrack } from 'svelte';
+  import { app, startArea, startMistakes, startTest, sync } from '../lib/state.svelte';
+  import { listMyAttempts, myHistory, pendingCount } from '../lib/api';
   import Progress from '../lib/Progress.svelte';
   import { catAccuracy, fmtDate, questionCount, wrongIds } from '../lib/test';
   import { computeBadges, streaks } from '../lib/badges';
@@ -18,12 +18,13 @@
   const mistakes = $derived(wrongIds(app.qmap, history).length);
   let msg = $state('');
   let pending = $state(0);
-  onMount(async () => {
-    await flushPending();
+  async function load() {
     pending = await pendingCount();
     attempts = await listMyAttempts().catch(() => []);
     history = await myHistory().catch(() => []);
-  });
+  }
+  onMount(() => void sync());
+  $effect(() => { void app.synced; untrack(() => void load()); });
   async function go(m: number) { busy = true; await startTest(m, weak); location.hash = '#/test'; busy = false; }
   async function train() { busy = true; await startArea(area, count); location.hash = '#/test'; busy = false; }
   async function fix() {
@@ -44,7 +45,6 @@
   <InstallCard />
   {#if app.notice}<div class="card">ℹ️ {app.notice}</div>{/if}
   {#if pending}<div class="card" style="border-color:var(--warn)">⚠ {pending} výsledok(ov) čaká na odoslanie. Odošle sa automaticky, keď bude internet.</div>{/if}
-  {#if app.syncWarn}<div class="card" style="border-color:var(--warn)">⚠ Posledný výsledok sa nepodarilo odoslať. Odošle sa neskôr.</div>{/if}
   {#if attempts.length}
     <div class="card row sp">
       <div><span class="streak">🔥 {st.current}</span><br /><span class="muted small">{st.current ? 'dní po sebe' : 'Začni sériu dnes'}{#if st.best > st.current} · rekord {st.best}{/if}</span></div>

@@ -2,6 +2,7 @@ import { createClient } from '@supabase/supabase-js';
 import type { SupabaseClient } from '@supabase/supabase-js';
 import { EMAIL_DOMAIN, SUPABASE_ANON_KEY, SUPABASE_URL } from '../config';
 import type { ActiveTest, Attempt, Profile } from './types';
+import { kvGet, kvSet } from './offline';
 
 // V dev režime sa dá vynútiť lokálny režim (localStorage pm_force_local) na testovanie bez servera.
 export const configured = !!(SUPABASE_URL && SUPABASE_ANON_KEY) && !(import.meta.env.DEV && localStorage.getItem('pm_force_local'));
@@ -128,12 +129,18 @@ export async function saveAttempt(a: Attempt): Promise<void> {
   const { error } = await sb.from('attempts').upsert(row).abortSignal(stop.signal);
   clearTimeout(timer);
   if (error) throw error; // ostáva vo fronte, skúsime neskôr
+  if (uid) await remember(uid, { ...a, user_id: uid });
   dequeue();
 }
 
+let flushing: Promise<number> | null = null;
 /** Odošle iba výsledky prihláseného používateľa – cudzie čakajú, kým sa prihlási ich vlastník. */
-export async function flushPending(): Promise<number> {
-  if (!sb || !pendingList().length) return 0;
+export function flushPending(): Promise<number> {
+  return (flushing ??= sendQueued().finally(() => (flushing = null)));
+}
+async function sendQueued(): Promise<number> {
+  await flushReports().catch(() => {});
+  if (!sb || !navigator.onLine || !pendingList().length) return 0;
   const uid = await myId();
   if (!uid) return 0;
   let sent = 0;
@@ -149,33 +156,48 @@ export async function pendingCount(): Promise<number> {
   return sb ? pendingOf(await myId()).length : 0;
 }
 
+// Vlastné testy: zo servera, a bez internetu z kópie v zariadení. Neodoslané výsledky sa vždy pridajú.
+const newest = (a: Attempt, b: Attempt) => b.started_at.localeCompare(a.started_at);
+const MINE_COLS = LIST_COLS + ',items,answers';
+const historyKey = (uid: string) => 'history:' + uid;
+
+async function remember(uid: string, a: Attempt) {
+  const rows = (await kvGet<Attempt[]>(historyKey(uid))) ?? [];
+  await kvSet(historyKey(uid), [a, ...rows.filter((x) => x.id !== a.id)]);
+}
+
+async function myRows(uid: string): Promise<Attempt[]> {
+  const cached = () => kvGet<Attempt[]>(historyKey(uid)).then((r) => r ?? []);
+  const server = async () => {
+    // filter na user_id je nutný: admin má podľa pravidiel databázy prístup k testom všetkých
+    const rows = await allRows<Attempt>((f, t) => sb!.from('attempts').select(MINE_COLS).eq('user_id', uid).eq('excluded', false).order('started_at', { ascending: false }).order('id').range(f, t));
+    await kvSet(historyKey(uid), rows);
+    return rows;
+  };
+  let rows: Attempt[];
+  if (!navigator.onLine) rows = await cached();
+  else {
+    const slow = new Promise<Attempt[]>((ok) => setTimeout(() => void cached().then((r) => r.length && ok(r)), 5000));
+    rows = await Promise.race([server().catch(cached), slow]);
+  }
+  const have = new Set(rows.map((a) => a.id));
+  return [...pendingOf(uid).filter((a) => !have.has(a.id)), ...rows].sort(newest);
+}
+
 export async function listMyAttempts(): Promise<Attempt[]> {
-  if (!sb) return readJson<Attempt[]>(LS_ATTEMPTS, []).map(strip).sort((a, b) => b.started_at.localeCompare(a.started_at));
-  // filter na user_id je nutný: admin má podľa pravidiel databázy prístup k testom všetkých
+  if (!sb) return readJson<Attempt[]>(LS_ATTEMPTS, []).map(strip).sort(newest);
   const uid = await myId();
-  if (!uid) return [];
-  return allRows<Attempt>((f, t) => sb!.from('attempts').select(LIST_COLS).eq('user_id', uid).eq('excluded', false).order('started_at', { ascending: false }).order('id').range(f, t));
+  return uid ? (await myRows(uid)).map(strip) : [];
 }
 const strip = (a: Attempt): Attempt => { const { items, answers, ...r } = a; return r as Attempt; };
 
 const HISTORY_COLS = 'id,kind,area,mode,started_at,duration_sec,items,answers';
-const serverHistory = (uid: string, onlyValid: boolean) =>
-  allRows<Attempt>((f, t) => {
-    let q = sb!.from('attempts').select(HISTORY_COLS).eq('user_id', uid);
-    if (onlyValid) q = q.eq('excluded', false);
-    return q.order('started_at', { ascending: false }).order('id').range(f, t);
-  });
 
 /** Celá história prihláseného používateľa s otázkami a odpoveďami, od najnovšej. */
 export async function myHistory(): Promise<Attempt[]> {
-  const newest = (a: Attempt, b: Attempt) => b.started_at.localeCompare(a.started_at);
   if (!sb) return readJson<Attempt[]>(LS_ATTEMPTS, []).sort(newest);
   const uid = await myId();
-  if (!uid) return [];
-  const waiting = pendingOf(uid);
-  const server = await serverHistory(uid, true).catch((e) => { if (waiting.length) return [] as Attempt[]; throw e; });
-  const have = new Set(server.map((a) => a.id));
-  return [...waiting.filter((a) => !have.has(a.id)), ...server].sort(newest);
+  return uid ? myRows(uid) : [];
 }
 
 export async function getAttempt(id: string): Promise<Attempt> {
@@ -184,6 +206,10 @@ export async function getAttempt(id: string): Promise<Attempt> {
     if (!a) throw new Error('Pokus sa nenašiel.');
     return a;
   }
+  const uid = await myId();
+  const local = async () => pendingOf(uid).find((x) => x.id === id) ?? (uid ? (await kvGet<Attempt[]>(historyKey(uid)))?.find((x) => x.id === id) : undefined);
+  const saved = await local();
+  if (saved) return saved;
   const { data, error } = await sb.from('attempts').select('*').eq('id', id).single();
   if (error) throw error;
   return data as Attempt;
@@ -200,7 +226,8 @@ export async function adminListAttempts(): Promise<Attempt[]> {
   return allRows<Attempt>((f, t) => sb!.from('attempts').select(LIST_COLS).order('started_at', { ascending: false }).order('id').range(f, t));
 }
 /** História jedného žiaka (aj vyradené testy – filtrujú sa podľa aktuálneho stavu v aplikácii). */
-export const adminUserHistory = (uid: string) => serverHistory(uid, false);
+export const adminUserHistory = (uid: string) =>
+  allRows<Attempt>((f, t) => sb!.from('attempts').select(HISTORY_COLS).eq('user_id', uid).order('started_at', { ascending: false }).order('id').range(f, t));
 
 /** Vyradí test zo štatistiky (alebo ho vráti späť). */
 export async function adminSetExcluded(id: string, excluded: boolean) {
@@ -241,9 +268,22 @@ export async function reportQuestion(question_id: string, note: string, attempt_
     localStorage.setItem(LS_REPORTS, JSON.stringify(all));
     return;
   }
-  const { data: u } = await sb.auth.getUser();
-  const { error } = await sb.from('question_reports').insert({ question_id, user_id: u.user?.id, attempt_id: attempt_id ?? null, note: note.trim() || null });
-  if (error) throw error;
+  const row = { question_id, user_id: await myId(), attempt_id: attempt_id ?? null, note: note.trim() || null };
+  const { error } = navigator.onLine ? await sb.from('question_reports').insert(row) : { error: true };
+  // bez internetu nahlásenie počká v zariadení a odošle sa s výsledkami
+  if (error) localStorage.setItem(LS_REPORT_QUEUE, JSON.stringify([...readJson<object[]>(LS_REPORT_QUEUE, []), row]));
+}
+
+const LS_REPORT_QUEUE = 'pm_reports_pending';
+async function flushReports() {
+  if (!sb || !navigator.onLine) return;
+  const uid = await myId();
+  const all = readJson<{ user_id?: string }[]>(LS_REPORT_QUEUE, []);
+  const keep: object[] = [];
+  for (const row of all) {
+    if (row.user_id !== uid || (await sb.from('question_reports').insert(row)).error) keep.push(row);
+  }
+  if (all.length) localStorage.setItem(LS_REPORT_QUEUE, JSON.stringify(keep));
 }
 
 export async function adminListReports(): Promise<Report[]> {

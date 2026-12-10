@@ -1,5 +1,10 @@
 # Zmeny
 
+## 1.8.0
+
+- **Testy aj bez internetu:** appka sa po prvom prihlásení otvorí offline, funguje história, pokrok aj opakovanie chýb a výsledky sa po pripojení samy odošlú.
+- **Dvojité potvrdenie** pri odovzdaní a zrušení testu, odhlásení, zmene hesla, pozvánke a zmazaní účtu.
+
 ## 1.7.1
 
 - Appka funguje aj po obnovení bez internetu; prihlásenie sa nestratí.

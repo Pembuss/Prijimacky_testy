@@ -10,6 +10,9 @@
   import Admin from './views/Admin.svelte';
   import Version from './lib/Version.svelte';
   import UpdateBanner from './lib/UpdateBanner.svelte';
+  import ConfirmTwice from './lib/ConfirmTwice.svelte';
+  import { confirmTwice } from './lib/confirm.svelte';
+  import { pendingCount } from './lib/api';
   import { install, isStandalone, showInstall } from './lib/install.svelte';
   import Plan from './views/Plan.svelte';
   import { applyTheme, getTheme, nextTheme, setTheme, themeLabel } from './lib/theme';
@@ -25,8 +28,12 @@
     return () => removeEventListener('hashchange', f);
   });
 
-  function confirmLogout() {
-    if (window.confirm('Naozaj sa chceš odhlásiť? Na ďalšie prihlásenie budeš potrebovať meno a heslo.')) void logout();
+  async function confirmLogout() {
+    const waiting = await pendingCount().catch(() => 0);
+    const text = 'Na ďalšie prihlásenie budeš potrebovať meno, heslo a internet.'
+      + (app.online ? '' : ' Teraz si OFFLINE, takže sa nebudeš môcť hneď prihlásiť.')
+      + (waiting ? ` Neodoslané výsledky (${waiting}) sa pošlú až po tvojom ďalšom prihlásení na tomto zariadení.` : '');
+    if (await confirmTwice({ title: 'Odhlásiť sa?', text, again: 'Naozaj sa chceš odhlásiť?', yes: 'Áno, odhlásiť', danger: true })) await logout();
   }
 
   const parts = $derived(hash.replace(/^#\/?/, '').split('/'));
@@ -35,6 +42,7 @@
 </script>
 
 <UpdateBanner />
+<ConfirmTwice />
 {#if !app.ready}
   <div class="wrap"><p class="muted">Načítavam…</p></div>
 {:else if app.error}
@@ -55,6 +63,7 @@
       {#if configured}<button class="lnk" onclick={confirmLogout} title={app.profile?.username}>Odhlásiť</button>{/if}
     </div>
   </div>
+  {#if !app.online}<div class="wrap" style="padding-bottom:0"><div class="card small" style="border-color:var(--warn)">📴 Si offline. Testy fungujú ďalej, výsledky sa odošlú po pripojení.</div></div>{/if}
   {#if view === 'history'}
     <History />
   {:else if view === 'plan'}

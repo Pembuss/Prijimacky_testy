@@ -11,9 +11,9 @@
     } catch { /* offline */ }
   }
   async function reload() {
+    if (!navigator.onLine) return; // bez internetu ostávame na uloženej verzii
     try {
-      for (const reg of await navigator.serviceWorker?.getRegistrations?.() ?? []) await reg.unregister();
-      for (const k of await caches.keys()) await caches.delete(k);
+      for (const reg of await navigator.serviceWorker?.getRegistrations?.() ?? []) await reg.update();
     } catch { /* ignore */ }
     location.reload();
   }

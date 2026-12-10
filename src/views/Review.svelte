@@ -13,7 +13,7 @@
   const a = $derived(given ?? loaded);
   onMount(async () => {
     if (!given && id) {
-      try { loaded = await getAttempt(id); } catch { err = 'Tento test sa nepodarilo načítať. Mohol byť vymazaný, alebo nie si pripojený na internet.'; }
+      try { loaded = await getAttempt(id); } catch { err = 'Tento test sa nepodarilo načítať. Mohol byť vymazaný, alebo ešte nie je uložený v tomto zariadení.'; }
     }
   });
   const pct = $derived(a ? Math.round((a.score / a.max_score) * 100) : 0);

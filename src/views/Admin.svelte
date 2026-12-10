@@ -7,6 +7,7 @@
   import type { Attempt, Cat, Profile } from '../lib/types';
   import Progress from '../lib/Progress.svelte';
   import Invite from '../lib/Invite.svelte';
+  import { confirmTwice } from '../lib/confirm.svelte';
 
   let tab = $state<'progress' | 'users' | 'questions'>('progress');
   let reports = $state<api.Report[]>([]);
@@ -55,7 +56,7 @@
   });
   let invite = $state<{ username: string; name: string; password: string } | null>(null);
   async function sendInvite(u: Profile) {
-    if (!confirm(`Pre ${u.username} sa vygeneruje NOVÉ heslo a doterajšie prestane platiť. Pokračovať?`)) return;
+    if (!(await confirmTwice({ title: 'Poslať pozvánku?', text: `Pre ${u.username} sa vygeneruje NOVÉ heslo a doterajšie prestane platiť.`, again: `Naozaj zmeniť heslo účtu ${u.username}?`, yes: 'Áno, nové heslo' }))) return;
     const password = randomPw();
     try {
       await api.adminResetPassword(u.id, password);
@@ -120,13 +121,11 @@
   async function reset(u: Profile) {
     const pw = prompt(`Nové heslo pre ${u.username} (min. 6 znakov):`);
     if (!pw) return;
+    if (!(await confirmTwice({ title: 'Zmeniť heslo?', text: `Doterajšie heslo účtu ${u.username} prestane platiť.`, again: `Naozaj zmeniť heslo účtu ${u.username}?`, yes: 'Áno, zmeniť' }))) return;
     try { await api.adminResetPassword(u.id, pw); msg = `Heslo pre ${u.username} zmenené.`; err = ''; } catch (e) { err = (e as Error).message; }
   }
   async function del(u: Profile) {
-    if (!confirm(`Zmazať účet ${u.username} aj všetky jeho testy? Nedá sa vrátiť.`)) return;
-    const typed = prompt(`Pre potvrdenie napíš prihlasovacie meno účtu: ${u.username}`);
-    if (typed === null) return;
-    if (typed.trim().toLowerCase() !== u.username) { err = 'Meno sa nezhoduje, účet nebol zmazaný.'; msg = ''; return; }
+    if (!(await confirmTwice({ title: `Zmazať účet ${u.username}?`, text: 'Zmaže sa účet aj všetky jeho testy a štatistiky.', again: 'Naozaj? Toto sa NEDÁ vrátiť späť.', yes: 'Áno, zmazať účet', danger: true }))) return;
     try { await api.adminDeleteUser(u.id); sel = ''; await load(); } catch (e) { err = (e as Error).message; }
   }
   async function xlsx() { try { await exportProgress(users, attempts); } catch (e) { err = 'Export zlyhal: ' + (e as Error).message; } }
@@ -158,6 +157,7 @@
 
 <div class="wrap wide">
   <h1>Administrácia</h1>
+  {#if !app.online}<div class="card" style="border-color:var(--warn)">📴 Administrácia potrebuje internet.</div>{/if}
   <div class="tabs">
     <button class:on={tab === 'progress'} onclick={() => (tab = 'progress')}>Pokrok žiakov</button>
     <button class:on={tab === 'users'} onclick={() => (tab = 'users')}>Používatelia</button>

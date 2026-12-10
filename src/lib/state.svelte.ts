@@ -11,8 +11,26 @@ export const app = $state({
   active: null as ActiveTest | null,
   lastAttempt: null as Attempt | null,
   syncWarn: false,
-  notice: ''
+  notice: '',
+  online: navigator.onLine,
+  synced: 0 // zvýši sa po odoslaní čakajúcich výsledkov, obrazovky sa podľa toho obnovia
 });
+
+/** Pošle na server všetko, čo vzniklo bez internetu. */
+export async function sync() {
+  const sent = await api.flushPending().catch(() => 0);
+  if (!(await api.pendingCount().catch(() => 1))) app.syncWarn = false;
+  if (sent) app.synced++;
+}
+
+function watchConnection() {
+  const net = () => { app.online = navigator.onLine; if (app.online) void sync(); };
+  addEventListener('online', net);
+  addEventListener('offline', net);
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') net(); });
+  // signál „online“ nemusí prísť (napr. wifi bez internetu), preto skúšame aj pravidelne
+  setInterval(() => void sync(), 60_000);
+}
 
 /** Obnoví rozbehnutý test z telefónu; otázky, ktoré banka medzitým vyradila, z neho vypustí. */
 function restoreActive(): ActiveTest | null {
@@ -50,8 +68,10 @@ export async function init() {
       api.sb.auth.onAuthStateChange(async (ev) => {
         if (ev === 'SIGNED_OUT') { api.forgetProfile(); app.profile = null; }
       });
-      void api.flushPending();
-      addEventListener('online', () => void api.flushPending());
+      watchConnection();
+      void sync();
+      // požiada prehliadač, aby uložené údaje nemazal pri nedostatku miesta
+      void navigator.storage?.persist?.().catch(() => {});
     }
     app.active = restoreActive();
     addEventListener('storage', (e) => { if (e.key === 'pm_active') staleActive(); });
@@ -75,7 +95,8 @@ export async function login(username: string, password: string): Promise<string 
     return 'Prihlásenie sa nedokončilo. Skús znova; ak to nepomôže, napíš administrátorovi.';
   }
   app.active = restoreActive();
-  void api.flushPending();
+  void sync();
+  void api.myHistory().catch(() => {}); // hneď po prihlásení si stiahneme kópiu histórie na offline
   return null;
 }
 

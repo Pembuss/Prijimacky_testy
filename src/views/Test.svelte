@@ -4,6 +4,7 @@
   import { fmtTime } from '../lib/test';
   import { keepAwake } from '../lib/wakelock';
   import { KIND_NAMES } from '../lib/types';
+  import { confirmTwice } from '../lib/confirm.svelte';
 
   const t = $derived(app.active!);
   let now = $state(Date.now());
@@ -37,7 +38,22 @@
   function pick(i: number) { t.answers[t.idx] = t.answers[t.idx] === i ? null : i; persistActive(); }
   function go(i: number) { t.idx = Math.max(0, Math.min(t.items.length - 1, i)); persistActive(); navOpen = false; window.scrollTo(0, 0); }
   function flag() { t.flags[t.idx] = !t.flags[t.idx]; persistActive(); }
-  function quit() { if (window.confirm('Naozaj zrušiť test bez vyhodnotenia?')) { abandonTest(); location.hash = '#/'; } }
+  async function quit() {
+    if (!(await confirmTwice({ title: 'Zrušiť test?', text: 'Test sa ukončí bez vyhodnotenia a odpovede sa zahodia.', again: 'Naozaj zahodiť rozbehnutý test?', yes: 'Áno, zrušiť test', danger: true }))) return;
+    abandonTest();
+    location.hash = '#/';
+  }
+  // druhé potvrdenie odovzdania
+  async function handIn() {
+    confirm = false;
+    const left = t.items.length - answered;
+    const ok = await confirmTwice({
+      title: 'Odovzdať test?',
+      text: left ? `Nezodpovedané otázky: ${left}. Budú sa rátať ako nesprávne.` : 'Všetky otázky sú zodpovedané. Po odovzdaní sa odpovede už nedajú meniť.',
+      again: 'Naozaj odovzdať? Nedá sa to vrátiť.', yes: 'Áno, odovzdať'
+    });
+    if (ok) await submit(false);
+  }
   const L = ['a', 'b', 'c', 'd'];
 </script>
 
@@ -46,7 +62,7 @@
     <span class="timer" class:low={limited && remaining < 300} class:crit={limited && remaining < 60} title={KIND_NAMES[t.kind ?? 'test']}>⏱ {fmtTime(remaining)}</span>
     <span class="muted small" style="margin-right:auto">{t.idx + 1}/{t.items.length} · zodpovedané {answered}</span>
     <button class="btn alt sm" onclick={() => (navOpen = !navOpen)}>☰ Prehľad</button>
-    <button class="btn gold sm" onclick={() => (confirm = true)}>Odovzdať</button>
+    <button class="btn gold sm" onclick={() => (answered ? void handIn() : (confirm = true))}>Odovzdať</button>
   </div>
 </div>
 
@@ -82,7 +98,7 @@
     {#if t.idx < t.items.length - 1}
       <button class="btn" onclick={() => go(t.idx + 1)}>Ďalej →</button>
     {:else}
-      <button class="btn gold" onclick={() => (confirm = true)}>Odovzdať test</button>
+      <button class="btn gold" onclick={() => (answered ? void handIn() : (confirm = true))}>Odovzdať test</button>
     {/if}
   </div>
 </div>
@@ -90,11 +106,10 @@
 {#if confirm}
   <div class="overlay">
     <div class="modal">
-      <h2 style="margin-top:0">{answered ? 'Odovzdať test?' : 'Ukončiť test?'}</h2>
-      <p>Zodpovedané: <b>{answered}/{t.items.length}</b>{#if !answered}<br /><span class="err">Nemáš ani jednu odpoveď, test sa nezapočíta.</span>{:else if answered < t.items.length}<br /><span class="err">Nezodpovedané otázky sa rátajú ako nesprávne.</span>{/if}</p>
-      {#if limited}<p class="muted small">Zostáva {fmtTime(remaining)}.</p>{:else}<p class="muted small">Tréning bez časového limitu · uplynulo {fmtTime(elapsed)}.</p>{/if}
+      <h2 style="margin-top:0">Ukončiť test?</h2>
+      <p class="err">Nemáš ani jednu odpoveď, test sa nezapočíta.</p>
       <div class="row">
-        <button class="btn" onclick={() => submit(false)}>{answered ? 'Odovzdať' : 'Ukončiť bez hodnotenia'}</button>
+        <button class="btn" onclick={() => submit(false)}>Ukončiť bez hodnotenia</button>
         <button class="btn alt" onclick={() => (confirm = false)}>Pokračovať v teste</button>
       </div>
     </div>
