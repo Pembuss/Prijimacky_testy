@@ -1,0 +1,268 @@
+{
+ "sj-literatura-b4-001": {
+  "ans": "c",
+  "how": "rule",
+  "src": "text",
+  "evidence": "z textu: personifikácia",
+  "note": ""
+ },
+ "sj-literatura-b4-002": {
+  "ans": "b",
+  "how": "rule",
+  "src": "text",
+  "evidence": "z textu: vyšli prvé slnečné lúče",
+  "note": ""
+ },
+ "sj-literatura-b4-003": {
+  "ans": "a",
+  "how": "rule",
+  "src": "text",
+  "evidence": "z textu: o prebúdzaní prírody ráno",
+  "note": ""
+ },
+ "sj-literatura-b4-004": {
+  "ans": "d",
+  "how": "rule",
+  "src": "text",
+  "evidence": "z textu: opisuje konanie postáv a spôsob reči",
+  "note": ""
+ },
+ "sj-literatura-b4-005": {
+  "ans": "c",
+  "how": "rule",
+  "src": "text",
+  "evidence": "z textu: rozhodol sa priznať pravdu",
+  "note": "Janko tvrdí, že vázu nerozbil; \"priznať pravdu\" je najlepšia, ale nie úplne presná možnosť"
+ },
+ "sj-literatura-b4-006": {
+  "ans": "d",
+  "how": "rule",
+  "src": "text",
+  "evidence": "z textu: ironický",
+  "note": ""
+ },
+ "sj-literatura-b4-007": {
+  "ans": "a",
+  "how": "rule",
+  "src": "text",
+  "evidence": "z textu: do drámy",
+  "note": ""
+ },
+ "sj-literatura-b4-008": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "všeobecná znalosť",
+  "evidence": "Svetozár Hurban Vajanský",
+  "note": ""
+ },
+ "sj-literatura-b4-009": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "všeobecná znalosť",
+  "evidence": "Jozef Cíger Hronský",
+  "note": ""
+ },
+ "sj-literatura-b4-010": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "všeobecná znalosť",
+  "evidence": "Milo Urban",
+  "note": ""
+ },
+ "sj-literatura-b4-011": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "všeobecná znalosť",
+  "evidence": "Margita Figuli",
+  "note": ""
+ },
+ "sj-literatura-b4-012": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "všeobecná znalosť",
+  "evidence": "Dobroslav Chrobák",
+  "note": ""
+ },
+ "sj-literatura-b4-013": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "všeobecná znalosť",
+  "evidence": "Janko Jesenský",
+  "note": ""
+ },
+ "sj-literatura-b4-014": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "všeobecná znalosť",
+  "evidence": "Klára Jarunková",
+  "note": ""
+ },
+ "sj-literatura-b4-015": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "všeobecná znalosť",
+  "evidence": "rozprávania dospievajúceho dievčaťa v prvej osobe",
+  "note": ""
+ },
+ "sj-literatura-b4-016": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "všeobecná znalosť",
+  "evidence": "Ján Palárik",
+  "note": ""
+ },
+ "sj-literatura-b4-017": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "všeobecná znalosť",
+  "evidence": "Pavol Országh Hviezdoslav",
+  "note": ""
+ },
+ "sj-literatura-b4-018": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "všeobecná znalosť",
+  "evidence": "Samo Chalupka",
+  "note": ""
+ },
+ "sj-literatura-b4-019": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "všeobecná znalosť",
+  "evidence": "William Shakespeare",
+  "note": ""
+ },
+ "sj-literatura-b4-020": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "všeobecná znalosť",
+  "evidence": "Molière",
+  "note": ""
+ },
+ "sj-literatura-b4-021": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "všeobecná znalosť",
+  "evidence": "Charles Dickens",
+  "note": ""
+ },
+ "sj-literatura-b4-022": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "všeobecná znalosť",
+  "evidence": "Herman Melville",
+  "note": ""
+ },
+ "sj-literatura-b4-023": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "všeobecná znalosť",
+  "evidence": "Arthur Conan Doyle",
+  "note": ""
+ },
+ "sj-literatura-b4-024": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "všeobecná znalosť",
+  "evidence": "Ezop",
+  "note": ""
+ },
+ "sj-literatura-b4-025": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "všeobecná znalosť",
+  "evidence": "bájka",
+  "note": ""
+ },
+ "sj-literatura-b4-026": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "všeobecná znalosť",
+  "evidence": "Viaže sa na konkrétne miesto, osobu alebo udalosť.",
+  "note": ""
+ },
+ "sj-literatura-b4-027": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "všeobecná znalosť",
+  "evidence": "satira",
+  "note": ""
+ },
+ "sj-literatura-b4-028": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "všeobecná znalosť",
+  "evidence": "napínavým dejom a nebezpečnými situáciami",
+  "note": ""
+ },
+ "sj-literatura-b4-029": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "všeobecná znalosť",
+  "evidence": "metonymiu",
+  "note": ""
+ },
+ "sj-literatura-b4-030": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "všeobecná znalosť",
+  "evidence": "hyperboly",
+  "note": ""
+ },
+ "sj-literatura-b4-031": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "všeobecná znalosť",
+  "evidence": "epanastrofa",
+  "note": ""
+ },
+ "sj-literatura-b4-032": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "všeobecná znalosť",
+  "evidence": "rečnícka otázka",
+  "note": ""
+ },
+ "sj-literatura-b4-033": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "všeobecná znalosť",
+  "evidence": "striedavý rým",
+  "note": ""
+ },
+ "sj-literatura-b4-034": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "všeobecná znalosť",
+  "evidence": "obkročný",
+  "note": ""
+ },
+ "sj-literatura-b4-035": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "všeobecná znalosť",
+  "evidence": "režisér",
+  "note": ""
+ },
+ "sj-literatura-b4-036": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "všeobecná znalosť",
+  "evidence": "monológ",
+  "note": ""
+ },
+ "sj-literatura-b4-037": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "všeobecná znalosť",
+  "evidence": "Victor Hugo",
+  "note": ""
+ },
+ "sj-literatura-b4-038": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "všeobecná znalosť",
+  "evidence": "vyvrcholenie (kríza)",
+  "note": ""
+ }
+}

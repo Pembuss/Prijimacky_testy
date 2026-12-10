@@ -13,7 +13,7 @@
   const a = $derived(given ?? loaded);
   onMount(async () => {
     if (!given && id) {
-      try { loaded = await getAttempt(id); } catch (e) { err = (e as Error).message; }
+      try { loaded = await getAttempt(id); } catch { err = 'Tento test sa nepodarilo načítať. Mohol byť vymazaný, alebo nie si pripojený na internet.'; }
     }
   });
   const pct = $derived(a ? Math.round((a.score / a.max_score) * 100) : 0);
@@ -37,9 +37,10 @@
 </script>
 
 <div class="wrap">
-  {#if err}<div class="card err">{err}</div>
+  {#if err}<div class="card err">{err}<br /><a href="#/">← Späť domov</a></div>
   {:else if !a}<p class="muted">Načítavam…</p>
   {:else}
+    {#if fresh && app.syncWarn}<div class="card" style="border-color:var(--warn)">⚠ Výsledok je uložený v tomto zariadení a odošle sa, keď bude internet.</div>{/if}
     {#if a.username}<p class="muted" style="margin:0">Používateľ: <b>{a.display_name || a.username}</b></p>{/if}
     <div class="card">
       <div class="row sp">

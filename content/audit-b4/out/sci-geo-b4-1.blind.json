@@ -1,0 +1,282 @@
+{
+ "sci-geo-b4-001": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "30 °C",
+  "note": ""
+ },
+ "sci-geo-b4-002": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "More sa ochladzuje pomalšie než pevnina.",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-geo-b4-003": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "kontinentálne",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-geo-b4-004": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "keeping more animals than the land can feed",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-geo-b4-005": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "Roots no longer hold the soil in place.",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-geo-b4-006": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "savanna",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-geo-b4-007": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "6 km",
+  "note": ""
+ },
+ "sci-geo-b4-008": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "850 m",
+  "note": ""
+ },
+ "sci-geo-b4-009": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "Chodník tam vedie strmým svahom.",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-geo-b4-010": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "sklon zemskej osi pri obehu okolo Slnka",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-geo-b4-011": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "the Equator",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-geo-b4-012": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "6:00",
+  "note": ""
+ },
+ "sci-geo-b4-013": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "v Afrike",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-geo-b4-014": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "Africa",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-geo-b4-015": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "vo Vysokých Tatrách",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-geo-b4-016": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "iba Košický a Prešovský",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-geo-b4-017": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "z Laborca",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-geo-b4-018": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "Tectonic plates meet there.",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-geo-b4-019": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "vápenec",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-geo-b4-020": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "a barometer",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-geo-b4-021": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "V tejto oblasti bývajú dlhodobo suché letá.",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-geo-b4-022": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "juhu",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-geo-b4-023": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "počet obyvateľov na 1 km²",
+  "note": ""
+ },
+ "sci-geo-b4-024": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "60 people per km²",
+  "note": ""
+ },
+ "sci-geo-b4-025": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "zemný plyn",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-geo-b4-026": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "the Gobi",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-geo-b4-027": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "Jadranské",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-geo-b4-028": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "na Islande",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-geo-b4-029": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "hydrosféra",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-geo-b4-030": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "Níl",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-geo-b4-031": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "Lake Titicaca",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-geo-b4-032": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "Pyreneje",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-geo-b4-033": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "o 15°",
+  "note": ""
+ },
+ "sci-geo-b4-034": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "The Sun’s rays hit the ground at a low angle.",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-geo-b4-035": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "deň letného slnovratu",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-geo-b4-036": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "New crust is formed from rising magma.",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-geo-b4-037": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "Stúpajúci vzduch sa ochladzuje a para kondenzuje.",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-geo-b4-038": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "cestovný ruch",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-geo-b4-039": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "Pieniny",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-geo-b4-040": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "Prague",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ }
+}

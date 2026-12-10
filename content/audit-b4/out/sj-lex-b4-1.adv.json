@@ -1,0 +1,242 @@
+{
+ "sj-lex-b4-001": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b4-002": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b4-003": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b4-004": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b4-005": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Možnosť „prísloví“ je v inom tvare než ostatné (G mn. č.); po „príkladom“ sa čaká „príslovia“.",
+  "fix": "„prísloví“ → „príslovia“."
+ },
+ "sj-lex-b4-006": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b4-007": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b4-008": {
+  "v": "bad_stem",
+  "sev": 2,
+  "note": "„Vytiahnuť šidlo z vreca“ nie je ustálená frazéma; ustálené je „šidlo vo vreci neutajíš“, „šidlo vylezie z vreca“ (to znamená, že tajné vyjde najavo, nie aktívne prezradenie). Aj why cituje iný tvar.",
+  "fix": "Otázka: „Ktorá frazéma znamená, že utajovaná vec vyšla najavo?“ Správna možnosť: „šidlo vyliezlo z vreca“."
+ },
+ "sj-lex-b4-009": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b4-010": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b4-011": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b4-012": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b4-013": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b4-014": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b4-015": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b4-016": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b4-017": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b4-018": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b4-019": {
+  "v": "hint",
+  "sev": 2,
+  "note": "Slovo „los“ je iba v správnej možnosti, ostatné dvojice ho vôbec neobsahujú, takže odpoveď je zrejmá bez znalosti homonym.",
+  "fix": "Otázka: „V ktorej dvojici viet je opakované slovo homonymom?“"
+ },
+ "sj-lex-b4-020": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "„Na píle sa zlomil zub“ sa dá čítať aj ako „v pílnici (podniku) sa niekomu zlomil zub“, teda v priamom význame.",
+  "fix": "„Píle sa zlomil zub.“"
+ },
+ "sj-lex-b4-021": {
+  "v": "bad_stem",
+  "sev": 2,
+  "note": "Formulácia „význam, ktorý vznikol podľa polohy na vrchu“ je nejasná; koruna stromu je prenesenie podľa podoby aj polohy a distraktory sú umelé („koruna pre víťaza krásy ako cena“).",
+  "fix": "„V ktorom spojení slovo koruna pomenúva hornú časť niečoho?“ Možnosti: koruna stromu / česká koruna / kráľovská koruna dynastie / koruna ako víťazná cena."
+ },
+ "sj-lex-b4-022": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b4-023": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b4-024": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b4-025": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b4-026": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b4-027": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b4-028": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b4-029": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b4-030": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b4-031": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b4-032": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b4-033": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b4-034": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b4-035": {
+  "v": "dated",
+  "sev": 2,
+  "note": "Čedok (česká cestovná kancelária) dnešný žiak nepozná; navyše je to jediná možnosť so slovami, teda ľahko uhádnuteľná.",
+  "fix": "Správna možnosť „Slovnaft, radar“; why upraviť."
+ },
+ "sj-lex-b4-036": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b4-037": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b4-038": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b4-039": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-lex-b4-040": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

@@ -1,0 +1,236 @@
+{
+ "sci-chemfyz-b4-001": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-002": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-003": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-004": {
+  "v": "bad_stem",
+  "sev": 2,
+  "note": "Text p2 hovorí „pushed a wooden block ... with a spring balance“; silomerom (pružinovou váhou) sa ťahá, netlačí, a otázka 006 píše „pulled“.",
+  "fix": "V texte p2: „A student pulled a wooden block across three surfaces with a spring balance“."
+ },
+ "sci-chemfyz-b4-005": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-006": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Otázka hovorí „pulled“, ale východiskový text „pushed“ (rozpor).",
+  "fix": "Zjednotiť na „pulled“ opravou textu p2."
+ },
+ "sci-chemfyz-b4-007": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-008": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-009": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-010": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-011": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-012": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-013": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-014": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-015": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-016": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-017": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-018": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-019": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-020": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-021": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-022": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-023": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-024": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-025": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-026": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-027": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-028": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-029": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-030": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-031": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-032": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-033": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-034": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-035": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "„Váži na silomere 5 N“ mieša váženie (hmotnosť) so silou.",
+  "fix": "Silomer ukazuje pri telese vo vzduchu 5 N a pri celom ponorenom vo vode 3 N. Aká vztlaková sila naň pôsobí?"
+ },
+ "sci-chemfyz-b4-036": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-037": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-038": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sci-chemfyz-b4-039": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

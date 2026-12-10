@@ -1,0 +1,230 @@
+{
+ "sj-literatura-b4-001": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-b4-002": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-b4-003": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-b4-004": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-b4-005": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Zadanie „Čo o Jankovi najlepšie vypovedá, že vytiahne črep“ je ťažkopádne; ukážka navyše nehovorí jasne, k čomu sa priznáva (tvrdí, že vázu nerozbil).",
+  "fix": "„Čo o Jankovi vypovedá to, že vytiahne z vrecka črep?“; možnosť „rozhodol sa povedať, čo sa naozaj stalo“."
+ },
+ "sj-literatura-b4-006": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-b4-007": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-b4-008": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-b4-009": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-b4-010": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-b4-011": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-b4-012": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-b4-013": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-b4-014": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-b4-015": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Vo why je „Olga“; hrdinka románu Jediná je Oľga (podľa všeobecnej znalosti).",
+  "fix": "„Hlavná hrdinka Oľga rozpráva sama o sebe.“"
+ },
+ "sj-literatura-b4-016": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-b4-017": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-b4-018": {
+  "v": "level",
+  "sev": 1,
+  "note": "Chalupkova báseň Branko je okrajové dielo, pre 9. ročník príliš špecifické.",
+  "fix": "Nahradiť dielom „Mor ho!“ alebo „Likavský väzeň“."
+ },
+ "sj-literatura-b4-019": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-b4-020": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-b4-021": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-b4-022": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-b4-023": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-b4-024": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-b4-025": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-b4-026": {
+  "v": "hint",
+  "sev": 1,
+  "note": "Správna možnosť je výrazne dlhšia; distraktory s „vždy/iba“ sa dajú ľahko vylúčiť.",
+  "fix": "Distraktory zdĺžiť a zjemniť, napr. „Spravidla sa v nej vyskytujú čarovné čísla a predmety.“"
+ },
+ "sj-literatura-b4-027": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-b4-028": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-b4-029": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-b4-030": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-b4-031": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-b4-032": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-b4-033": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-b4-034": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-b4-035": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-b4-036": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-b4-037": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-literatura-b4-038": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

@@ -1,0 +1,282 @@
+{
+ "sj-pravopis-b4-001": {
+  "ans": "b",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "bystrý, mlyn, pýtať sa",
+  "note": ""
+ },
+ "sj-pravopis-b4-002": {
+  "ans": "b",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "Dobytok sa pásol pri riečnom brehu.",
+  "note": ""
+ },
+ "sj-pravopis-b4-003": {
+  "ans": "b",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "p_tliak, zam_kať",
+  "note": ""
+ },
+ "sj-pravopis-b4-004": {
+  "ans": "b",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "Vytiahol vedro, ktoré strhol vír.",
+  "note": ""
+ },
+ "sj-pravopis-b4-005": {
+  "ans": "a",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "p_ť (číslovka)",
+  "note": ""
+ },
+ "sj-pravopis-b4-006": {
+  "ans": "b",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "k_ň (zviera)",
+  "note": ""
+ },
+ "sj-pravopis-b4-007": {
+  "ans": "b",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "spísať, zbaviť, schovať",
+  "note": ""
+ },
+ "sj-pravopis-b4-008": {
+  "ans": "c",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "zjesť, skúsiť",
+  "note": ""
+ },
+ "sj-pravopis-b4-009": {
+  "ans": "c",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "Prišiel zo školy s kamarátom.",
+  "note": ""
+ },
+ "sj-pravopis-b4-010": {
+  "ans": "a",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "Nízke Tatry, rieka Váh, Hlavná ulica",
+  "note": ""
+ },
+ "sj-pravopis-b4-011": {
+  "ans": "b",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "Náš sused je Trnavčan a má trnavský prízvuk.",
+  "note": ""
+ },
+ "sj-pravopis-b4-012": {
+  "ans": "b",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "Na Vianoce nám dedko čítal zo Starého zákona.",
+  "note": ""
+ },
+ "sj-pravopis-b4-013": {
+  "ans": "a",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "Od vtedy sme sa už nevideli.",
+  "note": ""
+ },
+ "sj-pravopis-b4-014": {
+  "ans": "c",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "po slovensky",
+  "note": ""
+ },
+ "sj-pravopis-b4-015": {
+  "ans": "a",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "Dedko, ktorý býva na dedine, chová zajace.",
+  "note": ""
+ },
+ "sj-pravopis-b4-016": {
+  "ans": "d",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "Mami môžem ísť von?",
+  "note": ""
+ },
+ "sj-pravopis-b4-017": {
+  "ans": "c",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "pred slovom no",
+  "note": ""
+ },
+ "sj-pravopis-b4-018": {
+  "ans": "a",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "páví",
+  "note": ""
+ },
+ "sj-pravopis-b4-019": {
+  "ans": "b",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "biely",
+  "note": ""
+ },
+ "sj-pravopis-b4-020": {
+  "ans": "a",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "[slatkí]",
+  "note": ""
+ },
+ "sj-pravopis-b4-021": {
+  "ans": "a",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "dub",
+  "note": ""
+ },
+ "sj-pravopis-b4-022": {
+  "ans": "b",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "vták",
+  "note": ""
+ },
+ "sj-pravopis-b4-023": {
+  "ans": "?",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "ch je v slovenskej abecede jedno písmeno, chata = 4 písmená a 4 hlásky; potok, strom, lavica majú tiež zhodný počet. Žiadna možnosť.",
+  "note": "ch je v slovenskej abecede jedno písmeno, chata = 4 písmená a 4 hlásky; potok, strom, lavica majú tiež zhodný počet. Žiadna možnosť."
+ },
+ "sj-pravopis-b4-024": {
+  "ans": "d",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "dve",
+  "note": ""
+ },
+ "sj-pravopis-b4-025": {
+  "ans": "d",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "pod-statný",
+  "note": ""
+ },
+ "sj-pravopis-b4-026": {
+  "ans": "b",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "dní",
+  "note": ""
+ },
+ "sj-pravopis-b4-027": {
+  "ans": "b",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "bez peňazí",
+  "note": ""
+ },
+ "sj-pravopis-b4-028": {
+  "ans": "c",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "o koňoch",
+  "note": ""
+ },
+ "sj-pravopis-b4-029": {
+  "ans": "c",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "jeseň",
+  "note": ""
+ },
+ "sj-pravopis-b4-030": {
+  "ans": "a",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "dievča",
+  "note": ""
+ },
+ "sj-pravopis-b4-031": {
+  "ans": "a",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "piatom",
+  "note": ""
+ },
+ "sj-pravopis-b4-032": {
+  "ans": "a",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "trojnásobný",
+  "note": ""
+ },
+ "sj-pravopis-b4-033": {
+  "ans": "c",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "jemu",
+  "note": ""
+ },
+ "sj-pravopis-b4-034": {
+  "ans": "c",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "Peter si vzal svoju tašku.",
+  "note": ""
+ },
+ "sj-pravopis-b4-035": {
+  "ans": "b",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "v rozkazovacom",
+  "note": ""
+ },
+ "sj-pravopis-b4-036": {
+  "ans": "a",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "písať – napísať",
+  "note": ""
+ },
+ "sj-pravopis-b4-037": {
+  "ans": "b",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "otcov",
+  "note": ""
+ },
+ "sj-pravopis-b4-038": {
+  "ans": "c",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "lepší",
+  "note": ""
+ },
+ "sj-pravopis-b4-039": {
+  "ans": "a",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "predložka",
+  "note": ""
+ },
+ "sj-pravopis-b4-040": {
+  "ans": "c",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "Sadni si vedľa.",
+  "note": ""
+ }
+}

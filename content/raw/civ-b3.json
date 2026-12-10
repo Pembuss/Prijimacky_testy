@@ -52,7 +52,8 @@
     "Zákon sa vyhlási aj bez podpisu prezidenta."
    ],
    "a": 3,
-   "why": "Veto prezidenta je len odkladné; po opätovnom schválení musí byť zákon vyhlásený."
+   "why": "Veto prezidenta je len odkladné; po opätovnom schválení musí byť zákon vyhlásený.",
+   "grp": "rev-civ-b3-003"
   },
   {
    "id": "civ-b3-004",
@@ -100,7 +101,8 @@
     "30 rokov"
    ],
    "a": 1,
-   "why": "Voliť možno od 18 rokov, ale za poslanca Národnej rady možno zvoliť občana, ktorý dosiahol 21 rokov."
+   "why": "Voliť možno od 18 rokov, ale za poslanca Národnej rady možno zvoliť občana, ktorý dosiahol 21 rokov.",
+   "grp": "rev-civ-b3-006"
   },
   {
    "id": "civ-b3-007",

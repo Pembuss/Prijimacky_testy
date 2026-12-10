@@ -1,0 +1,267 @@
+{
+ "pack": "en-vocab-b4-2",
+ "cat": "en",
+ "passages": {},
+ "questions": [
+  {
+   "id": "en-vocab-b4-027",
+   "q": "The shop assistant gave me the wrong ...... , so I counted it again.",
+   "opts": [
+    "change",
+    "rest",
+    "exchange",
+    "return"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-028",
+   "q": "In English, a \"library\" is a place where you ...... .",
+   "opts": [
+    "buy books",
+    "print books",
+    "sell paper",
+    "borrow books"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-029",
+   "q": "If someone is \"sympathetic\", they are ...... .",
+   "opts": [
+    "understanding of your problems",
+    "very pleasant to look at",
+    "always cheerful and funny",
+    "popular with everyone at school"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-030",
+   "q": "If something happens \"out of the blue\", it happens ...... .",
+   "opts": [
+    "unexpectedly",
+    "very sadly",
+    "again and again",
+    "at night"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-031",
+   "q": "To \"hit the books\" means to ...... .",
+   "opts": [
+    "throw books away",
+    "visit a bookshop",
+    "start studying hard",
+    "write a book"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-032",
+   "q": "If someone is \"sitting on the fence\", they ...... .",
+   "opts": [
+    "feel completely exhausted",
+    "are watching their neighbours",
+    "will not take either side",
+    "are waiting for a lift"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-033",
+   "q": "When someone says \"I am all ears\", they mean that they ...... .",
+   "opts": [
+    "have an earache",
+    "cannot hear well",
+    "are listening carefully",
+    "heard it already"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-034",
+   "q": "Which word is closest in meaning to \"ancient\"?",
+   "opts": [
+    "very large",
+    "very rare",
+    "very old",
+    "very strange"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-035",
+   "q": "Which word is the opposite of \"reveal\"?",
+   "opts": [
+    "conceal",
+    "discover",
+    "display",
+    "announce"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-036",
+   "q": "Which word is closest in meaning to \"exhausted\"?",
+   "opts": [
+    "confused",
+    "annoyed",
+    "worn out",
+    "relieved"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-037",
+   "q": "Which word is the opposite of \"forbid\"?",
+   "opts": [
+    "punish",
+    "permit",
+    "prevent",
+    "pretend"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-038",
+   "q": "Which word is closest in meaning to \"fragile\"?",
+   "opts": [
+    "easily broken",
+    "hard to carry",
+    "recently made",
+    "very light"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-039",
+   "q": "Which word does NOT belong to the group?",
+   "opts": [
+    "flute",
+    "spoon",
+    "drum",
+    "violin"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-040",
+   "q": "Three of these are ways of looking. Which word is NOT?",
+   "opts": [
+    "stare",
+    "peep",
+    "whisper",
+    "glance"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-041",
+   "q": "My uncle is very proud ...... his vegetable garden.",
+   "opts": [
+    "of",
+    "for",
+    "on",
+    "at"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-042",
+   "q": "The success of the trip depends ...... the weather.",
+   "opts": [
+    "on",
+    "of",
+    "from",
+    "at"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-043",
+   "q": "Who is responsible ...... feeding the animals?",
+   "opts": [
+    "to",
+    "at",
+    "of",
+    "for"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-044",
+   "q": "Which sentence is correct?",
+   "opts": [
+    "She gave me an useful advice.",
+    "She gave me a few useful advice.",
+    "She gave me some useful advices.",
+    "She gave me some useful advice."
+   ]
+  },
+  {
+   "id": "en-vocab-b4-045",
+   "q": "We could not ...... what the man was saying because of the noise.",
+   "opts": [
+    "heir",
+    "here",
+    "hair",
+    "hear"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-046",
+   "q": "The sailor told us an exciting ...... about a sea monster.",
+   "opts": [
+    "tale",
+    "tell",
+    "toll",
+    "tail"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-047",
+   "q": "He is very talented; ...... , he rarely practises.",
+   "opts": [
+    "besides that",
+    "because",
+    "however",
+    "therefore"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-048",
+   "q": "\"Would you mind if I opened the window?\" – \"...... .\"",
+   "opts": [
+    "Of course I would, open it",
+    "No, thank you",
+    "Yes, please do it",
+    "Not at all, go ahead"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-049",
+   "q": "Someone says \"Thanks for helping me move the table.\" A natural reply is:",
+   "opts": [
+    "I am afraid so.",
+    "It is my fault.",
+    "Don't mention it.",
+    "Never mind you."
+   ]
+  },
+  {
+   "id": "en-vocab-b4-050",
+   "q": "\"The path was so narrow that we had to walk in single file.\" The phrase \"in single file\" means:",
+   "opts": [
+    "holding hands",
+    "one behind another",
+    "side by side",
+    "very quickly"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-051",
+   "q": "\"The instructions were crystal clear, so we had no trouble.\" \"Crystal clear\" means:",
+   "opts": [
+    "written on glass",
+    "very easy to understand",
+    "rather short",
+    "printed in colour"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-052",
+   "q": "\"The shop is only a stone's throw from our house.\" This means the shop is:",
+   "opts": [
+    "hard to find",
+    "rather small",
+    "made of stone",
+    "very near"
+   ]
+  }
+ ]
+}

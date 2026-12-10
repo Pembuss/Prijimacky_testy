@@ -1,0 +1,242 @@
+{
+ "sj-pravopis-b4-001": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b4-002": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b4-003": {
+  "v": "bad_stem",
+  "sev": 2,
+  "note": "Why uvádza neexistujúce spisovné vybrané slovo „pytel“; pytliak aj zamykať patria priamo medzi vybrané slová, resp. ich príbuzné.",
+  "fix": "„Pytliak je vybrané slovo po p, zamykať je príbuzné s vybraným slovom po m.“"
+ },
+ "sj-pravopis-b4-004": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Zadanie hovorí o „slovách s predponou vy-“, vo vetách je iba jedno.",
+  "fix": "„V ktorej vete je správne napísané slovo s predponou vy- aj slovo vír?“"
+ },
+ "sj-pravopis-b4-005": {
+  "v": "bad_stem",
+  "sev": 2,
+  "note": "„v_trina“ nie je jasné slovo (vitrína sa píše s í); why tvrdí, že v ostatných slovách je ie alebo e.",
+  "fix": "Nahradiť „v_trina“ za „v_dro“."
+ },
+ "sj-pravopis-b4-006": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b4-007": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b4-008": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b4-009": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b4-010": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b4-011": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b4-012": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b4-013": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Distraktor „Prídem na budúci týždeň, naozaj to nie je zatiaľ isté.“ je významovo protirečivý a rušivý.",
+  "fix": "„Prídem na budúci týždeň, no zatiaľ to nie je isté.“"
+ },
+ "sj-pravopis-b4-014": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b4-015": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b4-016": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b4-017": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b4-018": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b4-019": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Zadanie „Ktorý tvar je správny?“ neuvádza slovo; distraktory (biélyj) sú nezmyselné a otázka je veľmi ľahká, podobná 018.",
+  "fix": "„Ktorý tvar prídavného mena je napísaný správne?“; možnosti pekný tvar: krásný / krásny / krasny / krásni."
+ },
+ "sj-pravopis-b4-020": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b4-021": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b4-022": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b4-023": {
+  "v": "wrong_key",
+  "sev": 3,
+  "note": "Ch je v slovenčine jedno písmeno (zložka v abecede), takže chata má 4 písmená a 4 hlásky. Žiadna možnosť nevyhovuje.",
+  "fix": "„V ktorom slove sa jedna hláska zapisuje dvoma znakmi?“ (chata), why: ch je zložené písmeno."
+ },
+ "sj-pravopis-b4-024": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b4-025": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b4-026": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b4-027": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b4-028": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b4-029": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b4-030": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b4-031": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b4-032": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b4-033": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b4-034": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b4-035": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b4-036": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b4-037": {
+  "v": "ambiguous",
+  "sev": 2,
+  "note": "„vlčí“ sa v školskej gramatike často radí medzi druhové privlastňovacie prídavné mená (individuálne vs. druhové), takže sú obhájiteľné dve odpovede.",
+  "fix": "Nahradiť „vlčí“ za „vlhký“ alebo sa pýtať na „individuálne privlastňovacie“."
+ },
+ "sj-pravopis-b4-038": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b4-039": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-pravopis-b4-040": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

@@ -16,6 +16,7 @@ const LIST_COLS = 'id,user_id,kind,area,mode,started_at,finished_at,duration_sec
 const LS_ATTEMPTS = 'pm_attempts_local';
 const LS_PENDING = 'pm_pending';
 const LS_ACTIVE = 'pm_active';
+const LS_PROFILE = 'pm_profile';
 const readJson = <T>(k: string, d: T): T => {
   try { return JSON.parse(localStorage.getItem(k) || '') as T; } catch { return d; }
 };
@@ -29,11 +30,23 @@ export const activeStore = {
 // ---------- prihlásenie ----------
 export async function signIn(username: string, password: string): Promise<string | null> {
   if (!sb) return null;
-  const { error } = await sb.auth.signInWithPassword({ email: toEmail(username), password });
-  if (error) return /invalid/i.test(error.message) ? 'Nesprávne meno alebo heslo.' : error.message;
-  return null;
+  const attempt = (pw: string) => sb!.auth.signInWithPassword({ email: toEmail(username), password: pw });
+  let { error } = await attempt(password);
+  // medzera pred/za heslom býva z kopírovania pozvánky alebo z klávesnice telefónu
+  if (error && /invalid/i.test(error.message) && password.trim() !== password) ({ error } = await attempt(password.trim()));
+  if (!error) return null;
+  if (/invalid/i.test(error.message)) return 'Nesprávne meno alebo heslo.';
+  if (isNetworkError(error)) return 'Nepodarilo sa pripojiť. Skontroluj internet a skús znova.';
+  return 'Prihlásenie zlyhalo, skús to o chvíľu znova.';
 }
-export const signOut = async () => { await sb?.auth.signOut(); };
+const isNetworkError = (e: { name?: string; message?: string }) => e.name === 'AuthRetryableFetchError' || /fetch|network|load failed/i.test(e.message ?? '');
+export const forgetProfile = () => localStorage.removeItem(LS_PROFILE);
+export const signOut = async () => {
+  forgetProfile();
+  await sb?.auth.signOut({ scope: 'local' });
+};
+
+const cachedProfile = () => readJson<Profile | null>(LS_PROFILE, null);
 
 export async function loadProfile(): Promise<Profile | null> {
   if (!sb) return null;
@@ -41,7 +54,27 @@ export async function loadProfile(): Promise<Profile | null> {
   if (!u.user) return null;
   const { data, error } = await sb.from('profiles').select('*').eq('id', u.user.id).single();
   if (error) throw error;
+  localStorage.setItem(LS_PROFILE, JSON.stringify(data));
   return data as Profile;
+}
+
+/** Profil po spustení appky. Bez internetu použije naposledy uložený, aby sa žiak nemusel znova prihlasovať. */
+export async function restoreProfile(): Promise<Profile | null> {
+  if (!sb) return null;
+  const online = async (): Promise<Profile | null> => {
+    const { data, error } = await sb!.auth.getSession();
+    const cached = cachedProfile();
+    if (!data.session) return error && isNetworkError(error) ? cached : null;
+    const uid = data.session.user.id;
+    const res = await sb!.from('profiles').select('*').eq('id', uid).single();
+    if (res.error) return cached?.id === uid ? cached : null;
+    localStorage.setItem(LS_PROFILE, JSON.stringify(res.data));
+    return res.data as Profile;
+  };
+  if (!navigator.onLine && cachedProfile()) return cachedProfile();
+  // pri zlom signáli nečakáme donekonečna
+  const slow = new Promise<Profile | null>((ok) => setTimeout(() => ok(cachedProfile()), 6000));
+  return Promise.race([online().catch(() => cachedProfile()), slow]);
 }
 
 export async function changeOwnPassword(pw: string): Promise<string | null> {
@@ -53,8 +86,8 @@ export async function changeOwnPassword(pw: string): Promise<string | null> {
 // ---------- pokusy ----------
 /** Prihlásený používateľ z uloženej relácie (funguje aj offline). */
 async function myId(): Promise<string | undefined> {
-  const { data } = await sb!.auth.getSession();
-  return data.session?.user.id;
+  const { data, error } = await sb!.auth.getSession();
+  return data.session?.user.id ?? (error && isNetworkError(error) ? cachedProfile()?.id : undefined);
 }
 
 /** Server vracia najviac 1000 riadkov na dopyt, preto čítame po stránkach. */
@@ -81,19 +114,21 @@ export async function saveAttempt(a: Attempt): Promise<void> {
     return;
   }
   const uid = a.user_id ?? (await myId());
+  const dequeue = () => localStorage.setItem(LS_PENDING, JSON.stringify(pendingList().filter((x) => x.id !== a.id)));
+  // do fronty ešte pred odoslaním: ak sa appka zavrie počas pomalého prenosu, výsledok sa nestratí
+  const queued = pendingList();
+  if (!queued.some((x) => x.id === a.id)) localStorage.setItem(LS_PENDING, JSON.stringify([...queued, { ...a, user_id: uid }]));
   const row = {
     id: a.id, user_id: uid, kind: a.kind ?? 'test', area: a.area ?? null, mode: a.mode, started_at: a.started_at, finished_at: a.finished_at,
     duration_sec: a.duration_sec, time_limit_sec: a.time_limit_sec, score: a.score, max_score: a.max_score,
     auto_submitted: a.auto_submitted, cat_scores: a.cat_scores, items: a.items, answers: a.answers
   };
-  const { error } = await sb.from('attempts').upsert(row);
-  if (error) {
-    // offline alebo chyba siete: uložíme do fronty a skúsime neskôr
-    const q = pendingList();
-    if (!q.some((x) => x.id === a.id)) q.push({ ...a, user_id: uid });
-    localStorage.setItem(LS_PENDING, JSON.stringify(q));
-    throw error;
-  }
+  const stop = new AbortController();
+  const timer = setTimeout(() => stop.abort(), 15000);
+  const { error } = await sb.from('attempts').upsert(row).abortSignal(stop.signal);
+  clearTimeout(timer);
+  if (error) throw error; // ostáva vo fronte, skúsime neskôr
+  dequeue();
 }
 
 /** Odošle iba výsledky prihláseného používateľa – cudzie čakajú, kým sa prihlási ich vlastník. */
@@ -105,7 +140,6 @@ export async function flushPending(): Promise<number> {
   for (const a of pendingOf(uid)) {
     try {
       await saveAttempt({ ...a, user_id: uid });
-      localStorage.setItem(LS_PENDING, JSON.stringify(pendingList().filter((x) => x.id !== a.id)));
       sent++;
     } catch { /* ostáva vo fronte */ }
   }

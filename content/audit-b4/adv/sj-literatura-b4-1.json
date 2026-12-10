@@ -1,0 +1,586 @@
+{
+ "pack": "sj-literatura-b4-1",
+ "passages": {
+  "sj-literatura-b4:p1": "Na lúke spí ráno\npod perinou z rosy,\nvietor chodí bosý,\ntíško klope na okno.\n„Vstávajte, kvety,“ šepce im,\n„už slnko rozčesalo vlasy.“",
+  "sj-literatura-b4:p2": "JANKO (stojí pri dverách, potichu): Mama, ja som tú vázu nerozbil.\nMATKA (bez toho, aby zdvihla zrak od šitia): A kto potom? Mačka, ktorú nemáme?\n(Janko dlho mlčí. Potom vytiahne z vrecka črep a položí ho na stôl.)\nJANKO: Chcel som ju zalepiť, kým prídeš."
+ },
+ "questions": [
+  {
+   "id": "sj-literatura-b4-001",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "sj-literatura-b4:p1",
+   "q": "Ktorý prostriedok je v spojení „vietor chodí bosý“?",
+   "opts": [
+    "prirovnanie",
+    "anafora",
+    "hyperbola",
+    "personifikácia"
+   ],
+   "correct": "d",
+   "why": "Vietor dostáva ľudské vlastnosti."
+  },
+  {
+   "id": "sj-literatura-b4-002",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "sj-literatura-b4:p1",
+   "q": "Čo básnik myslí slovami „slnko rozčesalo vlasy“?",
+   "opts": [
+    "zapadlo slnko za obzor",
+    "vyšli prvé slnečné lúče",
+    "začal fúkať silný vietor",
+    "na lúke sa kosí tráva"
+   ],
+   "correct": "b",
+   "why": "Lúče sú obrazne vlasmi slnka."
+  },
+  {
+   "id": "sj-literatura-b4-003",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "sj-literatura-b4:p1",
+   "q": "O čom je báseň ako celok?",
+   "opts": [
+    "o smútku za uplynulým letom",
+    "o práci ľudí na poli",
+    "o prebúdzaní prírody ráno",
+    "o nočnej búrke na lúke"
+   ],
+   "correct": "c",
+   "why": "Motívy spánku, rosy a vstávania opisujú ráno."
+  },
+  {
+   "id": "sj-literatura-b4-004",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "sj-literatura-b4:p2",
+   "q": "Na čo slúži text v zátvorkách v tejto ukážke?",
+   "opts": [
+    "zaznamenáva myšlienky autora o téme",
+    "opisuje konanie postáv a spôsob reči",
+    "vysvetľuje neznáme slová čitateľovi",
+    "uvádza repliky, ktoré postavy spievajú"
+   ],
+   "correct": "b",
+   "why": "Scénické poznámky pomáhajú hercom a režisérovi."
+  },
+  {
+   "id": "sj-literatura-b4-005",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "sj-literatura-b4:p2",
+   "q": "Čo o Jankovi najlepšie vypovedá, že vytiahne črep z vrecka?",
+   "opts": [
+    "nevie, že váza je rozbitá",
+    "chce matku nahnevať",
+    "rozhodol sa priznať pravdu",
+    "chce obviniť niekoho iného"
+   ],
+   "correct": "c",
+   "why": "Po mlčaní ukáže dôkaz a vysvetlí svoj úmysel."
+  },
+  {
+   "id": "sj-literatura-b4-006",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "sj-literatura-b4:p2",
+   "q": "Aký tón má matkina otázka „Mačka, ktorú nemáme?“",
+   "opts": [
+    "nadšený",
+    "prosebný",
+    "ironický",
+    "ľahostajne vecný"
+   ],
+   "correct": "c",
+   "why": "Matka vie, že mačka to byť nemohla, a posmešne to naznačuje."
+  },
+  {
+   "id": "sj-literatura-b4-007",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "sj-literatura-b4:p2",
+   "q": "Do ktorého literárneho druhu patrí ukážka s menami postáv a ich replikami?",
+   "opts": [
+    "do epiky",
+    "do drámy",
+    "do náučnej literatúry",
+    "do lyriky"
+   ],
+   "correct": "b",
+   "why": "Dráma je určená na predvedenie na javisku."
+  },
+  {
+   "id": "sj-literatura-b4-008",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý spisovateľ je autorom románu Suchá ratolesť?",
+   "opts": [
+    "Janko Jesenský",
+    "Svetozár Hurban Vajanský",
+    "Martin Kukučín",
+    "Jozef Gregor Tajovský"
+   ],
+   "correct": "b",
+   "why": "Vajanský patrí k významným prozaikom realizmu."
+  },
+  {
+   "id": "sj-literatura-b4-009",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Kto je autorom románu Jozef Mak?",
+   "opts": [
+    "Milo Urban",
+    "Margita Figuli",
+    "Jozef Cíger Hronský",
+    "Dobroslav Chrobák"
+   ],
+   "correct": "c",
+   "why": "Román sleduje osud obyčajného človeka – „milióna“."
+  },
+  {
+   "id": "sj-literatura-b4-010",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý spisovateľ napísal román Živý bič o dedine počas prvej svetovej vojny?",
+   "opts": [
+    "Milo Urban",
+    "Peter Jilemnický",
+    "Ján Hrušovský",
+    "Ladislav Nádaši-Jégé"
+   ],
+   "correct": "a",
+   "why": "Živý bič vyšiel v roku 1927."
+  },
+  {
+   "id": "sj-literatura-b4-011",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Autorkou lyrizovanej prózy Tri gaštanové kone je:",
+   "opts": [
+    "Margita Figuli",
+    "Hana Zelinová",
+    "Terézia Vansová",
+    "Elena Maróthy-Šoltésová"
+   ],
+   "correct": "a",
+   "why": "Rozpráva o láske Petra a Magdalény."
+  },
+  {
+   "id": "sj-literatura-b4-012",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Kto napísal novelu Drak sa vracia?",
+   "opts": [
+    "František Švantner",
+    "Ľudo Ondrejov",
+    "Dobroslav Chrobák",
+    "Jozef Horák"
+   ],
+   "correct": "c",
+   "why": "Próza patrí k naturizmu."
+  },
+  {
+   "id": "sj-literatura-b4-013",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Kto je autorom románu Demokrati?",
+   "opts": [
+    "Milo Urban",
+    "Gejza Vámoš",
+    "Peter Jilemnický",
+    "Janko Jesenský"
+   ],
+   "correct": "d",
+   "why": "Román satiricky zobrazuje politiku a úradníkov."
+  },
+  {
+   "id": "sj-literatura-b4-014",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Kto je autorom knihy pre mládež Hrdinský zápisník?",
+   "opts": [
+    "Eleonóra Gašparová",
+    "Klára Jarunková",
+    "Mária Ďuríčková",
+    "Krista Bendová"
+   ],
+   "correct": "b",
+   "why": "Klára Jarunková napísala aj román Jediná."
+  },
+  {
+   "id": "sj-literatura-b4-015",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Román Jediná od Kláry Jarunkovej je napísaný formou:",
+   "opts": [
+    "divadelných dialógov bez rozprávača",
+    "rozprávania dospievajúceho dievčaťa v prvej osobe",
+    "veršovanej skladby o jednom lete",
+    "listov, ktoré si píšu dvaja priatelia"
+   ],
+   "correct": "b",
+   "why": "Hlavná hrdinka Olga rozpráva sama o sebe."
+  },
+  {
+   "id": "sj-literatura-b4-016",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Kto napísal veselohru Dobrodružstvo pri obžinkoch?",
+   "opts": [
+    "Ján Palárik",
+    "Jonáš Záborský",
+    "Jozef Gregor Tajovský",
+    "Ján Chalupka"
+   ],
+   "correct": "a",
+   "why": "Palárik vydával veselohry pod menom Beskydov."
+  },
+  {
+   "id": "sj-literatura-b4-017",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý básnik napísal skladbu Ežo Vlkolinský?",
+   "opts": [
+    "Ján Botto",
+    "Andrej Sládkovič",
+    "Ivan Krasko",
+    "Pavol Országh Hviezdoslav"
+   ],
+   "correct": "d",
+   "why": "Ide o epickú skladbu zo života zemanov."
+  },
+  {
+   "id": "sj-literatura-b4-018",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Báseň Branko je dielom, ktoré napísal:",
+   "opts": [
+    "Mikuláš Dohnány",
+    "Janko Matúška",
+    "Viliam Pauliny-Tóth",
+    "Samo Chalupka"
+   ],
+   "correct": "d",
+   "why": "Samo Chalupka je autorom hrdinských básní ako Mor ho!"
+  },
+  {
+   "id": "sj-literatura-b4-019",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Kto je autorom tragédie Hamlet?",
+   "opts": [
+    "Molière",
+    "William Shakespeare",
+    "Johann Wolfgang Goethe",
+    "Sofokles"
+   ],
+   "correct": "b",
+   "why": "Hamlet je dánsky princ."
+  },
+  {
+   "id": "sj-literatura-b4-020",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý francúzsky dramatik napísal komédiu Lakomec?",
+   "opts": [
+    "Molière",
+    "Jean Racine",
+    "Alexandre Dumas",
+    "Victor Hugo"
+   ],
+   "correct": "a",
+   "why": "Hlavnou postavou je Harpagon."
+  },
+  {
+   "id": "sj-literatura-b4-021",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Kto napísal román Oliver Twist?",
+   "opts": [
+    "Mark Twain",
+    "Jack London",
+    "Charles Dickens",
+    "Walter Scott"
+   ],
+   "correct": "c",
+   "why": "Román sleduje osud siroty v Anglicku."
+  },
+  {
+   "id": "sj-literatura-b4-022",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý spisovateľ je autorom Bielej veľryby (Moby Dick)?",
+   "opts": [
+    "Herman Melville",
+    "Joseph Conrad",
+    "Robert Louis Stevenson",
+    "Ernest Hemingway"
+   ],
+   "correct": "a",
+   "why": "Kapitán Achab prenasleduje veľrybu."
+  },
+  {
+   "id": "sj-literatura-b4-023",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Kto stvoril postavu detektíva Sherlocka Holmesa?",
+   "opts": [
+    "Arthur Conan Doyle",
+    "Gilbert Keith Chesterton",
+    "Agatha Christie",
+    "Edgar Allan Poe"
+   ],
+   "correct": "a",
+   "why": "Holmesa sprevádza doktor Watson."
+  },
+  {
+   "id": "sj-literatura-b4-024",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Za autora gréckych bájok o zvieratách sa tradične pokladá:",
+   "opts": [
+    "Hérodotos",
+    "Sofokles",
+    "Homér",
+    "Ezop"
+   ],
+   "correct": "d",
+   "why": "Ezopove bájky končia ponaučením."
+  },
+  {
+   "id": "sj-literatura-b4-025",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Krátke prozaické alebo veršované rozprávanie so zvieracími postavami a ponaučením je:",
+   "opts": [
+    "anekdota",
+    "povesť",
+    "bájka",
+    "mýtus"
+   ],
+   "correct": "c",
+   "why": "Zvieratá v bájke predstavujú ľudské vlastnosti."
+  },
+  {
+   "id": "sj-literatura-b4-026",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Čím sa povesť líši od rozprávky?",
+   "opts": [
+    "Vystupujú v nej iba hovoriace zvieratá.",
+    "Vždy sa končí svadbou a hostinou.",
+    "Má vždy veršovanú formu s rýmom.",
+    "Viaže sa na konkrétne miesto, osobu alebo udalosť."
+   ],
+   "correct": "d",
+   "why": "Povesť má historické alebo miestne jadro."
+  },
+  {
+   "id": "sj-literatura-b4-027",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ako sa nazýva lyrická báseň, ktorá žartovne alebo posmešne kritizuje spoločenské nedostatky?",
+   "opts": [
+    "sonet",
+    "hymna",
+    "satira",
+    "idyla"
+   ],
+   "correct": "c",
+   "why": "Satira útočí výsmechom."
+  },
+  {
+   "id": "sj-literatura-b4-028",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Dobrodružný román sa vyznačuje najmä:",
+   "opts": [
+    "zvieracími postavami a ponaučením",
+    "napínavým dejom a nebezpečnými situáciami",
+    "vecným výkladom vedeckých poznatkov",
+    "úvahami básnika o vlastných pocitoch"
+   ],
+   "correct": "b",
+   "why": "Dej je rýchly a plný prekvapení."
+  },
+  {
+   "id": "sj-literatura-b4-029",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "„Vypil celý pohár.“ (myslí sa obsah pohára) Ide o:",
+   "opts": [
+    "prirovnanie",
+    "metaforu",
+    "metonymiu",
+    "personifikáciu"
+   ],
+   "correct": "c",
+   "why": "Meno nádoby zastupuje jej obsah na základe vecnej súvislosti."
+  },
+  {
+   "id": "sj-literatura-b4-030",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "„Čakal som na teba tisíc rokov!“ je príkladom:",
+   "opts": [
+    "irónie",
+    "eufemizmu",
+    "metonymie",
+    "hyperboly"
+   ],
+   "correct": "d",
+   "why": "Hyperbola je zámerné zveličenie."
+  },
+  {
+   "id": "sj-literatura-b4-031",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ako sa nazýva opakovanie slova na konci jedného verša a na začiatku nasledujúceho?",
+   "opts": [
+    "epanastrofa",
+    "inverzia",
+    "epifora",
+    "anafora"
+   ],
+   "correct": "a",
+   "why": "Slovo prepája dva verše."
+  },
+  {
+   "id": "sj-literatura-b4-032",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "„Kde ste, moje mladé roky?“ Táto otázka, na ktorú sa neočakáva odpoveď, je:",
+   "opts": [
+    "rečnícka otázka",
+    "zisťovacia otázka",
+    "rečnícke oslovenie",
+    "rečnícke zvolanie"
+   ],
+   "correct": "a",
+   "why": "Slúži na vyjadrenie citu."
+  },
+  {
+   "id": "sj-literatura-b4-033",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Rýmová schéma, pri ktorej sa rýmuje prvý verš s tretím a druhý so štvrtým (abab), sa nazýva:",
+   "opts": [
+    "prerývaný rým",
+    "združený rým",
+    "obkročný rým",
+    "striedavý rým"
+   ],
+   "correct": "d",
+   "why": "Rýmy sa striedajú."
+  },
+  {
+   "id": "sj-literatura-b4-034",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Rým so schémou abba nazývame:",
+   "opts": [
+    "postupný",
+    "obkročný",
+    "striedavý",
+    "združený"
+   ],
+   "correct": "b",
+   "why": "Dvojicu bb „obkračuje“ dvojica aa."
+  },
+  {
+   "id": "sj-literatura-b4-035",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Kto vo vzniku divadelnej inscenácie určuje celkové poňatie hry a vedie hercov?",
+   "opts": [
+    "režisér",
+    "scenárista",
+    "inšpicient",
+    "dramaturg"
+   ],
+   "correct": "a",
+   "why": "Režisér riadi skúšky a výklad diela."
+  },
+  {
+   "id": "sj-literatura-b4-036",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Rozhovor postavy so sebou samou, počas ktorého prezrádza svoje myšlienky, je:",
+   "opts": [
+    "monológ",
+    "dialóg",
+    "replika",
+    "prológ"
+   ],
+   "correct": "a",
+   "why": "Monológ prednáša jedna postava."
+  },
+  {
+   "id": "sj-literatura-b4-037",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý spisovateľ je autorom románu Bedári (Les Misérables)?",
+   "opts": [
+    "Stendhal",
+    "Émile Zola",
+    "Honoré de Balzac",
+    "Victor Hugo"
+   ],
+   "correct": "d",
+   "why": "Hlavným hrdinom je Jean Valjean."
+  },
+  {
+   "id": "sj-literatura-b4-038",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorá časť deja nasleduje v klasickej výstavbe drámy po zápletke (kolízii) a pred obratom?",
+   "opts": [
+    "úvod (expozícia)",
+    "vyvrcholenie (kríza)",
+    "rozuzlenie",
+    "katastrofa"
+   ],
+   "correct": "b",
+   "why": "Poradie: expozícia, kolízia, kríza, peripetia, rozuzlenie."
+  }
+ ]
+}

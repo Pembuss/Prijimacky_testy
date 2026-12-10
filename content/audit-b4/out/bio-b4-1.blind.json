@@ -1,0 +1,275 @@
+{
+ "bio-b4-001": {
+  "ans": "d",
+  "how": "source",
+  "src": "priložený text",
+  "evidence": "Podľa textu: vodu a teplo",
+  "note": ""
+ },
+ "bio-b4-002": {
+  "ans": "c",
+  "how": "source",
+  "src": "priložený text",
+  "evidence": "Podľa textu: Od každej z nich sa líši iba v jednej podmienke.",
+  "note": ""
+ },
+ "bio-b4-003": {
+  "ans": "b",
+  "how": "source",
+  "src": "priložený text",
+  "evidence": "Podľa textu: či fazuľa potrebuje na klíčenie svetlo",
+  "note": ""
+ },
+ "bio-b4-004": {
+  "ans": "b",
+  "how": "source",
+  "src": "priložený text",
+  "evidence": "Podľa textu: more carbon dioxide in the blood",
+  "note": ""
+ },
+ "bio-b4-005": {
+  "ans": "b",
+  "how": "source",
+  "src": "priložený text",
+  "evidence": "Podľa textu: when they do not get enough oxygen",
+  "note": ""
+ },
+ "bio-b4-006": {
+  "ans": "d",
+  "how": "source",
+  "src": "priložený text",
+  "evidence": "Podľa textu: Blood carries oxygen to the muscles more quickly.",
+  "note": ""
+ },
+ "bio-b4-007": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "red blood cells",
+  "note": "bežný učebnicový fakt"
+ },
+ "bio-b4-008": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "the femur",
+  "note": "bežný učebnicový fakt"
+ },
+ "bio-b4-009": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "guľový",
+  "note": "bežný učebnicový fakt"
+ },
+ "bio-b4-010": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "hladká",
+  "note": "bežný učebnicový fakt"
+ },
+ "bio-b4-011": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "the small intestine",
+  "note": "bežný učebnicový fakt"
+ },
+ "bio-b4-012": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "vstrebávať vodu a zahusťovať zvyšky",
+  "note": "bežný učebnicový fakt"
+ },
+ "bio-b4-013": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "ľavá komora",
+  "note": "bežný učebnicový fakt"
+ },
+ "bio-b4-014": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "veins",
+  "note": "bežný učebnicový fakt"
+ },
+ "bio-b4-015": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "nefrón",
+  "note": "bežný učebnicový fakt"
+ },
+ "bio-b4-016": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "mozoček",
+  "note": "bežný učebnicový fakt"
+ },
+ "bio-b4-017": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "the nervous system",
+  "note": "bežný učebnicový fakt"
+ },
+ "bio-b4-018": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "in the inner ear",
+  "note": "bežný učebnicový fakt"
+ },
+ "bio-b4-019": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "vitamin D",
+  "note": "bežný učebnicový fakt"
+ },
+ "bio-b4-020": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "upravené pôvodce choroby alebo ich časti",
+  "note": "bežný učebnicový fakt"
+ },
+ "bio-b4-021": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "Chrípku spôsobujú vírusy.",
+  "note": "bežný učebnicový fakt"
+ },
+ "bio-b4-022": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "chladíme ju prúdom studenej vody",
+  "note": "bežný učebnicový fakt"
+ },
+ "bio-b4-023": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "začneme stláčať hrudník",
+  "note": "bežný učebnicový fakt"
+ },
+ "bio-b4-024": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "z pokožky dužinatej suknice cibule",
+  "note": "bežný učebnicový fakt"
+ },
+ "bio-b4-025": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "It takes in water, swells and may burst.",
+  "note": "bežný učebnicový fakt"
+ },
+ "bio-b4-026": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "píšťala",
+  "note": "bežný učebnicový fakt"
+ },
+ "bio-b4-027": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "v kyslom",
+  "note": "bežný učebnicový fakt"
+ },
+ "bio-b4-028": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "Má menej kyslíka a viac oxidu uhličitého.",
+  "note": "bežný učebnicový fakt"
+ },
+ "bio-b4-029": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "z pravej komory do pľúc a späť do ľavej predsiene",
+  "note": "bežný učebnicový fakt"
+ },
+ "bio-b4-030": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "anti-B",
+  "note": "bežný učebnicový fakt"
+ },
+ "bio-b4-031": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "Šošovka sa viac vyklenie.",
+  "note": "bežný učebnicový fakt"
+ },
+ "bio-b4-032": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "adrenalín",
+  "note": "bežný učebnicový fakt"
+ },
+ "bio-b4-033": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "slinenie pri pohľade na rozkrojený citrón",
+  "note": "bežný učebnicový fakt"
+ },
+ "bio-b4-034": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "glukózy",
+  "note": "bežný učebnicový fakt"
+ },
+ "bio-b4-035": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "Bb x Bb: bb = 1/4 = 25 %",
+  "note": ""
+ },
+ "bio-b4-036": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "hrabošov ubudne a tráva bude menej spásaná",
+  "note": "bežný učebnicový fakt"
+ },
+ "bio-b4-037": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "cievne zväzky (drevná časť)",
+  "note": "bežný učebnicový fakt"
+ },
+ "bio-b4-038": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "skokan",
+  "note": "bežný učebnicový fakt"
+ },
+ "bio-b4-039": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "vypneme prívod elektriny",
+  "note": "bežný učebnicový fakt"
+ }
+}

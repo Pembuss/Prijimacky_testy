@@ -1,0 +1,420 @@
+{
+ "pack": "sci-geo-b4-1",
+ "cat": "sci",
+ "passages": {
+  "sci-geo-b4:p1": "Mesto A leží na pobreží mora a mesto B hlboko vo vnútrozemí, obe na rovnakej zemepisnej šírke a v nízkej nadmorskej výške. V meste A je priemerná teplota v januári 5 °C a v júli 17 °C. V meste B je v januári −8 °C a v júli 22 °C. Ročný úhrn zrážok je v meste A 900 mm, v meste B 450 mm.",
+  "sci-geo-b4:p2": "The Sahel is a belt of dry grassland that stretches across Africa just south of the Sahara. Most of the year there is hardly any rain; the short wet season brings nearly all of it. Many families live by keeping cattle and goats. When herds grow too large and trees are cut for firewood, the thin plant cover disappears. The wind then carries the soil away and the land slowly turns into desert.",
+  "sci-geo-b4:p3": "Na turistickej mape s mierkou 1 : 50 000 vedie chodník z obce na vrchol. Obec leží vo výške 600 m n. m., vrchol vo výške 1 450 m n. m. Chodník má na mape dĺžku 12 cm. V jednom úseku sú vrstevnice nakreslené veľmi husto, v inom ďaleko od seba."
+ },
+ "questions": [
+  {
+   "id": "sci-geo-b4-001",
+   "pid": "sci-geo-b4:p1",
+   "q": "Aký je rozdiel medzi najteplejším a najchladnejším z uvedených mesiacov v meste B?",
+   "opts": [
+    "30 °C",
+    "14 °C",
+    "22 °C",
+    "12 °C"
+   ]
+  },
+  {
+   "id": "sci-geo-b4-002",
+   "pid": "sci-geo-b4:p1",
+   "q": "Čo najlepšie vysvetľuje miernejšie zimy v meste A?",
+   "opts": [
+    "More sa ochladzuje pomalšie než pevnina.",
+    "Zrážky v meste A ohrievajú pevninu.",
+    "Mesto A leží bližšie k rovníku.",
+    "Mesto A dostáva viac slnečného žiarenia."
+   ]
+  },
+  {
+   "id": "sci-geo-b4-003",
+   "pid": "sci-geo-b4:p1",
+   "q": "Aký typ podnebia má mesto B?",
+   "opts": [
+    "rovníkové",
+    "kontinentálne",
+    "subpolárne",
+    "oceánske"
+   ]
+  },
+  {
+   "id": "sci-geo-b4-004",
+   "pid": "sci-geo-b4:p2",
+   "q": "According to the text, which of these speeds up the spread of the desert?",
+   "opts": [
+    "moving the herds away from the area",
+    "planting trees around the villages",
+    "a longer and wetter rainy season",
+    "keeping more animals than the land can feed"
+   ]
+  },
+  {
+   "id": "sci-geo-b4-005",
+   "pid": "sci-geo-b4:p2",
+   "q": "Why does the loss of plants make it easier for the soil to be carried away?",
+   "opts": [
+    "Plants normally add sand to the soil.",
+    "The wind only blows where there is no rain.",
+    "Roots no longer hold the soil in place.",
+    "Bare soil becomes heavier after rain."
+   ]
+  },
+  {
+   "id": "sci-geo-b4-006",
+   "pid": "sci-geo-b4:p2",
+   "q": "Which word best describes the natural vegetation of the Sahel?",
+   "opts": [
+    "savanna",
+    "rainforest",
+    "tundra",
+    "taiga"
+   ]
+  },
+  {
+   "id": "sci-geo-b4-007",
+   "pid": "sci-geo-b4:p3",
+   "q": "Aká je dĺžka chodníka na mape premietnutá do skutočnej vodorovnej vzdialenosti?",
+   "opts": [
+    "60 km",
+    "0,6 km",
+    "2,4 km",
+    "6 km"
+   ]
+  },
+  {
+   "id": "sci-geo-b4-008",
+   "pid": "sci-geo-b4:p3",
+   "q": "Aké je prevýšenie medzi obcou a vrcholom?",
+   "opts": [
+    "750 m",
+    "1 450 m",
+    "850 m",
+    "2 050 m"
+   ]
+  },
+  {
+   "id": "sci-geo-b4-009",
+   "pid": "sci-geo-b4:p3",
+   "q": "Čo znamená úsek s veľmi husto nakreslenými vrstevnicami?",
+   "opts": [
+    "Chodník tam vedie takmer po rovine.",
+    "Je tam hustý les.",
+    "Terén tam leží pod úrovňou mora.",
+    "Chodník tam vedie strmým svahom."
+   ]
+  },
+  {
+   "id": "sci-geo-b4-010",
+   "q": "Čo je hlavnou príčinou striedania ročných období?",
+   "opts": [
+    "tieň Mesiaca dopadajúci na Zem",
+    "otáčanie Zeme okolo vlastnej osi",
+    "meniaca sa vzdialenosť Zeme od Slnka",
+    "sklon zemskej osi pri obehu okolo Slnka"
+   ]
+  },
+  {
+   "id": "sci-geo-b4-011",
+   "q": "Which line of latitude is at 0°?",
+   "opts": [
+    "the Equator",
+    "the Prime Meridian",
+    "the Arctic Circle",
+    "the Tropic of Cancer"
+   ]
+  },
+  {
+   "id": "sci-geo-b4-012",
+   "q": "Keď je v Bratislave (SEČ) 14:00, koľko hodín je v meste, ktoré leží v pásme o 8 hodín pozadu?",
+   "opts": [
+    "5:00",
+    "22:00",
+    "8:00",
+    "6:00"
+   ]
+  },
+  {
+   "id": "sci-geo-b4-013",
+   "q": "Miesto má súradnice 34° južnej šírky a 18° východnej dĺžky. Na ktorom svetadieli leží?",
+   "opts": [
+    "v Austrálii",
+    "v Afrike",
+    "v Južnej Amerike",
+    "v Európe"
+   ]
+  },
+  {
+   "id": "sci-geo-b4-014",
+   "q": "Which continent is crossed by both the Equator and both tropics?",
+   "opts": [
+    "Australia",
+    "Asia",
+    "South America",
+    "Africa"
+   ]
+  },
+  {
+   "id": "sci-geo-b4-015",
+   "q": "V ktorom pohorí leží Gerlachovský štít?",
+   "opts": [
+    "v Nízkych Tatrách",
+    "vo Vysokých Tatrách",
+    "v Malej Fatre",
+    "v Západných Tatrách"
+   ]
+  },
+  {
+   "id": "sci-geo-b4-016",
+   "q": "Ktoré kraje Slovenska hraničia s Ukrajinou?",
+   "opts": [
+    "iba Košický a Prešovský",
+    "Košický a Banskobystrický",
+    "Prešovský a Žilinský",
+    "iba Prešovský"
+   ]
+  },
+  {
+   "id": "sci-geo-b4-017",
+   "q": "Z ktorej rieky sa kanálom napúšťa vodná nádrž Zemplínska šírava?",
+   "opts": [
+    "z Oravy",
+    "z Hornádu",
+    "z Laborca",
+    "z Váhu"
+   ]
+  },
+  {
+   "id": "sci-geo-b4-018",
+   "q": "Why do many volcanoes and earthquakes occur around the edge of the Pacific Ocean?",
+   "opts": [
+    "The ocean water is warmest there.",
+    "Tectonic plates meet there.",
+    "The Earth rotates fastest there.",
+    "The crust there is the thickest."
+   ]
+  },
+  {
+   "id": "sci-geo-b4-019",
+   "q": "Ktorá z hornín je usadená?",
+   "opts": [
+    "vápenec",
+    "žula",
+    "čadič",
+    "mramor"
+   ]
+  },
+  {
+   "id": "sci-geo-b4-020",
+   "q": "Which instrument is used to measure air pressure?",
+   "opts": [
+    "a hygrometer",
+    "a barometer",
+    "a thermometer",
+    "an anemometer"
+   ]
+  },
+  {
+   "id": "sci-geo-b4-021",
+   "q": "Ktoré tvrdenie opisuje podnebie, nie počasie?",
+   "opts": [
+    "V tejto oblasti bývajú dlhodobo suché letá.",
+    "Dnes popoludní tu bude silná búrka.",
+    "Ráno bola v kotline hustá hmla.",
+    "Zajtra klesne teplota pod nulu."
+   ]
+  },
+  {
+   "id": "sci-geo-b4-022",
+   "q": "Slnko na Slovensku napoludnie vidíme približne na:",
+   "opts": [
+    "juhu",
+    "západe",
+    "východe",
+    "severe"
+   ]
+  },
+  {
+   "id": "sci-geo-b4-023",
+   "q": "Čo vyjadruje hustota zaľudnenia?",
+   "opts": [
+    "rozdiel medzi narodenými a zomretými",
+    "podiel obyvateľov žijúcich v mestách",
+    "počet narodených za jeden rok",
+    "počet obyvateľov na 1 km²"
+   ]
+  },
+  {
+   "id": "sci-geo-b4-024",
+   "q": "A region has 150,000 inhabitants and an area of 2,500 km². What is its population density?",
+   "opts": [
+    "60 people per km²",
+    "375 people per km²",
+    "600 people per km²",
+    "6 people per km²"
+   ]
+  },
+  {
+   "id": "sci-geo-b4-025",
+   "q": "Ktorý zdroj energie patrí medzi neobnoviteľné?",
+   "opts": [
+    "tečúca voda",
+    "vietor",
+    "zemný plyn",
+    "slnečné žiarenie"
+   ]
+  },
+  {
+   "id": "sci-geo-b4-026",
+   "q": "Which of these deserts is a cold desert in Asia?",
+   "opts": [
+    "the Gobi",
+    "the Sahara",
+    "the Namib",
+    "the Kalahari"
+   ]
+  },
+  {
+   "id": "sci-geo-b4-027",
+   "q": "Ktoré more obmýva pobrežie Chorvátska?",
+   "opts": [
+    "Tyrrhenské",
+    "Egejské",
+    "Čierne",
+    "Jadranské"
+   ]
+  },
+  {
+   "id": "sci-geo-b4-028",
+   "q": "Na ktorom ostrove leží mesto Reykjavík?",
+   "opts": [
+    "na Írsku",
+    "na Islande",
+    "v Grónsku",
+    "na Sicílii"
+   ]
+  },
+  {
+   "id": "sci-geo-b4-029",
+   "q": "Ako sa nazýva vodný obal Zeme?",
+   "opts": [
+    "litosféra",
+    "hydrosféra",
+    "biosféra",
+    "atmosféra"
+   ]
+  },
+  {
+   "id": "sci-geo-b4-030",
+   "q": "Ktorá z týchto riek tečie prevažne na sever a vlieva sa do Stredozemného mora?",
+   "opts": [
+    "Ganga",
+    "Volga",
+    "Dunaj",
+    "Níl"
+   ]
+  },
+  {
+   "id": "sci-geo-b4-031",
+   "q": "Which of these lakes lies highest above sea level?",
+   "opts": [
+    "Lake Victoria",
+    "Lake Baikal",
+    "Lake Titicaca",
+    "Lake Superior"
+   ]
+  },
+  {
+   "id": "sci-geo-b4-032",
+   "q": "Ktoré pohorie tvorí prirodzenú hranicu medzi Španielskom a Francúzskom?",
+   "opts": [
+    "Pyreneje",
+    "Karpaty",
+    "Alpy",
+    "Apeniny"
+   ]
+  },
+  {
+   "id": "sci-geo-b4-033",
+   "q": "O koľko stupňov zemepisnej dĺžky sa Zem otočí za jednu hodinu?",
+   "opts": [
+    "o 15°",
+    "o 1°",
+    "o 30°",
+    "o 24°"
+   ]
+  },
+  {
+   "id": "sci-geo-b4-034",
+   "q": "Why is it generally colder near the poles than near the Equator?",
+   "opts": [
+    "The poles are much farther from the Sun.",
+    "The Earth does not rotate at the poles.",
+    "The Sun’s rays hit the ground at a low angle.",
+    "The poles are higher than all mountains."
+   ]
+  },
+  {
+   "id": "sci-geo-b4-035",
+   "q": "Ktorý deň má na severnej pologuli najkratšiu noc v roku?",
+   "opts": [
+    "deň jesennej rovnodennosti",
+    "deň letného slnovratu",
+    "deň jarnej rovnodennosti",
+    "deň zimného slnovratu"
+   ]
+  },
+  {
+   "id": "sci-geo-b4-036",
+   "q": "What mostly happens where two oceanic plates move apart?",
+   "opts": [
+    "The movement of the crust stops completely.",
+    "High folded mountains like the Himalayas rise.",
+    "The old crust sinks into a deep trench.",
+    "New crust is formed from rising magma."
+   ]
+  },
+  {
+   "id": "sci-geo-b4-037",
+   "q": "Vzduch stúpa po svahu pohoria. Prečo sa na návetrnej strane často tvoria zrážky?",
+   "opts": [
+    "Stúpajúci vzduch sa ochladzuje a para kondenzuje.",
+    "Hory do vzduchu uvoľňujú podzemnú vodu.",
+    "Stúpajúci vzduch sa zohrieva a para kondenzuje.",
+    "Vyššie je viac kyslíka, ktorý sa mení na vodu."
+   ]
+  },
+  {
+   "id": "sci-geo-b4-038",
+   "q": "Ktoré odvetvie patrí do terciárneho sektora (služieb)?",
+   "opts": [
+    "výroba automobilov",
+    "ťažba uhlia",
+    "pestovanie obilia",
+    "cestovný ruch"
+   ]
+  },
+  {
+   "id": "sci-geo-b4-039",
+   "q": "Ktoré z pohorí leží na hranici Slovenska s Poľskom?",
+   "opts": [
+    "Pieniny",
+    "Štiavnické vrchy",
+    "Malé Karpaty",
+    "Slanské vrchy"
+   ]
+  },
+  {
+   "id": "sci-geo-b4-040",
+   "q": "Which of these capital cities does NOT lie on the Danube?",
+   "opts": [
+    "Vienna",
+    "Budapest",
+    "Prague",
+    "Belgrade"
+   ]
+  }
+ ]
+}

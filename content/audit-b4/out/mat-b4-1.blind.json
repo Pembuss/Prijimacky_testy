@@ -1,0 +1,275 @@
+{
+ "mat-b4-001": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node",
+  "evidence": "nezmenila sa",
+  "note": ""
+ },
+ "mat-b4-002": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "20",
+  "note": ""
+ },
+ "mat-b4-003": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "€56",
+  "note": ""
+ },
+ "mat-b4-004": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "6 %",
+  "note": ""
+ },
+ "mat-b4-005": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "800 €",
+  "note": ""
+ },
+ "mat-b4-006": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "€7.50",
+  "note": ""
+ },
+ "mat-b4-007": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "4",
+  "note": ""
+ },
+ "mat-b4-008": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "polovica",
+  "note": ""
+ },
+ "mat-b4-009": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "11:00",
+  "note": ""
+ },
+ "mat-b4-010": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "48 km/h",
+  "note": ""
+ },
+ "mat-b4-011": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "o 4 roky",
+  "note": ""
+ },
+ "mat-b4-012": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "36",
+  "note": ""
+ },
+ "mat-b4-013": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "9",
+  "note": ""
+ },
+ "mat-b4-014": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "13",
+  "note": ""
+ },
+ "mat-b4-015": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "4",
+  "note": ""
+ },
+ "mat-b4-016": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "6",
+  "note": ""
+ },
+ "mat-b4-017": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "34",
+  "note": ""
+ },
+ "mat-b4-018": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "2¹⁹",
+  "note": ""
+ },
+ "mat-b4-019": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "−4",
+  "note": ""
+ },
+ "mat-b4-020": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "5",
+  "note": ""
+ },
+ "mat-b4-021": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "33",
+  "note": ""
+ },
+ "mat-b4-022": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "9",
+  "note": ""
+ },
+ "mat-b4-023": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "8",
+  "note": ""
+ },
+ "mat-b4-024": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "7/8",
+  "note": ""
+ },
+ "mat-b4-025": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "2,2",
+  "note": ""
+ },
+ "mat-b4-026": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "25",
+  "note": ""
+ },
+ "mat-b4-027": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "80 €",
+  "note": ""
+ },
+ "mat-b4-028": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "3 km",
+  "note": ""
+ },
+ "mat-b4-029": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "4.8 m",
+  "note": ""
+ },
+ "mat-b4-030": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "108 cm²",
+  "note": ""
+ },
+ "mat-b4-031": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "90°",
+  "note": ""
+ },
+ "mat-b4-032": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "140°",
+  "note": ""
+ },
+ "mat-b4-033": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "9-krát",
+  "note": ""
+ },
+ "mat-b4-034": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "125 cm³",
+  "note": ""
+ },
+ "mat-b4-035": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "12 cm",
+  "note": ""
+ },
+ "mat-b4-036": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "3 500 m²",
+  "note": ""
+ },
+ "mat-b4-037": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "180",
+  "note": ""
+ },
+ "mat-b4-038": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "42",
+  "note": ""
+ },
+ "mat-b4-039": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "5",
+  "note": ""
+ }
+}

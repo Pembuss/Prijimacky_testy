@@ -1,0 +1,595 @@
+{
+ "pack": "sj-skladba-b4-1",
+ "passages": {
+  "sj-skladba-b4:p1": "Keď sa Slováci v devätnástom storočí usilovali o vlastný spisovný jazyk, nebolo to len o gramatike. Jazyk mal ukázať, že tu žije národ so svojou kultúrou. Preto Štúrovci svoj návrh nielen opísali v odborných knihách, ale začali v ňom aj vydávať noviny a písať básne. Pravidlá sa potom ešte upravovali, no základ zostal."
+ },
+ "questions": [
+  {
+   "id": "sj-skladba-b4-001",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "sj-skladba-b4:p1",
+   "q": "Prečo Štúrovci podľa textu začali v novom jazyku aj tvoriť a vydávať noviny?",
+   "opts": [
+    "aby jazyk žil v praxi a dokázal národnú kultúru",
+    "lebo staré pravidlá boli celkom zakázané",
+    "lebo im to nariadili uhorské úrady",
+    "aby sa vyhli písaniu odborných kníh"
+   ],
+   "correct": "a",
+   "why": "Text spája jazyk s dôkazom existencie národnej kultúry."
+  },
+  {
+   "id": "sj-skladba-b4-002",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "sj-skladba-b4:p1",
+   "q": "Ktorá veta najlepšie vystihuje hlavnú myšlienku textu?",
+   "opts": [
+    "Noviny v 19. storočí vychádzali iba krátko.",
+    "Spisovný jazyk mal pre Slovákov aj národný význam.",
+    "Pravidlá jazyka sa nikdy nemenia.",
+    "Gramatika je najťažšia časť jazykovedy."
+   ],
+   "correct": "b",
+   "why": "Celý text hovorí o význame jazyka pre národ."
+  },
+  {
+   "id": "sj-skladba-b4-003",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Aký vetný člen je slovo „včera“ vo vete „Brat sa včera vrátil z tábora“?",
+   "opts": [
+    "predmet",
+    "doplnok",
+    "prívlastok",
+    "príslovkové určenie času"
+   ],
+   "correct": "d",
+   "why": "Odpovedá na otázku kedy?"
+  },
+  {
+   "id": "sj-skladba-b4-004",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Čím je slovo „kapitánom“ vo vete „Jano sa stal kapitánom“?",
+   "opts": [
+    "prívlastok",
+    "súčasť prísudku",
+    "podmet",
+    "predmet"
+   ],
+   "correct": "b",
+   "why": "Sloveso „stať sa“ potrebuje menné doplnenie, spolu tvoria prísudok."
+  },
+  {
+   "id": "sj-skladba-b4-005",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "V ktorej vete je nezhodný prívlastok?",
+   "opts": [
+    "Náš starý dom stojí pri lese.",
+    "Ten veľký dom stojí pri lese.",
+    "Tretí dom stojí pri lese.",
+    "Dom mojich rodičov stojí pri lese."
+   ],
+   "correct": "d",
+   "why": "„Rodičov“ sa s podstatným menom dom nezhoduje v páde."
+  },
+  {
+   "id": "sj-skladba-b4-006",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "V ktorej vete je doplnok?",
+   "opts": [
+    "Chlapec sa vrátil domov.",
+    "Chlapec sa rýchlo vrátil.",
+    "Unavený chlapec sa vrátil.",
+    "Chlapec sa vrátil unavený."
+   ],
+   "correct": "d",
+   "why": "„Unavený“ sa viaže na sloveso aj na podmet."
+  },
+  {
+   "id": "sj-skladba-b4-007",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá veta má nevyjadrený podmet?",
+   "opts": [
+    "Na dvore breše pes.",
+    "Zajtra pôjdeme na výlet.",
+    "Prišli k nám hostia.",
+    "Vonku sa už stmieva."
+   ],
+   "correct": "b",
+   "why": "Podmet „my“ vyplýva z tvaru slovesa."
+  },
+  {
+   "id": "sj-skladba-b4-008",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "V ktorej vete je slovesno-menný prísudok?",
+   "opts": [
+    "Môj otec bude spať.",
+    "Môj otec lieči ľudí.",
+    "Môj otec je lekár.",
+    "Môj otec začal čítať."
+   ],
+   "correct": "c",
+   "why": "Sponové sloveso „je“ a menná časť „lekár“."
+  },
+  {
+   "id": "sj-skladba-b4-009",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá z viet je jednočlenná?",
+   "opts": [
+    "Prší už od rána.",
+    "Rieka sa rozvodnila.",
+    "Dážď bubnuje na strechu.",
+    "Deti čakajú na autobus."
+   ],
+   "correct": "a",
+   "why": "„Prší“ nemá a nemôže mať podmet."
+  },
+  {
+   "id": "sj-skladba-b4-010",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Koľko prívlastkov je vo vete „Starý otec môjho kamaráta chová poštové holuby“?",
+   "opts": [
+    "jeden",
+    "tri",
+    "dva",
+    "päť"
+   ],
+   "correct": "b",
+   "why": "Prívlastky sú kamaráta, môjho a poštové; „starý otec“ je jedno pomenovanie."
+  },
+  {
+   "id": "sj-skladba-b4-011",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Koľko viet obsahuje súvetie „Keď sme prišli, mama varila a otec čítal noviny“?",
+   "opts": [
+    "štyri",
+    "dve",
+    "tri",
+    "jednu"
+   ],
+   "correct": "c",
+   "why": "Slovesá prišli, varila, čítal."
+  },
+  {
+   "id": "sj-skladba-b4-012",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Aký je vzťah medzi vetami v súvetí „Ponáhľal sa, lebo meškal“?",
+   "opts": [
+    "zlučovací",
+    "vylučovací",
+    "dôvodový",
+    "odporovací"
+   ],
+   "correct": "c",
+   "why": "Druhá veta uvádza dôvod."
+  },
+  {
+   "id": "sj-skladba-b4-013",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré súvetie je vylučovacie?",
+   "opts": [
+    "Prišiel a hneď sa zasmial.",
+    "Prišiel, teda splnil sľub.",
+    "Prišiel, ale nezdržal sa.",
+    "Buď prídeš, alebo zavoláš."
+   ],
+   "correct": "d",
+   "why": "Spojka buď – alebo vylučuje súčasnú platnosť."
+  },
+  {
+   "id": "sj-skladba-b4-014",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Aký vzťah vyjadruje súvetie „Učil sa celý večer, teda písomku zvládol“?",
+   "opts": [
+    "odporovací",
+    "dôsledkový",
+    "vylučovací",
+    "stupňovací"
+   ],
+   "correct": "b",
+   "why": "Spojka „teda“ uvádza následok."
+  },
+  {
+   "id": "sj-skladba-b4-015",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Aká je vedľajšia veta v súvetí „Neviem, kedy sa vráti“?",
+   "opts": [
+    "predmetová",
+    "prísudková",
+    "prívlastková",
+    "podmetová"
+   ],
+   "correct": "a",
+   "why": "Pýtame sa: Čo neviem?"
+  },
+  {
+   "id": "sj-skladba-b4-016",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Aká je vedľajšia veta v súvetí „Kto sa neučí, ten neprospeje“?",
+   "opts": [
+    "prívlastková",
+    "predmetová",
+    "príslovková",
+    "podmetová"
+   ],
+   "correct": "d",
+   "why": "Nahrádza podmet vety: Kto neprospeje?"
+  },
+  {
+   "id": "sj-skladba-b4-017",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Aká je vedľajšia veta v súvetí „Dom, ktorý sme kúpili, má záhradu“?",
+   "opts": [
+    "podmetová",
+    "predmetová",
+    "prívlastková",
+    "prísudková"
+   ],
+   "correct": "c",
+   "why": "Rozvíja podstatné meno dom."
+  },
+  {
+   "id": "sj-skladba-b4-018",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Aká je vedľajšia veta v súvetí „Zostal doma, hoci chcel ísť na ihrisko“?",
+   "opts": [
+    "predmetová",
+    "príslovková (prípustková)",
+    "podmetová",
+    "prívlastková"
+   ],
+   "correct": "b",
+   "why": "Spojka hoci vyjadruje prípustku."
+  },
+  {
+   "id": "sj-skladba-b4-019",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý zápis priamej reči je správny?",
+   "opts": [
+    "Mama povedala „Obed je hotový“.",
+    "Mama povedala, „Obed je hotový.“",
+    "Mama povedala: „Obed je hotový.“",
+    "Mama povedala: „obed je hotový“."
+   ],
+   "correct": "c",
+   "why": "Po uvádzacej vete je dvojbodka a priama reč začína veľkým písmenom."
+  },
+  {
+   "id": "sj-skladba-b4-020",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ako správne prevedieme vetu Otec povedal: „Prídem neskoro.“ do nepriamej reči?",
+   "opts": [
+    "Otec povedal, že príde neskoro.",
+    "Otec povedal, že prídem neskoro.",
+    "Otec povedal, či príde neskoro.",
+    "Otec povedal, aby prišiel neskoro."
+   ],
+   "correct": "a",
+   "why": "Mení sa osoba slovesa a používa sa spojka že."
+  },
+  {
+   "id": "sj-skladba-b4-021",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Akú melódiu má na konci zisťovacia otázka „Už si doma?“",
+   "opts": [
+    "rovnú",
+    "prerušovanú",
+    "klesavú",
+    "stúpavú"
+   ],
+   "correct": "d",
+   "why": "Na otázku sa odpovedá áno alebo nie a hlas stúpa."
+  },
+  {
+   "id": "sj-skladba-b4-022",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Čo je podmetom vo vete „Na stene visel starý obraz mojej babky“?",
+   "opts": [
+    "obraz",
+    "babka",
+    "stena",
+    "visel"
+   ],
+   "correct": "a",
+   "why": "Pýtame sa: Čo viselo?"
+  },
+  {
+   "id": "sj-skladba-b4-023",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktoré slová tvoria prísudok vo vete „Zajtra by sme mohli začať natierať plot“?",
+   "opts": [
+    "by sme mohli začať natierať",
+    "zajtra začať",
+    "by sme mohli",
+    "natierať plot"
+   ],
+   "correct": "a",
+   "why": "Zložený slovesný prísudok tvorí modálne a fázové sloveso s neurčitkom."
+  },
+  {
+   "id": "sj-skladba-b4-024",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktoré slovo obsahuje dvojhlásku?",
+   "opts": [
+    "lipa",
+    "pivo",
+    "viem",
+    "mama"
+   ],
+   "correct": "c",
+   "why": "Dvojhlásky sú ia, ie, iu, ô."
+  },
+  {
+   "id": "sj-skladba-b4-025",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré z uvedených spoluhlások sú všetky mäkké?",
+   "opts": [
+    "m, r, l",
+    "š, č, ž",
+    "d, t, n",
+    "k, g, h"
+   ],
+   "correct": "b",
+   "why": "Š, č, ž patria medzi mäkké spoluhlásky."
+  },
+  {
+   "id": "sj-skladba-b4-026",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorý z jazykov patrí k východoslovanským?",
+   "opts": [
+    "čeština",
+    "poľština",
+    "ukrajinčina",
+    "srbčina"
+   ],
+   "correct": "c",
+   "why": "Východoslovanské sú ruština, ukrajinčina a bieloruština."
+  },
+  {
+   "id": "sj-skladba-b4-027",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "V ktorom súvetí je vedľajšia veta príčinná?",
+   "opts": [
+    "Neprišiel, hoci to sľúbil.",
+    "Neprišiel ten, koho sme čakali.",
+    "Neprišiel, pretože mal horúčku.",
+    "Neprišiel, ak sa nemýlim, nikto."
+   ],
+   "correct": "c",
+   "why": "Vedľajšia veta odpovedá na otázku prečo?"
+  },
+  {
+   "id": "sj-skladba-b4-028",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Aká je vedľajšia veta v súvetí „Mám pocit, že sme zabudli kľúče“?",
+   "opts": [
+    "prívlastková",
+    "príslovková miestna",
+    "podmetová",
+    "príslovková časová"
+   ],
+   "correct": "a",
+   "why": "Rozvíja podstatné meno: aký pocit?"
+  },
+  {
+   "id": "sj-skladba-b4-029",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Aká je vedľajšia veta v súvetí „Vrátili sme sa tam, kde sme začali“?",
+   "opts": [
+    "predmetová",
+    "prívlastková",
+    "príslovková časová",
+    "príslovková miestna"
+   ],
+   "correct": "d",
+   "why": "Odpovedá na otázku kam? a nadväzuje na „tam“."
+  },
+  {
+   "id": "sj-skladba-b4-030",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá z viet je jednoduchá veta (nie súvetie)?",
+   "opts": [
+    "Chlapec, ktorý mal batoh, kráčal k stanici.",
+    "Keď si chlapec vzal batoh, odišiel.",
+    "Chlapec vzal batoh a kráčal k stanici.",
+    "Chlapec s batohom na chrbte kráčal k stanici."
+   ],
+   "correct": "d",
+   "why": "Má iba jeden prísudok."
+  },
+  {
+   "id": "sj-skladba-b4-031",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré tvrdenie o nárečiach je správne?",
+   "opts": [
+    "Nárečia sa na Slovensku nikdy nepoužívali.",
+    "Nárečie sa používa iba v úradných listinách.",
+    "Nárečie je miestna podoba jazyka, odlišná od spisovnej.",
+    "Nárečie je chybný jazyk bez vlastných pravidiel."
+   ],
+   "correct": "c",
+   "why": "Nárečia majú svoje hláskoslovie, tvary aj slová."
+  },
+  {
+   "id": "sj-skladba-b4-032",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Čo musí obsahovať pozvánka na triednu besiedku?",
+   "opts": [
+    "čas a miesto konania",
+    "dialóg medzi dvoma postavami",
+    "úvahu autora o zmysle zábavy",
+    "podrobný životopis hostí"
+   ],
+   "correct": "a",
+   "why": "Bez údajov kedy a kde pozvánka nesplní účel."
+  },
+  {
+   "id": "sj-skladba-b4-033",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "V ktorom útvare prevažuje úvaha, teda autorovo premýšľanie o probléme?",
+   "opts": [
+    "v úvahe",
+    "v návode",
+    "v oznámení",
+    "v tiesňovom hlásení"
+   ],
+   "correct": "a",
+   "why": "Úvaha predkladá názory a argumenty."
+  },
+  {
+   "id": "sj-skladba-b4-034",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Čo je typické pre spravodajskú správu?",
+   "opts": [
+    "vymyslené postavy a zápletka",
+    "stručné a vecné informovanie o udalosti",
+    "dlhé opisy pocitov autora",
+    "veršovaná forma s rýmom"
+   ],
+   "correct": "b",
+   "why": "Správa odpovedá na otázky kto, čo, kedy a kde."
+  },
+  {
+   "id": "sj-skladba-b4-035",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré súvetie má správne interpunkciu?",
+   "opts": [
+    "Chcel, prísť ale ochorel.",
+    "Chcel prísť ale, ochorel.",
+    "Chcel prísť ale ochorel.",
+    "Chcel prísť, ale ochorel."
+   ],
+   "correct": "d",
+   "why": "Pred spojkou ale sa píše čiarka."
+  },
+  {
+   "id": "sj-skladba-b4-036",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 3,
+   "q": "V ktorom súvetí sú čiarky správne?",
+   "opts": [
+    "Babka ako vždy, napiekla koláče ktoré máme radi.",
+    "Babka, ako vždy, napiekla koláče, ktoré máme radi.",
+    "Babka, ako vždy napiekla, koláče ktoré máme radi.",
+    "Babka ako vždy napiekla koláče ktoré, máme radi."
+   ],
+   "correct": "b",
+   "why": "Vsuvka sa oddeľuje z oboch strán a pred vzťažným zámenom je čiarka."
+  },
+  {
+   "id": "sj-skladba-b4-037",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "V ktorej vete je viacnásobný podmet?",
+   "opts": [
+    "Otec opravuje starý, hrdzavý plot.",
+    "Otec opravuje a natiera plot.",
+    "Otec a syn opravujú plot.",
+    "Otec opravuje plot a bránu."
+   ],
+   "correct": "c",
+   "why": "Podmet tvoria dve rovnocenné slová otec a syn."
+  },
+  {
+   "id": "sj-skladba-b4-038",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "V ktorej vete je prístavok?",
+   "opts": [
+    "Bratislava, hlavné mesto Slovenska, leží na Dunaji.",
+    "Keď prídeš do Bratislavy, zavolaj.",
+    "Bratislava leží na Dunaji a Morave.",
+    "V Bratislave dnes silno prší."
+   ],
+   "correct": "a",
+   "why": "Vložené pomenovanie bližšie určuje to isté mesto."
+  },
+  {
+   "id": "sj-skladba-b4-039",
+   "cat": "sj",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý vetný člen je slovo „bratovi“ vo vete „Požičal som bratovi bicykel“?",
+   "opts": [
+    "doplnok",
+    "predmet",
+    "podmet",
+    "prívlastok"
+   ],
+   "correct": "b",
+   "why": "Odpovedá na pádovú otázku komu?"
+  }
+ ]
+}

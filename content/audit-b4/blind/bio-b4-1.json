@@ -1,0 +1,406 @@
+{
+ "pack": "bio-b4-1",
+ "cat": "bio",
+ "passages": {
+  "bio-b4:p1": "Žiaci naklíčili semená fazule v troch miskách. Prvá miska mala vlhkú vatu a stála v teple, druhá mala suchú vatu a stála v teple, tretia mala vlhkú vatu a stála v chladničke. Po piatich dňoch vyklíčili semená iba v prvej miske. Všetky misky boli otvorené, takže sa k semenám dostal vzduch.",
+  "bio-b4:p2": "When you start running, your muscles need more energy. They release it from glucose using oxygen, and carbon dioxide is produced. The brain notices the rising level of carbon dioxide in the blood and makes you breathe faster and deeper. At the same time the heart beats more often. If you sprint very hard, the muscles may not get enough oxygen and produce lactic acid, which you feel as tiredness."
+ },
+ "questions": [
+  {
+   "id": "bio-b4-001",
+   "pid": "bio-b4:p1",
+   "q": "Ktoré podmienky potrebné na klíčenie pokus preveroval?",
+   "opts": [
+    "svetlo a vzduch",
+    "vzduch a vodu",
+    "pôdu a teplo",
+    "vodu a teplo"
+   ]
+  },
+  {
+   "id": "bio-b4-002",
+   "pid": "bio-b4:p1",
+   "q": "Prečo sa prvá miska hodí na porovnanie s oboma ďalšími?",
+   "opts": [
+    "Ako jediná dostávala čerstvý vzduch.",
+    "Obsahovala najväčší počet semien.",
+    "Od každej z nich sa líši iba v jednej podmienke.",
+    "Stála na najsvetlejšom mieste."
+   ]
+  },
+  {
+   "id": "bio-b4-003",
+   "pid": "bio-b4:p1",
+   "q": "Čo z pokusu NEMOŽNO zistiť?",
+   "opts": [
+    "či v suchu semená vyklíčia",
+    "či fazuľa potrebuje na klíčenie svetlo",
+    "či fazuľa potrebuje na klíčenie vodu",
+    "či chlad bráni klíčeniu fazule"
+   ]
+  },
+  {
+   "id": "bio-b4-004",
+   "pid": "bio-b4:p2",
+   "q": "What makes the brain increase the breathing rate during exercise?",
+   "opts": [
+    "a lower heart rate",
+    "more carbon dioxide in the blood",
+    "less glucose in the stomach",
+    "more oxygen in the blood"
+   ]
+  },
+  {
+   "id": "bio-b4-005",
+   "pid": "bio-b4:p2",
+   "q": "When are muscles likely to produce lactic acid?",
+   "opts": [
+    "when they are completely at rest",
+    "when they do not get enough oxygen",
+    "when the breathing becomes deeper",
+    "when there is no glucose left to use"
+   ]
+  },
+  {
+   "id": "bio-b4-006",
+   "pid": "bio-b4:p2",
+   "q": "Why does it help that the heart beats faster during a run?",
+   "opts": [
+    "Blood stops carrying carbon dioxide away.",
+    "The muscles then need less energy.",
+    "The lungs then need less air than before.",
+    "Blood carries oxygen to the muscles more quickly."
+   ]
+  },
+  {
+   "id": "bio-b4-007",
+   "q": "Which cells in the human body normally have no nucleus when mature?",
+   "opts": [
+    "nerve cells",
+    "white blood cells",
+    "red blood cells",
+    "muscle cells"
+   ]
+  },
+  {
+   "id": "bio-b4-008",
+   "q": "Which is the longest bone in the human body?",
+   "opts": [
+    "the femur",
+    "the fibula",
+    "the humerus",
+    "the tibia"
+   ]
+  },
+  {
+   "id": "bio-b4-009",
+   "q": "Ktorý typ kĺbu spája ramennú kosť s lopatkou?",
+   "opts": [
+    "valcový",
+    "sedlový",
+    "kladkový",
+    "guľový"
+   ]
+  },
+  {
+   "id": "bio-b4-010",
+   "q": "Ktorá svalovina pracuje neovládane vôľou a tvorí steny čriev?",
+   "opts": [
+    "žuvacia",
+    "kostrová",
+    "hladká",
+    "priečne pruhovaná"
+   ]
+  },
+  {
+   "id": "bio-b4-011",
+   "q": "In which part of the digestive system are most nutrients absorbed into the blood?",
+   "opts": [
+    "the stomach",
+    "the oesophagus",
+    "the large intestine",
+    "the small intestine"
+   ]
+  },
+  {
+   "id": "bio-b4-012",
+   "q": "Čo je hlavnou úlohou hrubého čreva?",
+   "opts": [
+    "vstrebávať vodu a zahusťovať zvyšky",
+    "vylučovať inzulín do krvi",
+    "vytvárať žlč na trávenie tukov",
+    "tráviť bielkoviny pomocou pepsínu"
+   ]
+  },
+  {
+   "id": "bio-b4-013",
+   "q": "Ktorá srdcová dutina vypudzuje okysličenú krv do aorty?",
+   "opts": [
+    "ľavá predsieň",
+    "ľavá komora",
+    "pravá predsieň",
+    "pravá komora"
+   ]
+  },
+  {
+   "id": "bio-b4-014",
+   "q": "Which blood vessels carry blood from the body back to the heart?",
+   "opts": [
+    "arteries",
+    "veins",
+    "capillaries only",
+    "the aorta"
+   ]
+  },
+  {
+   "id": "bio-b4-015",
+   "q": "Ako sa nazýva základná funkčná jednotka obličky?",
+   "opts": [
+    "nefrón",
+    "alveola",
+    "neurón",
+    "folikul"
+   ]
+  },
+  {
+   "id": "bio-b4-016",
+   "q": "Ktorá časť mozgu riadi najmä rovnováhu a koordináciu pohybov?",
+   "opts": [
+    "predĺžená miecha",
+    "mozoček",
+    "veľký mozog",
+    "medzimozog"
+   ]
+  },
+  {
+   "id": "bio-b4-017",
+   "q": "Which system sends fast electrical signals around the body?",
+   "opts": [
+    "the skeletal system",
+    "the lymphatic system",
+    "the digestive system",
+    "the nervous system"
+   ]
+  },
+  {
+   "id": "bio-b4-018",
+   "q": "In which part of the ear are the receptors for hearing?",
+   "opts": [
+    "in the eardrum",
+    "in the outer ear",
+    "in the inner ear",
+    "in the middle ear"
+   ]
+  },
+  {
+   "id": "bio-b4-019",
+   "q": "Which vitamin can the skin produce when exposed to sunlight?",
+   "opts": [
+    "vitamin K",
+    "vitamin B12",
+    "vitamin D",
+    "vitamin C"
+   ]
+  },
+  {
+   "id": "bio-b4-020",
+   "q": "Čo obsahuje očkovacia látka?",
+   "opts": [
+    "upravené pôvodce choroby alebo ich časti",
+    "vitamíny posilňujúce kosti",
+    "hotové antibiotiká proti pôvodcovi",
+    "krvné doštičky zdravého darcu"
+   ]
+  },
+  {
+   "id": "bio-b4-021",
+   "q": "Prečo antibiotiká nepomáhajú pri chrípke?",
+   "opts": [
+    "Baktérie chrípky sú príliš veľké.",
+    "Chrípku spôsobujú huby.",
+    "Chrípku spôsobujú vírusy.",
+    "Chrípka nie je nákazlivá."
+   ]
+  },
+  {
+   "id": "bio-b4-022",
+   "q": "Ako najprv ošetríme drobnú popáleninu?",
+   "opts": [
+    "pritlačíme na ňu kocku ľadu",
+    "natrieme ju olejom alebo maslom",
+    "prepichneme vzniknutý pľuzgier",
+    "chladíme ju prúdom studenej vody"
+   ]
+  },
+  {
+   "id": "bio-b4-023",
+   "q": "Ako postupujeme, keď dospelý človek nereaguje a nedýcha normálne a už sme zavolali pomoc?",
+   "opts": [
+    "uložíme ho do stabilizovanej polohy",
+    "začneme stláčať hrudník",
+    "dáme mu napiť vody",
+    "počkáme, kým sa preberie sám"
+   ]
+  },
+  {
+   "id": "bio-b4-024",
+   "q": "Žiak pozoruje pod mikroskopom bunku, ktorá má bunkovú stenu a jadro, ale nemá chloroplasty. Z čoho môže pochádzať?",
+   "opts": [
+    "z baktérie jogurtu",
+    "z pokožky dužinatej suknice cibule",
+    "zo sliznice ľudských úst",
+    "z listu muškátu s fotosyntetickým pletivom"
+   ]
+  },
+  {
+   "id": "bio-b4-025",
+   "q": "A red blood cell is placed in pure (distilled) water. What is most likely to happen?",
+   "opts": [
+    "It takes in water, swells and may burst.",
+    "It divides into two smaller cells.",
+    "It builds a cell wall for protection.",
+    "It loses water and shrinks."
+   ]
+  },
+  {
+   "id": "bio-b4-026",
+   "q": "Ktorá kosť NEpatrí do hornej končatiny?",
+   "opts": [
+    "píšťala",
+    "ramenná kosť",
+    "vretenná kosť",
+    "lakťová kosť"
+   ]
+  },
+  {
+   "id": "bio-b4-027",
+   "q": "Vo ktorom prostredí pôsobí v žalúdku pepsín najlepšie?",
+   "opts": [
+    "v zásaditom",
+    "v ľubovoľnom",
+    "v kyslom",
+    "v neutrálnom"
+   ]
+  },
+  {
+   "id": "bio-b4-028",
+   "q": "Čím sa líši vydychovaný vzduch od vdychovaného?",
+   "opts": [
+    "Má viac kyslíka a menej vodnej pary.",
+    "Neobsahuje žiadny kyslík.",
+    "Neobsahuje už žiadny dusík.",
+    "Má menej kyslíka a viac oxidu uhličitého."
+   ]
+  },
+  {
+   "id": "bio-b4-029",
+   "q": "Kadiaľ prúdi krv v malom (pľúcnom) obehu?",
+   "opts": [
+    "z pravej predsiene do pľúc a späť do ľavej komory",
+    "z ľavej komory do pľúc a späť do pravej predsiene",
+    "z pravej komory do pľúc a späť do ľavej predsiene",
+    "z ľavej komory do tela a späť do pravej predsiene"
+   ]
+  },
+  {
+   "id": "bio-b4-030",
+   "q": "Človek s krvnou skupinou A má v krvnej plazme protilátky:",
+   "opts": [
+    "anti-A aj anti-B",
+    "anti-A",
+    "žiadne proti systému AB0",
+    "anti-B"
+   ]
+  },
+  {
+   "id": "bio-b4-031",
+   "q": "Ako sa zmení šošovka oka, keď sa z diaľky zahľadíme na blízky predmet v rovnakom osvetlení?",
+   "opts": [
+    "Šošovka sa nezmení, mení sa iba rohovka.",
+    "Šošovka sa viac vyklenie.",
+    "Šošovka sa viac sploští.",
+    "Šošovka sa posunie na sietnicu."
+   ]
+  },
+  {
+   "id": "bio-b4-032",
+   "q": "Ktorý hormón sa vyplavuje pri náhlom strachu a zrýchľuje činnosť srdca?",
+   "opts": [
+    "adrenalín",
+    "rastový hormón",
+    "inzulín",
+    "tyroxín"
+   ]
+  },
+  {
+   "id": "bio-b4-033",
+   "q": "Ktorá z uvedených reakcií je podmienený (naučený) reflex?",
+   "opts": [
+    "zúženie zrenice pri silnom svetle",
+    "slinenie pri pohľade na rozkrojený citrón",
+    "odtiahnutie ruky pri popálení",
+    "kýchnutie pri podráždení nosa"
+   ]
+  },
+  {
+   "id": "bio-b4-034",
+   "q": "Prítomnosť ktorej látky vo väčšom množstve v moči môže upozorniť na cukrovku?",
+   "opts": [
+    "vody",
+    "glukózy",
+    "močoviny",
+    "chloridu sodného"
+   ]
+  },
+  {
+   "id": "bio-b4-035",
+   "q": "Obaja rodičia majú hnedé oči a sú nositeľmi recesívnej alely pre modré (model jedného génu: B hnedá, b modrá). Aká je pravdepodobnosť, že dieťa bude mať modré oči?",
+   "opts": [
+    "0 %",
+    "25 %",
+    "75 %",
+    "50 %"
+   ]
+  },
+  {
+   "id": "bio-b4-036",
+   "q": "V reťazci tráva → hraboš → líška sa výrazne premnožia líšky. Čo sa dá najskôr očakávať?",
+   "opts": [
+    "hrabošov ubudne a tráva bude menej spásaná",
+    "hrabošov pribudne a tráva bude viac spásaná",
+    "trávy ubudne, pretože ju začnú žrať líšky",
+    "množstvo hrabošov sa vôbec nezmení"
+   ]
+  },
+  {
+   "id": "bio-b4-037",
+   "q": "Žiak vložil stonku bieleho karafiátu do zafarbenej vody a lupene sa po čase sfarbili. Ktoré pletivo rozviedlo farbu?",
+   "opts": [
+    "peľové zrnká v peľniciach",
+    "cievne zväzky (drevná časť)",
+    "prieduchy v pokožke listu",
+    "koreňové vlásky na koreni"
+   ]
+  },
+  {
+   "id": "bio-b4-038",
+   "q": "Ktorý z týchto živočíchov dýcha v dospelosti pľúcami aj kožou, ale jeho larva žiabrami?",
+   "opts": [
+    "skokan",
+    "užovka",
+    "veľryba",
+    "jašterica"
+   ]
+  },
+  {
+   "id": "bio-b4-039",
+   "q": "Čo urobíme ako prvé, ak niekto zasiahnutý elektrickým prúdom stále drží poškodený kábel?",
+   "opts": [
+    "polejeme ho vodou",
+    "začneme mu stláčať hrudník",
+    "odtiahneme ho holou rukou",
+    "vypneme prívod elektriny"
+   ]
+  }
+ ]
+}

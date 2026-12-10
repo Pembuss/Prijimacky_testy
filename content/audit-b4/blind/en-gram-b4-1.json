@@ -1,0 +1,267 @@
+{
+ "pack": "en-gram-b4-1",
+ "cat": "en",
+ "passages": {},
+ "questions": [
+  {
+   "id": "en-gram-b4-001",
+   "q": "If I ...... about the traffic, I would have left earlier.",
+   "opts": [
+    "knew",
+    "had known",
+    "would know",
+    "have known"
+   ]
+  },
+  {
+   "id": "en-gram-b4-002",
+   "q": "...... it not been for your help, I would have given up.",
+   "opts": [
+    "Should",
+    "Had",
+    "If",
+    "Were"
+   ]
+  },
+  {
+   "id": "en-gram-b4-003",
+   "q": "Take a map with you ...... you get lost.",
+   "opts": [
+    "in case",
+    "even though",
+    "as long as",
+    "unless"
+   ]
+  },
+  {
+   "id": "en-gram-b4-004",
+   "q": "If I ...... you, I would talk to the teacher about it.",
+   "opts": [
+    "were",
+    "had be",
+    "am",
+    "would be"
+   ]
+  },
+  {
+   "id": "en-gram-b4-005",
+   "q": "If she had not missed the bus, she ...... here now.",
+   "opts": [
+    "would be",
+    "will be",
+    "would have been",
+    "had been"
+   ]
+  },
+  {
+   "id": "en-gram-b4-006",
+   "q": "I wish my brother ...... borrowing my things without asking.",
+   "opts": [
+    "would stop",
+    "stops",
+    "has stopped",
+    "will stop"
+   ]
+  },
+  {
+   "id": "en-gram-b4-007",
+   "q": "If only we ...... the tickets yesterday! Now they are sold out.",
+   "opts": [
+    "have bought",
+    "would buy",
+    "bought",
+    "had bought"
+   ]
+  },
+  {
+   "id": "en-gram-b4-008",
+   "q": "My bike ...... from outside the shop while I was inside.",
+   "opts": [
+    "stole",
+    "was stolen",
+    "has been steal",
+    "was robbed"
+   ]
+  },
+  {
+   "id": "en-gram-b4-009",
+   "q": "The new library ...... by the end of next month.",
+   "opts": [
+    "is completing",
+    "will have been completed",
+    "will be completing",
+    "will have completed"
+   ]
+  },
+  {
+   "id": "en-gram-b4-010",
+   "q": "When we arrived, the room ...... , so we had to wait outside.",
+   "opts": [
+    "was cleaning",
+    "was being cleaned",
+    "is being cleaned",
+    "has been cleaned"
+   ]
+  },
+  {
+   "id": "en-gram-b4-011",
+   "q": "The suspect is believed ...... the country last week.",
+   "opts": [
+    "to have left",
+    "leaving",
+    "to leave",
+    "that he left"
+   ]
+  },
+  {
+   "id": "en-gram-b4-012",
+   "q": "We are going to ...... our house painted this summer.",
+   "opts": [
+    "do",
+    "let",
+    "make",
+    "have"
+   ]
+  },
+  {
+   "id": "en-gram-b4-013",
+   "q": "The teacher made us ...... the whole exercise again.",
+   "opts": [
+    "done",
+    "to do",
+    "doing",
+    "do"
+   ]
+  },
+  {
+   "id": "en-gram-b4-014",
+   "q": "\"I will phone you tomorrow,\" he said. → He said he would phone me ...... .",
+   "opts": [
+    "that last day",
+    "the day before",
+    "the following day",
+    "tomorrow before"
+   ]
+  },
+  {
+   "id": "en-gram-b4-015",
+   "q": "\"Where do you live?\" she asked. → She asked me ...... .",
+   "opts": [
+    "where do I live",
+    "where did I live",
+    "where I lived",
+    "where lived I"
+   ]
+  },
+  {
+   "id": "en-gram-b4-016",
+   "q": "\"Don't touch the wires,\" the electrician warned us. → The electrician warned us ...... the wires.",
+   "opts": [
+    "don't touch",
+    "not to touch",
+    "to not touching",
+    "not touching of"
+   ]
+  },
+  {
+   "id": "en-gram-b4-017",
+   "q": "Tom ...... breaking the window, although nobody had seen him do it.",
+   "opts": [
+    "confessed at",
+    "agreed",
+    "admitted",
+    "promised"
+   ]
+  },
+  {
+   "id": "en-gram-b4-018",
+   "q": "The lights are off and the car is gone. They ...... out.",
+   "opts": [
+    "must have gone",
+    "can have gone",
+    "should have gone",
+    "would to go"
+   ]
+  },
+  {
+   "id": "en-gram-b4-019",
+   "q": "You ...... have bought bread; we already had two loaves.",
+   "opts": [
+    "needn't",
+    "mustn't",
+    "can't",
+    "shouldn't to"
+   ]
+  },
+  {
+   "id": "en-gram-b4-020",
+   "q": "Visitors ...... take photographs here. It is forbidden.",
+   "opts": [
+    "wouldn't",
+    "mustn't",
+    "needn't",
+    "don't have to"
+   ]
+  },
+  {
+   "id": "en-gram-b4-021",
+   "q": "It took me a while, but now I am used to ...... on the left.",
+   "opts": [
+    "drive",
+    "driving",
+    "drove",
+    "be driving"
+   ]
+  },
+  {
+   "id": "en-gram-b4-022",
+   "q": "I remember ...... the door, so it cannot be open.",
+   "opts": [
+    "to lock",
+    "locked to",
+    "lock",
+    "locking"
+   ]
+  },
+  {
+   "id": "en-gram-b4-023",
+   "q": "She stopped ...... a drink of water and then went on running.",
+   "opts": [
+    "to have",
+    "having",
+    "had",
+    "have"
+   ]
+  },
+  {
+   "id": "en-gram-b4-024",
+   "q": "The film is not worth ...... twice.",
+   "opts": [
+    "see",
+    "to see",
+    "seen",
+    "seeing"
+   ]
+  },
+  {
+   "id": "en-gram-b4-025",
+   "q": "He denied ...... anything about the plan.",
+   "opts": [
+    "to know",
+    "knowing",
+    "that knowing",
+    "know"
+   ]
+  },
+  {
+   "id": "en-gram-b4-026",
+   "q": "I would rather you ...... your shoes off in the house.",
+   "opts": [
+    "taking",
+    "took",
+    "to take",
+    "take"
+   ]
+  }
+ ]
+}

@@ -556,7 +556,8 @@
         "10:30"
       ],
       "a": 2,
-      "why": "At 9:00 the first train is 80 km ahead. The second gains 40 km each hour, so it needs 2 hours: 9:00 + 2 h = 11:00."
+      "why": "At 9:00 the first train is 80 km ahead. The second gains 40 km each hour, so it needs 2 hours: 9:00 + 2 h = 11:00.",
+      "grp": "rev-mat-b2-034"
     },
     {
       "id": "mat-b2-035",

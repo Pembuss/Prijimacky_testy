@@ -1,5 +1,14 @@
 # Zmeny
 
+## 1.7.1
+
+- Appka funguje aj po obnovení bez internetu; prihlásenie sa nestratí.
+- Odovzdaný test sa najprv uloží v zariadení, takže ho pomalá sieť nestratí.
+- Rozbehnutý test sa nezasekne, keď banka medzitým vyradila niektorú otázku.
+- Odhlásenie a zmazanie účtu sa lepšie potvrdzujú, test bez odpovede sa nezapočíta.
+- Prihlásenie odpustí medzeru za heslom a chyby píše po slovensky; menšie opravy pre admina.
+- Banka rozšírená o 550 otázok (spolu 2 756), s väčším podielom náročných.
+
 ## 1.7.0
 - **Banka rozšírená o 549 otázok** (spolu 2 206). Nová dávka: ľahké 15 %, stredné 43 %, ťažké 42 %.
 - **Nový test uprednostňuje nové otázky** (tie, na ktoré si ešte neodpovedal, z celej histórie). Nesprávne zodpovedané môžu tvoriť najviac pätinu testu; preskočené sa vrátia ako nové.

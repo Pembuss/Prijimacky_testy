@@ -1,0 +1,591 @@
+{
+ "pack": "mat-b4-1",
+ "passages": {},
+ "questions": [
+  {
+   "id": "mat-b4-001",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Tričko zdraželo o 25 % a potom zlacnelo o 20 %. Ako sa zmenila jeho cena oproti pôvodnej?",
+   "opts": [
+    "znížila sa o 5 %",
+    "nezmenila sa",
+    "zvýšila sa o 2,5 %",
+    "zvýšila sa o 5 %"
+   ],
+   "correct": "b",
+   "why": "1,25 · 0,8 = 1, výsledná cena sa rovná pôvodnej."
+  },
+  {
+   "id": "mat-b4-002",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 3,
+   "q": "V triede je 40 % chlapcov. Keď prišli 4 noví chlapci, chlapcov bola presne polovica triedy. Koľko žiakov bolo v triede pôvodne?",
+   "opts": [
+    "25",
+    "20",
+    "24",
+    "16"
+   ],
+   "correct": "b",
+   "why": "0,4n + 4 = (n + 4) : 2, z toho n = 20."
+  },
+  {
+   "id": "mat-b4-003",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 3,
+   "q": "A price rose by 20 % and is now €84. How much would the item cost if the original price had instead fallen by 20 %?",
+   "opts": [
+    "€50.40",
+    "€56",
+    "€60",
+    "€67.20"
+   ],
+   "correct": "b",
+   "why": "The original price is 84 : 1.2 = €70, and 70 · 0.8 = €56."
+  },
+  {
+   "id": "mat-b4-004",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Koľko percent z 2,5 kg je 150 g?",
+   "opts": [
+    "16 %",
+    "6 %",
+    "0,6 %",
+    "60 %"
+   ],
+   "correct": "b",
+   "why": "150 : 2500 = 0,06, teda 6 %."
+  },
+  {
+   "id": "mat-b4-005",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Po roku s úrokom 3 % (bez daní a poplatkov) mal Peter na účte 824 €. Koľko vložil?",
+   "opts": [
+    "800 €",
+    "750 €",
+    "821 €",
+    "799,28 €"
+   ],
+   "correct": "a",
+   "why": "824 : 1,03 = 800."
+  },
+  {
+   "id": "mat-b4-006",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 1,
+   "q": "If 3 kg of apples cost €4.50, how much do 5 kg cost?",
+   "opts": [
+    "€6.75",
+    "€7.50",
+    "€9.00",
+    "€7.00"
+   ],
+   "correct": "b",
+   "why": "One kilogram costs €1.50, so 5 kg cost €7.50."
+  },
+  {
+   "id": "mat-b4-007",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Zásoby jedla vystačia 24 táborníkom na 10 dní. Po 4 dňoch prišlo ďalších 12 táborníkov. Na koľko dní ešte zásoby vystačia?",
+   "opts": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "correct": "b",
+   "why": "Zostáva 24 · 6 = 144 denných dávok, pre 36 ľudí na 4 dni."
+  },
+  {
+   "id": "mat-b4-008",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Jedno čerpadlo naplní nádrž za 6 hodín, druhé za 3 hodiny. Spolu pracovali 1 hodinu. Aká časť nádrže je ešte prázdna?",
+   "opts": [
+    "polovica",
+    "tretina",
+    "štvrtina",
+    "dve tretiny"
+   ],
+   "correct": "a",
+   "why": "Za hodinu spolu naplnia 1/6 + 1/3 = 1/2 nádrže."
+  },
+  {
+   "id": "mat-b4-009",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 3,
+   "q": "Cyclist A leaves at 8:00 at 12 km/h. Cyclist B leaves the same place at 9:00 in the same direction at 18 km/h. At what time does B catch up with A?",
+   "opts": [
+    "10:00",
+    "12:00",
+    "10:30",
+    "11:00"
+   ],
+   "correct": "d",
+   "why": "A has a 12 km head start and B gains 6 km each hour, so B needs 2 hours."
+  },
+  {
+   "id": "mat-b4-010",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Auto išlo prvú polovicu cesty rýchlosťou 60 km/h a druhú polovicu rýchlosťou 40 km/h. Aká bola jeho priemerná rýchlosť na celej ceste?",
+   "opts": [
+    "50 km/h",
+    "52 km/h",
+    "45 km/h",
+    "48 km/h"
+   ],
+   "correct": "d",
+   "why": "Na 120 km + 120 km potrebuje 2 h + 3 h, teda 240 : 5 = 48 km/h."
+  },
+  {
+   "id": "mat-b4-011",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Matka má 38 rokov a dcéra 10 rokov. O koľko rokov bude matka presne trikrát staršia ako dcéra?",
+   "opts": [
+    "o 8 rokov",
+    "o 6 rokov",
+    "o 4 roky",
+    "o 2 roky"
+   ],
+   "correct": "c",
+   "why": "38 + x = 3 · (10 + x), z toho x = 4."
+  },
+  {
+   "id": "mat-b4-012",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 2,
+   "q": "The sum of five consecutive even numbers is 160. What is the largest of them?",
+   "opts": [
+    "38",
+    "34",
+    "36",
+    "40"
+   ],
+   "correct": "c",
+   "why": "The middle number is 160 : 5 = 32, so the largest is 36."
+  },
+  {
+   "id": "mat-b4-013",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Riešením rovnice 3(x − 4) = x + 6 je číslo:",
+   "opts": [
+    "3",
+    "9",
+    "12",
+    "5"
+   ],
+   "correct": "b",
+   "why": "3x − 12 = x + 6, teda 2x = 18."
+  },
+  {
+   "id": "mat-b4-014",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Riešením rovnice (x + 2) : 3 − (x − 1) : 4 = 2 je číslo:",
+   "opts": [
+    "15",
+    "21",
+    "11",
+    "13"
+   ],
+   "correct": "d",
+   "why": "Po vynásobení 12: 4x + 8 − 3x + 3 = 24, teda x = 13."
+  },
+  {
+   "id": "mat-b4-015",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Koľko prirodzených čísel vyhovuje nerovnici 17 − 3x > 2?",
+   "opts": [
+    "nekonečne veľa",
+    "4",
+    "6",
+    "5"
+   ],
+   "correct": "b",
+   "why": "3x < 15, teda x < 5; vyhovujú 1, 2, 3 a 4."
+  },
+  {
+   "id": "mat-b4-016",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Na dvore sú sliepky a zajace, spolu 14 zvierat so 40 nohami. Koľko je zajacov?",
+   "opts": [
+    "7",
+    "8",
+    "5",
+    "6"
+   ],
+   "correct": "d",
+   "why": "Keby boli samé sliepky, mali by 28 nôh; 12 nôh navyše patrí 6 zajacom."
+  },
+  {
+   "id": "mat-b4-017",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 2,
+   "q": "What is the value of 2⁵ + 3³ − 5²?",
+   "opts": [
+    "44",
+    "32",
+    "36",
+    "34"
+   ],
+   "correct": "d",
+   "why": "32 + 27 − 25 = 34."
+  },
+  {
+   "id": "mat-b4-018",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorému číslu sa rovná polovica čísla 2²⁰?",
+   "opts": [
+    "2¹⁰",
+    "1¹⁰",
+    "2¹⁹",
+    "1²⁰"
+   ],
+   "correct": "c",
+   "why": "2²⁰ : 2 = 2¹⁹."
+  },
+  {
+   "id": "mat-b4-019",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Vypočítaj: √(36 + 64) − √36 − √64.",
+   "opts": [
+    "−4",
+    "4",
+    "0",
+    "−14"
+   ],
+   "correct": "a",
+   "why": "√100 − 6 − 8 = −4."
+  },
+  {
+   "id": "mat-b4-020",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which digit can replace the star so that the number 47*2 is divisible by 9?",
+   "opts": [
+    "5",
+    "6",
+    "3",
+    "4"
+   ],
+   "correct": "a",
+   "why": "The digit sum 13 + * must be divisible by 9, so the digit is 5."
+  },
+  {
+   "id": "mat-b4-021",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Koľko prirodzených čísel od 1 do 100 je deliteľných číslom 4 alebo číslom 6?",
+   "opts": [
+    "33",
+    "41",
+    "37",
+    "25"
+   ],
+   "correct": "a",
+   "why": "25 násobkov štyroch + 16 násobkov šiestich − 8 násobkov dvanástich = 33."
+  },
+  {
+   "id": "mat-b4-022",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Koľko rôznych dvojciferných čísel možno zapísať pomocou číslic 0, 1, 2 a 3, ak sa číslice nesmú opakovať?",
+   "opts": [
+    "12",
+    "6",
+    "9",
+    "16"
+   ],
+   "correct": "c",
+   "why": "Na mieste desiatok sú 3 možnosti (nie 0) a na mieste jednotiek 3 možnosti."
+  },
+  {
+   "id": "mat-b4-023",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 3,
+   "q": "At a party everyone shook hands with everyone else exactly once. There were 28 handshakes. How many people were at the party?",
+   "opts": [
+    "8",
+    "14",
+    "7",
+    "9"
+   ],
+   "correct": "a",
+   "why": "n(n − 1) : 2 = 28 gives n = 8."
+  },
+  {
+   "id": "mat-b4-024",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Mincu hodíme trikrát. Aká je pravdepodobnosť, že znak padne aspoň raz?",
+   "opts": [
+    "5/8",
+    "7/8",
+    "1/2",
+    "3/4"
+   ],
+   "correct": "b",
+   "why": "Opačný jav (samé hlavy) má pravdepodobnosť 1/8."
+  },
+  {
+   "id": "mat-b4-025",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Priemerná známka 12 chlapcov je 2,5 a priemerná známka 18 dievčat je 2,0. Aká je priemerná známka celej triedy?",
+   "opts": [
+    "2,25",
+    "2,3",
+    "2,2",
+    "2,15"
+   ],
+   "correct": "c",
+   "why": "(12 · 2,5 + 18 · 2,0) : 30 = 66 : 30 = 2,2."
+  },
+  {
+   "id": "mat-b4-026",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 3,
+   "q": "The mean of four numbers is 15. After a fifth number is added, the mean becomes 17. What is the fifth number?",
+   "opts": [
+    "23",
+    "17",
+    "25",
+    "19"
+   ],
+   "correct": "c",
+   "why": "5 · 17 − 4 · 15 = 25."
+  },
+  {
+   "id": "mat-b4-027",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Tri sestry si rozdelili 180 € v pomere 2 : 3 : 4. Koľko dostala tá, ktorá dostala najviac?",
+   "opts": [
+    "80 €",
+    "60 €",
+    "90 €",
+    "72 €"
+   ],
+   "correct": "a",
+   "why": "Jeden diel je 180 : 9 = 20 €, štyri diely sú 80 €."
+  },
+  {
+   "id": "mat-b4-028",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Mapa má mierku 1 : 50 000. Koľko kilometrov v skutočnosti zodpovedá 6 cm na mape?",
+   "opts": [
+    "0,3 km",
+    "30 km",
+    "3 km",
+    "12 km"
+   ],
+   "correct": "c",
+   "why": "6 · 50 000 cm = 300 000 cm = 3 km."
+  },
+  {
+   "id": "mat-b4-029",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 2,
+   "q": "A 5 m ladder leans against a wall with its foot 1.4 m from the wall. How high up the wall does it reach?",
+   "opts": [
+    "5.2 m",
+    "4.8 m",
+    "4.6 m",
+    "3.6 m"
+   ],
+   "correct": "b",
+   "why": "√(25 − 1.96) = √23.04 = 4.8 m."
+  },
+  {
+   "id": "mat-b4-030",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Obdĺžnik má jednu stranu 9 cm a uhlopriečku 15 cm. Aký je jeho obsah?",
+   "opts": [
+    "135 cm²",
+    "54 cm²",
+    "120 cm²",
+    "108 cm²"
+   ],
+   "correct": "d",
+   "why": "Druhá strana je √(225 − 81) = 12 cm, obsah 9 · 12 = 108 cm²."
+  },
+  {
+   "id": "mat-b4-031",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 2,
+   "q": "In a triangle, one angle is twice the smallest one and the third is three times the smallest one. What is the size of the largest angle?",
+   "opts": [
+    "100°",
+    "120°",
+    "90°",
+    "60°"
+   ],
+   "correct": "c",
+   "why": "x + 2x + 3x = 180, so x = 30° and 3x = 90°."
+  },
+  {
+   "id": "mat-b4-032",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Aký veľký je vnútorný uhol pravidelného deväťuholníka?",
+   "opts": [
+    "140°",
+    "40°",
+    "135°",
+    "144°"
+   ],
+   "correct": "a",
+   "why": "(9 − 2) · 180° : 9 = 140°."
+  },
+  {
+   "id": "mat-b4-033",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ak polomer kruhu zväčšíme na trojnásobok, jeho obsah sa zväčší:",
+   "opts": [
+    "27-krát",
+    "3-krát",
+    "9-krát",
+    "6-krát"
+   ],
+   "correct": "c",
+   "why": "Obsah rastie s druhou mocninou polomeru."
+  },
+  {
+   "id": "mat-b4-034",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 2,
+   "q": "The surface area of a cube is 150 cm². What is its volume?",
+   "opts": [
+    "216 cm³",
+    "150 cm³",
+    "25 cm³",
+    "125 cm³"
+   ],
+   "correct": "d",
+   "why": "One face is 25 cm², so the edge is 5 cm and the volume 125 cm³."
+  },
+  {
+   "id": "mat-b4-035",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Do akvária s dnom 50 cm × 20 cm naliali 12 litrov vody. Do akej výšky voda siaha?",
+   "opts": [
+    "10 cm",
+    "24 cm",
+    "1,2 cm",
+    "12 cm"
+   ],
+   "correct": "d",
+   "why": "12 l = 12 000 cm³; 12 000 : 1000 = 12 cm."
+  },
+  {
+   "id": "mat-b4-036",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Koľko štvorcových metrov má 0,35 hektára?",
+   "opts": [
+    "3 500 m²",
+    "35 m²",
+    "35 000 m²",
+    "350 m²"
+   ],
+   "correct": "a",
+   "why": "1 ha = 10 000 m²."
+  },
+  {
+   "id": "mat-b4-037",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Jana prečítala v pondelok tretinu knihy, v utorok polovicu zvyšku a ostalo jej 60 strán. Koľko strán má kniha?",
+   "opts": [
+    "180",
+    "360",
+    "240",
+    "120"
+   ],
+   "correct": "a",
+   "why": "Po utorku ostala polovica z dvoch tretín, teda tretina knihy = 60 strán."
+  },
+  {
+   "id": "mat-b4-038",
+   "cat": "mat",
+   "lang": "en",
+   "diff": 3,
+   "q": "What number comes next in the sequence 2, 6, 12, 20, 30, …?",
+   "opts": [
+    "40",
+    "36",
+    "42",
+    "44"
+   ],
+   "correct": "c",
+   "why": "The differences are 4, 6, 8, 10, so the next one is 12."
+  },
+  {
+   "id": "mat-b4-039",
+   "cat": "mat",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Z 48 jabĺk a 72 hrušiek treba pripraviť čo najviac rovnakých balíčkov a všetko ovocie rozdeliť. Koľko kusov ovocia bude v jednom balíčku?",
+   "opts": [
+    "2",
+    "12",
+    "24",
+    "5"
+   ],
+   "correct": "d",
+   "why": "Balíčkov je NSD(48, 72) = 24, v každom 2 jablká a 3 hrušky."
+  }
+ ]
+}

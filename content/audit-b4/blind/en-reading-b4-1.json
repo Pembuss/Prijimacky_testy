@@ -1,0 +1,314 @@
+{
+ "pack": "en-reading-b4-1",
+ "cat": "en",
+ "passages": {
+  "en-reading-b4:p1": "For more than a thousand years nobody could read Egyptian hieroglyphs. Then, in 1799, soldiers digging near the town of Rosetta found a broken slab of dark stone. The same announcement had been carved on it three times: in hieroglyphs, in a later Egyptian script and in Greek. Scholars could read Greek, so they finally had something to compare the strange signs with. Even then, success did not come quickly. It was only in 1822 that the French scholar Champollion showed how the system worked.",
+  "en-reading-b4:p2": "A honeybee that finds a good patch of flowers does not keep the news to herself. Back in the dark hive, she performs a \"waggle dance\": she runs in a straight line while shaking her body, circles back and repeats the run. The angle of the straight line tells the others which direction to fly in relation to the sun, and the length of the waggle shows roughly how far to go. Her sisters follow her closely, feeling the movements and smelling the flowers on her body.",
+  "en-reading-b4:p3": "When our drama teacher announced that I would play the old king, I almost laughed. I am the smallest boy in the class and my voice is anything but royal. For weeks I tried to speak deeply and walk slowly, and I sounded ridiculous. Then Mrs Hall gave me a piece of advice. \"Stop trying to be loud,\" she said. \"A real king never has to shout, because everyone is already listening.\" At the performance I almost whispered my first line. The hall went completely silent.",
+  "en-reading-b4:p4": "REPAIR CAFÉ – first Saturday of the month, 10 a.m. to 1 p.m., Community Hall. Bring a broken toaster, a torn jacket or a wobbly chair, and our volunteers will try to mend it with you. Please note that we do not repair things for you while you go shopping: you stay, watch and help. The service is free, but you pay for any new parts. We cannot accept microwave ovens or anything that runs on petrol. Tea and cake are available for a small donation.",
+  "en-reading-b4:p5": "People often say that a goldfish remembers nothing for longer than three seconds. This is a handy excuse for keeping one in a tiny bowl: if it forgets everything, how could it get bored? In fact, experiments have shown that goldfish can learn to push a lever for food, and that they still remember such lessons months later. Some can even be trained to react to a particular sound. A fish that can learn deserves more than an empty glass ball.",
+  "en-reading-b4:p6": "To: all members of the hiking club\nSubject: Saturday\n\nThe forecast has changed. Strong wind is now expected on the ridge from midday, so we will not climb to the summit as planned. Instead, we will take the forest path to the old mill, which is shorter and well sheltered. The meeting time stays the same, but we should be back an hour earlier. Please still bring warm clothes. If you would rather not come, tell me by Friday evening so that I do not wait for you.\n\nPeter",
+  "en-reading-b4:p7": "Until the nineteenth century, a journey from one English town to another could mean changing your watch several times. Each town set its clocks by the sun, so noon in the west came a few minutes later than in the east. This hardly mattered while people travelled by horse. Railways changed everything. With a different time at every station, timetables were confusing and accidents became more likely. The railway companies therefore adopted a single time, and in due course the towns followed.",
+  "en-reading-b4:p8": "Nina: Did you finish the poster for the charity run?\nOmar: Almost. I just can't decide on the picture. The one with the runners looks exciting, but you can hardly read the date over it.\nNina: Can't you move the date?\nOmar: Then it covers the sponsor's logo, and we promised them it would be clear.\nNina: What about the photo of the finish line from last year? There's plenty of empty sky at the top.\nOmar: Of course! Why didn't I think of that? Send it to me, will you?",
+  "en-reading-b4:p9": "The first time I tried to bake bread, I produced something that could have been used to build a wall. I had followed the recipe, or so I thought. My aunt, who has been baking for forty years, asked how long I had let the dough rise. \"Twenty minutes,\" I said proudly. The recipe said two hours, but I was hungry. She did not laugh much. She just remarked that yeast is a living thing and, unlike me, it will not be hurried."
+ },
+ "questions": [
+  {
+   "id": "en-reading-b4-001",
+   "pid": "en-reading-b4:p1",
+   "q": "What is the text mainly about?",
+   "opts": [
+    "how a group of soldiers lived while they were stationed in Egypt",
+    "how the Egyptians carved enormous buildings out of dark stone",
+    "why the Greek language was forgotten for centuries",
+    "how a stone helped people understand an old writing system"
+   ]
+  },
+  {
+   "id": "en-reading-b4-002",
+   "pid": "en-reading-b4:p1",
+   "q": "Why was the Greek text so important?",
+   "opts": [
+    "It was the longest of the three.",
+    "It explained where the stone was.",
+    "It was written by Champollion.",
+    "Scholars could already read it."
+   ]
+  },
+  {
+   "id": "en-reading-b4-003",
+   "pid": "en-reading-b4:p1",
+   "q": "What can we infer from the words \"Even then, success did not come quickly\"?",
+   "opts": [
+    "Nobody tried to read the signs before 1822.",
+    "The Greek part of the stone was too damaged to use.",
+    "Having the stone did not solve the puzzle immediately.",
+    "The stone was lost again for twenty-three years."
+   ]
+  },
+  {
+   "id": "en-reading-b4-004",
+   "pid": "en-reading-b4:p2",
+   "q": "Why does the bee perform the dance?",
+   "opts": [
+    "to warm up the whole hive when the weather is cold",
+    "to tell other bees where food can be found",
+    "to show that she is tired and needs rest",
+    "to frighten away insects from other hives"
+   ]
+  },
+  {
+   "id": "en-reading-b4-005",
+   "pid": "en-reading-b4:p2",
+   "q": "Which part of the dance shows the distance?",
+   "opts": [
+    "how long the waggle lasts",
+    "the number of bees watching",
+    "the angle of the straight line",
+    "the smell of the flowers"
+   ]
+  },
+  {
+   "id": "en-reading-b4-006",
+   "pid": "en-reading-b4:p2",
+   "q": "Why is it useful that the other bees touch the dancer and smell her?",
+   "opts": [
+    "They must check that she belongs to another family.",
+    "The hive is dark, so they cannot rely on seeing her.",
+    "The dancer is too small for them to notice otherwise.",
+    "The sun shines so brightly in the hive that they are blinded."
+   ]
+  },
+  {
+   "id": "en-reading-b4-007",
+   "pid": "en-reading-b4:p3",
+   "q": "How did the writer feel at first about getting the role?",
+   "opts": [
+    "He thought it did not suit him at all.",
+    "He was proud that he had been chosen.",
+    "He was sure it would be easy.",
+    "He was angry that his classmates had suggested it."
+   ]
+  },
+  {
+   "id": "en-reading-b4-008",
+   "pid": "en-reading-b4:p3",
+   "q": "What did Mrs Hall advise him to do?",
+   "opts": [
+    "to stop forcing a loud voice",
+    "to wear a larger costume",
+    "to practise shouting every day",
+    "to exchange roles with a taller boy"
+   ]
+  },
+  {
+   "id": "en-reading-b4-009",
+   "pid": "en-reading-b4:p3",
+   "q": "Why did the hall go silent?",
+   "opts": [
+    "The audience was listening closely to him.",
+    "The audience could not understand a word of what he said.",
+    "The writer forgot his first line.",
+    "The performance had already ended."
+   ]
+  },
+  {
+   "id": "en-reading-b4-010",
+   "pid": "en-reading-b4:p4",
+   "q": "Which of these items would NOT be accepted?",
+   "opts": [
+    "a microwave oven",
+    "a torn jacket",
+    "a wobbly chair",
+    "a broken toaster"
+   ]
+  },
+  {
+   "id": "en-reading-b4-011",
+   "pid": "en-reading-b4:p4",
+   "q": "What is one aim of the Repair Café, judging from the rules?",
+   "opts": [
+    "to earn money for a new community hall",
+    "to replace old things with new ones",
+    "to sell second-hand goods to shoppers",
+    "to teach visitors something about repairing"
+   ]
+  },
+  {
+   "id": "en-reading-b4-012",
+   "pid": "en-reading-b4:p4",
+   "q": "What do visitors have to pay for?",
+   "opts": [
+    "new parts",
+    "the use of tools",
+    "the volunteers' time",
+    "entry to the hall"
+   ]
+  },
+  {
+   "id": "en-reading-b4-013",
+   "pid": "en-reading-b4:p5",
+   "q": "What is the writer's main purpose?",
+   "opts": [
+    "to compare goldfish with other pet animals",
+    "to challenge a common belief about goldfish",
+    "to advertise a new kind of fish bowl",
+    "to explain step by step how to train a goldfish"
+   ]
+  },
+  {
+   "id": "en-reading-b4-014",
+   "pid": "en-reading-b4:p5",
+   "q": "What have experiments shown?",
+   "opts": [
+    "Goldfish forget a lesson after three seconds.",
+    "Goldfish can remember what they learn for months.",
+    "Goldfish cannot hear any sounds.",
+    "Goldfish prefer small bowls to large tanks."
+   ]
+  },
+  {
+   "id": "en-reading-b4-015",
+   "pid": "en-reading-b4:p5",
+   "q": "What does the last sentence suggest the writer thinks?",
+   "opts": [
+    "Training fish is a waste of time.",
+    "Glass is a dangerous material for pets.",
+    "Nobody should ever be allowed to keep fish at home.",
+    "Goldfish should be kept in better conditions."
+   ]
+  },
+  {
+   "id": "en-reading-b4-016",
+   "pid": "en-reading-b4:p6",
+   "q": "Why has the plan been changed?",
+   "opts": [
+    "The meeting point is not available.",
+    "Strong wind is forecast on the ridge.",
+    "The old mill is going to be closed.",
+    "Too few members want to come."
+   ]
+  },
+  {
+   "id": "en-reading-b4-017",
+   "pid": "en-reading-b4:p6",
+   "q": "What stays the same as before?",
+   "opts": [
+    "the time they return",
+    "the time when they meet",
+    "the length of the walk",
+    "the place they walk to"
+   ]
+  },
+  {
+   "id": "en-reading-b4-018",
+   "pid": "en-reading-b4:p6",
+   "q": "Why should people who are not coming tell Peter?",
+   "opts": [
+    "so that they can pay a smaller fee",
+    "so that he does not waste time waiting for them",
+    "so that he can book fewer seats on a bus",
+    "so that he can decide whether to cancel the trip"
+   ]
+  },
+  {
+   "id": "en-reading-b4-019",
+   "pid": "en-reading-b4:p7",
+   "q": "What made local times a serious problem?",
+   "opts": [
+    "the invention of the watch",
+    "a change in the sun's path",
+    "the arrival of the railways",
+    "the slowness of horses"
+   ]
+  },
+  {
+   "id": "en-reading-b4-020",
+   "pid": "en-reading-b4:p7",
+   "q": "Why did the differences hardly matter to people travelling by horse?",
+   "opts": [
+    "Riders never left their own town.",
+    "Their journeys were too slow for a few minutes to count.",
+    "Every town along the road then used the very same time.",
+    "Horses always travelled at exactly noon."
+   ]
+  },
+  {
+   "id": "en-reading-b4-021",
+   "pid": "en-reading-b4:p7",
+   "q": "In the last sentence, \"in due course\" means:",
+   "opts": [
+    "against their will",
+    "for a short while",
+    "after some time",
+    "on the same day"
+   ]
+  },
+  {
+   "id": "en-reading-b4-022",
+   "pid": "en-reading-b4:p8",
+   "q": "What is wrong with the picture of the runners?",
+   "opts": [
+    "It is too small for a poster.",
+    "It makes the date hard to read.",
+    "It does not show any sponsor.",
+    "It was taken in bad weather."
+   ]
+  },
+  {
+   "id": "en-reading-b4-023",
+   "pid": "en-reading-b4:p8",
+   "q": "Why is the finish line photo a good solution?",
+   "opts": [
+    "It already has the sponsor's logo on it.",
+    "It has space where the text can go.",
+    "It shows many more runners than the other one does.",
+    "It was taken by the sponsor."
+   ]
+  },
+  {
+   "id": "en-reading-b4-024",
+   "pid": "en-reading-b4:p8",
+   "q": "What does \"that\" refer to in \"Why didn't I think of that?\"",
+   "opts": [
+    "leaving the poster without a picture",
+    "using last year's photo of the finish",
+    "asking the sponsor to design a smaller logo",
+    "changing the date of the run"
+   ]
+  },
+  {
+   "id": "en-reading-b4-025",
+   "pid": "en-reading-b4:p9",
+   "q": "What does the writer mean by saying the bread could have been used to build a wall?",
+   "opts": [
+    "It was extremely hard.",
+    "It was square in shape.",
+    "It was very large.",
+    "It lasted for years."
+   ]
+  },
+  {
+   "id": "en-reading-b4-026",
+   "pid": "en-reading-b4:p9",
+   "q": "What was the main mistake?",
+   "opts": [
+    "The writer forgot to add yeast to the flour.",
+    "The recipe was forty years old.",
+    "The oven was not switched on in time.",
+    "The dough was not given enough time to rise."
+   ]
+  },
+  {
+   "id": "en-reading-b4-027",
+   "pid": "en-reading-b4:p9",
+   "q": "How does the writer tell the story?",
+   "opts": [
+    "with sadness about wasted money",
+    "with humour about their own mistake",
+    "with pride in the finished bread",
+    "with lasting anger towards their aunt"
+   ]
+  }
+ ]
+}

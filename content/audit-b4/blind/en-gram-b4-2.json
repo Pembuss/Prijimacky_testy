@@ -1,0 +1,267 @@
+{
+ "pack": "en-gram-b4-2",
+ "cat": "en",
+ "passages": {},
+ "questions": [
+  {
+   "id": "en-gram-b4-027",
+   "q": "It looks like rain. We had better ...... the washing in.",
+   "opts": [
+    "brought",
+    "bringing",
+    "bring",
+    "to bring"
+   ]
+  },
+  {
+   "id": "en-gram-b4-028",
+   "q": "It is high time you ...... your room.",
+   "opts": [
+    "will tidy",
+    "are tidy",
+    "tidied",
+    "tidying"
+   ]
+  },
+  {
+   "id": "en-gram-b4-029",
+   "q": "It was ...... interesting book that I could not put it down.",
+   "opts": [
+    "such",
+    "so",
+    "so an",
+    "such an"
+   ]
+  },
+  {
+   "id": "en-gram-b4-030",
+   "q": "The box was ...... for me to lift.",
+   "opts": [
+    "heavy enough",
+    "too heavy",
+    "so heavy",
+    "enough heavy"
+   ]
+  },
+  {
+   "id": "en-gram-b4-031",
+   "q": "Of the two coats, this one is ...... .",
+   "opts": [
+    "the cheaper",
+    "the cheapest",
+    "more cheaper",
+    "cheapest"
+   ]
+  },
+  {
+   "id": "en-gram-b4-032",
+   "q": "This puzzle is not nearly ...... the last one.",
+   "opts": [
+    "the hardest of",
+    "so hard than",
+    "harder as",
+    "as hard as"
+   ]
+  },
+  {
+   "id": "en-gram-b4-033",
+   "q": "Only after the exam ...... how tired he was.",
+   "opts": [
+    "he realised",
+    "did he realise",
+    "realised he had",
+    "he did realise"
+   ]
+  },
+  {
+   "id": "en-gram-b4-034",
+   "q": "Not only ...... the song, but she also played the piano.",
+   "opts": [
+    "she wrote",
+    "she did write",
+    "wrote she",
+    "did she write"
+   ]
+  },
+  {
+   "id": "en-gram-b4-035",
+   "q": "That is the girl ...... father works at our school.",
+   "opts": [
+    "whom",
+    "whose",
+    "which",
+    "who"
+   ]
+  },
+  {
+   "id": "en-gram-b4-036",
+   "q": "He passed all his exams, ...... surprised everyone.",
+   "opts": [
+    "which",
+    "what",
+    "that",
+    "who"
+   ]
+  },
+  {
+   "id": "en-gram-b4-037",
+   "q": "Nobody phoned while I was out, ...... ?",
+   "opts": [
+    "was it",
+    "didn't they",
+    "did they",
+    "did he not"
+   ]
+  },
+  {
+   "id": "en-gram-b4-038",
+   "q": "Let's take a short break, ...... ?",
+   "opts": [
+    "will we",
+    "let we",
+    "shall we",
+    "don't we"
+   ]
+  },
+  {
+   "id": "en-gram-b4-039",
+   "q": "I have no idea ...... .",
+   "opts": [
+    "how long does the journey take",
+    "how long the journey takes",
+    "how long is taking the journey",
+    "how long takes the journey"
+   ]
+  },
+  {
+   "id": "en-gram-b4-040",
+   "q": "...... the heavy snow, all the trains arrived on time.",
+   "opts": [
+    "However",
+    "Although",
+    "Despite",
+    "Because of"
+   ]
+  },
+  {
+   "id": "en-gram-b4-041",
+   "q": "She took an umbrella ...... it rained.",
+   "opts": [
+    "even",
+    "so that",
+    "in case",
+    "unless"
+   ]
+  },
+  {
+   "id": "en-gram-b4-042",
+   "q": "By the time the guests arrive, we ...... everything.",
+   "opts": [
+    "will have prepared",
+    "have prepared",
+    "will be preparing",
+    "prepare"
+   ]
+  },
+  {
+   "id": "en-gram-b4-043",
+   "q": "I ...... for the bus for half an hour before it finally came.",
+   "opts": [
+    "was waited",
+    "have been waiting",
+    "am waiting",
+    "had been waiting"
+   ]
+  },
+  {
+   "id": "en-gram-b4-044",
+   "q": "This is the third time you ...... late this week.",
+   "opts": [
+    "are",
+    "were",
+    "have been",
+    "had been"
+   ]
+  },
+  {
+   "id": "en-gram-b4-045",
+   "q": "Look out! That ladder ...... fall.",
+   "opts": [
+    "is going to",
+    "will have to be",
+    "shall be",
+    "would"
+   ]
+  },
+  {
+   "id": "en-gram-b4-046",
+   "q": "This soup ...... wonderful. What did you put in it?",
+   "opts": [
+    "tastes",
+    "has been tasting",
+    "is tasting",
+    "is taste"
+   ]
+  },
+  {
+   "id": "en-gram-b4-047",
+   "q": "My uncle plays ...... violin in a small orchestra.",
+   "opts": [
+    "an",
+    "—",
+    "the",
+    "a"
+   ]
+  },
+  {
+   "id": "en-gram-b4-048",
+   "q": "There were very ...... people at the meeting, so we cancelled it.",
+   "opts": [
+    "a few",
+    "few",
+    "less",
+    "little"
+   ]
+  },
+  {
+   "id": "en-gram-b4-049",
+   "q": "I don't like this colour. Have you got ...... one?",
+   "opts": [
+    "others",
+    "other",
+    "another",
+    "the others"
+   ]
+  },
+  {
+   "id": "en-gram-b4-050",
+   "q": "...... of my two sisters can swim, so they stay in the shallow water.",
+   "opts": [
+    "Every one",
+    "None",
+    "Both",
+    "Neither"
+   ]
+  },
+  {
+   "id": "en-gram-b4-051",
+   "q": "Congratulations ...... passing your driving test!",
+   "opts": [
+    "on",
+    "for",
+    "with",
+    "to"
+   ]
+  },
+  {
+   "id": "en-gram-b4-052",
+   "q": "\"I haven't finished yet.\" \"...... .\"",
+   "opts": [
+    "So have I",
+    "Neither have I",
+    "Neither I have",
+    "I haven't neither"
+   ]
+  }
+ ]
+}

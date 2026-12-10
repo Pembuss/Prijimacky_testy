@@ -1,0 +1,314 @@
+{
+ "en-vocab-b4-001": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-002": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-003": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Dištraktor \"keep out\" dáva nezmyselné \"keep out up with\" a vyzerá ako preklep.",
+  "fix": "Nahradiť \"keep out\" za \"come\"."
+ },
+ "en-vocab-b4-004": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-005": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-006": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-007": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-008": {
+  "v": "ambiguous",
+  "sev": 2,
+  "note": "\"In the end he gave up and let us get a puppy\" je prirodzená a správna veta (prestal vzdorovať), takže vyhovuje aj \"up\".",
+  "fix": "Dištraktor \"up\" nahradiť \"off\"."
+ },
+ "en-vocab-b4-009": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-010": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-011": {
+  "v": "ambiguous",
+  "sev": 2,
+  "note": "\"Enter into effect\" je bežná právna fráza, takže \"enter\" je tiež správne.",
+  "fix": "Dištraktor \"enter\" nahradiť \"make\"."
+ },
+ "en-vocab-b4-012": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-013": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-014": {
+  "v": "ambiguous",
+  "sev": 1,
+  "note": "\"Her words brought me a lot of confidence\" je tiež obhájiteľné.",
+  "fix": "Dištraktor \"brought\" nahradiť \"put\"."
+ },
+ "en-vocab-b4-015": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-016": {
+  "v": "ambiguous",
+  "sev": 2,
+  "note": "\"Confused\" znamená aj nejasný, zmätený (a confused account/explanation), takže \"The instructions were so confused\" je možné.",
+  "fix": "Dištraktor \"confused\" nahradiť \"confusedly\"."
+ },
+ "en-vocab-b4-017": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-018": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Dištraktor \"closing down of it\" je neprirodzený a nesúrodý (celá fráza namiesto slova).",
+  "fix": "Nahradiť \"closely\"."
+ },
+ "en-vocab-b4-019": {
+  "v": "ambiguous",
+  "sev": 2,
+  "note": "\"His failing to listen caused many problems\" je gramatické (privlastňovacie zámeno + gerundium).",
+  "fix": "Dištraktor \"failing\" nahradiť \"fail\"."
+ },
+ "en-vocab-b4-020": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-021": {
+  "v": "bad_stem",
+  "sev": 2,
+  "note": "Prirodzená odpoveď by bola \"repair\"; \"the repairing of the old theatre to be so expensive\" je neobratná angličtina.",
+  "fix": "Nová veta: \"Luckily, the damage to the old theatre was ...... . (REPAIR)\" s kľúčom \"repairable\" a dištraktormi \"repairer\", \"repairing\", \"repairs\"."
+ },
+ "en-vocab-b4-022": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-023": {
+  "v": "ambiguous",
+  "sev": 1,
+  "note": "\"The scenery from the window was amazing\" je v praxi tiež prijateľné.",
+  "fix": "Dištraktor \"scenery\" nahradiť \"scene\" alebo vetu zmeniť na \"we had a wonderful ...... of the lake from our window\"."
+ },
+ "en-vocab-b4-024": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-025": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-026": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-027": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-028": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-029": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-030": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-031": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-032": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-033": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-034": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-035": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-036": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-037": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-038": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-039": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-040": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-041": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-042": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-043": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-044": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-045": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-046": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-047": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-048": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-049": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-050": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-051": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "en-vocab-b4-052": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

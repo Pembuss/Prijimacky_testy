@@ -1,0 +1,236 @@
+{
+ "bio-b4-001": {
+  "v": "bad_stem",
+  "sev": 2,
+  "note": "Text: „Žiaci naklíčili semená v troch miskách“, ale vyklíčili iba v prvej – protirečenie (naklíčiť = priviesť ku klíčeniu).",
+  "fix": "V texte: „Žiaci dali klíčiť semená fazule do troch misiek.“"
+ },
+ "bio-b4-002": {
+  "v": "ambiguous",
+  "sev": 1,
+  "note": "V chladničke je aj tma, o svetle pri ostatných miskách text nehovorí, takže tretia miska sa môže líšiť v dvoch podmienkach.",
+  "fix": "Do textu doplniť: „Všetky misky boli zakryté pred svetlom / stáli v tme.“ (otvorené pre vzduch)."
+ },
+ "bio-b4-003": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b4-004": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b4-005": {
+  "v": "dated",
+  "sev": 1,
+  "note": "Text p2 tvrdí, že kyselinu mliečnu cítime ako únavu; ide o zjednodušenie, ktoré dnešná fyziológia spochybňuje.",
+  "fix": "Vypustiť „which you feel as tiredness“ alebo „which builds up during hard exercise“."
+ },
+ "bio-b4-006": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b4-007": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b4-008": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b4-009": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b4-010": {
+  "v": "hint",
+  "sev": 1,
+  "note": "„Kostrová“ a „priečne pruhovaná“ sú to isté, preto sa obe dajú vylúčiť (žuvacia je tiež kostrová).",
+  "fix": "Nahradiť jeden dištraktor: „srdcová“."
+ },
+ "bio-b4-011": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b4-012": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b4-013": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b4-014": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b4-015": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b4-016": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b4-017": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b4-018": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b4-019": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b4-020": {
+  "v": "bad_stem",
+  "sev": 2,
+  "note": "Nespisovný/neobratný tvar „upravené pôvodce“ (pôvodca je životné: pôvodcovia); definícia nezahŕňa mRNA vakcíny.",
+  "fix": "Možnosť: „oslabené či usmrtené mikróby, ich časti alebo návod na ich tvorbu“."
+ },
+ "bio-b4-021": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b4-022": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b4-023": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b4-024": {
+  "v": "ambiguous",
+  "sev": 2,
+  "note": "List muškátu obsahuje aj bunky pokožky so stenou a jadrom bez chloroplastov, takže aj možnosť s listom je obhájiteľná („môže pochádzať“).",
+  "fix": "Dištraktor zmeniť na „z palisádového pletiva listu muškátu“."
+ },
+ "bio-b4-025": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b4-026": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b4-027": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b4-028": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b4-029": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b4-030": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b4-031": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b4-032": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b4-033": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b4-034": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b4-035": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b4-036": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b4-037": {
+  "v": "hint",
+  "sev": 1,
+  "note": "Otázka sa pýta na pletivo, ale peľové zrnká, prieduchy ani koreňové vlásky pletivom nie sú.",
+  "fix": "„Ktorá časť rastliny rozviedla farbu stonkou?“ s dištraktormi napr. „sitková časť cievnych zväzkov“."
+ },
+ "bio-b4-038": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "bio-b4-039": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

@@ -1,0 +1,275 @@
+{
+ "civ-b4-001": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "360+6*30 = 540",
+  "note": ""
+ },
+ "civ-b4-002": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "(540-150-90)/30 = 10",
+  "note": ""
+ },
+ "civ-b4-003": {
+  "ans": "d",
+  "how": "source",
+  "src": "priložený text",
+  "evidence": "Podľa textu: cena autobusu",
+  "note": ""
+ },
+ "civ-b4-004": {
+  "ans": "d",
+  "how": "source",
+  "src": "priložený text",
+  "evidence": "Podľa textu: to make the buyer act without thinking",
+  "note": ""
+ },
+ "civ-b4-005": {
+  "ans": "c",
+  "how": "source",
+  "src": "priložený text",
+  "evidence": "Podľa textu: its address differs by one letter",
+  "note": ""
+ },
+ "civ-b4-006": {
+  "ans": "b",
+  "how": "source",
+  "src": "priložený text",
+  "evidence": "Podľa textu: not pay and check the brand's official website",
+  "note": ""
+ },
+ "civ-b4-007": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "Ústavný súd SR",
+  "note": "bežný učebnicový fakt"
+ },
+ "civ-b4-008": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "18 rokov",
+  "note": "bežný učebnicový fakt"
+ },
+ "civ-b4-009": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "Nikto nemá zistiť, ako volič hlasoval.",
+  "note": "bežný učebnicový fakt"
+ },
+ "civ-b4-010": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "zákonodarná",
+  "note": "bežný učebnicový fakt"
+ },
+ "civ-b4-011": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "Hlava štátu sa volí na určité obdobie.",
+  "note": "bežný učebnicový fakt"
+ },
+ "civ-b4-012": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "starosta alebo primátor",
+  "note": "bežný učebnicový fakt"
+ },
+ "civ-b4-013": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "18",
+  "note": "bežný učebnicový fakt"
+ },
+ "civ-b4-014": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "výchovná",
+  "note": "bežný učebnicový fakt"
+ },
+ "civ-b4-015": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "stúpne",
+  "note": "bežný učebnicový fakt"
+ },
+ "civ-b4-016": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "taxes",
+  "note": "bežný učebnicový fakt"
+ },
+ "civ-b4-017": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "keď sú výdavky vyššie ako príjmy",
+  "note": "bežný učebnicový fakt"
+ },
+ "civ-b4-018": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "porovnáme ju s viacerými dôveryhodnými zdrojmi",
+  "note": "bežný učebnicový fakt"
+ },
+ "civ-b4-019": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "This is the most boring film ever made.",
+  "note": "bežný učebnicový fakt"
+ },
+ "civ-b4-020": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "údaje, ktoré po nás ostávajú na internete",
+  "note": "bežný učebnicový fakt"
+ },
+ "civ-b4-021": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "modry-Kamen7-lieta-Vlak",
+  "note": "bežný učebnicový fakt"
+ },
+ "civ-b4-022": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "Európsky parlament",
+  "note": "bežný učebnicový fakt"
+ },
+ "civ-b4-023": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "UNESCO",
+  "note": "bežný učebnicový fakt"
+ },
+ "civ-b4-024": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "the Security Council",
+  "note": "bežný učebnicový fakt"
+ },
+ "civ-b4-025": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "Deň boja za slobodu a demokraciu",
+  "note": "bežný učebnicový fakt"
+ },
+ "civ-b4-026": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "1945",
+  "note": "bežný učebnicový fakt"
+ },
+ "civ-b4-027": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "the Berlin Wall",
+  "note": "bežný učebnicový fakt"
+ },
+ "civ-b4-028": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "Alexander Fleming",
+  "note": "bežný učebnicový fakt"
+ },
+ "civ-b4-029": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "znovu ho schváliť, a potom sa vyhlási aj bez jeho podpisu",
+  "note": "bežný učebnicový fakt"
+ },
+ "civ-b4-030": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "5 rokov",
+  "note": "bežný učebnicový fakt"
+ },
+ "civ-b4-031": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "nezávislé a nestranné súdy",
+  "note": "bežný učebnicový fakt"
+ },
+ "civ-b4-032": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "nariadenie nesmie byť v rozpore so zákonom",
+  "note": "bežný učebnicový fakt"
+ },
+ "civ-b4-033": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "ústava",
+  "note": "bežný učebnicový fakt"
+ },
+ "civ-b4-034": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "predajca ho nie je zo zákona povinný vziať späť",
+  "note": "bežný učebnicový fakt"
+ },
+ "civ-b4-035": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "75/500 = 15 %",
+  "note": ""
+ },
+ "civ-b4-036": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "právo voliť a byť volený",
+  "note": "bežný učebnicový fakt"
+ },
+ "civ-b4-037": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "väčšina nesmie svojím rozhodnutím zobrať menšine základné práva",
+  "note": "bežný učebnicový fakt"
+ },
+ "civ-b4-038": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "Norway",
+  "note": "bežný učebnicový fakt"
+ },
+ "civ-b4-039": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node",
+  "evidence": "9000-7400 = 1600",
+  "note": ""
+ }
+}

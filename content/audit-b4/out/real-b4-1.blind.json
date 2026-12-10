@@ -1,0 +1,275 @@
+{
+ "real-b4-001": {
+  "ans": "c",
+  "how": "source",
+  "src": "priložený text",
+  "evidence": "Podľa textu: ako záloh za požičané peniaze",
+  "note": ""
+ },
+ "real-b4-002": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node",
+  "evidence": "1772-1412 = 360 rokov",
+  "note": ""
+ },
+ "real-b4-003": {
+  "ans": "d",
+  "how": "source",
+  "src": "priložený text",
+  "evidence": "Podľa textu: Patrili Uhorsku, hoci peniaze z nich dostávalo Poľsko.",
+  "note": ""
+ },
+ "real-b4-004": {
+  "ans": "d",
+  "how": "source",
+  "src": "priložený text",
+  "evidence": "Podľa textu: It reminded them of Great Moravia.",
+  "note": ""
+ },
+ "real-b4-005": {
+  "ans": "b",
+  "how": "source",
+  "src": "priložený text",
+  "evidence": "Podľa textu: a personal commitment to the nation",
+  "note": ""
+ },
+ "real-b4-006": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "Moravianska venuša",
+  "note": "bežný učebnicový fakt"
+ },
+ "real-b4-007": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "výliatok mozgovne neandertálca",
+  "note": "bežný učebnicový fakt"
+ },
+ "real-b4-008": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "v Trenčíne",
+  "note": "bežný učebnicový fakt"
+ },
+ "real-b4-009": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "v Rusovciach",
+  "note": "bežný učebnicový fakt"
+ },
+ "real-b4-010": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "Belo IV.",
+  "note": "bežný učebnicový fakt"
+ },
+ "real-b4-011": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "Zoborské listiny",
+  "note": "bežný učebnicový fakt"
+ },
+ "real-b4-012": {
+  "ans": "d",
+  "how": "source",
+  "src": "https://en.wikipedia.com/wiki/Academia_Istropolitana",
+  "evidence": "Universitas Istropolitana founded 1465 at the request of king Matthias Corvinus",
+  "note": ""
+ },
+ "real-b4-013": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Mining_Academy_(Bansk%C3%A1_%C5%A0tiavnica)",
+  "evidence": "one of the first mining universities in the world (vyhľadávanie)",
+  "note": ""
+ },
+ "real-b4-014": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Matthias_Bel",
+  "evidence": "born in Očová; Magnum decus Hungariae",
+  "note": ""
+ },
+ "real-b4-015": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Maximilian_Hell",
+  "evidence": "born in Štiavnické Bane; observed 1769 transit of Venus from Vardø",
+  "note": ""
+ },
+ "real-b4-016": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "väčšiu náboženskú slobodu nekatolíkom",
+  "note": "bežný učebnicový fakt"
+ },
+ "real-b4-017": {
+  "ans": "c",
+  "how": "source",
+  "src": "https://nbs.sk/_img/documents/biatec/bia09_03/27_28.pdf",
+  "evidence": "Gazdovský spolok v Sobotišti založil Samuel Jurkovič 9. 2. 1845",
+  "note": ""
+ },
+ "real-b4-018": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "Pavol Jozef Šafárik",
+  "note": "bežný učebnicový fakt"
+ },
+ "real-b4-019": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://www.teraz.sk/trenciansky-kraj/myjava-koleniova-dom-stur-vyhlasenie/129518-clanok.html",
+  "evidence": "SNR na Myjave v septembri 1848 vypovedala poslušnosť uhorskej vláde",
+  "note": ""
+ },
+ "real-b4-020": {
+  "ans": "a",
+  "how": "source",
+  "src": "https://www.regiongemer.sk/en/explore/the-first-slovak-gymnasium-in-revuca/",
+  "evidence": "prvé slovenské gymnázium otvorené v Revúcej 1862",
+  "note": ""
+ },
+ "real-b4-021": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "pri havárii lietadla neďaleko Bratislavy",
+  "note": "bežný učebnicový fakt"
+ },
+ "real-b4-022": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "Tomáš Garrigue Masaryk",
+  "note": "bežný učebnicový fakt"
+ },
+ "real-b4-023": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "Dukliansky",
+  "note": "bežný učebnicový fakt"
+ },
+ "real-b4-024": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "Deklaráciu o zvrchovanosti Slovenskej republiky",
+  "note": "bežný učebnicový fakt"
+ },
+ "real-b4-025": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "slovenskou korunou",
+  "note": "bežný učebnicový fakt"
+ },
+ "real-b4-026": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "Ochtinská aragonitová jaskyňa",
+  "note": "bežný učebnicový fakt"
+ },
+ "real-b4-027": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "bukové pralesy",
+  "note": "bežný učebnicový fakt"
+ },
+ "real-b4-028": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "nad Levočou",
+  "note": "bežný učebnicový fakt"
+ },
+ "real-b4-029": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://www.snm.sk/en/museums/betliar-museum/betliar-museum/about-the-museum",
+  "evidence": "Betliar: kaštieľ a knižnica rodu Andrássyovcov",
+  "note": ""
+ },
+ "real-b4-030": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "Červený Kameň",
+  "note": "bežný učebnicový fakt"
+ },
+ "real-b4-031": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "Košice",
+  "note": "bežný učebnicový fakt"
+ },
+ "real-b4-032": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "Banská Bystrica",
+  "note": "bežný učebnicový fakt"
+ },
+ "real-b4-033": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "narrow gorges with ladders and waterfalls",
+  "note": "bežný učebnicový fakt"
+ },
+ "real-b4-034": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "the arrival of Jesus in Jerusalem",
+  "note": "bežný učebnicový fakt"
+ },
+ "real-b4-035": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "stridžie dni a ochrana pred strigami",
+  "note": "bežný učebnicový fakt"
+ },
+ "real-b4-036": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "na Jána",
+  "note": "bežný učebnicový fakt"
+ },
+ "real-b4-037": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "Hromnice",
+  "note": "bežný učebnicový fakt"
+ },
+ "real-b4-038": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "všeobecne známy fakt",
+  "evidence": "z Horehronia",
+  "note": "bežný učebnicový fakt"
+ },
+ "real-b4-039": {
+  "ans": "b",
+  "how": "source",
+  "src": "https://en.wikipedia.org/wiki/Pozdi%C5%A1ovce",
+  "evidence": "Pozdišovce: známa hrnčiarska obec na Zemplíne",
+  "note": ""
+ }
+}

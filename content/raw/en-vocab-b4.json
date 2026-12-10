@@ -1,0 +1,837 @@
+{
+ "batch": "en-vocab-b4",
+ "questions": [
+  {
+   "id": "en-vocab-b4-001",
+   "cat": "en",
+   "sub": "phrasal verbs",
+   "lang": "en",
+   "diff": 3,
+   "q": "Our teacher was ill, so the school had to ...... up with a new timetable.",
+   "opts": [
+    "catch",
+    "take",
+    "come",
+    "make"
+   ],
+   "a": 2,
+   "why": "\"Come up with\" means to think of or produce something."
+  },
+  {
+   "id": "en-vocab-b4-002",
+   "cat": "en",
+   "sub": "phrasal verbs",
+   "lang": "en",
+   "diff": 1,
+   "q": "A fire ...... out in the old warehouse during the night.",
+   "opts": [
+    "broke",
+    "came",
+    "set",
+    "went"
+   ],
+   "a": 0,
+   "why": "\"Break out\" means to start suddenly."
+  },
+  {
+   "id": "en-vocab-b4-003",
+   "cat": "en",
+   "sub": "phrasal verbs",
+   "lang": "en",
+   "diff": 3,
+   "q": "I have been ill for a week, and now I have to ...... up with my schoolwork.",
+   "opts": [
+    "end",
+    "catch",
+    "set",
+    "hold"
+   ],
+   "a": 1,
+   "why": "\"Catch up with\" means to reach the same level after falling behind."
+  },
+  {
+   "id": "en-vocab-b4-004",
+   "cat": "en",
+   "sub": "phrasal verbs",
+   "lang": "en",
+   "diff": 2,
+   "q": "Some students decided to ...... up a chess club.",
+   "opts": [
+    "set",
+    "bring",
+    "get",
+    "put"
+   ],
+   "a": 0,
+   "why": "\"Set up\" means to start an organisation."
+  },
+  {
+   "id": "en-vocab-b4-005",
+   "cat": "en",
+   "sub": "phrasal verbs",
+   "lang": "en",
+   "diff": 2,
+   "q": "Could you ...... down the music? I am trying to study.",
+   "opts": [
+    "turn",
+    "put",
+    "take",
+    "break"
+   ],
+   "a": 0,
+   "why": "\"Turn down\" means to reduce the volume."
+  },
+  {
+   "id": "en-vocab-b4-006",
+   "cat": "en",
+   "sub": "phrasal verbs",
+   "lang": "en",
+   "diff": 2,
+   "q": "He was offered the job but decided to ...... it down.",
+   "opts": [
+    "put",
+    "let",
+    "take",
+    "turn"
+   ],
+   "a": 3,
+   "why": "\"Turn down\" can also mean to refuse."
+  },
+  {
+   "id": "en-vocab-b4-007",
+   "cat": "en",
+   "sub": "phrasal verbs",
+   "lang": "en",
+   "diff": 2,
+   "q": "He only bought that expensive bike to ...... off in front of his friends.",
+   "opts": [
+    "show",
+    "look",
+    "make",
+    "put"
+   ],
+   "a": 0,
+   "why": "\"Show off\" means to try to impress people."
+  },
+  {
+   "id": "en-vocab-b4-008",
+   "cat": "en",
+   "sub": "phrasal verbs",
+   "lang": "en",
+   "diff": 3,
+   "q": "At first Dad said no, but in the end he gave ...... and let us get a puppy.",
+   "opts": [
+    "off",
+    "away",
+    "in",
+    "out"
+   ],
+   "a": 2,
+   "why": "\"Give in\" means to agree to something after refusing."
+  },
+  {
+   "id": "en-vocab-b4-009",
+   "cat": "en",
+   "sub": "collocations",
+   "lang": "en",
+   "diff": 3,
+   "q": "The firefighters managed to ...... the fire under control.",
+   "opts": [
+    "lead",
+    "carry",
+    "hold on",
+    "bring"
+   ],
+   "a": 3,
+   "why": "\"Bring something under control\"."
+  },
+  {
+   "id": "en-vocab-b4-010",
+   "cat": "en",
+   "sub": "collocations",
+   "lang": "en",
+   "diff": 1,
+   "q": "You have to ...... an effort if you want to improve.",
+   "opts": [
+    "do",
+    "have",
+    "make",
+    "take"
+   ],
+   "a": 2,
+   "why": "The fixed phrase is \"make an effort\"."
+  },
+  {
+   "id": "en-vocab-b4-011",
+   "cat": "en",
+   "sub": "collocations",
+   "lang": "en",
+   "diff": 2,
+   "q": "The new law will ...... into effect next January.",
+   "opts": [
+    "make",
+    "fall",
+    "bring",
+    "come"
+   ],
+   "a": 3,
+   "why": "\"Come into effect\" means to start being valid."
+  },
+  {
+   "id": "en-vocab-b4-012",
+   "cat": "en",
+   "sub": "collocations",
+   "lang": "en",
+   "diff": 2,
+   "q": "We need to ...... a solution to this problem quickly.",
+   "opts": [
+    "win",
+    "invent",
+    "meet",
+    "find"
+   ],
+   "a": 3,
+   "why": "The natural collocation is \"find a solution\"."
+  },
+  {
+   "id": "en-vocab-b4-013",
+   "cat": "en",
+   "sub": "collocations",
+   "lang": "en",
+   "diff": 2,
+   "q": "The speaker ...... a very good point about recycling.",
+   "opts": [
+    "did",
+    "put",
+    "told",
+    "made"
+   ],
+   "a": 3,
+   "why": "\"Make a point\" means to express an idea."
+  },
+  {
+   "id": "en-vocab-b4-014",
+   "cat": "en",
+   "sub": "collocations",
+   "lang": "en",
+   "diff": 2,
+   "q": "Her words ...... me a lot of confidence.",
+   "opts": [
+    "gave",
+    "did",
+    "made",
+    "put"
+   ],
+   "a": 0,
+   "why": "The collocation is \"give someone confidence\"."
+  },
+  {
+   "id": "en-vocab-b4-015",
+   "cat": "en",
+   "sub": "word formation",
+   "lang": "en",
+   "diff": 1,
+   "q": "The museum has a large ...... of old coins. (COLLECT)",
+   "opts": [
+    "collective",
+    "collector",
+    "collection",
+    "collectable"
+   ],
+   "a": 2,
+   "why": "We need a noun for a group of collected things."
+  },
+  {
+   "id": "en-vocab-b4-016",
+   "cat": "en",
+   "sub": "word formation",
+   "lang": "en",
+   "diff": 2,
+   "q": "The instructions were so ...... that nobody could follow them. (CONFUSE)",
+   "opts": [
+    "confusingly",
+    "confusion",
+    "confusing",
+    "confusedly"
+   ],
+   "a": 2,
+   "why": "The -ing adjective describes the thing that causes the feeling."
+  },
+  {
+   "id": "en-vocab-b4-017",
+   "cat": "en",
+   "sub": "word formation",
+   "lang": "en",
+   "diff": 1,
+   "q": "She sang ...... , and everyone clapped. (BEAUTY)",
+   "opts": [
+    "beautifully",
+    "beauteous",
+    "beautify",
+    "beautiful"
+   ],
+   "a": 0,
+   "why": "An adverb describes how she sang."
+  },
+  {
+   "id": "en-vocab-b4-018",
+   "cat": "en",
+   "sub": "word formation",
+   "lang": "en",
+   "diff": 3,
+   "q": "The ...... of the village shop upset many older people. (CLOSE)",
+   "opts": [
+    "closeness",
+    "closure",
+    "closely",
+    "closet"
+   ],
+   "a": 1,
+   "why": "\"Closure\" means shutting something permanently."
+  },
+  {
+   "id": "en-vocab-b4-019",
+   "cat": "en",
+   "sub": "word formation",
+   "lang": "en",
+   "diff": 2,
+   "q": "His ...... to listen caused many problems. (FAIL)",
+   "opts": [
+    "fail",
+    "failed",
+    "failure",
+    "failingly"
+   ],
+   "a": 2,
+   "why": "The noun from \"fail\" in \"failure to do something\"."
+  },
+  {
+   "id": "en-vocab-b4-020",
+   "cat": "en",
+   "sub": "word formation",
+   "lang": "en",
+   "diff": 3,
+   "q": "The two paintings look so ...... that I cannot tell them apart. (LIKE)",
+   "opts": [
+    "alike",
+    "likeness",
+    "likely",
+    "unlike"
+   ],
+   "a": 0,
+   "why": "\"Alike\" means similar to each other."
+  },
+  {
+   "id": "en-vocab-b4-021",
+   "cat": "en",
+   "sub": "word formation",
+   "lang": "en",
+   "diff": 3,
+   "q": "Luckily, the damage to the old theatre was ...... . (REPAIR)",
+   "opts": [
+    "repairer",
+    "repairing",
+    "repairable",
+    "repairs"
+   ],
+   "a": 2,
+   "why": "An adjective is needed: the damage can be repaired."
+  },
+  {
+   "id": "en-vocab-b4-022",
+   "cat": "en",
+   "sub": "confusing words",
+   "lang": "en",
+   "diff": 3,
+   "q": "Can you ...... me the difference between these two plants?",
+   "opts": [
+    "tell",
+    "speak",
+    "say",
+    "explain"
+   ],
+   "a": 0,
+   "why": "\"Tell someone the difference\"."
+  },
+  {
+   "id": "en-vocab-b4-023",
+   "cat": "en",
+   "sub": "confusing words",
+   "lang": "en",
+   "diff": 2,
+   "q": "The hotel was very nice, and the ...... from the window was amazing.",
+   "opts": [
+    "sight",
+    "look",
+    "view",
+    "scene"
+   ],
+   "a": 2,
+   "why": "A \"view from the window\" is what you can see from there."
+  },
+  {
+   "id": "en-vocab-b4-024",
+   "cat": "en",
+   "sub": "confusing words",
+   "lang": "en",
+   "diff": 2,
+   "q": "I am looking for a part-time ...... for the summer.",
+   "opts": [
+    "job",
+    "profession",
+    "employment",
+    "work"
+   ],
+   "a": 0,
+   "why": "\"Job\" is countable and can follow \"a\"."
+  },
+  {
+   "id": "en-vocab-b4-025",
+   "cat": "en",
+   "sub": "confusing words",
+   "lang": "en",
+   "diff": 2,
+   "q": "We had a lovely ...... to the castle last Saturday.",
+   "opts": [
+    "journeying",
+    "voyage",
+    "travel",
+    "trip"
+   ],
+   "a": 3,
+   "why": "A short visit there and back is a \"trip\"."
+  },
+  {
+   "id": "en-vocab-b4-026",
+   "cat": "en",
+   "sub": "confusing words",
+   "lang": "en",
+   "diff": 2,
+   "q": "Please ...... me to post the letter tomorrow morning.",
+   "opts": [
+    "recall",
+    "memorise",
+    "remember",
+    "remind"
+   ],
+   "a": 3,
+   "why": "You remind another person to do something."
+  },
+  {
+   "id": "en-vocab-b4-027",
+   "cat": "en",
+   "sub": "confusing words",
+   "lang": "en",
+   "diff": 3,
+   "q": "The shop assistant gave me the wrong ...... , so I counted it again.",
+   "opts": [
+    "rest",
+    "exchange",
+    "change",
+    "return"
+   ],
+   "a": 2,
+   "why": "\"Change\" is the money you get back."
+  },
+  {
+   "id": "en-vocab-b4-028",
+   "cat": "en",
+   "sub": "false friends",
+   "lang": "en",
+   "diff": 2,
+   "q": "In English, a \"library\" is a place where you ...... .",
+   "opts": [
+    "buy books",
+    "borrow books",
+    "print books",
+    "sell paper"
+   ],
+   "a": 1,
+   "why": "A shop that sells books is a \"bookshop\"."
+  },
+  {
+   "id": "en-vocab-b4-029",
+   "cat": "en",
+   "sub": "false friends",
+   "lang": "en",
+   "diff": 3,
+   "q": "If someone is \"sympathetic\", they are ...... .",
+   "opts": [
+    "popular with everyone at school",
+    "very pleasant to look at",
+    "always cheerful and funny",
+    "understanding of your problems"
+   ],
+   "a": 3,
+   "why": "\"Sympathetic\" means showing compassion."
+  },
+  {
+   "id": "en-vocab-b4-030",
+   "cat": "en",
+   "sub": "idioms",
+   "lang": "en",
+   "diff": 2,
+   "q": "If something happens \"out of the blue\", it happens ...... .",
+   "opts": [
+    "very sadly",
+    "unexpectedly",
+    "at night",
+    "again and again"
+   ],
+   "a": 1,
+   "why": "It comes without warning."
+  },
+  {
+   "id": "en-vocab-b4-031",
+   "cat": "en",
+   "sub": "idioms",
+   "lang": "en",
+   "diff": 1,
+   "q": "To \"hit the books\" means to ...... .",
+   "opts": [
+    "visit a bookshop",
+    "start studying hard",
+    "throw books away",
+    "write a book"
+   ],
+   "a": 1,
+   "why": "It is an informal phrase for studying."
+  },
+  {
+   "id": "en-vocab-b4-032",
+   "cat": "en",
+   "sub": "idioms",
+   "lang": "en",
+   "diff": 2,
+   "q": "If someone is \"sitting on the fence\", they ...... .",
+   "opts": [
+    "are waiting for a lift",
+    "are watching their neighbours",
+    "feel completely exhausted",
+    "will not take either side"
+   ],
+   "a": 3,
+   "why": "They avoid deciding between two opinions."
+  },
+  {
+   "id": "en-vocab-b4-033",
+   "cat": "en",
+   "sub": "idioms",
+   "lang": "en",
+   "diff": 2,
+   "q": "When someone says \"I am all ears\", they mean that they ...... .",
+   "opts": [
+    "cannot hear well",
+    "heard it already",
+    "have an earache",
+    "are listening carefully"
+   ],
+   "a": 3,
+   "why": "They are ready to listen."
+  },
+  {
+   "id": "en-vocab-b4-034",
+   "cat": "en",
+   "sub": "synonyms and antonyms",
+   "lang": "en",
+   "diff": 1,
+   "q": "Which word is closest in meaning to \"ancient\"?",
+   "opts": [
+    "very large",
+    "very strange",
+    "very rare",
+    "very old"
+   ],
+   "a": 3,
+   "why": "\"Ancient\" means belonging to the distant past."
+  },
+  {
+   "id": "en-vocab-b4-035",
+   "cat": "en",
+   "sub": "synonyms and antonyms",
+   "lang": "en",
+   "diff": 3,
+   "q": "Which word is the opposite of \"reveal\"?",
+   "opts": [
+    "conceal",
+    "discover",
+    "display",
+    "announce"
+   ],
+   "a": 0,
+   "why": "To conceal is to hide."
+  },
+  {
+   "id": "en-vocab-b4-036",
+   "cat": "en",
+   "sub": "synonyms and antonyms",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which word is closest in meaning to \"exhausted\"?",
+   "opts": [
+    "relieved",
+    "worn out",
+    "annoyed",
+    "confused"
+   ],
+   "a": 1,
+   "why": "Someone exhausted is extremely tired."
+  },
+  {
+   "id": "en-vocab-b4-037",
+   "cat": "en",
+   "sub": "synonyms and antonyms",
+   "lang": "en",
+   "diff": 3,
+   "q": "Which word is the opposite of \"forbid\"?",
+   "opts": [
+    "pretend",
+    "punish",
+    "prevent",
+    "permit"
+   ],
+   "a": 3,
+   "why": "To permit is to allow."
+  },
+  {
+   "id": "en-vocab-b4-038",
+   "cat": "en",
+   "sub": "synonyms and antonyms",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which word is closest in meaning to \"fragile\"?",
+   "opts": [
+    "recently made",
+    "easily broken",
+    "very light",
+    "hard to carry"
+   ],
+   "a": 1,
+   "why": "\"Fragile\" objects break easily."
+  },
+  {
+   "id": "en-vocab-b4-039",
+   "cat": "en",
+   "sub": "odd one out",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which word does NOT belong to the group?",
+   "opts": [
+    "drum",
+    "spoon",
+    "flute",
+    "violin"
+   ],
+   "a": 1,
+   "why": "The others are musical instruments."
+  },
+  {
+   "id": "en-vocab-b4-040",
+   "cat": "en",
+   "sub": "odd one out",
+   "lang": "en",
+   "diff": 3,
+   "q": "Three of these are ways of looking. Which word is NOT?",
+   "opts": [
+    "stare",
+    "whisper",
+    "glance",
+    "peep"
+   ],
+   "a": 1,
+   "why": "Whispering is a way of speaking."
+  },
+  {
+   "id": "en-vocab-b4-041",
+   "cat": "en",
+   "sub": "prepositions",
+   "lang": "en",
+   "diff": 2,
+   "q": "My uncle is very proud ...... his vegetable garden.",
+   "opts": [
+    "of",
+    "at",
+    "for",
+    "on"
+   ],
+   "a": 0,
+   "why": "\"Proud of\"."
+  },
+  {
+   "id": "en-vocab-b4-042",
+   "cat": "en",
+   "sub": "prepositions",
+   "lang": "en",
+   "diff": 1,
+   "q": "The success of the trip depends ...... the weather.",
+   "opts": [
+    "at",
+    "on",
+    "of",
+    "from"
+   ],
+   "a": 1,
+   "why": "\"Depend on\"."
+  },
+  {
+   "id": "en-vocab-b4-043",
+   "cat": "en",
+   "sub": "prepositions",
+   "lang": "en",
+   "diff": 2,
+   "q": "Who is responsible ...... feeding the animals?",
+   "opts": [
+    "to",
+    "at",
+    "for",
+    "of"
+   ],
+   "a": 2,
+   "why": "\"Responsible for\"."
+  },
+  {
+   "id": "en-vocab-b4-044",
+   "cat": "en",
+   "sub": "countable and uncountable",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which sentence is correct?",
+   "opts": [
+    "She gave me an useful advice.",
+    "She gave me some useful advice.",
+    "She gave me some useful advices.",
+    "She gave me a few useful advice."
+   ],
+   "a": 1,
+   "why": "\"Advice\" is uncountable."
+  },
+  {
+   "id": "en-vocab-b4-045",
+   "cat": "en",
+   "sub": "homophones",
+   "lang": "en",
+   "diff": 1,
+   "q": "We could not ...... what the man was saying because of the noise.",
+   "opts": [
+    "hear",
+    "heir",
+    "here",
+    "hair"
+   ],
+   "a": 0,
+   "why": "\"Hear\" is the verb for perceiving sound."
+  },
+  {
+   "id": "en-vocab-b4-046",
+   "cat": "en",
+   "sub": "homophones",
+   "lang": "en",
+   "diff": 2,
+   "q": "The sailor told us an exciting ...... about a sea monster.",
+   "opts": [
+    "toll",
+    "tail",
+    "tale",
+    "tell"
+   ],
+   "a": 2,
+   "why": "A \"tale\" is a story; a \"tail\" is part of an animal."
+  },
+  {
+   "id": "en-vocab-b4-047",
+   "cat": "en",
+   "sub": "linking words",
+   "lang": "en",
+   "diff": 2,
+   "q": "He is very talented; ...... , he rarely practises.",
+   "opts": [
+    "because",
+    "however",
+    "therefore",
+    "besides that"
+   ],
+   "a": 1,
+   "why": "\"However\" shows contrast."
+  },
+  {
+   "id": "en-vocab-b4-048",
+   "cat": "en",
+   "sub": "everyday English",
+   "lang": "en",
+   "diff": 2,
+   "q": "\"Would you mind if I opened the window?\" – \"...... .\"",
+   "opts": [
+    "Of course I would, open it",
+    "Not at all, go ahead",
+    "Yes, please do it",
+    "No, thank you"
+   ],
+   "a": 1,
+   "why": "\"Not at all\" means you do not object."
+  },
+  {
+   "id": "en-vocab-b4-049",
+   "cat": "en",
+   "sub": "everyday English",
+   "lang": "en",
+   "diff": 3,
+   "q": "Someone says \"Thanks for helping me move the table.\" A natural reply is:",
+   "opts": [
+    "It is my fault.",
+    "I am afraid so.",
+    "Don't mention it.",
+    "Never mind you."
+   ],
+   "a": 2,
+   "why": "\"Don't mention it\" accepts thanks politely."
+  },
+  {
+   "id": "en-vocab-b4-050",
+   "cat": "en",
+   "sub": "meaning from context",
+   "lang": "en",
+   "diff": 2,
+   "q": "\"The path was so narrow that we had to walk in single file.\" The phrase \"in single file\" means:",
+   "opts": [
+    "one behind another",
+    "very quickly",
+    "side by side",
+    "holding hands"
+   ],
+   "a": 0,
+   "why": "People in single file form a line."
+  },
+  {
+   "id": "en-vocab-b4-051",
+   "cat": "en",
+   "sub": "meaning from context",
+   "lang": "en",
+   "diff": 2,
+   "q": "\"The instructions were crystal clear, so we had no trouble.\" \"Crystal clear\" means:",
+   "opts": [
+    "written on glass",
+    "rather short",
+    "very easy to understand",
+    "printed in colour"
+   ],
+   "a": 2,
+   "why": "Nothing in them was confusing."
+  },
+  {
+   "id": "en-vocab-b4-052",
+   "cat": "en",
+   "sub": "meaning from context",
+   "lang": "en",
+   "diff": 2,
+   "q": "\"The shop is only a stone's throw from our house.\" This means the shop is:",
+   "opts": [
+    "made of stone",
+    "hard to find",
+    "rather small",
+    "very near"
+   ],
+   "a": 3,
+   "why": "\"A stone's throw\" is a very short distance."
+  }
+ ]
+}

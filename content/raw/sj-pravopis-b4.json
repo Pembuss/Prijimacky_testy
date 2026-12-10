@@ -1,0 +1,646 @@
+{
+ "batch": "sj-pravopis-b4",
+ "questions": [
+  {
+   "id": "sj-pravopis-b4-001",
+   "cat": "sj",
+   "sub": "pravopis i/y",
+   "lang": "sk",
+   "diff": 1,
+   "q": "V ktorej možnosti sú všetky slová napísané správne?",
+   "opts": [
+    "bystrý, mlyn, pítať sa",
+    "bistrý, mlyn, pýtať sa",
+    "bystrý, mlyn, pýtať sa",
+    "bystrý, mlin, pýtať sa"
+   ],
+   "a": 2,
+   "why": "Všetky tri slová patria medzi vybrané slová alebo ich príbuzné (bystrý, mlyn, pýtať sa)."
+  },
+  {
+   "id": "sj-pravopis-b4-002",
+   "cat": "sj",
+   "sub": "pravopis i/y",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá veta je napísaná bez pravopisnej chyby?",
+   "opts": [
+    "Dobitok sa pásol pri riečnom brehu.",
+    "Dobytok sa pásol pri riečnom brehu.",
+    "Dobytok sa pásol pri rýečnom brehu.",
+    "Dobytok sa pásol pri riečnom brehy."
+   ],
+   "a": 1,
+   "why": "Dobytok sa píše s y, na rozdiel od dobitia (od biť)."
+  },
+  {
+   "id": "sj-pravopis-b4-003",
+   "cat": "sj",
+   "sub": "pravopis i/y",
+   "lang": "sk",
+   "diff": 3,
+   "q": "V ktorej dvojici sa v oboch slovách píše y (ý)?",
+   "opts": [
+    "p_sknúť, m_nca",
+    "l_pa, s_tko",
+    "b_čík, v_dly",
+    "p_tliak, zam_kať"
+   ],
+   "a": 3,
+   "why": "Pytliak patrí k vybraným slovám po p a zamykať je príbuzné s vybraným slovom po m."
+  },
+  {
+   "id": "sj-pravopis-b4-004",
+   "cat": "sj",
+   "sub": "pravopis i/y",
+   "lang": "sk",
+   "diff": 3,
+   "q": "V ktorej vete je správne napísané slovo s predponou vy- aj slovo „vír“?",
+   "opts": [
+    "Vytiahol vedro, ktoré strhol vír.",
+    "Vitiahol vedro, ktoré strhol výr.",
+    "Vytiahol vedro, ktoré strhol výr.",
+    "Vitiahol vedro, ktoré strhol vír."
+   ],
+   "a": 0,
+   "why": "Predpona vy- sa píše s y; vír (krútňava) s í, výr je sova."
+  },
+  {
+   "id": "sj-pravopis-b4-005",
+   "cat": "sj",
+   "sub": "pravopis ä",
+   "lang": "sk",
+   "diff": 1,
+   "q": "V ktorom slove sa píše ä?",
+   "opts": [
+    "v_dro",
+    "p_ť (číslovka)",
+    "b_žec",
+    "m_sto"
+   ],
+   "a": 1,
+   "why": "Číslovka päť; v ostatných slovách je ie alebo e."
+  },
+  {
+   "id": "sj-pravopis-b4-006",
+   "cat": "sj",
+   "sub": "pravopis ô",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Do ktorého slova treba doplniť ô?",
+   "opts": [
+    "m_re",
+    "k_ň (zviera)",
+    "sl_vo",
+    "d_ra"
+   ],
+   "a": 1,
+   "why": "Kôň sa píše s ô; diera sa píše s ie, more a slovo s o."
+  },
+  {
+   "id": "sj-pravopis-b4-007",
+   "cat": "sj",
+   "sub": "predpony s/z",
+   "lang": "sk",
+   "diff": 2,
+   "q": "V ktorej možnosti sú všetky predpony správne?",
+   "opts": [
+    "spísať, zbaviť, schovať",
+    "spísať, zbaviť, zchovať",
+    "spísať, sbaviť, schovať",
+    "zpísať, zbaviť, schovať"
+   ],
+   "a": 0,
+   "why": "Predpona sa riadi výslovnosťou nasledujúcej hlásky: s- pred neznelými, z- pred znelými."
+  },
+  {
+   "id": "sj-pravopis-b4-008",
+   "cat": "sj",
+   "sub": "predpony s/z",
+   "lang": "sk",
+   "diff": 3,
+   "q": "V ktorej dvojici sú obe slová napísané správne?",
+   "opts": [
+    "sjesť, zkúsiť",
+    "sjesť, skúsiť",
+    "zjesť, zkúsiť",
+    "zjesť, skúsiť"
+   ],
+   "a": 3,
+   "why": "Pred znelou hláskou j píšeme z-, pred neznelou k píšeme s-."
+  },
+  {
+   "id": "sj-pravopis-b4-009",
+   "cat": "sj",
+   "sub": "predložky s/z",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá veta používa predložku správne?",
+   "opts": [
+    "Prišiel zo školy s kamarátom.",
+    "Prišiel zo školy z kamarátom.",
+    "Prišiel so školy s kamarátom.",
+    "Prišiel so školy z kamarátom."
+   ],
+   "a": 0,
+   "why": "Odkiaľ? zo školy (2. pád); s kým? s kamarátom (7. pád)."
+  },
+  {
+   "id": "sj-pravopis-b4-010",
+   "cat": "sj",
+   "sub": "veľké písmená",
+   "lang": "sk",
+   "diff": 3,
+   "q": "V ktorej možnosti sú všetky názvy napísané správne?",
+   "opts": [
+    "Veľká fatra, rieka Orava, Školská ulica",
+    "Malé Karpaty, Rieka Nitra, Poľná ulica",
+    "nízke Tatry, rieka Hron, Dlhá ulica",
+    "Nízke Tatry, rieka Váh, Hlavná ulica"
+   ],
+   "a": 3,
+   "why": "Veľké začiatočné písmená majú vlastné mená; druhové slová rieka a ulica sa píšu malým."
+  },
+  {
+   "id": "sj-pravopis-b4-011",
+   "cat": "sj",
+   "sub": "veľké písmená",
+   "lang": "sk",
+   "diff": 3,
+   "q": "V ktorej vete sú veľké a malé písmená použité správne?",
+   "opts": [
+    "Náš sused je Trnavčan a má trnavský prízvuk.",
+    "Môj ujo je trnavčan a hovorí Trnavským nárečím.",
+    "Tá pani je žilinčanka a chváli žilinský trh.",
+    "Ten pán je Nitran a má rád Nitrianske víno."
+   ],
+   "a": 0,
+   "why": "Obyvateľské mená sa píšu veľkým, prídavné mená od nich malým písmenom."
+  },
+  {
+   "id": "sj-pravopis-b4-012",
+   "cat": "sj",
+   "sub": "veľké písmená",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá veta je napísaná správne?",
+   "opts": [
+    "Na Turíce nám mama čítala zo starého zákona.",
+    "Na vianoce nám babka čítala zo Starého zákona.",
+    "Na Veľkú noc nám otec čítal z nového Zákona.",
+    "Na Vianoce nám dedko čítal zo Starého zákona."
+   ],
+   "a": 3,
+   "why": "Názvy sviatkov a diel sa píšu s veľkým začiatočným písmenom."
+  },
+  {
+   "id": "sj-pravopis-b4-013",
+   "cat": "sj",
+   "sub": "spolu a zvlášť",
+   "lang": "sk",
+   "diff": 3,
+   "grp": "rev-sj-odvtedy",
+   "q": "V ktorej vete je pravopisná chyba?",
+   "opts": [
+    "Napokon sa to všetko dobre skončilo.",
+    "Odišiel bez toho, aby sa rozlúčil.",
+    "Prídem na budúci týždeň, no zatiaľ to nie je isté.",
+    "Od vtedy sme sa už nevideli."
+   ],
+   "a": 3,
+   "why": "Správne je „odvtedy“."
+  },
+  {
+   "id": "sj-pravopis-b4-014",
+   "cat": "sj",
+   "sub": "spolu a zvlášť",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý výraz sa píše dvoma slovami?",
+   "opts": [
+    "napríklad",
+    "po slovensky",
+    "doslova",
+    "zrejme"
+   ],
+   "a": 1,
+   "why": "Spojenie predložky po s prídavným menom v príslovkovom tvare sa píše oddelene."
+  },
+  {
+   "id": "sj-pravopis-b4-015",
+   "cat": "sj",
+   "sub": "čiarka",
+   "lang": "sk",
+   "diff": 2,
+   "q": "V ktorej vete sú čiarky správne?",
+   "opts": [
+    "Dedko, ktorý býva na dedine chová zajace.",
+    "Dedko ktorý, býva na dedine chová zajace.",
+    "Dedko ktorý býva na dedine, chová zajace.",
+    "Dedko, ktorý býva na dedine, chová zajace."
+   ],
+   "a": 3,
+   "why": "Vloženú vedľajšiu vetu oddeľujeme čiarkou z oboch strán."
+  },
+  {
+   "id": "sj-pravopis-b4-016",
+   "cat": "sj",
+   "sub": "čiarka",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá veta potrebuje čiarku?",
+   "opts": [
+    "Čítal knihu alebo počúval hudbu.",
+    "Otec a mama odišli do práce.",
+    "Mami môžem ísť von?",
+    "Sneh padal celú noc aj ráno."
+   ],
+   "a": 2,
+   "why": "Oslovenie „Mami“ sa oddeľuje čiarkou."
+  },
+  {
+   "id": "sj-pravopis-b4-017",
+   "cat": "sj",
+   "sub": "čiarka",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Kde patrí čiarka vo vete „Bol unavený no pokračoval v ceste“?",
+   "opts": [
+    "čiarka tam nepatrí",
+    "pred slovom v",
+    "za slovom bol",
+    "pred slovom no"
+   ],
+   "a": 3,
+   "why": "Pred odporovacou spojkou „no“ píšeme čiarku."
+  },
+  {
+   "id": "sj-pravopis-b4-018",
+   "cat": "sj",
+   "sub": "rytmický zákon",
+   "lang": "sk",
+   "diff": 2,
+   "q": "V ktorom slove je rytmický zákon porušený oprávnene (ide o výnimku)?",
+   "opts": [
+    "múdrý",
+    "biélý",
+    "páví",
+    "krásný"
+   ],
+   "a": 2,
+   "why": "Zvieracie prídavné mená typu páví sú výnimkou z rytmického krátenia."
+  },
+  {
+   "id": "sj-pravopis-b4-019",
+   "cat": "sj",
+   "sub": "rytmický zákon",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré slovo je napísané správne podľa rytmického zákona?",
+   "opts": [
+    "bielý",
+    "krásný",
+    "múdry",
+    "vážný"
+   ],
+   "a": 2,
+   "why": "Po dlhej slabike sa nasledujúca prípona skracuje."
+  },
+  {
+   "id": "sj-pravopis-b4-020",
+   "cat": "sj",
+   "sub": "výslovnosť",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ako spisovne vyslovíme slovo „sladký“?",
+   "opts": [
+    "[slaťkí]",
+    "[slatkí]",
+    "[zlatkí]",
+    "[sladkí]"
+   ],
+   "a": 1,
+   "why": "Pred neznelým k sa d mení na t."
+  },
+  {
+   "id": "sj-pravopis-b4-021",
+   "cat": "sj",
+   "sub": "výslovnosť",
+   "lang": "sk",
+   "diff": 2,
+   "q": "V ktorom slove sa vyslovuje na konci neznelá spoluhláska namiesto napísanej znelej?",
+   "opts": [
+    "dub",
+    "kôl",
+    "pes",
+    "mama"
+   ],
+   "a": 0,
+   "why": "Na konci slova pred prestávkou sa [b] mení na [p]."
+  },
+  {
+   "id": "sj-pravopis-b4-022",
+   "cat": "sj",
+   "sub": "výslovnosť",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Vo výslovnosti ktorého slova dochádza k spodobovaniu podľa znelosti vnútri slova?",
+   "opts": [
+    "mesto",
+    "vták",
+    "lipa",
+    "ruka"
+   ],
+   "a": 1,
+   "why": "Pred neznelým t sa [v] vyslovuje ako [f]."
+  },
+  {
+   "id": "sj-pravopis-b4-023",
+   "cat": "sj",
+   "sub": "hlásky a písmená",
+   "lang": "sk",
+   "diff": 3,
+   "q": "V ktorom slove sa jedna hláska zapisuje dvoma znakmi?",
+   "opts": [
+    "strom",
+    "potok",
+    "chata",
+    "lavica"
+   ],
+   "a": 2,
+   "why": "Spoluhlásku ch zapisujeme zloženým písmenom z dvoch znakov."
+  },
+  {
+   "id": "sj-pravopis-b4-024",
+   "cat": "sj",
+   "sub": "slabiky",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Koľko slabík má slovo „vlkodlak“?",
+   "opts": [
+    "tri",
+    "dve",
+    "jedna",
+    "štyri"
+   ],
+   "a": 0,
+   "why": "vl-ko-dlak: slabikotvorné l a dve samohlásky."
+  },
+  {
+   "id": "sj-pravopis-b4-025",
+   "cat": "sj",
+   "sub": "rozdeľovanie slov",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktoré rozdelenie slova na konci riadka je správne?",
+   "opts": [
+    "po-dstatný",
+    "podstatn-ý",
+    "pod-statný",
+    "podsta-tn-ý"
+   ],
+   "a": 2,
+   "why": "Predponové slová sa delia na švíku predpony a základu."
+  },
+  {
+   "id": "sj-pravopis-b4-026",
+   "cat": "sj",
+   "sub": "skloňovanie",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý tvar slova „deň“ je správny v 2. páde množného čísla?",
+   "opts": [
+    "deňov",
+    "dní",
+    "dňov",
+    "dňí"
+   ],
+   "a": 1,
+   "why": "Genitív množného čísla slova deň je „dní“."
+  },
+  {
+   "id": "sj-pravopis-b4-027",
+   "cat": "sj",
+   "sub": "skloňovanie",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý tvar je správny po predložke „bez“?",
+   "opts": [
+    "bez peňazí",
+    "bez peniaz",
+    "bez peniazov",
+    "bez peňazov"
+   ],
+   "a": 0,
+   "why": "Pomnožné meno peniaze má v genitíve tvar peňazí."
+  },
+  {
+   "id": "sj-pravopis-b4-028",
+   "cat": "sj",
+   "sub": "skloňovanie",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Doplňte správny tvar: „Rozprávali sme sa o (kôň, množné číslo).“",
+   "opts": [
+    "o kôňoch",
+    "o koňách",
+    "o koňiach",
+    "o koňoch"
+   ],
+   "a": 3,
+   "why": "Lokál množného čísla je „o koňoch“."
+  },
+  {
+   "id": "sj-pravopis-b4-029",
+   "cat": "sj",
+   "sub": "vzory podstatných mien",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré slovo sa skloňuje podľa vzoru „dlaň“?",
+   "opts": [
+    "radosť",
+    "gazdiná",
+    "jeseň",
+    "ulica"
+   ],
+   "a": 2,
+   "why": "Jeseň má v genitíve tvar jesene ako dlaň – dlane."
+  },
+  {
+   "id": "sj-pravopis-b4-030",
+   "cat": "sj",
+   "sub": "vzory podstatných mien",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktoré slovo sa NEskloňuje podľa vzoru „srdce“?",
+   "opts": [
+    "dievča",
+    "pole",
+    "plece",
+    "vrece"
+   ],
+   "a": 0,
+   "why": "Dievča patrí k vzoru dievča; ostatné sa skloňujú ako srdce."
+  },
+  {
+   "id": "sj-pravopis-b4-031",
+   "cat": "sj",
+   "sub": "číslovky",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ako sa spisovne zapíše „5.“ vo vete „Prišiel na ___ mieste“?",
+   "opts": [
+    "päťtom",
+    "päťom",
+    "piatom",
+    "piatim"
+   ],
+   "a": 2,
+   "why": "Radová číslovka piaty má v lokáli tvar piatom."
+  },
+  {
+   "id": "sj-pravopis-b4-032",
+   "cat": "sj",
+   "sub": "číslovky",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá z číslovek je násobná?",
+   "opts": [
+    "tretí",
+    "trojnásobný",
+    "traja",
+    "niekoľko"
+   ],
+   "a": 1,
+   "why": "Násobné číslovky vyjadrujú, koľkokrát."
+  },
+  {
+   "id": "sj-pravopis-b4-033",
+   "cat": "sj",
+   "sub": "zámená",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Doplňte správny tvar zámena: „Povedz to ___ (on).“",
+   "opts": [
+    "neho",
+    "nim",
+    "jemu",
+    "jeho"
+   ],
+   "a": 2,
+   "why": "Datív zámena on je „jemu“ (alebo krátky tvar mu)."
+  },
+  {
+   "id": "sj-pravopis-b4-034",
+   "cat": "sj",
+   "sub": "zámená",
+   "lang": "sk",
+   "diff": 3,
+   "q": "V ktorej vete je zámeno privlastňovacie zvratné použité správne?",
+   "opts": [
+    "Ja si vezmem mojú tašku.",
+    "Peter si vzal svoju tašku.",
+    "Peter si vzal jeho (vlastnú) tašku.",
+    "Ty si vezmi tvoju tašku."
+   ],
+   "a": 1,
+   "why": "Ak vec patrí podmetu, používame „svoj“."
+  },
+  {
+   "id": "sj-pravopis-b4-035",
+   "cat": "sj",
+   "sub": "slovesá – spôsob",
+   "lang": "sk",
+   "diff": 1,
+   "q": "V akom spôsobe je sloveso vo vete „Zavri to okno!“?",
+   "opts": [
+    "v rozkazovacom",
+    "v oznamovacom",
+    "v neurčitku",
+    "v podmieňovacom"
+   ],
+   "a": 0,
+   "why": "Veta vyjadruje rozkaz."
+  },
+  {
+   "id": "sj-pravopis-b4-036",
+   "cat": "sj",
+   "sub": "slovesá – vid",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá dvojica je vidová (nedokonavé – dokonavé)?",
+   "opts": [
+    "kresliť – kresba",
+    "čítať – čitateľ",
+    "bežať – beh",
+    "písať – napísať"
+   ],
+   "a": 3,
+   "why": "Obe slovesá sa líšia videm."
+  },
+  {
+   "id": "sj-pravopis-b4-037",
+   "cat": "sj",
+   "sub": "prídavné mená",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré prídavné meno je privlastňovacie?",
+   "opts": [
+    "otcov",
+    "vlhký",
+    "drevený",
+    "otcovský"
+   ],
+   "a": 0,
+   "why": "Otcov vyjadruje, komu vec patrí."
+  },
+  {
+   "id": "sj-pravopis-b4-038",
+   "cat": "sj",
+   "sub": "stupňovanie",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý z tvarov je správny druhý stupeň slova „dobrý“?",
+   "opts": [
+    "dobrší",
+    "lepší",
+    "najlepší",
+    "dobrejší"
+   ],
+   "a": 1,
+   "why": "Ide o nepravidelné stupňovanie."
+  },
+  {
+   "id": "sj-pravopis-b4-039",
+   "cat": "sj",
+   "sub": "slovné druhy",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý slovný druh je slovo „okolo“ vo vete „Deti sedeli okolo ohňa“?",
+   "opts": [
+    "častica",
+    "príslovka",
+    "spojka",
+    "predložka"
+   ],
+   "a": 3,
+   "why": "Pred podstatným menom v 2. páde je to predložka."
+  },
+  {
+   "id": "sj-pravopis-b4-040",
+   "cat": "sj",
+   "sub": "slovné druhy",
+   "lang": "sk",
+   "diff": 3,
+   "q": "V ktorej vete je slovo „vedľa“ príslovkou?",
+   "opts": [
+    "Stál vedľa dverí.",
+    "Sadni si vedľa mňa.",
+    "Sadni si vedľa.",
+    "Býva vedľa kostola."
+   ],
+   "a": 2,
+   "why": "Bez pádového tvaru ide o príslovku miesta."
+  }
+ ]
+}

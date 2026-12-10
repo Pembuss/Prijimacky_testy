@@ -1,0 +1,184 @@
+{
+ "en-gram-b4-027": {
+  "ans": "c",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "bring",
+  "note": ""
+ },
+ "en-gram-b4-028": {
+  "ans": "c",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "tidied",
+  "note": ""
+ },
+ "en-gram-b4-029": {
+  "ans": "d",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "such an",
+  "note": ""
+ },
+ "en-gram-b4-030": {
+  "ans": "b",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "too heavy",
+  "note": ""
+ },
+ "en-gram-b4-031": {
+  "ans": "a",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "the cheaper",
+  "note": ""
+ },
+ "en-gram-b4-032": {
+  "ans": "d",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "as hard as",
+  "note": ""
+ },
+ "en-gram-b4-033": {
+  "ans": "b",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "did he realise",
+  "note": ""
+ },
+ "en-gram-b4-034": {
+  "ans": "d",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "did she write",
+  "note": ""
+ },
+ "en-gram-b4-035": {
+  "ans": "b",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "whose",
+  "note": ""
+ },
+ "en-gram-b4-036": {
+  "ans": "a",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "which",
+  "note": ""
+ },
+ "en-gram-b4-037": {
+  "ans": "c",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "did they",
+  "note": ""
+ },
+ "en-gram-b4-038": {
+  "ans": "c",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "shall we",
+  "note": ""
+ },
+ "en-gram-b4-039": {
+  "ans": "b",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "how long the journey takes",
+  "note": ""
+ },
+ "en-gram-b4-040": {
+  "ans": "c",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "Despite",
+  "note": ""
+ },
+ "en-gram-b4-041": {
+  "ans": "c",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "in case",
+  "note": ""
+ },
+ "en-gram-b4-042": {
+  "ans": "a",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "will have prepared",
+  "note": ""
+ },
+ "en-gram-b4-043": {
+  "ans": "d",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "had been waiting",
+  "note": ""
+ },
+ "en-gram-b4-044": {
+  "ans": "c",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "have been",
+  "note": ""
+ },
+ "en-gram-b4-045": {
+  "ans": "a",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "is going to",
+  "note": ""
+ },
+ "en-gram-b4-046": {
+  "ans": "a",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "tastes",
+  "note": ""
+ },
+ "en-gram-b4-047": {
+  "ans": "?",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "",
+  "note": "c \"the violin\" je štandard (BrE), ale bez člena \"plays violin in an orchestra\" je tiež prijateľné (najmä AmE)"
+ },
+ "en-gram-b4-048": {
+  "ans": "b",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "few",
+  "note": ""
+ },
+ "en-gram-b4-049": {
+  "ans": "c",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "another",
+  "note": ""
+ },
+ "en-gram-b4-050": {
+  "ans": "d",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "Neither",
+  "note": ""
+ },
+ "en-gram-b4-051": {
+  "ans": "a",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "on",
+  "note": ""
+ },
+ "en-gram-b4-052": {
+  "ans": "b",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "Neither have I",
+  "note": ""
+ }
+}

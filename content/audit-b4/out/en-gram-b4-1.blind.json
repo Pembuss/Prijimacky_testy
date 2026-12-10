@@ -1,0 +1,184 @@
+{
+ "en-gram-b4-001": {
+  "ans": "b",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "had known",
+  "note": ""
+ },
+ "en-gram-b4-002": {
+  "ans": "b",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "Had",
+  "note": ""
+ },
+ "en-gram-b4-003": {
+  "ans": "a",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "in case",
+  "note": ""
+ },
+ "en-gram-b4-004": {
+  "ans": "a",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "were",
+  "note": ""
+ },
+ "en-gram-b4-005": {
+  "ans": "a",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "would be",
+  "note": ""
+ },
+ "en-gram-b4-006": {
+  "ans": "a",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "would stop",
+  "note": ""
+ },
+ "en-gram-b4-007": {
+  "ans": "d",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "had bought",
+  "note": ""
+ },
+ "en-gram-b4-008": {
+  "ans": "b",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "was stolen",
+  "note": ""
+ },
+ "en-gram-b4-009": {
+  "ans": "b",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "will have been completed",
+  "note": ""
+ },
+ "en-gram-b4-010": {
+  "ans": "b",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "was being cleaned",
+  "note": ""
+ },
+ "en-gram-b4-011": {
+  "ans": "a",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "to have left",
+  "note": ""
+ },
+ "en-gram-b4-012": {
+  "ans": "d",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "have",
+  "note": ""
+ },
+ "en-gram-b4-013": {
+  "ans": "d",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "do",
+  "note": ""
+ },
+ "en-gram-b4-014": {
+  "ans": "c",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "the following day",
+  "note": ""
+ },
+ "en-gram-b4-015": {
+  "ans": "c",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "where I lived",
+  "note": ""
+ },
+ "en-gram-b4-016": {
+  "ans": "b",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "not to touch",
+  "note": ""
+ },
+ "en-gram-b4-017": {
+  "ans": "c",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "admitted",
+  "note": ""
+ },
+ "en-gram-b4-018": {
+  "ans": "a",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "must have gone",
+  "note": ""
+ },
+ "en-gram-b4-019": {
+  "ans": "a",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "needn't",
+  "note": ""
+ },
+ "en-gram-b4-020": {
+  "ans": "b",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "mustn't",
+  "note": ""
+ },
+ "en-gram-b4-021": {
+  "ans": "b",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "driving",
+  "note": ""
+ },
+ "en-gram-b4-022": {
+  "ans": "d",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "locking",
+  "note": ""
+ },
+ "en-gram-b4-023": {
+  "ans": "a",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "to have",
+  "note": ""
+ },
+ "en-gram-b4-024": {
+  "ans": "d",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "seeing",
+  "note": ""
+ },
+ "en-gram-b4-025": {
+  "ans": "b",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "knowing",
+  "note": ""
+ },
+ "en-gram-b4-026": {
+  "ans": "b",
+  "how": "rule",
+  "src": "standard English usage",
+  "evidence": "took",
+  "note": ""
+ }
+}

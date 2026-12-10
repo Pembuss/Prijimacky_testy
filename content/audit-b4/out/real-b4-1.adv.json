@@ -1,0 +1,236 @@
+{
+ "real-b4-001": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b4-002": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b4-003": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b4-004": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Dištraktor „the only castle near Slovakia“ je nezmyselný: Devín leží na Slovensku.",
+  "fix": "Nahradiť: \"It was the largest castle in Slovakia.\""
+ },
+ "real-b4-005": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b4-006": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "„Soška ... z mamutieho kla ... známa z praveku“ je neobratné a nadbytočné.",
+  "fix": "„Ako sa nazýva praveká soška ženy z mamutieho kla nájdená pri Piešťanoch?“"
+ },
+ "real-b4-007": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b4-008": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b4-009": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b4-010": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b4-011": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b4-012": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b4-013": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b4-014": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b4-015": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b4-016": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Vo why „Evanjelici a iné cirkvi mohli ... praktizovať vieru“ spája osoby a inštitúcie.",
+  "fix": "„Evanjelici, kalvíni a pravoslávni mohli slobodnejšie vyznávať svoju vieru.“"
+ },
+ "real-b4-017": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b4-018": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b4-019": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b4-020": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b4-021": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b4-022": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b4-023": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b4-024": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b4-025": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b4-026": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b4-027": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "Bukové pralesy nie sú „prírodná pamiatka“ (to je kategória ochrany) a ide o množné číslo.",
+  "fix": "„Čo z prírody Polonín patrí do svetového dedičstva UNESCO?“"
+ },
+ "real-b4-028": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b4-029": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b4-030": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b4-031": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b4-032": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b4-033": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b4-034": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b4-035": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "„Stridžie dni a ochrana pred strigami“ nie je zvyk v presnom zmysle.",
+  "fix": "„Čo sa v ľudovej tradícii spája so sviatkom Lucie 13. decembra?“"
+ },
+ "real-b4-036": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b4-037": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b4-038": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "real-b4-039": {
+  "v": "hint",
+  "sev": 1,
+  "note": "Čičmany, Vlkolínec a Špania Dolina sú známe obce mimo Zemplína, takže odpoveď sa dá určiť vylúčením.",
+  "fix": "Ako dištraktory použiť menej známe zemplínske obce bez hrnčiarskej tradície."
+ }
+}

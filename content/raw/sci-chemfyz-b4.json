@@ -1,0 +1,639 @@
+{
+ "batch": "sci-chemfyz-b4",
+ "passages": {
+  "p1": "Žiaci naliali do dvoch rovnakých pohárov po 200 ml vody. Prvý pohár prikryli tanierikom, druhý nechali odkrytý. Oba stáli tri dni vedľa seba na slnečnom parapete. Na konci zostalo v prikrytom pohári 196 ml vody a v odkrytom 150 ml. Na spodnej strane tanierika sa objavili drobné kvapky.",
+  "p2": "A student pulled a wooden block across three surfaces with a spring balance, keeping the speed steady. On glass the balance showed 1.5 N, on a wooden table 2.5 N and on sandpaper 6 N. When she put a second identical block on top of the first one, all three readings roughly doubled."
+ },
+ "questions": [
+  {
+   "id": "sci-chemfyz-b4-001",
+   "cat": "sci",
+   "sub": "premeny skupenstva",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "p1",
+   "q": "Ako sa nazývajú dva deje, ktoré viedli k vzniku kvapiek na spodnej strane tanierika?",
+   "opts": [
+    "var a rozpúšťanie",
+    "vyparovanie a kondenzácia",
+    "sublimácia a desublimácia",
+    "topenie a tuhnutie"
+   ],
+   "a": 1,
+   "why": "Voda sa vyparila a para na chladnejšom tanieriku skvapalnela."
+  },
+  {
+   "id": "sci-chemfyz-b4-002",
+   "cat": "sci",
+   "sub": "experimenty",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "p1",
+   "q": "Ktorú otázku môžu žiaci na základe tohto pokusu zodpovedať?",
+   "opts": [
+    "Ako prikrytie pohára ovplyvňuje úbytok vody?",
+    "Ako plocha hladiny ovplyvňuje rýchlosť vyparovania?",
+    "Ako teplota okolia ovplyvňuje rýchlosť vyparovania?",
+    "Vyparuje sa slaná voda pomalšie než čistá voda?"
+   ],
+   "a": 0,
+   "why": "Poháre sa líšili iba prikrytím, ostatné podmienky boli rovnaké."
+  },
+  {
+   "id": "sci-chemfyz-b4-003",
+   "cat": "sci",
+   "sub": "experimenty",
+   "lang": "sk",
+   "diff": 2,
+   "pid": "p1",
+   "q": "Koľko vody sa stratilo z odkrytého pohára priemerne za jeden deň (ak ubúdala rovnomerne)?",
+   "opts": [
+    "50 ml",
+    "približne 4 ml",
+    "25 ml",
+    "približne 17 ml"
+   ],
+   "a": 3,
+   "why": "Za tri dni ubudlo 50 ml, teda asi 17 ml denne."
+  },
+  {
+   "id": "sci-chemfyz-b4-004",
+   "cat": "sci",
+   "sub": "forces",
+   "lang": "en",
+   "diff": 1,
+   "pid": "p2",
+   "q": "Which force was the spring balance mainly working against when the block moved at a steady speed?",
+   "opts": [
+    "friction",
+    "air resistance",
+    "buoyancy",
+    "gravity"
+   ],
+   "a": 0,
+   "why": "At a steady horizontal speed the pull balances the friction force."
+  },
+  {
+   "id": "sci-chemfyz-b4-005",
+   "cat": "sci",
+   "sub": "forces",
+   "lang": "en",
+   "diff": 3,
+   "pid": "p2",
+   "q": "What can be concluded from the two-block experiment?",
+   "opts": [
+    "Friction depends only on the material of the surface.",
+    "Friction becomes smaller when the load is heavier.",
+    "Friction does not depend on the weight of the object.",
+    "Friction grows when the block presses harder on the surface."
+   ],
+   "a": 3,
+   "why": "Doubling the weight roughly doubled the friction on every surface."
+  },
+  {
+   "id": "sci-chemfyz-b4-006",
+   "cat": "sci",
+   "sub": "forces",
+   "lang": "en",
+   "diff": 3,
+   "pid": "p2",
+   "q": "About what reading would you expect if three identical blocks were stacked and pulled across the wooden table?",
+   "opts": [
+    "7.5 N",
+    "5 N",
+    "18 N",
+    "2.5 N"
+   ],
+   "a": 0,
+   "why": "The pattern in the text suggests friction proportional to the load: 3 · 2.5 N."
+  },
+  {
+   "id": "sci-chemfyz-b4-007",
+   "cat": "sci",
+   "sub": "hustota",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Kameň s hmotnosťou 78 g ponorili do odmerného valca a hladina vody vystúpila zo 40 ml na 70 ml. Aká je hustota kameňa?",
+   "opts": [
+    "2,6 g/cm³",
+    "1,1 g/cm³",
+    "1,95 g/cm³",
+    "0,38 g/cm³"
+   ],
+   "a": 0,
+   "why": "Objem kameňa je 30 cm³, hustota 78 : 30 = 2,6 g/cm³."
+  },
+  {
+   "id": "sci-chemfyz-b4-008",
+   "cat": "sci",
+   "sub": "speed",
+   "lang": "en",
+   "diff": 2,
+   "q": "A runner covers 100 m in 12.5 s. What is her average speed in km/h?",
+   "opts": [
+    "36 km/h",
+    "12.5 km/h",
+    "28.8 km/h",
+    "8 km/h"
+   ],
+   "a": 2,
+   "why": "100 : 12.5 = 8 m/s, and 8 · 3.6 = 28.8 km/h."
+  },
+  {
+   "id": "sci-chemfyz-b4-009",
+   "cat": "sci",
+   "sub": "hydrostatický tlak",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Tri nádoby rôzneho tvaru sú naplnené vodou do rovnakej výšky. Kde je hydrostatický tlak na dne najväčší?",
+   "opts": [
+    "v najširšej nádobe",
+    "v najužšej nádobe",
+    "vo všetkých je rovnaký",
+    "v nádobe s najväčším množstvom vody"
+   ],
+   "a": 2,
+   "why": "Hydrostatický tlak závisí od hĺbky a hustoty kvapaliny, nie od tvaru nádoby."
+  },
+  {
+   "id": "sci-chemfyz-b4-010",
+   "cat": "sci",
+   "sub": "tlak",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Kváder s tiažou 60 N stojí na podložke stenou s obsahom 0,02 m². Aký tlak na ňu vyvoláva?",
+   "opts": [
+    "12 000 Pa",
+    "300 Pa",
+    "1 200 Pa",
+    "3 000 Pa"
+   ],
+   "a": 3,
+   "why": "p = F : S = 60 : 0,02 = 3 000 Pa."
+  },
+  {
+   "id": "sci-chemfyz-b4-011",
+   "cat": "sci",
+   "sub": "páka",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Na dvojzvratnej páke visí vľavo 30 cm od osi závažie s tiažou 12 N. V akej vzdialenosti vpravo treba zavesiť závažie s tiažou 9 N, aby bola páka v rovnováhe?",
+   "opts": [
+    "40 cm",
+    "22,5 cm",
+    "27 cm",
+    "33 cm"
+   ],
+   "a": 0,
+   "why": "12 · 30 = 9 · x, teda x = 40 cm."
+  },
+  {
+   "id": "sci-chemfyz-b4-012",
+   "cat": "sci",
+   "sub": "práca a výkon",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Motor zdvihol bremeno s hmotnosťou 50 kg do výšky 6 m za 10 s. Aký bol jeho výkon, ak g = 10 N/kg?",
+   "opts": [
+    "30 W",
+    "300 W",
+    "500 W",
+    "3 000 W"
+   ],
+   "a": 1,
+   "why": "W = 500 N · 6 m = 3 000 J, P = 3 000 : 10 = 300 W."
+  },
+  {
+   "id": "sci-chemfyz-b4-013",
+   "cat": "sci",
+   "sub": "Ohm’s law",
+   "lang": "en",
+   "diff": 3,
+   "q": "Two resistors of 4 Ω and 8 Ω are connected in series to a 6 V battery. What current flows through the circuit?",
+   "opts": [
+    "0.5 A",
+    "0.75 A",
+    "1.5 A",
+    "2.25 A"
+   ],
+   "a": 0,
+   "why": "The total resistance is 12 Ω and I = 6 : 12 = 0.5 A."
+  },
+  {
+   "id": "sci-chemfyz-b4-014",
+   "cat": "sci",
+   "sub": "elektrický obvod",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Dve rovnaké žiarovky sú zapojené vedľa seba (paralelne) k batérii. Čo sa stane, keď jednu vyskrutkujeme?",
+   "opts": [
+    "Druhá zhasne, lebo sa preruší obvod.",
+    "Druhá bude svietiť približne rovnako ako predtým.",
+    "Druhá bude svietiť dvakrát jasnejšie.",
+    "Druhá bude svietiť o polovicu slabšie."
+   ],
+   "a": 1,
+   "why": "Každá žiarovka má vlastnú vetvu s rovnakým napätím."
+  },
+  {
+   "id": "sci-chemfyz-b4-015",
+   "cat": "sci",
+   "sub": "light",
+   "lang": "en",
+   "diff": 2,
+   "q": "A ray of light hits a flat mirror at an angle of 35° to the normal. What is the angle between the incoming ray and the reflected ray?",
+   "opts": [
+    "110°",
+    "35°",
+    "70°",
+    "55°"
+   ],
+   "a": 2,
+   "why": "The angle of reflection is also 35°, so the two rays are 70° apart."
+  },
+  {
+   "id": "sci-chemfyz-b4-016",
+   "cat": "sci",
+   "sub": "svetlo",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Prečo vidíme slamku v pohári s vodou na hladine akoby zlomenú?",
+   "opts": [
+    "Svetlo sa vo vode úplne pohltí.",
+    "Voda funguje ako rovinné zrkadlo.",
+    "Svetlo sa na rozhraní vody a vzduchu láme.",
+    "Svetlo sa vo vode šíri rýchlejšie ako vo vzduchu."
+   ],
+   "a": 2,
+   "why": "Pri prechode medzi prostrediami mení svetlo rýchlosť aj smer."
+  },
+  {
+   "id": "sci-chemfyz-b4-017",
+   "cat": "sci",
+   "sub": "sound",
+   "lang": "en",
+   "diff": 2,
+   "q": "Why can astronauts on a spacewalk not hear each other without radios?",
+   "opts": [
+    "Sound travels too slowly in the cold.",
+    "There is no gravity to pull the sound.",
+    "Sound needs a material to travel through.",
+    "Their helmets absorb all light waves."
+   ],
+   "a": 2,
+   "why": "Sound is a vibration of particles; in a vacuum there are none."
+  },
+  {
+   "id": "sci-chemfyz-b4-018",
+   "cat": "sci",
+   "sub": "teplo",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Prečo sa medzi koľajnicami starších tratí nechávali malé medzery?",
+   "opts": [
+    "Kov sa pri zahriatí zmršťuje.",
+    "Kov sa pri zahriatí rozťahuje.",
+    "Aby sa teplo rýchlejšie viedlo do zeme.",
+    "Aby koľajnice menej hrdzaveli."
+   ],
+   "a": 1,
+   "why": "V lete sa koľajnice predĺžia a bez medzier by sa mohli vyduť."
+  },
+  {
+   "id": "sci-chemfyz-b4-019",
+   "cat": "sci",
+   "sub": "atóm",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Atóm sodíka má protónové číslo 11 a nukleónové číslo 23. Koľko neutrónov má v jadre?",
+   "opts": [
+    "11",
+    "12",
+    "34",
+    "23"
+   ],
+   "a": 1,
+   "why": "Počet neutrónov = 23 − 11 = 12."
+  },
+  {
+   "id": "sci-chemfyz-b4-020",
+   "cat": "sci",
+   "sub": "ióny",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Atóm horčíka odovzdal dva elektróny. Čo z neho vzniklo?",
+   "opts": [
+    "neutrálna molekula",
+    "izotop s menšou hmotnosťou",
+    "katión s nábojom 2+",
+    "anión s nábojom 2−"
+   ],
+   "a": 2,
+   "why": "Po strate dvoch záporných častíc prevládajú protóny: Mg²⁺."
+  },
+  {
+   "id": "sci-chemfyz-b4-021",
+   "cat": "sci",
+   "sub": "periodic table",
+   "lang": "en",
+   "diff": 2,
+   "q": "Elements in the same group (column) of the periodic table usually have:",
+   "opts": [
+    "the same number of electron shells",
+    "the same number of protons",
+    "the same number of outer-shell electrons",
+    "the same relative atomic mass"
+   ],
+   "a": 2,
+   "why": "This is why elements in one group behave similarly."
+  },
+  {
+   "id": "sci-chemfyz-b4-022",
+   "cat": "sci",
+   "sub": "chemické vzorce",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Koľko atómov spolu obsahuje jedna molekula kyseliny sírovej H₂SO₄?",
+   "opts": [
+    "6",
+    "7",
+    "4",
+    "3"
+   ],
+   "a": 1,
+   "why": "2 atómy vodíka, 1 atóm síry a 4 atómy kyslíka."
+  },
+  {
+   "id": "sci-chemfyz-b4-023",
+   "cat": "sci",
+   "sub": "chemické rovnice",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktoré čísla patria v tomto poradí pred vzorce v rovnici …H₂ + …O₂ → …H₂O?",
+   "opts": [
+    "2, 2, 2",
+    "2, 1, 2",
+    "1, 2, 1",
+    "1, 1, 1"
+   ],
+   "a": 1,
+   "why": "2H₂ + O₂ → 2H₂O: na oboch stranách sú 4 atómy H a 2 atómy O."
+  },
+  {
+   "id": "sci-chemfyz-b4-024",
+   "cat": "sci",
+   "sub": "zákon zachovania hmotnosti",
+   "lang": "en",
+   "diff": 2,
+   "q": "In a closed container, 12 g of carbon reacts completely with 32 g of oxygen. What mass of carbon dioxide is formed?",
+   "opts": [
+    "32 g",
+    "44 g",
+    "20 g",
+    "64 g"
+   ],
+   "a": 1,
+   "why": "Mass is conserved in a chemical reaction: 12 + 32 = 44 g."
+  },
+  {
+   "id": "sci-chemfyz-b4-025",
+   "cat": "sci",
+   "sub": "hmotnostný zlomok",
+   "lang": "sk",
+   "diff": 3,
+   "q": "V 240 g vody sme rozpustili 60 g cukru. Aký je hmotnostný zlomok cukru v roztoku?",
+   "opts": [
+    "4 %",
+    "60 %",
+    "20 %",
+    "25 %"
+   ],
+   "a": 2,
+   "why": "Hmotnosť roztoku je 300 g, 60 : 300 = 0,2."
+  },
+  {
+   "id": "sci-chemfyz-b4-026",
+   "cat": "sci",
+   "sub": "acids and bases",
+   "lang": "en",
+   "diff": 2,
+   "q": "A solution has pH 2. Which statement is correct?",
+   "opts": [
+    "It is weakly alkaline.",
+    "It is strongly acidic.",
+    "It is strongly alkaline.",
+    "It is neutral."
+   ],
+   "a": 1,
+   "why": "Values far below 7 mean a strongly acidic solution."
+  },
+  {
+   "id": "sci-chemfyz-b4-027",
+   "cat": "sci",
+   "sub": "dôkaz plynov",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ako najjednoduchšie dokážeme, že v skúmavke je oxid uhličitý?",
+   "opts": [
+    "Zakalí vápennú vodu.",
+    "Pri zapálení štekne.",
+    "Tlejúca triesočka sa v ňom rozhorí.",
+    "Zafarbí jódový roztok do modra."
+   ],
+   "a": 0,
+   "why": "S hydroxidom vápenatým vzniká nerozpustný uhličitan vápenatý."
+  },
+  {
+   "id": "sci-chemfyz-b4-028",
+   "cat": "sci",
+   "sub": "oxidy",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý plyn zo spaľovania uhlia s obsahom síry prispieva najviac k vzniku kyslých dažďov?",
+   "opts": [
+    "hélium",
+    "metán",
+    "oxid siričitý",
+    "dusík"
+   ],
+   "a": 2,
+   "why": "Oxid siričitý v ovzduší vytvára kyseliny."
+  },
+  {
+   "id": "sci-chemfyz-b4-029",
+   "cat": "sci",
+   "sub": "delenie zmesí",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorou metódou možno oddeliť zložky čiernej fixky a ukázať, že obsahuje viac farbív?",
+   "opts": [
+    "kryštalizáciou",
+    "filtráciou",
+    "sublimáciou",
+    "chromatografiou"
+   ],
+   "a": 3,
+   "why": "Farbivá sa po papieri posúvajú rôzne rýchlo."
+  },
+  {
+   "id": "sci-chemfyz-b4-030",
+   "cat": "sci",
+   "sub": "reaktivita kovov",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorý z kovov búrlivo reaguje so studenou vodou?",
+   "opts": [
+    "sodík",
+    "meď",
+    "striebro",
+    "zlato"
+   ],
+   "a": 0,
+   "why": "Sodík je veľmi reaktívny alkalický kov."
+  },
+  {
+   "id": "sci-chemfyz-b4-031",
+   "cat": "sci",
+   "sub": "uhľovodíky",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorý uhľovodík je hlavnou zložkou zemného plynu?",
+   "opts": [
+    "benzén",
+    "metán",
+    "acetylén",
+    "bután"
+   ],
+   "a": 1,
+   "why": "Zemný plyn tvorí prevažne metán CH₄."
+  },
+  {
+   "id": "sci-chemfyz-b4-032",
+   "cat": "sci",
+   "sub": "elektrická energia",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Žiarovka s príkonom 60 W svietila 5 hodín denne počas 30 dní. Koľko energie spotrebovala?",
+   "opts": [
+    "0,3 kWh",
+    "1,5 kWh",
+    "90 kWh",
+    "9 kWh"
+   ],
+   "a": 3,
+   "why": "60 W · 150 h = 9 000 Wh = 9 kWh."
+  },
+  {
+   "id": "sci-chemfyz-b4-033",
+   "cat": "sci",
+   "sub": "sila",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Na vozík pôsobia v jednej priamke sily 12 N doprava, 5 N doľava a 3 N doľava. Aká je výslednica?",
+   "opts": [
+    "4 N doprava",
+    "20 N doprava",
+    "4 N doľava",
+    "14 N doprava"
+   ],
+   "a": 0,
+   "why": "12 − (5 + 3) = 4 N doprava."
+  },
+  {
+   "id": "sci-chemfyz-b4-034",
+   "cat": "sci",
+   "sub": "teplo",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Koľko tepla treba na zohriatie 2 kg vody o 10 °C, ak merná tepelná kapacita vody je 4 200 J/(kg·°C)?",
+   "opts": [
+    "840 000 J",
+    "8 400 J",
+    "42 000 J",
+    "84 000 J"
+   ],
+   "a": 3,
+   "why": "Q = m · c · Δt = 2 · 4 200 · 10."
+  },
+  {
+   "id": "sci-chemfyz-b4-035",
+   "cat": "sci",
+   "sub": "Archimedov zákon",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Silomer ukazuje pri telese vo vzduchu 5 N a pri celom ponorenom vo vode 3 N. Aká vztlaková sila naň pôsobí?",
+   "opts": [
+    "8 N",
+    "5 N",
+    "3 N",
+    "2 N"
+   ],
+   "a": 3,
+   "why": "Vztlaková sila je rozdiel oboch údajov."
+  },
+  {
+   "id": "sci-chemfyz-b4-036",
+   "cat": "sci",
+   "sub": "plávanie telies",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Kocka s hustotou 800 kg/m³ pláva vo vode s hustotou 1 000 kg/m³. Aká časť jej objemu je ponorená?",
+   "opts": [
+    "polovica",
+    "celá kocka",
+    "jedna pätina",
+    "štyri pätiny"
+   ],
+   "a": 3,
+   "why": "Ponorená časť sa rovná pomeru hustôt 800 : 1 000."
+  },
+  {
+   "id": "sci-chemfyz-b4-037",
+   "cat": "sci",
+   "sub": "chemické reakcie",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý z dejov NIE JE chemickou reakciou?",
+   "opts": [
+    "hrdzavenie klinca",
+    "horenie sviečkového knôtu",
+    "rozpustenie cukru vo vode",
+    "skysnutie mlieka"
+   ],
+   "a": 2,
+   "why": "Pri rozpúšťaní nevzniká nová látka."
+  },
+  {
+   "id": "sci-chemfyz-b4-038",
+   "cat": "sci",
+   "sub": "noble gases",
+   "lang": "en",
+   "diff": 3,
+   "q": "Why are noble gases such as neon and argon very unreactive?",
+   "opts": [
+    "Their outer electron shell is full.",
+    "Their atoms have no nucleus.",
+    "They are solid at room temperature.",
+    "They have no electrons at all."
+   ],
+   "a": 0,
+   "why": "A full outer shell is very stable."
+  },
+  {
+   "id": "sci-chemfyz-b4-039",
+   "cat": "sci",
+   "sub": "elektromagnet",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorá zmena zosilní elektromagnet navinutý na železnom klinci?",
+   "opts": [
+    "vytiahnutie klinca z cievky",
+    "výmena klinca za drevený kolík",
+    "zmenšenie prúdu v cievke",
+    "pridanie ďalších závitov cievky"
+   ],
+   "a": 3,
+   "why": "Magnetické pole rastie s počtom závitov a s prúdom."
+  }
+ ]
+}

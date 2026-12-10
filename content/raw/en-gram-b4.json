@@ -1,0 +1,837 @@
+{
+ "batch": "en-gram-b4",
+ "questions": [
+  {
+   "id": "en-gram-b4-001",
+   "cat": "en",
+   "sub": "conditionals",
+   "lang": "en",
+   "diff": 3,
+   "q": "If I ...... about the traffic, I would have left earlier.",
+   "opts": [
+    "had known",
+    "knew",
+    "would know",
+    "have known"
+   ],
+   "a": 0,
+   "why": "Third conditional: if + past perfect."
+  },
+  {
+   "id": "en-gram-b4-002",
+   "cat": "en",
+   "sub": "conditionals",
+   "lang": "en",
+   "diff": 3,
+   "q": "...... it not been for your help, I would have given up.",
+   "opts": [
+    "Had",
+    "Should",
+    "If",
+    "Were"
+   ],
+   "a": 0,
+   "why": "\"Had it not been for\" is an inverted third conditional."
+  },
+  {
+   "id": "en-gram-b4-003",
+   "cat": "en",
+   "sub": "conditionals",
+   "lang": "en",
+   "diff": 2,
+   "q": "Take a map with you ...... you get lost.",
+   "opts": [
+    "unless",
+    "as long as",
+    "in case",
+    "even though"
+   ],
+   "a": 2,
+   "why": "\"In case\" shows a precaution against something that may happen."
+  },
+  {
+   "id": "en-gram-b4-004",
+   "cat": "en",
+   "sub": "conditionals",
+   "lang": "en",
+   "diff": 2,
+   "q": "If I ...... you, I would talk to the teacher about it.",
+   "opts": [
+    "would be",
+    "am",
+    "had be",
+    "were"
+   ],
+   "a": 3,
+   "why": "\"If I were you\" is used to give advice."
+  },
+  {
+   "id": "en-gram-b4-005",
+   "cat": "en",
+   "sub": "conditionals",
+   "lang": "en",
+   "diff": 3,
+   "q": "If she had not missed the bus, she ...... here now.",
+   "opts": [
+    "had been",
+    "would be",
+    "would have been",
+    "will be"
+   ],
+   "a": 1,
+   "why": "Mixed conditional: past condition, present result."
+  },
+  {
+   "id": "en-gram-b4-006",
+   "cat": "en",
+   "sub": "wish / if only",
+   "lang": "en",
+   "diff": 2,
+   "q": "I wish my brother ...... borrowing my things without asking.",
+   "opts": [
+    "stops",
+    "would stop",
+    "has stopped",
+    "will stop"
+   ],
+   "a": 1,
+   "why": "\"Wish + would\" expresses annoyance about someone's behaviour."
+  },
+  {
+   "id": "en-gram-b4-007",
+   "cat": "en",
+   "sub": "wish / if only",
+   "lang": "en",
+   "diff": 2,
+   "q": "If only we ...... the tickets yesterday! Now they are sold out.",
+   "opts": [
+    "had bought",
+    "bought",
+    "have bought",
+    "would buy"
+   ],
+   "a": 0,
+   "why": "Regret about the past takes the past perfect."
+  },
+  {
+   "id": "en-gram-b4-008",
+   "cat": "en",
+   "sub": "passive voice",
+   "lang": "en",
+   "diff": 1,
+   "q": "My bike ...... from outside the shop while I was inside.",
+   "opts": [
+    "stole",
+    "was stolen",
+    "has been steal",
+    "was robbed"
+   ],
+   "a": 1,
+   "why": "Things are stolen; people or places are robbed."
+  },
+  {
+   "id": "en-gram-b4-009",
+   "cat": "en",
+   "sub": "passive voice",
+   "lang": "en",
+   "diff": 3,
+   "q": "The new library ...... by the end of next month.",
+   "opts": [
+    "will be completing",
+    "will have been completed",
+    "will have completed",
+    "is completing"
+   ],
+   "a": 1,
+   "why": "Future perfect passive."
+  },
+  {
+   "id": "en-gram-b4-010",
+   "cat": "en",
+   "sub": "passive voice",
+   "lang": "en",
+   "diff": 2,
+   "q": "When we arrived, the room ...... , so we had to wait outside.",
+   "opts": [
+    "was cleaning",
+    "is being cleaned",
+    "has been cleaned",
+    "was being cleaned"
+   ],
+   "a": 3,
+   "why": "Past continuous passive for an action in progress."
+  },
+  {
+   "id": "en-gram-b4-011",
+   "cat": "en",
+   "sub": "passive voice",
+   "lang": "en",
+   "diff": 3,
+   "q": "The suspect is believed ...... the country last week.",
+   "opts": [
+    "that he left",
+    "to leave",
+    "leaving",
+    "to have left"
+   ],
+   "a": 3,
+   "why": "The perfect infinitive refers to an earlier action."
+  },
+  {
+   "id": "en-gram-b4-012",
+   "cat": "en",
+   "sub": "causative",
+   "lang": "en",
+   "diff": 2,
+   "q": "We are going to ...... our house painted this summer.",
+   "opts": [
+    "have",
+    "do",
+    "make",
+    "let"
+   ],
+   "a": 0,
+   "why": "\"Have something done\" means someone else does it for you."
+  },
+  {
+   "id": "en-gram-b4-013",
+   "cat": "en",
+   "sub": "causative",
+   "lang": "en",
+   "diff": 2,
+   "q": "The teacher made us ...... the whole exercise again.",
+   "opts": [
+    "to do",
+    "do",
+    "doing",
+    "done"
+   ],
+   "a": 1,
+   "why": "\"Make someone do\" takes the bare infinitive."
+  },
+  {
+   "id": "en-gram-b4-014",
+   "cat": "en",
+   "sub": "reported speech",
+   "lang": "en",
+   "diff": 2,
+   "q": "\"I will phone you tomorrow,\" he said. → He said he would phone me ...... .",
+   "opts": [
+    "that last day",
+    "the following day",
+    "tomorrow before",
+    "the day before"
+   ],
+   "a": 1,
+   "why": "In reported speech \"tomorrow\" becomes \"the following day\"."
+  },
+  {
+   "id": "en-gram-b4-015",
+   "cat": "en",
+   "sub": "reported speech",
+   "lang": "en",
+   "diff": 3,
+   "q": "\"Where do you live?\" she asked. → She asked me ...... .",
+   "opts": [
+    "where lived I",
+    "where I lived",
+    "where do I live",
+    "where did I live"
+   ],
+   "a": 1,
+   "why": "Reported questions use statement word order."
+  },
+  {
+   "id": "en-gram-b4-016",
+   "cat": "en",
+   "sub": "reported speech",
+   "lang": "en",
+   "diff": 2,
+   "q": "\"Don't touch the wires,\" the electrician warned us. → The electrician warned us ...... the wires.",
+   "opts": [
+    "to not touching",
+    "don't touch",
+    "not touching of",
+    "not to touch"
+   ],
+   "a": 3,
+   "why": "Reported warnings use \"not to + infinitive\"."
+  },
+  {
+   "id": "en-gram-b4-017",
+   "cat": "en",
+   "sub": "reporting verbs",
+   "lang": "en",
+   "diff": 2,
+   "q": "Tom ...... breaking the window, although nobody had seen him do it.",
+   "opts": [
+    "promised",
+    "agreed",
+    "confessed at",
+    "admitted"
+   ],
+   "a": 3,
+   "why": "\"Admit\" can be followed by an -ing form."
+  },
+  {
+   "id": "en-gram-b4-018",
+   "cat": "en",
+   "sub": "modal verbs",
+   "lang": "en",
+   "diff": 2,
+   "q": "The lights are off and the car is gone. They ...... out.",
+   "opts": [
+    "must have gone",
+    "would to go",
+    "can have gone",
+    "should have gone"
+   ],
+   "a": 0,
+   "why": "\"Must have\" expresses a logical conclusion about the past."
+  },
+  {
+   "id": "en-gram-b4-019",
+   "cat": "en",
+   "sub": "modal verbs",
+   "lang": "en",
+   "diff": 3,
+   "q": "You ...... have bought bread; we already had two loaves.",
+   "opts": [
+    "mustn't",
+    "can't",
+    "shouldn't to",
+    "needn't"
+   ],
+   "a": 3,
+   "why": "\"Needn't have done\" means it was done but was not necessary."
+  },
+  {
+   "id": "en-gram-b4-020",
+   "cat": "en",
+   "sub": "modal verbs",
+   "lang": "en",
+   "diff": 1,
+   "q": "Visitors ...... take photographs here. It is forbidden.",
+   "opts": [
+    "don't have to",
+    "wouldn't",
+    "mustn't",
+    "needn't"
+   ],
+   "a": 2,
+   "why": "\"Mustn't\" expresses prohibition."
+  },
+  {
+   "id": "en-gram-b4-021",
+   "cat": "en",
+   "sub": "used to",
+   "lang": "en",
+   "diff": 2,
+   "q": "It took me a while, but now I am used to ...... on the left.",
+   "opts": [
+    "drive",
+    "drove",
+    "be driving",
+    "driving"
+   ],
+   "a": 3,
+   "why": "\"Be used to\" is followed by an -ing form."
+  },
+  {
+   "id": "en-gram-b4-022",
+   "cat": "en",
+   "sub": "gerund / infinitive",
+   "lang": "en",
+   "diff": 2,
+   "q": "I remember ...... the door, so it cannot be open.",
+   "opts": [
+    "lock",
+    "locked to",
+    "locking",
+    "to lock"
+   ],
+   "a": 2,
+   "why": "\"Remember + -ing\" looks back at something done."
+  },
+  {
+   "id": "en-gram-b4-023",
+   "cat": "en",
+   "sub": "gerund / infinitive",
+   "lang": "en",
+   "diff": 2,
+   "q": "She stopped ...... a drink of water and then went on running.",
+   "opts": [
+    "to have",
+    "having",
+    "had",
+    "have"
+   ],
+   "a": 0,
+   "why": "\"Stop to do\" gives the reason for stopping."
+  },
+  {
+   "id": "en-gram-b4-024",
+   "cat": "en",
+   "sub": "gerund / infinitive",
+   "lang": "en",
+   "diff": 2,
+   "q": "The film is not worth ...... twice.",
+   "opts": [
+    "see",
+    "to see",
+    "seen",
+    "seeing"
+   ],
+   "a": 3,
+   "why": "\"Be worth\" takes the -ing form."
+  },
+  {
+   "id": "en-gram-b4-025",
+   "cat": "en",
+   "sub": "gerund / infinitive",
+   "lang": "en",
+   "diff": 2,
+   "q": "He denied ...... anything about the plan.",
+   "opts": [
+    "that knowing",
+    "knowing",
+    "to know",
+    "know"
+   ],
+   "a": 1,
+   "why": "\"Deny\" is followed by an -ing form."
+  },
+  {
+   "id": "en-gram-b4-026",
+   "cat": "en",
+   "sub": "would rather",
+   "lang": "en",
+   "diff": 2,
+   "q": "I would rather you ...... your shoes off in the house.",
+   "opts": [
+    "took",
+    "taking",
+    "take",
+    "to take"
+   ],
+   "a": 0,
+   "why": "After \"would rather + subject\" we use the past simple."
+  },
+  {
+   "id": "en-gram-b4-027",
+   "cat": "en",
+   "sub": "had better",
+   "lang": "en",
+   "diff": 2,
+   "q": "It looks like rain. We had better ...... the washing in.",
+   "opts": [
+    "bringing",
+    "bring",
+    "to bring",
+    "brought"
+   ],
+   "a": 1,
+   "why": "\"Had better\" takes the bare infinitive."
+  },
+  {
+   "id": "en-gram-b4-028",
+   "cat": "en",
+   "sub": "it's time",
+   "lang": "en",
+   "diff": 2,
+   "q": "It is high time you ...... your room.",
+   "opts": [
+    "tidied",
+    "will tidy",
+    "tidying",
+    "are tidy"
+   ],
+   "a": 0,
+   "why": "\"It is time + subject\" is followed by the past simple."
+  },
+  {
+   "id": "en-gram-b4-029",
+   "cat": "en",
+   "sub": "so / such",
+   "lang": "en",
+   "diff": 1,
+   "q": "It was ...... interesting book that I could not put it down.",
+   "opts": [
+    "such",
+    "so an",
+    "such an",
+    "so"
+   ],
+   "a": 2,
+   "why": "\"Such + a/an + adjective + noun\"."
+  },
+  {
+   "id": "en-gram-b4-030",
+   "cat": "en",
+   "sub": "enough / too",
+   "lang": "en",
+   "diff": 2,
+   "q": "The box was ...... for me to lift.",
+   "opts": [
+    "too heavy",
+    "heavy enough",
+    "so heavy",
+    "enough heavy"
+   ],
+   "a": 0,
+   "why": "\"Too + adjective + to\" shows that something is impossible."
+  },
+  {
+   "id": "en-gram-b4-031",
+   "cat": "en",
+   "sub": "comparatives",
+   "lang": "en",
+   "diff": 3,
+   "q": "Of the two coats, this one is ...... .",
+   "opts": [
+    "cheapest",
+    "the cheaper",
+    "more cheaper",
+    "the cheapest"
+   ],
+   "a": 1,
+   "why": "When comparing two things we can say \"the + comparative\"."
+  },
+  {
+   "id": "en-gram-b4-032",
+   "cat": "en",
+   "sub": "comparatives",
+   "lang": "en",
+   "diff": 2,
+   "q": "This puzzle is not nearly ...... the last one.",
+   "opts": [
+    "as hard as",
+    "harder as",
+    "so hard than",
+    "the hardest of"
+   ],
+   "a": 0,
+   "why": "\"Not nearly as ... as\" means much less."
+  },
+  {
+   "id": "en-gram-b4-033",
+   "cat": "en",
+   "sub": "inversion",
+   "lang": "en",
+   "diff": 3,
+   "q": "Only after the exam ...... how tired he was.",
+   "opts": [
+    "he did realise",
+    "he realised",
+    "did he realise",
+    "realised he had"
+   ],
+   "a": 2,
+   "why": "\"Only after ...\" at the start causes inversion."
+  },
+  {
+   "id": "en-gram-b4-034",
+   "cat": "en",
+   "sub": "inversion",
+   "lang": "en",
+   "diff": 3,
+   "q": "Not only ...... the song, but she also played the piano.",
+   "opts": [
+    "did she write",
+    "she did write",
+    "she wrote",
+    "wrote she"
+   ],
+   "a": 0,
+   "why": "\"Not only\" at the start causes inversion."
+  },
+  {
+   "id": "en-gram-b4-035",
+   "cat": "en",
+   "sub": "relative clauses",
+   "lang": "en",
+   "diff": 1,
+   "q": "That is the girl ...... father works at our school.",
+   "opts": [
+    "whom",
+    "which",
+    "who",
+    "whose"
+   ],
+   "a": 3,
+   "why": "\"Whose\" shows possession."
+  },
+  {
+   "id": "en-gram-b4-036",
+   "cat": "en",
+   "sub": "relative clauses",
+   "lang": "en",
+   "diff": 3,
+   "q": "He passed all his exams, ...... surprised everyone.",
+   "opts": [
+    "that",
+    "who",
+    "which",
+    "what"
+   ],
+   "a": 2,
+   "why": "\"Which\" refers to the whole previous clause."
+  },
+  {
+   "id": "en-gram-b4-037",
+   "cat": "en",
+   "sub": "question tags",
+   "lang": "en",
+   "diff": 3,
+   "q": "Nobody phoned while I was out, ...... ?",
+   "opts": [
+    "didn't they",
+    "was it",
+    "did he not",
+    "did they"
+   ],
+   "a": 3,
+   "why": "After \"nobody\" the tag is positive and uses \"they\"."
+  },
+  {
+   "id": "en-gram-b4-038",
+   "cat": "en",
+   "sub": "question tags",
+   "lang": "en",
+   "diff": 2,
+   "q": "Let's take a short break, ...... ?",
+   "opts": [
+    "don't we",
+    "will we",
+    "shall we",
+    "let we"
+   ],
+   "a": 2,
+   "why": "The tag after \"let's\" is \"shall we\"."
+  },
+  {
+   "id": "en-gram-b4-039",
+   "cat": "en",
+   "sub": "indirect questions",
+   "lang": "en",
+   "diff": 2,
+   "q": "I have no idea ...... .",
+   "opts": [
+    "how long the journey takes",
+    "how long takes the journey",
+    "how long is taking the journey",
+    "how long does the journey take"
+   ],
+   "a": 0,
+   "why": "Embedded questions keep statement word order."
+  },
+  {
+   "id": "en-gram-b4-040",
+   "cat": "en",
+   "sub": "linking words",
+   "lang": "en",
+   "diff": 2,
+   "q": "...... the heavy snow, all the trains arrived on time.",
+   "opts": [
+    "Although",
+    "Because of",
+    "Despite",
+    "However"
+   ],
+   "a": 2,
+   "why": "\"Despite\" is followed by a noun phrase."
+  },
+  {
+   "id": "en-gram-b4-041",
+   "cat": "en",
+   "sub": "linking words",
+   "lang": "en",
+   "diff": 2,
+   "q": "She saved her pocket money ...... she could buy a new bike.",
+   "opts": [
+    "in case",
+    "unless",
+    "so that",
+    "despite"
+   ],
+   "a": 2,
+   "why": "\"So that\" expresses purpose."
+  },
+  {
+   "id": "en-gram-b4-042",
+   "cat": "en",
+   "sub": "tenses",
+   "lang": "en",
+   "diff": 2,
+   "q": "By the time the guests arrive, we ...... everything.",
+   "opts": [
+    "have prepared",
+    "prepare",
+    "will have prepared",
+    "will be preparing"
+   ],
+   "a": 2,
+   "why": "Future perfect for an action completed before a future moment."
+  },
+  {
+   "id": "en-gram-b4-043",
+   "cat": "en",
+   "sub": "tenses",
+   "lang": "en",
+   "diff": 3,
+   "q": "I ...... for the bus for half an hour before it finally came.",
+   "opts": [
+    "had been waiting",
+    "was waited",
+    "am waiting",
+    "have been waiting"
+   ],
+   "a": 0,
+   "why": "Past perfect continuous: duration before a past event."
+  },
+  {
+   "id": "en-gram-b4-044",
+   "cat": "en",
+   "sub": "tenses",
+   "lang": "en",
+   "diff": 2,
+   "q": "This is the third time you ...... late this week.",
+   "opts": [
+    "were",
+    "had been",
+    "are being",
+    "have been"
+   ],
+   "a": 3,
+   "why": "After \"this is the third time\" we use the present perfect."
+  },
+  {
+   "id": "en-gram-b4-045",
+   "cat": "en",
+   "sub": "future forms",
+   "lang": "en",
+   "diff": 2,
+   "q": "Look out! That ladder ...... fall.",
+   "opts": [
+    "would",
+    "shall be",
+    "is going to",
+    "will have to be"
+   ],
+   "a": 2,
+   "why": "\"Going to\" is used for a prediction based on what we see."
+  },
+  {
+   "id": "en-gram-b4-046",
+   "cat": "en",
+   "sub": "stative verbs",
+   "lang": "en",
+   "diff": 2,
+   "q": "This soup ...... wonderful. What did you put in it?",
+   "opts": [
+    "has been tasting",
+    "is taste",
+    "tastes",
+    "is tasting"
+   ],
+   "a": 2,
+   "why": "As a state verb \"taste\" is not used in the continuous."
+  },
+  {
+   "id": "en-gram-b4-047",
+   "cat": "en",
+   "sub": "articles",
+   "lang": "en",
+   "diff": 1,
+   "q": "My uncle plays ...... violin in a small orchestra.",
+   "opts": [
+    "some",
+    "a",
+    "an",
+    "the"
+   ],
+   "a": 3,
+   "why": "We use \"the\" with musical instruments."
+  },
+  {
+   "id": "en-gram-b4-048",
+   "cat": "en",
+   "sub": "quantifiers",
+   "lang": "en",
+   "diff": 3,
+   "q": "There were very ...... people at the meeting, so we cancelled it.",
+   "opts": [
+    "less",
+    "little",
+    "a few",
+    "few"
+   ],
+   "a": 3,
+   "why": "\"Very few\" means almost none, with countable nouns."
+  },
+  {
+   "id": "en-gram-b4-049",
+   "cat": "en",
+   "sub": "another / other",
+   "lang": "en",
+   "diff": 2,
+   "q": "I don't like this colour. Have you got ...... one?",
+   "opts": [
+    "other",
+    "the others",
+    "another",
+    "others"
+   ],
+   "a": 2,
+   "why": "\"Another + singular noun/one\"."
+  },
+  {
+   "id": "en-gram-b4-050",
+   "cat": "en",
+   "sub": "both / neither / none",
+   "lang": "en",
+   "diff": 3,
+   "q": "...... of my two sisters can swim, so they stay in the shallow water.",
+   "opts": [
+    "Both",
+    "Neither",
+    "Every one",
+    "None"
+   ],
+   "a": 1,
+   "why": "\"Neither\" refers to two people."
+  },
+  {
+   "id": "en-gram-b4-051",
+   "cat": "en",
+   "sub": "prepositions",
+   "lang": "en",
+   "diff": 1,
+   "q": "Congratulations ...... passing your driving test!",
+   "opts": [
+    "to",
+    "on",
+    "with",
+    "for"
+   ],
+   "a": 1,
+   "why": "\"Congratulate someone on something\"."
+  },
+  {
+   "id": "en-gram-b4-052",
+   "cat": "en",
+   "sub": "so / neither",
+   "lang": "en",
+   "diff": 2,
+   "q": "\"I haven't finished yet.\" \"...... .\"",
+   "opts": [
+    "I haven't neither",
+    "Neither have I",
+    "So have I",
+    "Neither I have"
+   ],
+   "a": 1,
+   "why": "Agreeing with a negative sentence uses \"neither + auxiliary + subject\"."
+  }
+ ]
+}

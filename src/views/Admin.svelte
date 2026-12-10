@@ -124,6 +124,9 @@
   }
   async function del(u: Profile) {
     if (!confirm(`Zmazať účet ${u.username} aj všetky jeho testy? Nedá sa vrátiť.`)) return;
+    const typed = prompt(`Pre potvrdenie napíš prihlasovacie meno účtu: ${u.username}`);
+    if (typed === null) return;
+    if (typed.trim().toLowerCase() !== u.username) { err = 'Meno sa nezhoduje, účet nebol zmazaný.'; msg = ''; return; }
     try { await api.adminDeleteUser(u.id); sel = ''; await load(); } catch (e) { err = (e as Error).message; }
   }
   async function xlsx() { try { await exportProgress(users, attempts); } catch (e) { err = 'Export zlyhal: ' + (e as Error).message; } }
@@ -256,23 +259,20 @@
     <form class="card" onsubmit={create}>
       <h3 style="margin-top:0">Nový používateľ</h3>
       <div class="row" style="align-items:end">
-        <div style="flex:1;min-width:150px"><label for="nu">Meno (prihlasovacie)</label><input id="nu" type="text" autocapitalize="none" pattern="[a-zA-Z0-9._-]+" required bind:value={nu.username} /></div>
+        <div style="flex:1;min-width:150px"><label for="nu">Meno (prihlasovacie)</label><input id="nu" type="text" autocapitalize="none" pattern="\s*[a-zA-Z0-9._\-]{'{'}2,30{'}'}\s*" title="2–30 znakov bez diakritiky a medzier: písmená, číslice, bodka, pomlčka, podčiarkovník" required bind:value={nu.username} /></div>
         <div style="flex:1;min-width:150px"><label for="nd">Zobrazované meno</label><input id="nd" type="text" bind:value={nu.display_name} /></div>
         <div style="flex:1;min-width:150px"><label for="np">Heslo (min. 6)</label><input id="np" type="text" minlength="6" required bind:value={nu.password} /></div>
         <button type="button" class="btn alt" onclick={genPw}>Vygenerovať</button>
         <button class="btn" disabled={busy}>Vytvoriť</button>
       </div>
     </form>
-    <div class="card scroll">
-      <table>
-        <thead><tr><th>Meno</th><th>Zobrazené</th><th>Rola</th><th>Vytvorený</th><th></th></tr></thead>
-        <tbody>
-          {#each users as u}
-            <tr><td>{u.username}</td><td>{u.display_name ?? ''}</td><td>{u.role}</td><td>{u.created_at ? fmtDate(u.created_at) : ''}</td>
-              <td class="row">{#if u.role !== 'admin'}<button class="btn sm" onclick={() => sendInvite(u)}>Poslať pozvánku</button><button class="btn alt sm" onclick={() => reset(u)}>Zmeniť heslo</button><button class="btn danger sm" onclick={() => del(u)}>Zmazať</button>{/if}</td></tr>
-          {/each}
-        </tbody>
-      </table>
+    <div class="card">
+      {#each users as u}
+        <div class="user">
+          <div><b>{u.display_name || u.username}</b> <span class="muted small">{u.username} · {u.role}{u.created_at ? ' · ' + fmtDate(u.created_at) : ''}</span></div>
+          {#if u.role !== 'admin'}<div class="row"><button class="btn sm" onclick={() => sendInvite(u)}>Poslať pozvánku</button><button class="btn alt sm" onclick={() => reset(u)}>Zmeniť heslo</button><button class="btn danger sm" onclick={() => del(u)}>Zmazať</button></div>{/if}
+        </div>
+      {/each}
     </div>
   {/if}
 </div>
@@ -304,6 +304,8 @@
 {/if}
 
 <style>
+  .user { display: grid; gap: 8px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .user:last-child { border-bottom: 0; }
   tr.excl td { opacity: .5; text-decoration: line-through; }
   tr.excl td:nth-last-child(-n + 2) { opacity: 1; text-decoration: none; }
 </style>

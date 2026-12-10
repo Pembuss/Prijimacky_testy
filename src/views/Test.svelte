@@ -21,7 +21,8 @@
     if (done) return;
     done = true;
     const a = await finishTest(auto);
-    if (a) location.hash = '#/result';
+    done = !!a || !app.active;
+    location.hash = a ? '#/result' : '#/';
   }
 
   onMount(() => {
@@ -89,11 +90,11 @@
 {#if confirm}
   <div class="overlay">
     <div class="modal">
-      <h2 style="margin-top:0">Odovzdať test?</h2>
-      <p>Zodpovedané: <b>{answered}/{t.items.length}</b>{#if answered < t.items.length}<br /><span class="err">Nezodpovedané otázky sa ráta ako nesprávne.</span>{/if}</p>
+      <h2 style="margin-top:0">{answered ? 'Odovzdať test?' : 'Ukončiť test?'}</h2>
+      <p>Zodpovedané: <b>{answered}/{t.items.length}</b>{#if !answered}<br /><span class="err">Nemáš ani jednu odpoveď, test sa nezapočíta.</span>{:else if answered < t.items.length}<br /><span class="err">Nezodpovedané otázky sa rátajú ako nesprávne.</span>{/if}</p>
       {#if limited}<p class="muted small">Zostáva {fmtTime(remaining)}.</p>{:else}<p class="muted small">Tréning bez časového limitu · uplynulo {fmtTime(elapsed)}.</p>{/if}
       <div class="row">
-        <button class="btn" onclick={() => submit(false)}>Odovzdať</button>
+        <button class="btn" onclick={() => submit(false)}>{answered ? 'Odovzdať' : 'Ukončiť bez hodnotenia'}</button>
         <button class="btn alt" onclick={() => (confirm = false)}>Pokračovať v teste</button>
       </div>
     </div>

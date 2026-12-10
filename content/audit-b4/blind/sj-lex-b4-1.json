@@ -1,0 +1,416 @@
+{
+ "pack": "sj-lex-b4-1",
+ "cat": "sj",
+ "passages": {
+  "sj-lex-b4:p1": "Starý otec vravieval, že včely ho naučili viac ako škola. Keď prišiel na včelnicu nahnevaný, bzukot sa hneď zmenil na hrozivý hukot a on dostal žihadlo. Keď prišiel pokojný, mohol otvoriť úľ aj bez kukly. „Včely ti nepovedia ani slovo,“ smial sa, „ale zrkadlo ti nastavia lepšie než sused.“ Odvtedy si pred každou návštevou včelnice na chvíľu sadol na lavičku pod lipou.",
+  "sj-lex-b4:p2": "Mesto sa prebúdzalo pomaly. Najprv zakašľal starý autobus, potom zazívala roleta pekárne a napokon sa rozbehli kroky po dlažbe. Len park ešte driemal pod bielou perinou hmly a lavičky v ňom trpezlivo čakali na prvých dôchodcov."
+ },
+ "questions": [
+  {
+   "id": "sj-lex-b4-001",
+   "pid": "sj-lex-b4:p1",
+   "q": "Prečo si starý otec pred návštevou včelnice sadal na lavičku?",
+   "opts": [
+    "aby počkal na suseda s kuklou",
+    "aby si počas dňa oddýchol po obede",
+    "aby sa upokojil a včely nepodráždil",
+    "aby spočítal včely vylietavajúce z úľa"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-002",
+   "pid": "sj-lex-b4:p1",
+   "q": "Čo znamená v texte spojenie „zrkadlo ti nastavia“?",
+   "opts": [
+    "prezradia susedovi tvoje tajomstvá",
+    "napodobňujú tvoje pohyby rukami",
+    "odrážajú slnečné svetlo ako sklo",
+    "ukážu ti, v akej si nálade a aký si"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-003",
+   "pid": "sj-lex-b4:p1",
+   "q": "Ktorá charakteristika starého otca vyplýva z textu najlepšie?",
+   "opts": [
+    "pohŕda školou a knihami",
+    "bojí sa včiel, no skrýva to",
+    "neznáša hluk a vyhýba sa ľuďom",
+    "vie sa poučiť z vlastnej skúsenosti"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-004",
+   "pid": "sj-lex-b4:p2",
+   "q": "Ktorý umelecký prostriedok prevláda vo vete o autobuse a rolete?",
+   "opts": [
+    "personifikácia",
+    "prirovnanie",
+    "irónia",
+    "zveličenie"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-005",
+   "pid": "sj-lex-b4:p2",
+   "q": "Spojenie „biela perina hmly“ je príkladom:",
+   "opts": [
+    "zdrobneniny",
+    "prirovnania so slovom ako",
+    "metafory",
+    "prísloví"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-006",
+   "pid": "sj-lex-b4:p2",
+   "q": "Aký dojem autor textom o meste vytvára?",
+   "opts": [
+    "napätie pred blížiacou sa búrkou",
+    "hlučný poludňajší ruch veľkomesta",
+    "pokojné ráno, v ktorom sa život len začína",
+    "smutný večer v opustenom meste"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-007",
+   "q": "Čo znamená frazéma „mať niečo za lubom“?",
+   "opts": [
+    "tajne niečo zamýšľať",
+    "byť na niečo hrdý",
+    "niečo si nepamätať",
+    "mať veľa dlhov"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-008",
+   "q": "Ktorá frazéma znamená „prezradiť tajomstvo“?",
+   "opts": [
+    "vziať nohy na plecia",
+    "strčiť hlavu do piesku",
+    "vziať si niečo k srdcu",
+    "vytiahnuť šidlo z vreca"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-009",
+   "q": "Frazéma „vziať nohy na plecia“ znamená:",
+   "opts": [
+    "rýchlo utiecť",
+    "pomaly sa prechádzať",
+    "veľmi sa unaviť",
+    "začať cvičiť"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-010",
+   "q": "Ktorá frazéma vystihuje situáciu, keď niekto zbytočne robí to, čoho je už aj tak dostatok?",
+   "opts": [
+    "nosiť drevo do lesa",
+    "kuť železo za horúca",
+    "ťahať za kratší koniec",
+    "chytať sa za slovo"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-011",
+   "q": "Príslovie „Aká matka, taká Katka“ má najbližší význam ako:",
+   "opts": [
+    "Pod lampou býva najväčšia tma.",
+    "Ranné vtáča ďalej doskáče.",
+    "Komu niet rady, tomu niet pomoci.",
+    "Jablko nepadá ďaleko od stromu."
+   ]
+  },
+  {
+   "id": "sj-lex-b4-012",
+   "q": "Čo vyjadruje príslovie „Pod lampou býva najväčšia tma“?",
+   "opts": [
+    "Chudobný človek nemá ani na svetlo.",
+    "Kto veľa svieti, ten veľa platí.",
+    "V noci sa najľahšie robia chyby.",
+    "Nevšimneme si to, čo máme celkom blízko."
+   ]
+  },
+  {
+   "id": "sj-lex-b4-013",
+   "q": "Ktoré slovo je synonymom slova „zhovorčivý“?",
+   "opts": [
+    "úprimný",
+    "zdržanlivý",
+    "zvedavý",
+    "výrečný"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-014",
+   "q": "Ktoré slovo najlepšie nahradí výraz „húževnatý“ vo vete „Je to húževnatý športovec“?",
+   "opts": [
+    "tvrdohlavý",
+    "nadaný",
+    "ohybný",
+    "vytrvalý"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-015",
+   "q": "V ktorej dvojici slová NIE SÚ synonymami?",
+   "opts": [
+    "zrazu – odrazu",
+    "azda – hádam",
+    "skromný – chamtivý",
+    "bádať – skúmať"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-016",
+   "q": "Ktoré slovo je antonymom slova „strohý“ (o odpovedi)?",
+   "opts": [
+    "obšírny",
+    "krátky",
+    "prísny",
+    "chladný"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-017",
+   "q": "Ktoré slovo má opačný význam ako „optimista“?",
+   "opts": [
+    "egoista",
+    "idealista",
+    "realista",
+    "pesimista"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-018",
+   "q": "Vo vete „Po daždi sa potok skalil“ je antonymom slova „skalil sa“:",
+   "opts": [
+    "rozvodnil sa",
+    "vyčistil sa",
+    "zamrzol",
+    "vyschol"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-019",
+   "q": "V ktorej dvojici viet je slovo „los“ homonymom?",
+   "opts": [
+    "Mám novú knihu. – Kniha je na stole.",
+    "Strom má korene. – Strom zakvitol.",
+    "Pes breše na dvore. – Susedov pes spí.",
+    "V lese stál los. – Vyhral na los."
+   ]
+  },
+  {
+   "id": "sj-lex-b4-020",
+   "q": "V ktorej vete je slovo „zub“ použité v prenesenom význame?",
+   "opts": [
+    "Na píle sa zlomil zub.",
+    "Bolel ho zadný zub.",
+    "Vypadol mu mliečny zub.",
+    "Zubár mu zaplomboval zub."
+   ]
+  },
+  {
+   "id": "sj-lex-b4-021",
+   "q": "Slovo „koruna“ je viacvýznamové. Ktorý z jeho významov vznikol podľa polohy na vrchu?",
+   "opts": [
+    "česká koruna ako mena",
+    "koruna pre víťaza krásy ako cena",
+    "koruna ako pomenovanie dynastie",
+    "koruna stromu"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-022",
+   "q": "Čo znamená slovo „hypotéza“?",
+   "opts": [
+    "zoznam použitej literatúry",
+    "definitívne dokázaný zákon",
+    "záverečné zhrnutie práce",
+    "zatiaľ neoverený predpoklad"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-023",
+   "q": "Ktoré slovo znamená „zbytočné opakovanie toho istého“ vo vyjadrení typu „vrátiť sa späť“?",
+   "opts": [
+    "archaizmus",
+    "eufemizmus",
+    "neologizmus",
+    "pleonazmus"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-024",
+   "q": "Slovo „eufemizmus“ označuje:",
+   "opts": [
+    "hrubé a urážlivé pomenovanie",
+    "novoutvorené slovo v jazyku",
+    "zastarané slovo, ktoré sa už nepoužíva",
+    "zjemnené pomenovanie niečoho nepríjemného"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-025",
+   "q": "Čo znamená vo vete „Jeho správanie bolo arogantné“ slovo „arogantné“?",
+   "opts": [
+    "ochotné a milé",
+    "namyslené a drzé",
+    "tiché a utiahnuté",
+    "váhavé a neisté"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-026",
+   "q": "Ktorý domáci výraz najlepšie nahradí slovo „eliminovať“?",
+   "opts": [
+    "zhromaždiť",
+    "porovnať",
+    "rozšíriť",
+    "odstrániť"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-027",
+   "q": "Slovo „anonymný“ znamená:",
+   "opts": [
+    "vymyslený pre zábavu",
+    "neuvádzajúci meno",
+    "podpísaný dvoma ľuďmi",
+    "všeobecne známy"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-028",
+   "q": "Ktoré slovo je v tejto štvorici knižné?",
+   "opts": [
+    "trblietať sa",
+    "skvieť sa",
+    "svietiť",
+    "blýskať sa"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-029",
+   "q": "Ktoré zo slov je archaizmus, teda zastarané pomenovanie veci, ktorá existuje dodnes?",
+   "opts": [
+    "lučba",
+    "richtár",
+    "dereš",
+    "groš"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-030",
+   "q": "Ktoré zo slov je nárečové?",
+   "opts": [
+    "úroda",
+    "zemiak",
+    "zelenina",
+    "švábka"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-031",
+   "q": "Od akého slova je utvorené slovo „záhradník“?",
+   "opts": [
+    "ohradiť",
+    "záhrada",
+    "hradba",
+    "hrad"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-032",
+   "q": "Ktoré zo slov vzniklo skladaním?",
+   "opts": [
+    "zemetrasenie",
+    "zemina",
+    "pozemok",
+    "zemský"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-033",
+   "q": "Ktoré slovo NEPATRÍ do slovotvornej rodiny slova „hora“?",
+   "opts": [
+    "horár",
+    "pohorie",
+    "horský",
+    "horieť"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-034",
+   "q": "Ktoré slovo je utvorené predponou aj príponou?",
+   "opts": [
+    "podhubie",
+    "rybár",
+    "predpísať",
+    "domček"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-035",
+   "q": "V ktorej dvojici sú iba skratkové slová, ktoré sa čítajú a skloňujú ako obyčajné slová?",
+   "opts": [
+    "atď., napr.",
+    "p., č.",
+    "Čedok, radar",
+    "km, kg"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-036",
+   "q": "Ktorý slohový útvar píšeme, keď chceme úradu oznámiť údaje o svojom vzdelaní a praxi v časovom slede?",
+   "opts": [
+    "reportáž",
+    "rozprávanie",
+    "úvaha",
+    "životopis"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-037",
+   "q": "Ktorý útvar patrí medzi publicistické a podáva autorove dojmy a fakty priamo z miesta udalosti?",
+   "opts": [
+    "zápisnica",
+    "reportáž",
+    "odborný výklad",
+    "plná moc"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-038",
+   "q": "V ktorom štýle sa najčastejšie používajú ustálené formulácie typu „týmto žiadam o…“?",
+   "opts": [
+    "v hovorovom",
+    "v umeleckom",
+    "v rečníckom",
+    "v administratívnom"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-039",
+   "q": "Čo je typické pre náučný štýl?",
+   "opts": [
+    "odborné termíny a vecné vyjadrovanie",
+    "verše a básnické prirovnania",
+    "nárečové slová a citoslovcia",
+    "oslovenia a rečnícke zvolania"
+   ]
+  },
+  {
+   "id": "sj-lex-b4-040",
+   "q": "„Najprv umyjeme zemiaky, potom ich ošúpeme a nakrájame.“ Ide o:",
+   "opts": [
+    "charakteristiku",
+    "opis pracovného postupu",
+    "rozprávanie so zápletkou",
+    "úvahu"
+   ]
+  }
+ ]
+}

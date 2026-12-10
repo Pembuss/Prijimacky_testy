@@ -10,8 +10,29 @@ export const app = $state({
   profile: null as Profile | null,
   active: null as ActiveTest | null,
   lastAttempt: null as Attempt | null,
-  syncWarn: false
+  syncWarn: false,
+  notice: ''
 });
+
+/** Obnoví rozbehnutý test z telefónu; otázky, ktoré banka medzitým vyradila, z neho vypustí. */
+function restoreActive(): ActiveTest | null {
+  const a = api.activeStore.get();
+  if (!a || a.userKey !== userKey()) return null;
+  const keep = (a.items ?? []).map((it, i) => (app.qmap.has(it.id) ? i : -1)).filter((i) => i >= 0);
+  if (!keep.length) { api.activeStore.clear(); return null; }
+  if (keep.length === a.items.length) return a;
+  const fixed = { ...a, items: keep.map((i) => a.items[i]), answers: keep.map((i) => a.answers[i]), flags: keep.map((i) => a.flags[i]), idx: Math.min(a.idx, keep.length - 1) };
+  api.activeStore.set(fixed);
+  return fixed;
+}
+
+/** Test v tomto okne už neplatí, ak ho iná karta odovzdala, zrušila alebo začala nový. */
+function staleActive(): boolean {
+  const t = app.active;
+  if (!t || api.activeStore.get()?.started === t.started) return false;
+  app.active = restoreActive();
+  return true;
+}
 
 export async function loadBank() {
   const res = await fetch('./questions.json', { cache: 'no-cache' });
@@ -25,15 +46,15 @@ export async function init() {
   try {
     await loadBank();
     if (api.sb) {
-      const { data } = await api.sb.auth.getSession();
-      if (data.session) app.profile = await api.loadProfile().catch(() => null);
+      app.profile = await api.restoreProfile();
       api.sb.auth.onAuthStateChange(async (ev) => {
-        if (ev === 'SIGNED_OUT') app.profile = null;
+        if (ev === 'SIGNED_OUT') { api.forgetProfile(); app.profile = null; }
       });
-      await api.flushPending();
+      void api.flushPending();
+      addEventListener('online', () => void api.flushPending());
     }
-    const a = api.activeStore.get();
-    if (a && a.userKey === userKey()) app.active = a;
+    app.active = restoreActive();
+    addEventListener('storage', (e) => { if (e.key === 'pm_active') staleActive(); });
   } catch (e) {
     app.error = (e as Error).message;
   } finally {
@@ -51,10 +72,9 @@ export async function login(username: string, password: string): Promise<string 
   try {
     app.profile = await api.loadProfile();
   } catch {
-    return 'Účet nemá profil. Kontaktuj administrátora.';
+    return 'Prihlásenie sa nedokončilo. Skús znova; ak to nepomôže, napíš administrátorovi.';
   }
-  const a = api.activeStore.get();
-  app.active = a && a.userKey === userKey() ? a : null;
+  app.active = restoreActive();
   void api.flushPending();
   return null;
 }
@@ -64,6 +84,7 @@ export async function logout() {
   app.profile = null;
   app.active = null;
   app.lastAttempt = null;
+  app.notice = '';
 }
 
 function begin(kind: Kind, items: ActiveTest['items'], mode: number, area: Cat | null = null) {
@@ -72,6 +93,7 @@ function begin(kind: Kind, items: ActiveTest['items'], mode: number, area: Cat |
     started: Date.now(), limitSec: mode * 60, userKey: userKey()
   };
   app.active = t;
+  app.notice = '';
   api.activeStore.set(t);
 }
 
@@ -99,12 +121,18 @@ export async function startMistakes(count: number): Promise<boolean> {
 }
 
 export function persistActive() {
-  if (app.active) api.activeStore.set($state.snapshot(app.active) as ActiveTest);
+  if (app.active && !staleActive()) api.activeStore.set($state.snapshot(app.active) as ActiveTest);
 }
 
 export async function finishTest(auto: boolean): Promise<Attempt | null> {
+  if (staleActive()) return null;
   const t = app.active;
   if (!t) return null;
+  if (t.answers.every((a) => a === null)) {
+    abandonTest();
+    app.notice = 'Test bez jedinej odpovede sa nezapočítal.';
+    return null;
+  }
   const now = Date.now();
   const elapsed = t.limitSec ? Math.min(t.limitSec, Math.round((now - t.started) / 1000)) : Math.round((now - t.started) / 1000);
   const s = score(app.qmap, t.items, t.answers);
@@ -128,16 +156,14 @@ export async function finishTest(auto: boolean): Promise<Attempt | null> {
   api.activeStore.clear();
   app.active = null;
   app.lastAttempt = attempt;
-  try {
-    await api.saveAttempt(attempt);
-    app.syncWarn = false;
-  } catch {
-    app.syncWarn = true; // uložené vo fronte, odošle sa neskôr
-  }
+  // neodosielame „v popredí“: výsledok sa ukáže hneď, prenos beží na pozadí
+  app.syncWarn = false;
+  void api.saveAttempt(attempt).catch(() => (app.syncWarn = true));
   return attempt;
 }
 
 export function abandonTest() {
+  if (staleActive()) return;
   api.activeStore.clear();
   app.active = null;
 }

@@ -1,0 +1,314 @@
+{
+ "pack": "en-reading-b4-2",
+ "cat": "en",
+ "passages": {
+  "en-reading-b4:p10": "Coral reefs may look like colourful rocks or plants, but they are built by tiny animals called polyps. Each polyp makes a hard skeleton around itself, and over thousands of years these skeletons pile up into enormous structures. Inside the polyps live even tinier algae, which use sunlight to make food and share it with their hosts. When the water becomes too warm, the polyps push the algae out. The coral then turns white. It is not yet dead, but it is starving, and it can recover only if the water cools in time.",
+  "en-reading-b4:p11": "WANTED: reliable person to walk our dog Bruno on weekday afternoons. Bruno is a large, friendly Labrador who pulls hard when he sees squirrels, so you need to be fairly strong. Walks last about 45 minutes. We pay weekly. Experience with dogs is useful but not essential, as we will walk with you for the first two days. Because we live next to a busy road, we are looking for someone aged 16 or over. Ring Mrs Carter after 6 p.m.",
+  "en-reading-b4:p12": "My grandmother never owned a watch. In her village, she said, people knew the time from the church bell, the length of shadows and the noise the cows made when they wanted to be milked. I used to find this charming but hopelessly old-fashioned. Last summer my phone broke, and for a week I had to notice things instead of checking a screen. By the fifth day I could guess the time within half an hour. I did not enjoy missing the bus, but I understood her better.",
+  "en-reading-b4:p13": "When the town council planned to cut down the old lime trees on Station Road, hardly anyone expected children to stop them. The pupils of the nearby school did not shout or block the street. Instead, they spent a month counting the birds and insects in the trees and measuring how much cooler the shaded pavement was on hot days. Then they presented their figures to the council. The road will still be widened, but only on one side, and eleven of the sixteen trees will stay.",
+  "en-reading-b4:p14": "Deep in a cave, far from any daylight, there are fish that have no working eyes and hardly any colour. Their relatives in the rivers outside can see perfectly well. In total darkness, eyes are of no use, yet building them still costs energy, and food in a cave is scarce. Over many generations, fish that spent less on their eyes had an advantage. What they lost in sight they made up for in other ways: they sense tiny movements in the water much better than their river cousins.",
+  "en-reading-b4:p15": "Our school has started a \"quiet carriage\" on the morning bus. It was the idea of Ella, a student who said she could never revise on the way because of the noise. The back four rows are now reserved for those who want to read or simply sit in peace. Some students complained that it was unfair, since the bus is crowded already. After a month, however, the quiet seats are usually the first to be taken, and two other bus routes want to copy the idea.",
+  "en-reading-b4:p16": "Before refrigerators, people who wanted cold drinks in summer relied on ice cut from lakes in winter. In the nineteenth century this became a large business. Blocks were packed in sawdust, which kept the warmth out so well that some cargoes sailed from North America all the way to India. A good part of the ice melted on the journey, but enough survived to be sold at a profit. The trade collapsed once machines could make ice cheaply wherever it was needed.",
+  "en-reading-b4:p17": "I used to think that volunteering at the animal shelter would mean cuddling kittens. On my first Saturday I was handed a bucket and shown forty metres of dirty kennels. I nearly did not go back. What changed my mind was a nervous old dog called Max, who barked at everyone. I spent my breaks sitting near his door and reading, saying nothing to him. In the fifth week he came over and rested his head on my knee. I have not missed a Saturday since.",
+  "en-reading-b4:p18": "Many of us believe we are good at doing two things at once. We chat while doing homework, or glance at messages while watching a film. Psychologists point out that for tasks which need attention, the brain does not really do them together. It jumps from one to the other, and every jump takes a moment. The result is that both jobs take longer and contain more mistakes. Walking and talking is different, because walking has become automatic."
+ },
+ "questions": [
+  {
+   "id": "en-reading-b4-028",
+   "pid": "en-reading-b4:p10",
+   "q": "What actually builds a coral reef?",
+   "opts": [
+    "coloured rocks",
+    "underwater plants",
+    "large fish",
+    "small animals"
+   ]
+  },
+  {
+   "id": "en-reading-b4-029",
+   "pid": "en-reading-b4:p10",
+   "q": "Why is white coral \"starving\"?",
+   "opts": [
+    "Its skeleton has stopped growing in the dark.",
+    "It has lost the algae that provided food.",
+    "Fish have eaten its food supply.",
+    "It can no longer move to find prey."
+   ]
+  },
+  {
+   "id": "en-reading-b4-030",
+   "pid": "en-reading-b4:p10",
+   "q": "Which statement is true according to the text?",
+   "opts": [
+    "Algae live outside the reef only.",
+    "Reefs form within a few years.",
+    "White coral may still get better.",
+    "White coral is always dead."
+   ]
+  },
+  {
+   "id": "en-reading-b4-031",
+   "pid": "en-reading-b4:p11",
+   "q": "Why must the walker be fairly strong?",
+   "opts": [
+    "Bruno pulls hard at times.",
+    "The walks are in the mountains.",
+    "The gate is very heavy.",
+    "Bruno has to be carried."
+   ]
+  },
+  {
+   "id": "en-reading-b4-032",
+   "pid": "en-reading-b4:p11",
+   "q": "Who would be most suitable for the job?",
+   "opts": [
+    "an experienced adult who is only free at weekends",
+    "a 17-year-old who is free on weekday afternoons",
+    "a 15-year-old who has had three dogs",
+    "a student who has classes every afternoon"
+   ]
+  },
+  {
+   "id": "en-reading-b4-033",
+   "pid": "en-reading-b4:p11",
+   "q": "What will happen on the first two days?",
+   "opts": [
+    "The walker will not be paid.",
+    "The owners will come on the walks.",
+    "The walks will last longer.",
+    "Bruno will stay at home."
+   ]
+  },
+  {
+   "id": "en-reading-b4-034",
+   "pid": "en-reading-b4:p12",
+   "q": "How has the writer's opinion of the grandmother's way changed?",
+   "opts": [
+    "The writer has stopped thinking about it.",
+    "The writer now sees some sense in it.",
+    "The writer now finds it even sillier than before.",
+    "The writer believes it is better in every way."
+   ]
+  },
+  {
+   "id": "en-reading-b4-035",
+   "pid": "en-reading-b4:p12",
+   "q": "What happened first?",
+   "opts": [
+    "The writer understood the grandmother.",
+    "The writer's phone stopped working.",
+    "The writer missed the bus.",
+    "The writer learned to guess the time."
+   ]
+  },
+  {
+   "id": "en-reading-b4-036",
+   "pid": "en-reading-b4:p12",
+   "q": "Which of these did people in the village NOT use to tell the time?",
+   "opts": [
+    "the position of the stars",
+    "the sounds of cows",
+    "the length of shadows",
+    "the church bell"
+   ]
+  },
+  {
+   "id": "en-reading-b4-037",
+   "pid": "en-reading-b4:p13",
+   "q": "What is the best title for the text?",
+   "opts": [
+    "A noisy protest brings the town to a stop",
+    "The council refuses to listen",
+    "Facts that saved most of the trees",
+    "How to plant lime trees correctly"
+   ]
+  },
+  {
+   "id": "en-reading-b4-038",
+   "pid": "en-reading-b4:p13",
+   "q": "How did the pupils try to convince the council?",
+   "opts": [
+    "by collecting and presenting data",
+    "by asking their parents to complain",
+    "by sitting in the middle of the road",
+    "by writing songs about the trees"
+   ]
+  },
+  {
+   "id": "en-reading-b4-039",
+   "pid": "en-reading-b4:p13",
+   "q": "How many trees will be cut down?",
+   "opts": [
+    "eleven",
+    "five",
+    "none",
+    "sixteen"
+   ]
+  },
+  {
+   "id": "en-reading-b4-040",
+   "pid": "en-reading-b4:p14",
+   "q": "According to the text, why can it be an advantage not to grow eyes?",
+   "opts": [
+    "It makes the fish easier to recognise.",
+    "It protects the fish from the bright light.",
+    "It allows the fish to swim into rivers.",
+    "It saves energy where food is hard to find."
+   ]
+  },
+  {
+   "id": "en-reading-b4-041",
+   "pid": "en-reading-b4:p14",
+   "q": "How do cave fish find out what is around them?",
+   "opts": [
+    "by changing their colour",
+    "by following the river fish",
+    "by feeling movements in the water",
+    "by seeing in very weak light"
+   ]
+  },
+  {
+   "id": "en-reading-b4-042",
+   "pid": "en-reading-b4:p14",
+   "q": "The word \"scarce\" in the text means:",
+   "opts": [
+    "easy to see",
+    "dangerous to eat",
+    "difficult to find",
+    "rich in energy"
+   ]
+  },
+  {
+   "id": "en-reading-b4-043",
+   "pid": "en-reading-b4:p15",
+   "q": "Why did Ella suggest the quiet area?",
+   "opts": [
+    "She could not study because of the noise.",
+    "She wanted a seat near the driver.",
+    "She wanted fewer students on the bus.",
+    "She felt sick at the back of the bus."
+   ]
+  },
+  {
+   "id": "en-reading-b4-044",
+   "pid": "en-reading-b4:p15",
+   "q": "What does the fact that the quiet seats fill up first suggest?",
+   "opts": [
+    "Students are forced to sit there.",
+    "Many students have come to appreciate them.",
+    "The bus has only four rows.",
+    "Most of the other seats on the bus are broken."
+   ]
+  },
+  {
+   "id": "en-reading-b4-045",
+   "pid": "en-reading-b4:p15",
+   "q": "What was the complaint about the idea?",
+   "opts": [
+    "It cost the students extra money.",
+    "It was only for the oldest students.",
+    "It made the morning journey take much longer.",
+    "It was unfair on an already crowded bus."
+   ]
+  },
+  {
+   "id": "en-reading-b4-046",
+   "pid": "en-reading-b4:p16",
+   "q": "What was the sawdust used for?",
+   "opts": [
+    "to make the blocks of ice heavier",
+    "to give the ice a better taste",
+    "to clean the lakes in winter",
+    "to stop the ice from melting quickly"
+   ]
+  },
+  {
+   "id": "en-reading-b4-047",
+   "pid": "en-reading-b4:p16",
+   "q": "Which statement is true?",
+   "opts": [
+    "The ice was made by machines carried on the ships.",
+    "No ice ever reached India.",
+    "Some of the ice was lost on long voyages.",
+    "The ice was cut from lakes in summer."
+   ]
+  },
+  {
+   "id": "en-reading-b4-048",
+   "pid": "en-reading-b4:p16",
+   "q": "Why did the ice trade come to an end?",
+   "opts": [
+    "Machines began producing cheap ice.",
+    "The lakes stopped freezing in winter.",
+    "People no longer wanted to have cold drinks.",
+    "Sawdust became too expensive."
+   ]
+  },
+  {
+   "id": "en-reading-b4-049",
+   "pid": "en-reading-b4:p17",
+   "q": "What was the writer's first impression of the work?",
+   "opts": [
+    "It was dangerous because of the cats.",
+    "It was far less pleasant than expected.",
+    "It was exactly what the writer had hoped.",
+    "It was far too easy to be of any interest."
+   ]
+  },
+  {
+   "id": "en-reading-b4-050",
+   "pid": "en-reading-b4:p17",
+   "q": "What did Max do in the fifth week?",
+   "opts": [
+    "He followed the writer out of the shelter.",
+    "He came and laid his head on the writer.",
+    "He barked at the writer for the first time.",
+    "He was taken home by a new family."
+   ]
+  },
+  {
+   "id": "en-reading-b4-051",
+   "pid": "en-reading-b4:p17",
+   "q": "Why did sitting quietly probably help?",
+   "opts": [
+    "It kept the other dogs from barking.",
+    "It let the dog get used to the writer without pressure.",
+    "It taught the dog to understand the books.",
+    "It showed the dog how to behave while kennels were cleaned."
+   ]
+  },
+  {
+   "id": "en-reading-b4-052",
+   "pid": "en-reading-b4:p18",
+   "q": "What is the main message of the text?",
+   "opts": [
+    "Homework should never be done in a room with a television.",
+    "Going for a walk is the very best way to improve concentration.",
+    "Doing two demanding tasks at once is less efficient than it seems.",
+    "Psychologists cannot agree on how the brain works."
+   ]
+  },
+  {
+   "id": "en-reading-b4-053",
+   "pid": "en-reading-b4:p18",
+   "q": "Which pair of activities would probably be easiest to combine?",
+   "opts": [
+    "writing an essay and following a quiz show",
+    "learning vocabulary and reading the news",
+    "solving equations and answering messages",
+    "folding socks and listening to the radio"
+   ]
+  },
+  {
+   "id": "en-reading-b4-054",
+   "pid": "en-reading-b4:p18",
+   "q": "In \"It jumps from one to the other\", what does \"It\" refer to?",
+   "opts": [
+    "the message",
+    "the film",
+    "the homework",
+    "the brain"
+   ]
+  }
+ ]
+}

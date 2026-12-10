@@ -42,7 +42,8 @@
 <div class="wrap">
   <h1>{app.profile ? `Ahoj, ${app.profile.display_name || app.profile.username}!` : 'Ahoj!'}</h1>
   <InstallCard />
-  {#if pending}<div class="card" style="border-color:var(--warn)">⚠ {pending} výsledok(ov) čaká na odoslanie (si offline). Odošle sa po pripojení.</div>{/if}
+  {#if app.notice}<div class="card">ℹ️ {app.notice}</div>{/if}
+  {#if pending}<div class="card" style="border-color:var(--warn)">⚠ {pending} výsledok(ov) čaká na odoslanie. Odošle sa automaticky, keď bude internet.</div>{/if}
   {#if app.syncWarn}<div class="card" style="border-color:var(--warn)">⚠ Posledný výsledok sa nepodarilo odoslať. Odošle sa neskôr.</div>{/if}
   {#if attempts.length}
     <div class="card row sp">

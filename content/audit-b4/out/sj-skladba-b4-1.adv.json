@@ -1,0 +1,236 @@
+{
+ "sj-skladba-b4-001": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "„aby jazyk ... dokázal národnú kultúru“ je neobratné (text: jazyk mal ukázať, že tu žije národ s kultúrou); v texte hovorové „nebolo to len o gramatike“.",
+  "fix": "„aby jazyk žil v praxi a ukázal kultúru národa“; „nešlo len o gramatiku“."
+ },
+ "sj-skladba-b4-002": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b4-003": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b4-004": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b4-005": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b4-006": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b4-007": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b4-008": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b4-009": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b4-010": {
+  "v": "ambiguous",
+  "sev": 2,
+  "note": "Žiaci často rátajú aj „starý“ (potom 4, čo v ponuke nie je); kľúč 3 platí len pri chápaní „starý otec“ ako združeného pomenovania.",
+  "fix": "„Sused môjho kamaráta chová poštové holuby“ (3)."
+ },
+ "sj-skladba-b4-011": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b4-012": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b4-013": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b4-014": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b4-015": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b4-016": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b4-017": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b4-018": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b4-019": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b4-020": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b4-021": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b4-022": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b4-023": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b4-024": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b4-025": {
+  "v": "bad_stem",
+  "sev": 1,
+  "note": "„Ktoré z uvedených spoluhlások sú všetky mäkké?“ je neobratné.",
+  "fix": "„V ktorej skupine sú všetky spoluhlásky mäkké?“"
+ },
+ "sj-skladba-b4-026": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b4-027": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b4-028": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b4-029": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b4-030": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b4-031": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b4-032": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b4-033": {
+  "v": "hint",
+  "sev": 3,
+  "note": "Odpoveď je priamo v zadaní („prevažuje úvaha“ → „v úvahe“).",
+  "fix": "„Ako sa nazýva slohový útvar, v ktorom prevažuje autorovo premýšľanie o probléme?“ Možnosti: návod, úvaha, oznámenie, správa."
+ },
+ "sj-skladba-b4-034": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b4-035": {
+  "v": "bad_stem",
+  "sev": 2,
+  "note": "Gramatická chyba v zadaní: „má správne interpunkciu“.",
+  "fix": "„Ktoré súvetie má správnu interpunkciu?“"
+ },
+ "sj-skladba-b4-036": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b4-037": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b4-038": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ },
+ "sj-skladba-b4-039": {
+  "v": "ok",
+  "sev": 0,
+  "note": "",
+  "fix": ""
+ }
+}

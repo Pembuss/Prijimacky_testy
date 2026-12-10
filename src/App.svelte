@@ -25,6 +25,10 @@
     return () => removeEventListener('hashchange', f);
   });
 
+  function confirmLogout() {
+    if (window.confirm('Naozaj sa chceš odhlásiť? Na ďalšie prihlásenie budeš potrebovať meno a heslo.')) void logout();
+  }
+
   const parts = $derived(hash.replace(/^#\/?/, '').split('/'));
   const view = $derived(parts[0] || 'home');
   const testing = $derived(!!app.active && view !== 'attempt');
@@ -48,7 +52,7 @@
       <a href="#/plan">Plán</a>
       {#if isAdmin()}<a href="#/admin">Admin</a>{/if}
       <button class="lnk" onclick={cycleTheme} title="Vzhľad">{themeLabel(theme)}</button>
-      {#if configured}<button class="lnk" onclick={logout} title={app.profile?.username}>Odhlásiť</button>{/if}
+      {#if configured}<button class="lnk" onclick={confirmLogout} title={app.profile?.username}>Odhlásiť</button>{/if}
     </div>
   </div>
   {#if view === 'history'}

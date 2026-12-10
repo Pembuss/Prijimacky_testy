@@ -1,0 +1,267 @@
+{
+ "pack": "en-vocab-b4-1",
+ "cat": "en",
+ "passages": {},
+ "questions": [
+  {
+   "id": "en-vocab-b4-001",
+   "q": "Our teacher was ill, so the school had to ...... up with a new timetable.",
+   "opts": [
+    "make",
+    "come",
+    "take",
+    "catch"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-002",
+   "q": "A fire ...... out in the old warehouse during the night.",
+   "opts": [
+    "came",
+    "broke",
+    "set",
+    "went"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-003",
+   "q": "I have been ill for a week, and now I have to ...... up with my schoolwork.",
+   "opts": [
+    "end",
+    "keep out",
+    "catch",
+    "hold"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-004",
+   "q": "Some students decided to ...... up a chess club.",
+   "opts": [
+    "set",
+    "get",
+    "put",
+    "bring"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-005",
+   "q": "Could you ...... down the music? I am trying to study.",
+   "opts": [
+    "put",
+    "take",
+    "turn",
+    "break"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-006",
+   "q": "He was offered the job but decided to ...... it down.",
+   "opts": [
+    "let",
+    "put",
+    "turn",
+    "take"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-007",
+   "q": "He only bought that expensive bike to ...... off in front of his friends.",
+   "opts": [
+    "look",
+    "put",
+    "show",
+    "make"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-008",
+   "q": "At first Dad said no, but in the end he gave ...... and let us get a puppy.",
+   "opts": [
+    "away",
+    "in",
+    "up",
+    "out"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-009",
+   "q": "The firefighters managed to ...... the fire under control.",
+   "opts": [
+    "carry",
+    "bring",
+    "lead",
+    "hold on"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-010",
+   "q": "You have to ...... an effort if you want to improve.",
+   "opts": [
+    "make",
+    "have",
+    "do",
+    "take"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-011",
+   "q": "The new law will ...... into effect next January.",
+   "opts": [
+    "bring",
+    "come",
+    "fall",
+    "enter"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-012",
+   "q": "We need to ...... a solution to this problem quickly.",
+   "opts": [
+    "win",
+    "invent",
+    "meet",
+    "find"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-013",
+   "q": "The speaker ...... a very good point about recycling.",
+   "opts": [
+    "told",
+    "did",
+    "made",
+    "put"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-014",
+   "q": "Her words ...... me a lot of confidence.",
+   "opts": [
+    "made",
+    "gave",
+    "brought",
+    "did"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-015",
+   "q": "The museum has a large ...... of old coins. (COLLECT)",
+   "opts": [
+    "collective",
+    "collector",
+    "collection",
+    "collectable"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-016",
+   "q": "The instructions were so ...... that nobody could follow them. (CONFUSE)",
+   "opts": [
+    "confusingly",
+    "confusing",
+    "confused",
+    "confusion"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-017",
+   "q": "She sang ...... , and everyone clapped. (BEAUTY)",
+   "opts": [
+    "beautify",
+    "beautiful",
+    "beautifully",
+    "beauteous"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-018",
+   "q": "The ...... of the village shop upset many older people. (CLOSE)",
+   "opts": [
+    "closing down of it",
+    "closet",
+    "closeness",
+    "closure"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-019",
+   "q": "His ...... to listen caused many problems. (FAIL)",
+   "opts": [
+    "failure",
+    "failed",
+    "failingly",
+    "failing"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-020",
+   "q": "The two paintings look so ...... that I cannot tell them apart. (LIKE)",
+   "opts": [
+    "unlike",
+    "likely",
+    "alike",
+    "likeness"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-021",
+   "q": "Nobody expected the ...... of the old theatre to be so expensive. (REPAIR)",
+   "opts": [
+    "repairer",
+    "repairing",
+    "repairable",
+    "repaired"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-022",
+   "q": "Can you ...... me the difference between these two plants?",
+   "opts": [
+    "tell",
+    "say",
+    "speak",
+    "explain"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-023",
+   "q": "The hotel was very nice, and the ...... from the window was amazing.",
+   "opts": [
+    "sight",
+    "scenery",
+    "look",
+    "view"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-024",
+   "q": "I am looking for a part-time ...... for the summer.",
+   "opts": [
+    "employment",
+    "work",
+    "profession",
+    "job"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-025",
+   "q": "We had a lovely ...... to the castle last Saturday.",
+   "opts": [
+    "voyage",
+    "trip",
+    "travel",
+    "journeying"
+   ]
+  },
+  {
+   "id": "en-vocab-b4-026",
+   "q": "Please ...... me to post the letter tomorrow morning.",
+   "opts": [
+    "recall",
+    "memorise",
+    "remind",
+    "remember"
+   ]
+  }
+ ]
+}

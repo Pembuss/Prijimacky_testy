@@ -1,0 +1,275 @@
+{
+ "sj-skladba-b4-001": {
+  "ans": "d",
+  "how": "rule",
+  "src": "text",
+  "evidence": "z textu: aby jazyk žil v praxi a dokázal národnú kultúru",
+  "note": ""
+ },
+ "sj-skladba-b4-002": {
+  "ans": "d",
+  "how": "rule",
+  "src": "text",
+  "evidence": "z textu: Spisovný jazyk mal pre Slovákov aj národný význam.",
+  "note": ""
+ },
+ "sj-skladba-b4-003": {
+  "ans": "d",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "príslovkové určenie času",
+  "note": ""
+ },
+ "sj-skladba-b4-004": {
+  "ans": "a",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "súčasť prísudku",
+  "note": ""
+ },
+ "sj-skladba-b4-005": {
+  "ans": "c",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "Dom mojich rodičov stojí pri lese.",
+  "note": ""
+ },
+ "sj-skladba-b4-006": {
+  "ans": "d",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "Chlapec sa vrátil unavený.",
+  "note": ""
+ },
+ "sj-skladba-b4-007": {
+  "ans": "a",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "Zajtra pôjdeme na výlet.",
+  "note": ""
+ },
+ "sj-skladba-b4-008": {
+  "ans": "a",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "Môj otec je lekár.",
+  "note": ""
+ },
+ "sj-skladba-b4-009": {
+  "ans": "a",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "Prší už od rána.",
+  "note": ""
+ },
+ "sj-skladba-b4-010": {
+  "ans": "?",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "starý, môjho, kamaráta, poštové = 4 (nie je v ponuke); 3 len ak \"starý otec\" je združené pomenovanie; pri aj \"poštové holuby\" ako združenom 2.",
+  "note": "starý, môjho, kamaráta, poštové = 4 (nie je v ponuke); 3 len ak \"starý otec\" je združené pomenovanie; pri aj \"poštové holuby\" ako združenom 2."
+ },
+ "sj-skladba-b4-011": {
+  "ans": "c",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "tri",
+  "note": ""
+ },
+ "sj-skladba-b4-012": {
+  "ans": "c",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "dôvodový",
+  "note": ""
+ },
+ "sj-skladba-b4-013": {
+  "ans": "a",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "Buď prídeš, alebo zavoláš.",
+  "note": ""
+ },
+ "sj-skladba-b4-014": {
+  "ans": "c",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "dôsledkový",
+  "note": ""
+ },
+ "sj-skladba-b4-015": {
+  "ans": "d",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "predmetová",
+  "note": ""
+ },
+ "sj-skladba-b4-016": {
+  "ans": "a",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "podmetová",
+  "note": ""
+ },
+ "sj-skladba-b4-017": {
+  "ans": "d",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "prívlastková",
+  "note": ""
+ },
+ "sj-skladba-b4-018": {
+  "ans": "d",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "príslovková (prípustková)",
+  "note": ""
+ },
+ "sj-skladba-b4-019": {
+  "ans": "a",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "Mama povedala: „Obed je hotový.“",
+  "note": ""
+ },
+ "sj-skladba-b4-020": {
+  "ans": "b",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "Otec povedal, že príde neskoro.",
+  "note": ""
+ },
+ "sj-skladba-b4-021": {
+  "ans": "d",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "stúpavú",
+  "note": ""
+ },
+ "sj-skladba-b4-022": {
+  "ans": "d",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "obraz",
+  "note": ""
+ },
+ "sj-skladba-b4-023": {
+  "ans": "c",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "by sme mohli začať natierať",
+  "note": ""
+ },
+ "sj-skladba-b4-024": {
+  "ans": "c",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "viem",
+  "note": ""
+ },
+ "sj-skladba-b4-025": {
+  "ans": "c",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "š, č, ž",
+  "note": ""
+ },
+ "sj-skladba-b4-026": {
+  "ans": "b",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "ukrajinčina",
+  "note": ""
+ },
+ "sj-skladba-b4-027": {
+  "ans": "b",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "Neprišiel, pretože mal horúčku.",
+  "note": ""
+ },
+ "sj-skladba-b4-028": {
+  "ans": "d",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "prívlastková",
+  "note": ""
+ },
+ "sj-skladba-b4-029": {
+  "ans": "d",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "príslovková miestna",
+  "note": ""
+ },
+ "sj-skladba-b4-030": {
+  "ans": "a",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "Chlapec s batohom na chrbte kráčal k stanici.",
+  "note": ""
+ },
+ "sj-skladba-b4-031": {
+  "ans": "b",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "Nárečie je miestna podoba jazyka, odlišná od spisovnej.",
+  "note": ""
+ },
+ "sj-skladba-b4-032": {
+  "ans": "b",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "čas a miesto konania",
+  "note": ""
+ },
+ "sj-skladba-b4-033": {
+  "ans": "b",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "v úvahe",
+  "note": ""
+ },
+ "sj-skladba-b4-034": {
+  "ans": "c",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "stručné a vecné informovanie o udalosti",
+  "note": ""
+ },
+ "sj-skladba-b4-035": {
+  "ans": "c",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "Chcel prísť, ale ochorel.",
+  "note": ""
+ },
+ "sj-skladba-b4-036": {
+  "ans": "a",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "Babka, ako vždy, napiekla koláče, ktoré máme radi.",
+  "note": ""
+ },
+ "sj-skladba-b4-037": {
+  "ans": "a",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "Otec a syn opravujú plot.",
+  "note": ""
+ },
+ "sj-skladba-b4-038": {
+  "ans": "d",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "Bratislava, hlavné mesto Slovenska, leží na Dunaji.",
+  "note": ""
+ },
+ "sj-skladba-b4-039": {
+  "ans": "d",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "predmet",
+  "note": ""
+ }
+}

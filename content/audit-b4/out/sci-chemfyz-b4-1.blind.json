@@ -1,0 +1,275 @@
+{
+ "sci-chemfyz-b4-001": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "vyparovanie a kondenzácia",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-chemfyz-b4-002": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "Ako prikrytie pohára ovplyvňuje úbytok vody?",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-chemfyz-b4-003": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "približne 17 ml",
+  "note": ""
+ },
+ "sci-chemfyz-b4-004": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "friction",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-chemfyz-b4-005": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "Friction grows when the block presses harder on the surface.",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-chemfyz-b4-006": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "7.5 N",
+  "note": ""
+ },
+ "sci-chemfyz-b4-007": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "2,6 g/cm³",
+  "note": ""
+ },
+ "sci-chemfyz-b4-008": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "28.8 km/h",
+  "note": ""
+ },
+ "sci-chemfyz-b4-009": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "vo všetkých je rovnaký",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-chemfyz-b4-010": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "3 000 Pa",
+  "note": ""
+ },
+ "sci-chemfyz-b4-011": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "40 cm",
+  "note": ""
+ },
+ "sci-chemfyz-b4-012": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "300 W",
+  "note": ""
+ },
+ "sci-chemfyz-b4-013": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "0.5 A",
+  "note": ""
+ },
+ "sci-chemfyz-b4-014": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "Druhá bude svietiť približne rovnako ako predtým.",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-chemfyz-b4-015": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "70°",
+  "note": ""
+ },
+ "sci-chemfyz-b4-016": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "Svetlo sa na rozhraní vody a vzduchu láme.",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-chemfyz-b4-017": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "Sound needs a material to travel through.",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-chemfyz-b4-018": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "Kov sa pri zahriatí rozťahuje.",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-chemfyz-b4-019": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "12",
+  "note": ""
+ },
+ "sci-chemfyz-b4-020": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "katión s nábojom 2+",
+  "note": ""
+ },
+ "sci-chemfyz-b4-021": {
+  "ans": "d",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "the same number of outer-shell electrons",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-chemfyz-b4-022": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "7",
+  "note": ""
+ },
+ "sci-chemfyz-b4-023": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "2, 1, 2",
+  "note": ""
+ },
+ "sci-chemfyz-b4-024": {
+  "ans": "a",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "44 g",
+  "note": ""
+ },
+ "sci-chemfyz-b4-025": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "20 %",
+  "note": ""
+ },
+ "sci-chemfyz-b4-026": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "It is strongly acidic.",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-chemfyz-b4-027": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "Zakalí vápennú vodu.",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-chemfyz-b4-028": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "oxid siričitý",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-chemfyz-b4-029": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "chromatografiou",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-chemfyz-b4-030": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "sodík",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-chemfyz-b4-031": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "metán",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-chemfyz-b4-032": {
+  "ans": "d",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "9 kWh",
+  "note": ""
+ },
+ "sci-chemfyz-b4-033": {
+  "ans": "b",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "4 N doprava",
+  "note": ""
+ },
+ "sci-chemfyz-b4-034": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "84 000 J",
+  "note": ""
+ },
+ "sci-chemfyz-b4-035": {
+  "ans": "c",
+  "how": "computed",
+  "src": "node/text",
+  "evidence": "2 N",
+  "note": ""
+ },
+ "sci-chemfyz-b4-036": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "štyri pätiny",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-chemfyz-b4-037": {
+  "ans": "a",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "rozpustenie cukru vo vode",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-chemfyz-b4-038": {
+  "ans": "c",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "Their outer electron shell is full.",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ },
+ "sci-chemfyz-b4-039": {
+  "ans": "b",
+  "how": "knowledge",
+  "src": "vedomosti/text/vypocet",
+  "evidence": "pridanie ďalších závitov cievky",
+  "note": "iste ucivo ZS, bez vyhladavania"
+ }
+}

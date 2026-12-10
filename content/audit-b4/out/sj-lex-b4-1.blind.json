@@ -1,0 +1,282 @@
+{
+ "sj-lex-b4-001": {
+  "ans": "c",
+  "how": "rule",
+  "src": "text",
+  "evidence": "z textu: aby sa upokojil a včely nepodráždil",
+  "note": ""
+ },
+ "sj-lex-b4-002": {
+  "ans": "d",
+  "how": "rule",
+  "src": "text",
+  "evidence": "z textu: ukážu ti, v akej si nálade a aký si",
+  "note": ""
+ },
+ "sj-lex-b4-003": {
+  "ans": "d",
+  "how": "rule",
+  "src": "text",
+  "evidence": "z textu: vie sa poučiť z vlastnej skúsenosti",
+  "note": ""
+ },
+ "sj-lex-b4-004": {
+  "ans": "a",
+  "how": "rule",
+  "src": "text",
+  "evidence": "z textu: personifikácia",
+  "note": ""
+ },
+ "sj-lex-b4-005": {
+  "ans": "c",
+  "how": "rule",
+  "src": "text",
+  "evidence": "z textu: metafory",
+  "note": ""
+ },
+ "sj-lex-b4-006": {
+  "ans": "c",
+  "how": "rule",
+  "src": "text",
+  "evidence": "z textu: pokojné ráno, v ktorom sa život len začína",
+  "note": ""
+ },
+ "sj-lex-b4-007": {
+  "ans": "a",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "tajne niečo zamýšľať",
+  "note": ""
+ },
+ "sj-lex-b4-008": {
+  "ans": "d",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "vytiahnuť šidlo z vreca",
+  "note": "Slovníková podoba je skôr \"šidlo vyšlo z vreca / šidlo vo vreci neutajíš\"; \"vytiahnuť šidlo z vreca\" je neobvyklé, ostatné možnosti však jasne neplatia."
+ },
+ "sj-lex-b4-009": {
+  "ans": "a",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "rýchlo utiecť",
+  "note": ""
+ },
+ "sj-lex-b4-010": {
+  "ans": "a",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "nosiť drevo do lesa",
+  "note": ""
+ },
+ "sj-lex-b4-011": {
+  "ans": "d",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "Jablko nepadá ďaleko od stromu.",
+  "note": ""
+ },
+ "sj-lex-b4-012": {
+  "ans": "d",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "Nevšimneme si to, čo máme celkom blízko.",
+  "note": ""
+ },
+ "sj-lex-b4-013": {
+  "ans": "d",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "výrečný",
+  "note": ""
+ },
+ "sj-lex-b4-014": {
+  "ans": "d",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "vytrvalý",
+  "note": ""
+ },
+ "sj-lex-b4-015": {
+  "ans": "c",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "skromný – chamtivý",
+  "note": ""
+ },
+ "sj-lex-b4-016": {
+  "ans": "a",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "obšírny",
+  "note": ""
+ },
+ "sj-lex-b4-017": {
+  "ans": "d",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "pesimista",
+  "note": ""
+ },
+ "sj-lex-b4-018": {
+  "ans": "b",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "vyčistil sa",
+  "note": ""
+ },
+ "sj-lex-b4-019": {
+  "ans": "d",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "V lese stál los. – Vyhral na los.",
+  "note": ""
+ },
+ "sj-lex-b4-020": {
+  "ans": "a",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "Na píle sa zlomil zub.",
+  "note": ""
+ },
+ "sj-lex-b4-021": {
+  "ans": "d",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "koruna stromu",
+  "note": ""
+ },
+ "sj-lex-b4-022": {
+  "ans": "d",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "zatiaľ neoverený predpoklad",
+  "note": ""
+ },
+ "sj-lex-b4-023": {
+  "ans": "d",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "pleonazmus",
+  "note": ""
+ },
+ "sj-lex-b4-024": {
+  "ans": "d",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "zjemnené pomenovanie niečoho nepríjemného",
+  "note": ""
+ },
+ "sj-lex-b4-025": {
+  "ans": "b",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "namyslené a drzé",
+  "note": ""
+ },
+ "sj-lex-b4-026": {
+  "ans": "d",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "odstrániť",
+  "note": ""
+ },
+ "sj-lex-b4-027": {
+  "ans": "b",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "neuvádzajúci meno",
+  "note": ""
+ },
+ "sj-lex-b4-028": {
+  "ans": "b",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "skvieť sa",
+  "note": ""
+ },
+ "sj-lex-b4-029": {
+  "ans": "a",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "lučba",
+  "note": "lučba = chémia (zastarané); ostatné sú historizmy"
+ },
+ "sj-lex-b4-030": {
+  "ans": "d",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "švábka",
+  "note": ""
+ },
+ "sj-lex-b4-031": {
+  "ans": "b",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "záhrada",
+  "note": ""
+ },
+ "sj-lex-b4-032": {
+  "ans": "a",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "zemetrasenie",
+  "note": ""
+ },
+ "sj-lex-b4-033": {
+  "ans": "d",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "horieť",
+  "note": ""
+ },
+ "sj-lex-b4-034": {
+  "ans": "a",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "podhubie",
+  "note": ""
+ },
+ "sj-lex-b4-035": {
+  "ans": "c",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "Čedok, radar",
+  "note": ""
+ },
+ "sj-lex-b4-036": {
+  "ans": "d",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "životopis",
+  "note": ""
+ },
+ "sj-lex-b4-037": {
+  "ans": "b",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "reportáž",
+  "note": ""
+ },
+ "sj-lex-b4-038": {
+  "ans": "d",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "v administratívnom",
+  "note": ""
+ },
+ "sj-lex-b4-039": {
+  "ans": "a",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "odborné termíny a vecné vyjadrovanie",
+  "note": ""
+ },
+ "sj-lex-b4-040": {
+  "ans": "b",
+  "how": "rule",
+  "src": "PSP/KSSJ pravidlá",
+  "evidence": "opis pracovného postupu",
+  "note": ""
+ }
+}

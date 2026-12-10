@@ -1,0 +1,600 @@
+{
+ "pack": "civ-b4-1",
+ "passages": {
+  "civ-b4:p1": "Žiaci chcú na ročníkový výlet nazbierať peniaze. Predpokladajú, že autobus bude stáť 360 € a vstupy 6 € na osobu. Pôjde 30 žiakov. Na školskom jarmoku zarobili 150 € a od rodičovského združenia dostali príspevok 90 €. Zvyšok si rozdelia rovným dielom medzi sebou.",
+  "civ-b4:p2": "An online shop shows a pair of headphones at 70 % off and a red clock counting down: \"Only 3 minutes left!\" When Nina reloads the page, the clock starts at three minutes again. The shop asks her to pay by sending money to a private account, and its address differs from the well-known brand's website by one letter."
+ },
+ "questions": [
+  {
+   "id": "civ-b4-001",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 1,
+   "pid": "civ-b4:p1",
+   "q": "Koľko eur celkovo bude výlet stáť?",
+   "opts": [
+    "510 €",
+    "540 €",
+    "366 €",
+    "480 €"
+   ],
+   "correct": "b",
+   "why": "360 + 30 · 6 = 540 €."
+  },
+  {
+   "id": "civ-b4-002",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "civ-b4:p1",
+   "q": "Koľko zaplatí každý žiak zo svojho?",
+   "opts": [
+    "18 €",
+    "13 €",
+    "12 €",
+    "10 €"
+   ],
+   "correct": "d",
+   "why": "(540 − 150 − 90) : 30 = 10 €."
+  },
+  {
+   "id": "civ-b4-003",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 3,
+   "pid": "civ-b4:p1",
+   "q": "Ktorá z položiek rozpočtu výletu je nákladom, ktorý sa pri väčšom počte žiakov nezmení?",
+   "opts": [
+    "celkové náklady",
+    "vstupy spolu",
+    "príspevok žiakov spolu",
+    "cena autobusu"
+   ],
+   "correct": "d",
+   "why": "Autobus stojí rovnako bez ohľadu na počet účastníkov."
+  },
+  {
+   "id": "civ-b4-004",
+   "cat": "civ",
+   "lang": "en",
+   "diff": 1,
+   "pid": "civ-b4:p2",
+   "q": "What is the purpose of the countdown clock on this website?",
+   "opts": [
+    "to limit how long the page may be read",
+    "to show when the shop closes for the night",
+    "to measure how fast the page loads",
+    "to make the buyer act without thinking"
+   ],
+   "correct": "d",
+   "why": "False urgency is a typical trick of scam shops."
+  },
+  {
+   "id": "civ-b4-005",
+   "cat": "civ",
+   "lang": "en",
+   "diff": 2,
+   "pid": "civ-b4:p2",
+   "q": "Which detail suggests the site may only be imitating the real brand?",
+   "opts": [
+    "it can be reloaded",
+    "it sells headphones",
+    "it offers a price in a large font",
+    "its address differs by one letter"
+   ],
+   "correct": "d",
+   "why": "Look-alike addresses are used to deceive customers."
+  },
+  {
+   "id": "civ-b4-006",
+   "cat": "civ",
+   "lang": "en",
+   "diff": 1,
+   "pid": "civ-b4:p2",
+   "q": "What would be the most sensible thing for Nina to do?",
+   "opts": [
+    "send half of the money first as a test",
+    "share the offer with friends so they can buy too",
+    "not pay and check the brand's official website",
+    "pay quickly before the clock reaches zero"
+   ],
+   "correct": "c",
+   "why": "Verifying through the official source avoids the risk."
+  },
+  {
+   "id": "civ-b4-007",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý orgán v Slovenskej republike rozhoduje o súlade zákonov s Ústavou?",
+   "opts": [
+    "Generálna prokuratúra SR",
+    "Ústavný súd SR",
+    "Národná rada SR",
+    "Najvyšší súd SR"
+   ],
+   "correct": "b",
+   "why": "Ústavný súd je nezávislý súdny orgán ochrany ústavnosti."
+  },
+  {
+   "id": "civ-b4-008",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Aký je najnižší vek na to, aby občan SR mohol voliť do Národnej rady?",
+   "opts": [
+    "15 rokov",
+    "16 rokov",
+    "21 rokov",
+    "18 rokov"
+   ],
+   "correct": "d",
+   "why": "Aktívne volebné právo vzniká dovŕšením 18 rokov."
+  },
+  {
+   "id": "civ-b4-009",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Čo znamená, že voľby sú tajné?",
+   "opts": [
+    "Mená kandidátov vopred nikto nepozná.",
+    "Nikto nemá zistiť, ako volič hlasoval.",
+    "Voliť môžu iba pozvaní občania.",
+    "Výsledky volieb sa nezverejňujú."
+   ],
+   "correct": "b",
+   "why": "Volič upravuje hlasovací lístok osamote."
+  },
+  {
+   "id": "civ-b4-010",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktorá moc v štáte prijíma zákony?",
+   "opts": [
+    "kontrolná",
+    "súdna",
+    "výkonná",
+    "zákonodarná"
+   ],
+   "correct": "d",
+   "why": "V SR zákonodarnú moc vykonáva Národná rada."
+  },
+  {
+   "id": "civ-b4-011",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Čím sa republika líši od monarchie?",
+   "opts": [
+    "V republike neexistuje vláda.",
+    "Hlava štátu sa volí na určité obdobie.",
+    "V republike neplatí ústava.",
+    "Hlava štátu sa stáva dedením trónu."
+   ],
+   "correct": "b",
+   "why": "V monarchii sa funkcia hlavy štátu spravidla dedí."
+  },
+  {
+   "id": "civ-b4-012",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Kto stojí na čele obce na Slovensku?",
+   "opts": [
+    "prednosta okresného úradu",
+    "predseda samosprávneho kraja",
+    "starosta alebo primátor",
+    "poslanec Národnej rady"
+   ],
+   "correct": "c",
+   "why": "V meste je to primátor, v obci starosta."
+  },
+  {
+   "id": "civ-b4-013",
+   "cat": "civ",
+   "lang": "en",
+   "diff": 1,
+   "q": "Up to what age is a person a child according to the UN Convention on the Rights of the Child (unless adulthood is reached earlier by national law)?",
+   "opts": [
+    "15",
+    "21",
+    "18",
+    "16"
+   ],
+   "correct": "c",
+   "why": "The Convention defines a child as a human being below 18."
+  },
+  {
+   "id": "civ-b4-014",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá z funkcií rodiny sa napĺňa, keď rodičia učia dieťa pravidlám správania?",
+   "opts": [
+    "rekreačná",
+    "ekonomická",
+    "výchovná",
+    "biologická"
+   ],
+   "correct": "c",
+   "why": "Rodina odovzdáva deťom hodnoty a normy."
+  },
+  {
+   "id": "civ-b4-015",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Čo sa spravidla stane s cenou tovaru, keď dopyt rastie a ponuka sa nemení?",
+   "opts": [
+    "klesne na nulu",
+    "klesne",
+    "stúpne",
+    "ostane rovnaká"
+   ],
+   "correct": "c",
+   "why": "O rovnaké množstvo sa uchádza viac kupujúcich."
+  },
+  {
+   "id": "civ-b4-016",
+   "cat": "civ",
+   "lang": "en",
+   "diff": 2,
+   "q": "Money that a government mainly collects from people and companies to pay for public services is called:",
+   "opts": [
+    "taxes",
+    "dividends",
+    "loans",
+    "savings"
+   ],
+   "correct": "a",
+   "why": "Taxes finance schools, roads or health care."
+  },
+  {
+   "id": "civ-b4-017",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Kedy je štátny rozpočet deficitný?",
+   "opts": [
+    "keď štát nevyberá dane",
+    "keď sú výdavky vyššie ako príjmy",
+    "keď sa príjmy rovnajú výdavkom",
+    "keď sú príjmy vyššie ako výdavky"
+   ],
+   "correct": "b",
+   "why": "Deficit je schodok rozpočtu."
+  },
+  {
+   "id": "civ-b4-018",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ako najspoľahlivejšie overíme prekvapivú správu zo sociálnej siete?",
+   "opts": [
+    "pozrieme sa, koľko má zdieľaní",
+    "spýtame sa na názor v komentároch",
+    "posúdime, či má pútavý titulok",
+    "porovnáme ju s viacerými dôveryhodnými zdrojmi"
+   ],
+   "correct": "d",
+   "why": "Počet zdieľaní nehovorí nič o pravdivosti."
+  },
+  {
+   "id": "civ-b4-019",
+   "cat": "civ",
+   "lang": "en",
+   "diff": 3,
+   "q": "Which sentence expresses an opinion rather than a fact?",
+   "opts": [
+    "This is the most boring film ever made.",
+    "The film has three main characters.",
+    "The film lasts two hours and ten minutes.",
+    "The film was first shown in 2015."
+   ],
+   "correct": "a",
+   "why": "Whether a film is boring is a personal judgement."
+  },
+  {
+   "id": "civ-b4-020",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Čo je digitálna stopa?",
+   "opts": [
+    "rýchlosť internetového pripojenia",
+    "heslo uložené iba v hlave používateľa",
+    "údaje, ktoré po nás ostávajú na internete",
+    "odtlačok prsta na displeji telefónu"
+   ],
+   "correct": "c",
+   "why": "Tvoria ju príspevky, vyhľadávania aj údaje zbierané službami."
+  },
+  {
+   "id": "civ-b4-021",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Ktoré z hesiel je najodolnejšie proti uhádnutiu?",
+   "opts": [
+    "Peter2012",
+    "modry-Kamen7-lieta-Vlak",
+    "qwertz",
+    "heslo12345"
+   ],
+   "correct": "b",
+   "why": "Dlhé heslo z nesúvisiacich slov je ťažké uhádnuť."
+  },
+  {
+   "id": "civ-b4-022",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorý orgán Európskej únie volia občania priamo?",
+   "opts": [
+    "Európsku komisiu",
+    "Radu Európskej únie",
+    "Európsku centrálnu banku",
+    "Európsky parlament"
+   ],
+   "correct": "d",
+   "why": "Voľby do Európskeho parlamentu sa konajú každých päť rokov."
+  },
+  {
+   "id": "civ-b4-023",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktorá organizácia OSN sa zameriava na vzdelávanie, vedu a kultúru?",
+   "opts": [
+    "UNESCO",
+    "UNICEF",
+    "FAO",
+    "WHO"
+   ],
+   "correct": "a",
+   "why": "UNESCO okrem iného vedie zoznam svetového dedičstva."
+  },
+  {
+   "id": "civ-b4-024",
+   "cat": "civ",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which UN body has the main responsibility for international peace and security?",
+   "opts": [
+    "the General Assembly",
+    "the Security Council",
+    "the International Court",
+    "the World Health Assembly"
+   ],
+   "correct": "b",
+   "why": "The UN Charter gives this task to the Security Council."
+  },
+  {
+   "id": "civ-b4-025",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Čo si na Slovensku pripomíname 17. novembra?",
+   "opts": [
+    "Deň boja za slobodu a demokraciu",
+    "Vznik Slovenskej republiky",
+    "Deň Ústavy Slovenskej republiky",
+    "Výročie Slovenského národného povstania"
+   ],
+   "correct": "a",
+   "why": "Pripomína udalosti rokov 1939 a 1989."
+  },
+  {
+   "id": "civ-b4-026",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 1,
+   "q": "V ktorom roku sa skončila druhá svetová vojna?",
+   "opts": [
+    "1945",
+    "1918",
+    "1944",
+    "1948"
+   ],
+   "correct": "a",
+   "why": "V Európe v máji, v Ázii v septembri 1945."
+  },
+  {
+   "id": "civ-b4-027",
+   "cat": "civ",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which wall, which fell in 1989, had become a symbol of a divided Europe?",
+   "opts": [
+    "the Western Wall",
+    "the Berlin Wall",
+    "Hadrian's Wall",
+    "the Great Wall"
+   ],
+   "correct": "b",
+   "why": "It had divided Berlin since 1961."
+  },
+  {
+   "id": "civ-b4-028",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 1,
+   "q": "Kto objavil penicilín?",
+   "opts": [
+    "Alexander Fleming",
+    "Louis Pasteur",
+    "Robert Koch",
+    "Marie Curie-Skłodowska"
+   ],
+   "correct": "a",
+   "why": "Fleming si v roku 1928 všimol účinok plesne na baktérie."
+  },
+  {
+   "id": "civ-b4-029",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Prezident sa rozhodne zákon schválený Národnou radou nepodpísať a vráti ho s pripomienkami. Čo môže Národná rada urobiť?",
+   "opts": [
+    "nič, zákon týmto definitívne zaniká",
+    "dať ho prezidentovi podpísať nasilu súdom",
+    "poslať ho na schválenie Európskej komisii",
+    "znovu ho schváliť, a potom sa vyhlási aj bez jeho podpisu"
+   ],
+   "correct": "d",
+   "why": "Veto prezidenta môže parlament prelomiť opätovným schválením."
+  },
+  {
+   "id": "civ-b4-030",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Aké je funkčné obdobie prezidenta Slovenskej republiky?",
+   "opts": [
+    "5 rokov",
+    "7 rokov",
+    "4 roky",
+    "6 rokov"
+   ],
+   "correct": "a",
+   "why": "Prezidenta volia občania priamo na päť rokov."
+  },
+  {
+   "id": "civ-b4-031",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Kto na Slovensku vykonáva súdnu moc?",
+   "opts": [
+    "výbory Národnej rady",
+    "prokuratúra a polícia",
+    "nezávislé a nestranné súdy",
+    "ministerstvo spravodlivosti"
+   ],
+   "correct": "c",
+   "why": "Súdna moc patrí výlučne súdom."
+  },
+  {
+   "id": "civ-b4-032",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Obecné zastupiteľstvo prijme nariadenie, ktoré odporuje zákonu. Čo platí?",
+   "opts": [
+    "platí to, čo bolo prijaté neskôr",
+    "nariadenie nesmie byť v rozpore so zákonom",
+    "občan si môže vybrať, čo bude dodržiavať",
+    "v obci má prednosť nariadenie pred zákonom"
+   ],
+   "correct": "b",
+   "why": "Predpisy nižšej právnej sily musia byť v súlade s vyššími."
+  },
+  {
+   "id": "civ-b4-033",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Ktorý predpis má v právnom poriadku SR vyššiu silu než zákon?",
+   "opts": [
+    "vyhláška ministerstva",
+    "nariadenie vlády",
+    "ústava",
+    "všeobecne záväzné nariadenie obce"
+   ],
+   "correct": "c",
+   "why": "Zákony aj ostatné predpisy musia byť v súlade s ústavou."
+  },
+  {
+   "id": "civ-b4-034",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Peter si v bežnej kamennej predajni kúpil tričko bez chyby a doma zistil, že sa mu nepáči jeho farba. Čo platí?",
+   "opts": [
+    "predajca ho nie je zo zákona povinný vziať späť",
+    "predajca musí do 14 dní vrátiť peniaze",
+    "Peter ho môže reklamovať ako chybný výrobok",
+    "predajca musí tričko vymeniť do 30 dní"
+   ],
+   "correct": "a",
+   "why": "Zákonné odstúpenie bez udania dôvodu sa týka najmä nákupu na diaľku."
+  },
+  {
+   "id": "civ-b4-035",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Peter si požičal 500 € a po roku vrátil spolu 575 €. Aké percento z požičanej sumy zaplatil navyše?",
+   "opts": [
+    "7,5 %",
+    "15 %",
+    "75 %",
+    "13 %"
+   ],
+   "correct": "b",
+   "why": "75 : 500 = 0,15."
+  },
+  {
+   "id": "civ-b4-036",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 2,
+   "q": "Ktoré z uvedených práv patrí medzi politické práva?",
+   "opts": [
+    "právo voliť a byť volený",
+    "právo na primeranú mzdu",
+    "právo na ochranu zdravia",
+    "právo na bezplatné vzdelanie"
+   ],
+   "correct": "a",
+   "why": "Ostatné patria medzi sociálne a hospodárske práva."
+  },
+  {
+   "id": "civ-b4-037",
+   "cat": "civ",
+   "lang": "sk",
+   "diff": 3,
+   "q": "Čo v demokracii znamená ochrana menšiny?",
+   "opts": [
+    "menšina môže zrušiť každé rozhodnutie väčšiny",
+    "menšina nemusí dodržiavať platné zákony",
+    "väčšina nesmie svojím rozhodnutím zobrať menšine základné práva",
+    "väčšina a menšina vládnu striedavo po mesiaci"
+   ],
+   "correct": "c",
+   "why": "Vláda väčšiny je obmedzená základnými právami všetkých."
+  },
+  {
+   "id": "civ-b4-038",
+   "cat": "civ",
+   "lang": "en",
+   "diff": 2,
+   "q": "Which of these European countries is NOT a member of the European Union?",
+   "opts": [
+    "Norway",
+    "Portugal",
+    "Slovenia",
+    "Finland"
+   ],
+   "correct": "a",
+   "why": "Norway is not a member, although it cooperates closely with the EU."
+  },
+  {
+   "id": "civ-b4-039",
+   "cat": "civ",
+   "lang": "en",
+   "diff": 2,
+   "q": "A bakery earns 9,000 euros a month and its costs are 7,400 euros. What is its profit?",
+   "opts": [
+    "16,400 euros",
+    "7,400 euros",
+    "1,600 euros",
+    "2,600 euros"
+   ],
+   "correct": "c",
+   "why": "Profit is income minus costs."
+  }
+ ]
+}

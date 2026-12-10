@@ -1,0 +1,397 @@
+{
+ "pack": "sj-literatura-b4-1",
+ "cat": "sj",
+ "passages": {
+  "sj-literatura-b4:p1": "Na lúke spí ráno\npod perinou z rosy,\nvietor chodí bosý,\ntíško klope na okno.\n„Vstávajte, kvety,“ šepce im,\n„už slnko rozčesalo vlasy.“",
+  "sj-literatura-b4:p2": "JANKO (stojí pri dverách, potichu): Mama, ja som tú vázu nerozbil.\nMATKA (bez toho, aby zdvihla zrak od šitia): A kto potom? Mačka, ktorú nemáme?\n(Janko dlho mlčí. Potom vytiahne z vrecka črep a položí ho na stôl.)\nJANKO: Chcel som ju zalepiť, kým prídeš."
+ },
+ "questions": [
+  {
+   "id": "sj-literatura-b4-001",
+   "pid": "sj-literatura-b4:p1",
+   "q": "Ktorý prostriedok je v spojení „vietor chodí bosý“?",
+   "opts": [
+    "prirovnanie",
+    "anafora",
+    "personifikácia",
+    "hyperbola"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-002",
+   "pid": "sj-literatura-b4:p1",
+   "q": "Čo básnik myslí slovami „slnko rozčesalo vlasy“?",
+   "opts": [
+    "začal fúkať silný vietor",
+    "vyšli prvé slnečné lúče",
+    "zapadlo slnko za obzor",
+    "na lúke sa kosí tráva"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-003",
+   "pid": "sj-literatura-b4:p1",
+   "q": "O čom je báseň ako celok?",
+   "opts": [
+    "o prebúdzaní prírody ráno",
+    "o práci ľudí na poli",
+    "o nočnej búrke na lúke",
+    "o smútku za uplynulým letom"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-004",
+   "pid": "sj-literatura-b4:p2",
+   "q": "Na čo slúži text v zátvorkách v tejto ukážke?",
+   "opts": [
+    "uvádza repliky, ktoré postavy spievajú",
+    "vysvetľuje neznáme slová čitateľovi",
+    "zaznamenáva myšlienky autora o téme",
+    "opisuje konanie postáv a spôsob reči"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-005",
+   "pid": "sj-literatura-b4:p2",
+   "q": "Čo o Jankovi najlepšie vypovedá, že vytiahne črep z vrecka?",
+   "opts": [
+    "chce matku nahnevať",
+    "chce obviniť niekoho iného",
+    "rozhodol sa priznať pravdu",
+    "nevie, že váza je rozbitá"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-006",
+   "pid": "sj-literatura-b4:p2",
+   "q": "Aký tón má matkina otázka „Mačka, ktorú nemáme?“",
+   "opts": [
+    "prosebný",
+    "nadšený",
+    "ľahostajne vecný",
+    "ironický"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-007",
+   "pid": "sj-literatura-b4:p2",
+   "q": "Do ktorého literárneho druhu patrí ukážka s menami postáv a ich replikami?",
+   "opts": [
+    "do drámy",
+    "do epiky",
+    "do lyriky",
+    "do náučnej literatúry"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-008",
+   "q": "Ktorý spisovateľ je autorom románu Suchá ratolesť?",
+   "opts": [
+    "Svetozár Hurban Vajanský",
+    "Jozef Gregor Tajovský",
+    "Martin Kukučín",
+    "Janko Jesenský"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-009",
+   "q": "Kto je autorom románu Jozef Mak?",
+   "opts": [
+    "Dobroslav Chrobák",
+    "Jozef Cíger Hronský",
+    "Margita Figuli",
+    "Milo Urban"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-010",
+   "q": "Ktorý spisovateľ napísal román Živý bič o dedine počas prvej svetovej vojny?",
+   "opts": [
+    "Peter Jilemnický",
+    "Ladislav Nádaši-Jégé",
+    "Ján Hrušovský",
+    "Milo Urban"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-011",
+   "q": "Autorkou lyrizovanej prózy Tri gaštanové kone je:",
+   "opts": [
+    "Margita Figuli",
+    "Terézia Vansová",
+    "Hana Zelinová",
+    "Elena Maróthy-Šoltésová"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-012",
+   "q": "Kto napísal novelu Drak sa vracia?",
+   "opts": [
+    "František Švantner",
+    "Dobroslav Chrobák",
+    "Jozef Horák",
+    "Ľudo Ondrejov"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-013",
+   "q": "Kto je autorom románu Demokrati?",
+   "opts": [
+    "Gejza Vámoš",
+    "Janko Jesenský",
+    "Peter Jilemnický",
+    "Milo Urban"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-014",
+   "q": "Kto je autorom knihy pre mládež Hrdinský zápisník?",
+   "opts": [
+    "Mária Ďuríčková",
+    "Klára Jarunková",
+    "Eleonóra Gašparová",
+    "Krista Bendová"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-015",
+   "q": "Román Jediná od Kláry Jarunkovej je napísaný formou:",
+   "opts": [
+    "veršovanej skladby o jednom lete",
+    "divadelných dialógov bez rozprávača",
+    "rozprávania dospievajúceho dievčaťa v prvej osobe",
+    "listov, ktoré si píšu dvaja priatelia"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-016",
+   "q": "Kto napísal veselohru Dobrodružstvo pri obžinkoch?",
+   "opts": [
+    "Jozef Gregor Tajovský",
+    "Ján Chalupka",
+    "Ján Palárik",
+    "Jonáš Záborský"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-017",
+   "q": "Ktorý básnik napísal skladbu Ežo Vlkolinský?",
+   "opts": [
+    "Ján Botto",
+    "Andrej Sládkovič",
+    "Pavol Országh Hviezdoslav",
+    "Ivan Krasko"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-018",
+   "q": "Báseň Branko je dielom, ktoré napísal:",
+   "opts": [
+    "Mikuláš Dohnány",
+    "Viliam Pauliny-Tóth",
+    "Janko Matúška",
+    "Samo Chalupka"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-019",
+   "q": "Kto je autorom tragédie Hamlet?",
+   "opts": [
+    "William Shakespeare",
+    "Sofokles",
+    "Molière",
+    "Johann Wolfgang Goethe"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-020",
+   "q": "Ktorý francúzsky dramatik napísal komédiu Lakomec?",
+   "opts": [
+    "Molière",
+    "Victor Hugo",
+    "Alexandre Dumas",
+    "Jean Racine"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-021",
+   "q": "Kto napísal román Oliver Twist?",
+   "opts": [
+    "Walter Scott",
+    "Jack London",
+    "Mark Twain",
+    "Charles Dickens"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-022",
+   "q": "Ktorý spisovateľ je autorom Bielej veľryby (Moby Dick)?",
+   "opts": [
+    "Joseph Conrad",
+    "Herman Melville",
+    "Ernest Hemingway",
+    "Robert Louis Stevenson"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-023",
+   "q": "Kto stvoril postavu detektíva Sherlocka Holmesa?",
+   "opts": [
+    "Edgar Allan Poe",
+    "Agatha Christie",
+    "Gilbert Keith Chesterton",
+    "Arthur Conan Doyle"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-024",
+   "q": "Za autora gréckych bájok o zvieratách sa tradične pokladá:",
+   "opts": [
+    "Hérodotos",
+    "Homér",
+    "Sofokles",
+    "Ezop"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-025",
+   "q": "Krátke prozaické alebo veršované rozprávanie so zvieracími postavami a ponaučením je:",
+   "opts": [
+    "povesť",
+    "anekdota",
+    "bájka",
+    "mýtus"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-026",
+   "q": "Čím sa povesť líši od rozprávky?",
+   "opts": [
+    "Viaže sa na konkrétne miesto, osobu alebo udalosť.",
+    "Vždy sa končí svadbou a hostinou.",
+    "Vystupujú v nej iba hovoriace zvieratá.",
+    "Má vždy veršovanú formu s rýmom."
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-027",
+   "q": "Ako sa nazýva lyrická báseň, ktorá žartovne alebo posmešne kritizuje spoločenské nedostatky?",
+   "opts": [
+    "idyla",
+    "satira",
+    "sonet",
+    "hymna"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-028",
+   "q": "Dobrodružný román sa vyznačuje najmä:",
+   "opts": [
+    "úvahami básnika o vlastných pocitoch",
+    "zvieracími postavami a ponaučením",
+    "napínavým dejom a nebezpečnými situáciami",
+    "vecným výkladom vedeckých poznatkov"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-029",
+   "q": "„Vypil celý pohár.“ (myslí sa obsah pohára) Ide o:",
+   "opts": [
+    "personifikáciu",
+    "metonymiu",
+    "prirovnanie",
+    "metaforu"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-030",
+   "q": "„Čakal som na teba tisíc rokov!“ je príkladom:",
+   "opts": [
+    "irónie",
+    "metonymie",
+    "hyperboly",
+    "eufemizmu"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-031",
+   "q": "Ako sa nazýva opakovanie slova na konci jedného verša a na začiatku nasledujúceho?",
+   "opts": [
+    "epanastrofa",
+    "epifora",
+    "inverzia",
+    "anafora"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-032",
+   "q": "„Kde ste, moje mladé roky?“ Táto otázka, na ktorú sa neočakáva odpoveď, je:",
+   "opts": [
+    "rečnícka otázka",
+    "rečnícke oslovenie",
+    "rečnícke zvolanie",
+    "zisťovacia otázka"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-033",
+   "q": "Rýmová schéma, pri ktorej sa rýmuje prvý verš s tretím a druhý so štvrtým (abab), sa nazýva:",
+   "opts": [
+    "združený rým",
+    "obkročný rým",
+    "striedavý rým",
+    "prerývaný rým"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-034",
+   "q": "Rým so schémou abba nazývame:",
+   "opts": [
+    "združený",
+    "postupný",
+    "striedavý",
+    "obkročný"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-035",
+   "q": "Kto vo vzniku divadelnej inscenácie určuje celkové poňatie hry a vedie hercov?",
+   "opts": [
+    "inšpicient",
+    "dramaturg",
+    "scenárista",
+    "režisér"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-036",
+   "q": "Rozhovor postavy so sebou samou, počas ktorého prezrádza svoje myšlienky, je:",
+   "opts": [
+    "prológ",
+    "monológ",
+    "replika",
+    "dialóg"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-037",
+   "q": "Ktorý spisovateľ je autorom románu Bedári (Les Misérables)?",
+   "opts": [
+    "Victor Hugo",
+    "Honoré de Balzac",
+    "Émile Zola",
+    "Stendhal"
+   ]
+  },
+  {
+   "id": "sj-literatura-b4-038",
+   "q": "Ktorá časť deja nasleduje v klasickej výstavbe drámy po zápletke (kolízii) a pred obratom?",
+   "opts": [
+    "katastrofa",
+    "vyvrcholenie (kríza)",
+    "úvod (expozícia)",
+    "rozuzlenie"
+   ]
+  }
+ ]
+}
