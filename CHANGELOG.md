@@ -1,5 +1,10 @@
 # Zmeny
 
+## 1.10.0
+
+- **Záloha a obnovenie:** žiak si stiahne svoje testy a plán, administrátor údaje všetkých žiakov. Obnovenie doplní iba chýbajúce záznamy.
+- Databáza: spustiť `supabase/migration-1.10.0.sql` (bez nej administrátor neobnoví testy žiakov).
+
 ## 1.9.0
 
 - **Nový vzhľad:** tmavý ako predvolený, voliteľne „Reliéf“, svetlý alebo podľa zariadenia (Nastavenia).

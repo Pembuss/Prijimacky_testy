@@ -233,6 +233,7 @@
             <a href="#/admin"><Icon name="users" />Správa</a>
             <button onclick={xlsx}><Icon name="download" />Export Excel</button>
             <a href="#/tests"><Icon name="test" />Testy</a>
+            <a href="#/backup"><Icon name="download" />Záloha</a>
           </div>
         </div>
       </div>

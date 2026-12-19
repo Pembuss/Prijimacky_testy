@@ -12,6 +12,7 @@
   import Icon from './lib/Icon.svelte';
   import Help from './views/Help.svelte';
   import Settings from './views/Settings.svelte';
+  import Backup from './views/Backup.svelte';
   import Plan from './views/Plan.svelte';
   import Version from './lib/Version.svelte';
   import { applyTheme } from './lib/theme';
@@ -75,6 +76,8 @@
     <Help />
   {:else if view === 'settings'}
     <Settings />
+  {:else if view === 'backup'}
+    <Backup />
   {:else if view === 'history'}
     <History />
   {:else if view === 'plan'}

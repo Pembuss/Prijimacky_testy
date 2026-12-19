@@ -32,6 +32,12 @@
       <button class="btn alt sm" onclick={confirmLogout}>Odhlásiť sa</button>
     </div>
   {/if}
+  {#if configured}
+    <div class="card">
+      <h3 style="margin-top:0">Údaje</h3>
+      <a class="btn alt sm" href="#/backup">Záloha a obnovenie</a>
+    </div>
+  {/if}
   {#if !isStandalone()}
     <InstallCard />
     {#if !install.open}<div class="card"><button class="linkbtn" onclick={showInstall}>📲 Návod na inštaláciu na plochu</button></div>{/if}

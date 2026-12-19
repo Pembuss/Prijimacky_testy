@@ -1,13 +1,10 @@
 // Používateľský návod a časté otázky (webová verzia).
 // PRAVIDLO: pri každej novej verzii skontroluj texty, doplň CHANGES a zmeň HELP_VERSION na verziu z package.json
 // (zostavenie inak zlyhá – kontrola je vo vite.config.ts).
-export const HELP_VERSION = '1.9.0';
+export const HELP_VERSION = '1.10.0';
 
 export const CHANGES: string[] = [
-  'Nový vzhľad: tmavý ako predvolený, na výber aj „Reliéf“, svetlý alebo podľa zariadenia.',
-  'Spodná lišta a hore tlačidlá Späť, Pomocník a Nastavenia. Odhlásenie je v Nastaveniach.',
-  'Nové prehľady s kruhovými ukazovateľmi, týždennou aktivitou a grafmi s podrobnosťami po ťuknutí.',
-  'Plán sa dá uložiť a ukazuje týždenný cieľ a dni do prijímačiek.'
+  'Záloha údajov do súboru a doplnenie chýbajúcich testov zo zálohy (Nastavenia → Záloha a obnovenie).'
 ];
 
 type Section = { title: string; steps: string[]; who?: 'admin' | 'user' };
@@ -32,6 +29,12 @@ export const GUIDE: Section[] = [
     'Otázku si môžeš označiť ⚐ a vrátiť sa k nej cez „Prehľad“.',
     'Po vypršaní času sa test odovzdá sám. Test bez jedinej odpovede sa nezapočíta.',
     'Tréning je bez časového limitu: vyber oblasť alebo opakuj svoje chyby.'
+  ] },
+  { title: 'Záloha a obnovenie', steps: [
+    'Otvor ⚙ → „Záloha a obnovenie“. Žiak zálohuje svoje testy a plán, administrátor testy všetkých žiakov.',
+    'Obnovenie doplní iba to, čo na serveri chýba. Nič nezmaže ani neprepíše.',
+    'Účty a heslá sa neobnovujú. Zmazaný účet najprv vytvor s rovnakým prihlasovacím menom.',
+    'Na zálohu aj obnovu treba internet.'
   ] },
   { title: 'Bez internetu', steps: [
     'Po prvom prihlásení funguje appka aj offline: testy, história aj pokrok.',
@@ -59,6 +62,7 @@ export const FAQ: { q: string; a: string; who?: 'admin' | 'user' }[] = [
   { q: 'Test som robil bez internetu a rodič ho nevidí.', a: 'Pripoj sa na internet a otvor appku. Výsledok sa odošle do minúty.' },
   { q: 'Rodič nevidí plán dieťaťa?', a: 'Plán sa ukladá len v zariadení, kde bol nastavený.', who: 'admin' },
   { q: 'Môže si test vyskúšať aj administrátor?', a: 'Áno, cez „Testy“ v spodnej lište. Jeho výsledky sa nepočítajú do prehľadu detí.', who: 'admin' },
+  { q: 'Môžem si obnoviť omylom vymazaný test?', a: 'Áno, ak je v zálohe vytvorenej pred vymazaním. Otvor ⚙ → „Záloha a obnovenie“.' },
   { q: 'Našiel som chybu v otázke.', a: 'Pri vyhodnotení testu ťukni na „Nahlásiť chybu v otázke“. Nahlásenie dostane administrátor.' }
 ];
 
@@ -101,6 +105,7 @@ export const PRIVACY: { title: string; items: string[] }[] = [
   ] },
   { title: 'Kto údaje vidí a ako ich zmazať', items: [
     'Žiak vidí svoje testy, administrátor testy všetkých žiakov.',
-    'Administrátor môže vymazať jednotlivý test alebo celý účet aj so všetkými testami.'
+    'Administrátor môže vymazať jednotlivý test alebo celý účet aj so všetkými testami.',
+    'Záloha je nešifrovaný súbor, ktorý si vytvoríš sám. Vymazanie zo servera sa na už stiahnuté súbory nevzťahuje.'
   ] }
 ];
