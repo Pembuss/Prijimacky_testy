@@ -1,7 +1,9 @@
 <script lang="ts">
   import { buildIcs } from '../lib/export';
-  const KEY = 'pm_plan';
-  const saved = (() => { try { return JSON.parse(localStorage.getItem(KEY) || '{}'); } catch { return {}; } })();
+  import { loadPlan, planKey } from '../lib/dash';
+  import { userKey } from '../lib/state.svelte';
+  const saved = loadPlan(userKey());
+  let savedMsg = $state(false);
   let days = $state<number[]>(saved.days ?? [0, 2, 4]);
   let time = $state<string>(saved.time ?? '16:00');
   let minutes = $state<number>(saved.minutes ?? 30);
@@ -11,8 +13,13 @@
   const toggle = (d: number) => (days = days.includes(d) ? days.filter((x) => x !== d) : [...days, d].sort());
   const weekly = $derived(days.length * minutes);
 
+  $effect(() => { void [days, time, minutes, until, alarm]; savedMsg = false; });
+  function save() {
+    localStorage.setItem(planKey(userKey()), JSON.stringify({ days, time, minutes, until, alarm, at: Date.now() }));
+    savedMsg = true;
+  }
   function download() {
-    localStorage.setItem(KEY, JSON.stringify({ days, time, minutes, until, alarm }));
+    save();
     const ics = buildIcs({ days, time, minutes, until: until || undefined, title: 'Prijímačky – učenie', alarmMin: alarm });
     const url = URL.createObjectURL(new Blob([ics], { type: 'text/calendar;charset=utf-8' }));
     const a = document.createElement('a');
@@ -35,10 +42,13 @@
     <label for="u">Do dátumu (napr. deň prijímačiek, voliteľné)</label>
     <input id="u" type="date" bind:value={until} style="width:100%;padding:11px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--text)" />
     <p class="muted small">Spolu {weekly} min týždenne{weekly >= 120 ? '' : ' (odporúčanie: aspoň 2 hodiny týždenne)'}.</p>
-    <button class="btn" disabled={!days.length} onclick={download}>📅 Stiahnuť pripomienky (.ics)</button>
+    <div class="row">
+      <button class="btn" disabled={!days.length} onclick={save}>Uložiť plán</button>
+      <button class="btn alt" disabled={!days.length} onclick={download}>📅 Stiahnuť pripomienky (.ics)</button>
+    </div>
+    {#if savedMsg}<div class="okmsg">✓ Plán je uložený v tomto zariadení.</div>{/if}
   </div>
   <div class="card muted small">
     <b>Tip na týždeň:</b> jeden 60-minútový test v týždni, dvakrát tréning slabej oblasti a jedno opakovanie chýb.
   </div>
-  <a href="#/">← Späť</a>
 </div>

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Bubble from './Bubble.svelte';
   import { app } from './state.svelte';
   import { coverage, daily, dayTests } from './stats';
   import type { Day } from './stats';
@@ -61,7 +62,8 @@
   </div>
   {#if !sel}<p class="small muted" style="margin:6px 0 0">Ťukni na stĺpec pre detail dňa.</p>
   {:else}
-    <h3 style="margin:12px 0 4px">{new Date(sel.key + 'T12:00').toLocaleDateString('sk-SK', { weekday: 'long', day: 'numeric', month: 'numeric', year: 'numeric' })}</h3>
+  <div class="anchor"><Bubble onclose={() => (picked = '')} style="left:0; right:0; top:4px; margin:0 auto; width:min(380px, 100%); max-width:100%">
+    <h3 style="margin:0 0 4px">{new Date(sel.key + 'T12:00').toLocaleDateString('sk-SK', { weekday: 'long', day: 'numeric', month: 'numeric', year: 'numeric' })}</h3>
     {#if !tests.length}<p class="small muted" style="margin:0">V tento deň sa netestovalo.</p>
     {:else}
       <p class="small" style="margin:0 0 6px">Testov: <b>{tests.length}</b> · správne <b>{sel.ok}</b> · nesprávne <b>{sel.bad}</b> · bez odpovede <b>{sel.none}</b> · úspešnosť <b>{rate(sel.ok, sel.bad)}</b> · čas <b>{fmtTime(sel.sec)}</b></p>
@@ -78,6 +80,7 @@
         </table>
       </div>
     {/if}
+  </Bubble></div>
   {/if}
 </div>
 
@@ -93,6 +96,7 @@
 </div>
 
 <style>
+  .anchor { position: relative; }
   .ranges { display: flex; gap: 4px; }
   .ranges button { border: 1px solid var(--line); background: var(--card); color: inherit; border-radius: 99px; padding: 4px 10px; cursor: pointer; font-size: .85rem; }
   .ranges button.on { background: var(--navy2); border-color: var(--navy2); color: #fff; }

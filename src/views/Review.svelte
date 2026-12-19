@@ -1,6 +1,6 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { app } from '../lib/state.svelte';
+  import { app, isAdmin } from '../lib/state.svelte';
   import { getAttempt, reportQuestion } from '../lib/api';
   import { fmtDate, fmtTime, isCorrect } from '../lib/test';
   import { CAT_NAMES, CAT_ORDER, KIND_NAMES } from '../lib/types';
@@ -11,6 +11,8 @@
   let err = $state('');
   let only = $state<'all' | 'wrong'>('all');
   const a = $derived(given ?? loaded);
+  // admin si pozerá test dieťaťa
+  const other = $derived(!!a?.user_id && !!app.profile && a.user_id !== app.profile.id);
   onMount(async () => {
     if (!given && id) {
       try { loaded = await getAttempt(id); } catch { err = 'Tento test sa nepodarilo načítať. Mohol byť vymazaný, alebo ešte nie je uložený v tomto zariadení.'; }
@@ -86,7 +88,7 @@
             <div class="qtext" style="margin-top:8px">{r.q.q}</div>
             {#each r.it.order as orig, k}
               <div class="opt" style="cursor:default" class:right={orig === r.q.a} class:wrong={r.ans === k && orig !== r.q.a}>
-                <span class="l">{L[k]})</span><span>{r.q.opts[orig]}{#if r.ans === k} <b>← tvoja odpoveď</b>{/if}{#if orig === r.q.a} ✓{/if}</span>
+                <span class="l">{L[k]})</span><span>{r.q.opts[orig]}{#if r.ans === k} <b>← {other ? 'odpoveď dieťaťa' : 'tvoja odpoveď'}</b>{/if}{#if orig === r.q.a} ✓{/if}</span>
               </div>
             {/each}
             <div class="explain">💡 {r.q.why}</div>
@@ -104,6 +106,6 @@
     {:else}
       <div class="card muted">Detail otázok nie je k dispozícii.</div>
     {/if}
-    <div class="row no-print"><a class="btn" href="#/">Ďalší test</a><button class="btn alt" onclick={() => window.print()}>🖨️ Tlačiť / uložiť ako PDF</button>{#if !fresh}<button class="btn alt" onclick={() => history.back()}>← Späť</button>{/if}</div>
+    <div class="row no-print">{#if !other}<a class="btn" href={isAdmin() ? '#/tests' : '#/'}>Ďalší test</a>{/if}<button class="btn alt" onclick={() => window.print()}>🖨️ Tlačiť / uložiť ako PDF</button>{#if !fresh}<button class="btn alt" onclick={() => history.back()}>← Späť</button>{/if}</div>
   {/if}
 </div>

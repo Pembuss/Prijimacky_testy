@@ -4,6 +4,8 @@ import { readFileSync, writeFileSync } from 'node:fs';
 
 const pkg = JSON.parse(readFileSync('./package.json', 'utf8'));
 const BUILD = new Date().toISOString();
+// návod v aplikácii sa musí aktualizovať s každou verziou
+if (!readFileSync('./src/lib/help.ts', 'utf8').includes(`HELP_VERSION = '${pkg.version}'`)) throw new Error(`src/lib/help.ts nie je aktualizovaný pre verziu ${pkg.version}`);
 const versionFile = {
   name: 'version-file',
   generateBundle() {

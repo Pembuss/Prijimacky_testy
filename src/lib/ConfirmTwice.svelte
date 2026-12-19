@@ -10,6 +10,9 @@
   });
 </script>
 
+<!-- prechod na inú obrazovku (aj tlačidlom Späť) otázku zruší -->
+<svelte:window onhashchange={() => dialog.ask && answer(false)} />
+
 {#if dialog.ask}
   {@const a = dialog.ask}
   <div class="overlay" role="presentation" style="z-index:60" onclick={(e) => { if (e.target === e.currentTarget) answer(false); }}>

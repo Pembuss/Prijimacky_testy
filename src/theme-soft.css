@@ -1,0 +1,98 @@
+/* Voliteľná téma „Reliéf“: svetlosivé mäkké plochy, vystúpené a zapustené prvky, modré zvýraznenie. */
+:root[data-theme='soft'] {
+  --bg: #e6e5e2; --card: #e9e8e5; --text: #141416; --muted: #5f5f66; --line: #d2d1cd; --soft: #e2e1de; --soft2: #e0dfdc; --sel: #dcdbd8; --info: #dfe6ef;
+  --track: #dddcd8; --hover: #dedcd8; --pill: #e2e1de; --done: #c3c3c7; --fullbg: #ece7dc; --navy: #3f3f46; --navy2: #6f6f77; --gold: #c8821e; --accent: #1b66c9;
+  --ok: #1e8a4c; --okbg: #d8eadd; --bad: #c2332f; --badbg: #f0dad8; --warn: #9a5b0a; --s-ok: #1f6fd6; --s-bad: #d9772f; --s-none: #a3a3a8;
+  --card1: #ecebe8; --card2: #e7e6e3; --hero1: #efeeeb; --hero2: #e4e3e0; --bar: rgba(232,231,228,.94); --glow1: transparent; --glow2: transparent;
+  --ring1: #1253ad; --ring2: #1f6fd6; --ring3: #4a94ee; --ring-warm1: #6f6f76; --ring-warm2: #8e8e94; --ring-warm3: #b2b2b7;
+  --bar1: #1253ad; --bar2: #3c8ae8;
+  /* úrovne tieňov: vystúpené (1 nízko, 2 karta) a zapustené */
+  --up1: -3px -3px 7px rgba(255,255,255,.9), 3px 4px 8px rgba(80,76,68,.22);
+  --up2: -6px -6px 14px rgba(255,255,255,.85), 7px 9px 18px rgba(80,76,68,.24), inset 1px 1px 0 rgba(255,255,255,.8);
+  --in: inset 2px 3px 6px rgba(80,76,68,.24), inset -2px -2px 5px rgba(255,255,255,.95);
+  --shadow: var(--up2);
+  color-scheme: light;
+}
+:root[data-theme='soft'] body::before { display: none; }
+
+/* karty, lišty, okná */
+:root[data-theme='soft'] .card { border: 0; border-radius: 22px; }
+:root[data-theme='soft'] .modal { border-radius: 24px; box-shadow: var(--up2); }
+:root[data-theme='soft'] .overlay { background: rgba(60,58,52,.35); }
+:root[data-theme='soft'] .topbar { border-bottom: 1px solid var(--line); box-shadow: 0 4px 12px rgba(80,76,68,.14); }
+:root[data-theme='soft'] .bottombar { border-top: 1px solid #f7f6f4; box-shadow: 0 -4px 14px rgba(80,76,68,.16); padding-top: 8px; }
+:root[data-theme='soft'] .topbar .ic { border-radius: 50%; box-shadow: var(--up1); background: var(--card); margin-left: 6px; }
+:root[data-theme='soft'] .topbar .ic:disabled { box-shadow: none; }
+:root[data-theme='soft'] .topbar .ic[aria-current], :root[data-theme='soft'] .topbar .ic:active:not(:disabled) { box-shadow: var(--in); color: var(--accent); }
+:root[data-theme='soft'] .bottombar > * { border-radius: 16px; }
+:root[data-theme='soft'] .bottombar > [aria-current] { background: var(--sel); box-shadow: var(--in); color: var(--accent); }
+
+/* tlačidlá: predvolené / hover / stlačené / neaktívne */
+:root[data-theme='soft'] .btn { border-radius: 999px; color: #101012; background: linear-gradient(180deg, #adadb2, #939399); box-shadow: var(--up1), inset 0 1px 0 rgba(255,255,255,.45); font-weight: 600; }
+:root[data-theme='soft'] .btn:hover:not(:disabled) { filter: brightness(.95); }
+:root[data-theme='soft'] .btn:active:not(:disabled) { background: var(--card); box-shadow: var(--in); filter: none; }
+:root[data-theme='soft'] .btn.alt { background: linear-gradient(180deg, #edecea, #e3e2df); color: #141416; border: 0; box-shadow: var(--up1); }
+:root[data-theme='soft'] .btn.alt:active:not(:disabled) { box-shadow: var(--in); }
+:root[data-theme='soft'] .btn.danger { background: linear-gradient(180deg, #cf4a45, #b42f2b); color: #fff; }
+:root[data-theme='soft'] .btn:disabled { opacity: .55; box-shadow: none; }
+:root[data-theme='soft'] .linkbtn { color: var(--accent); }
+
+/* vstupy: zapustená pilulka s vystúpeným rámom */
+:root[data-theme='soft'] input[type=text], :root[data-theme='soft'] input[type=password], :root[data-theme='soft'] input[type=date], :root[data-theme='soft'] input[type=time], :root[data-theme='soft'] select, :root[data-theme='soft'] textarea {
+  border: 1.5px solid #f4f3f1 !important; border-radius: 999px !important; background: var(--card) !important; color: var(--text) !important; box-shadow: var(--in), 0 0 0 4px var(--card), 0 3px 8px 3px rgba(80,76,68,.18); padding-left: 16px !important; }
+:root[data-theme='soft'] textarea { border-radius: 18px !important; }
+:root[data-theme='soft'] input, :root[data-theme='soft'] select { margin-bottom: 4px; }
+/* zameranie je vždy viditeľné */
+:root[data-theme='soft'] :is(a, button, input, select, textarea, summary):focus-visible { outline: 2px solid #1f6fd6; outline-offset: 3px; }
+
+/* prepínač namiesto zaškrtávacieho políčka */
+:root[data-theme='soft'] input[type=checkbox] { appearance: none; flex: none; width: 52px !important; height: 30px; margin: 0; border-radius: 99px; background: var(--card); box-shadow: var(--in); position: relative; cursor: pointer; }
+:root[data-theme='soft'] input[type=checkbox]::after { content: ''; position: absolute; top: 3px; left: 3px; width: 24px; height: 24px; border-radius: 50%; background: #ecebe8; box-shadow: var(--up1); transition: left .15s; }
+:root[data-theme='soft'] input[type=checkbox]:checked { background: #95959b; }
+:root[data-theme='soft'] input[type=checkbox]:checked::after { left: 25px; content: '✓'; display: grid; place-items: center; font-weight: 800; color: #141416; }
+:root[data-theme='soft'] input[type=checkbox]:disabled { opacity: .5; box-shadow: none; border: 1px solid var(--line); }
+
+/* prepínacie záložky a dlaždice */
+:root[data-theme='soft'] .tabs button, :root[data-theme='soft'] .ranges button { border: 0; background: var(--card); box-shadow: var(--up1); color: var(--text); }
+:root[data-theme='soft'] .tabs button.on, :root[data-theme='soft'] .ranges button.on { background: #a5a5aa; box-shadow: var(--in); }
+:root[data-theme='soft'] .mode { border: 0; border-radius: 20px; box-shadow: var(--up1); }
+:root[data-theme='soft'] .mode.full { border: 1.5px solid var(--gold); }
+:root[data-theme='soft'] .mode:active, :root[data-theme='soft'] .mode.current { box-shadow: var(--in); }
+:root[data-theme='soft'] .shortcuts > * { border: 0; border-radius: 18px; background: var(--card); box-shadow: var(--up1); }
+:root[data-theme='soft'] .shortcuts > :active:not(:disabled) { box-shadow: var(--in); }
+:root[data-theme='soft'] .shortcuts > :disabled { box-shadow: none; border: 1px solid var(--line); }
+:root[data-theme='soft'] .shortcuts svg { color: var(--navy2); }
+:root[data-theme='soft'] .pill { box-shadow: var(--up1); }
+
+/* odpovede a prehľad otázok */
+:root[data-theme='soft'] .opt, :root[data-theme='soft'] .nav button { border: 2px solid transparent; box-shadow: var(--up1); background: var(--card); color: var(--text); }
+:root[data-theme='soft'] .nav button { border-width: 1.5px; border-radius: 12px; }
+:root[data-theme='soft'] .opt { border-radius: 18px; }
+:root[data-theme='soft'] .opt.sel { border-color: #1f6fd6; background: var(--sel); box-shadow: var(--in); }
+:root[data-theme='soft'] .opt.right, :root[data-theme='soft'] .nav button.right { border-color: var(--ok); background: var(--okbg); }
+:root[data-theme='soft'] .opt.wrong, :root[data-theme='soft'] .nav button.wrong { border-color: var(--bad); background: var(--badbg); }
+:root[data-theme='soft'] .nav button.done { background: var(--done); box-shadow: var(--in); }
+:root[data-theme='soft'] .passage, :root[data-theme='soft'] .explain { box-shadow: var(--in); border-radius: 16px; }
+:root[data-theme='soft'] .testbar { box-shadow: 0 4px 12px rgba(80,76,68,.16); }
+
+/* ukazovatele: zapustená drážka, modrá výplň */
+:root[data-theme='soft'] .bar { height: 12px; box-shadow: var(--in); padding: 2px; }
+:root[data-theme='soft'] .ring { border-radius: 50%; box-shadow: var(--up1); }
+:root[data-theme='soft'] .ring .val { filter: none; }
+:root[data-theme='soft'] .ring .track { stroke: #d6d5d1; }
+:root[data-theme='soft'] .bars .slot { width: 12px; box-shadow: var(--in); }
+:root[data-theme='soft'] .bars i { box-shadow: none; }
+
+/* riadky zoznamu s guľôčkou */
+:root[data-theme='soft'] .event { padding: 10px 0; border-bottom: 1px solid var(--line); }
+:root[data-theme='soft'] .event .d { box-shadow: var(--up1); background: var(--card); }
+:root[data-theme='soft'] .event .dot { width: 16px; height: 16px; box-shadow: var(--up1); border: 3px solid var(--card); }
+:root[data-theme='soft'] .badge { border: 0; box-shadow: var(--up1); border-radius: 18px; }
+:root[data-theme='soft'] .badge.off { box-shadow: none; border: 1px solid var(--line); }
+:root[data-theme='soft'] details.card[open] summary { color: var(--accent); }
+
+/* oznámenie (toast) s fajkou v krúžku */
+:root[data-theme='soft'] .card.okmsg { display: flex; justify-content: space-between; align-items: center; gap: 12px; color: var(--text); }
+:root[data-theme='soft'] .card.okmsg::after { content: '✓'; flex: none; width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; box-shadow: var(--up1), inset 0 0 0 1.5px #f4f3f1; font-weight: 800; }
+
+@media print { :root[data-theme='soft'] { --card: #fff; --card1: #fff; --card2: #fff; --hero1: #fff; --hero2: #fff; --bg: #fff; --shadow: none; } }

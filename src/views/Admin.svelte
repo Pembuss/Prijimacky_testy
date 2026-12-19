@@ -7,16 +7,29 @@
   import type { Attempt, Cat, Profile } from '../lib/types';
   import Progress from '../lib/Progress.svelte';
   import Invite from '../lib/Invite.svelte';
+  import Hero from '../lib/Hero.svelte';
+  import Ring from '../lib/Ring.svelte';
+  import Spark from '../lib/Spark.svelte';
+  import WeekBars from '../lib/WeekBars.svelte';
+  import Recent from '../lib/Recent.svelte';
+  import Categories from '../lib/Categories.svelte';
+  import Icon from '../lib/Icon.svelte';
+  import { average, fmtMin, pctOf, plural, weekSec } from '../lib/dash';
+  import { untrack } from 'svelte';
   import { confirmTwice } from '../lib/confirm.svelte';
 
-  let tab = $state<'progress' | 'users' | 'questions'>('progress');
+  // initial: prehľad detí alebo správa; child: detail jedného dieťaťa (#/child/<id>)
+  let { initial = 'progress', child = '' }: { initial?: 'progress' | 'users'; child?: string } = $props();
+  let tab = $state<'progress' | 'users' | 'questions'>(untrack(() => initial));
+  // prechod Prehľad ↔ Správa v spodnej lište nevytvára komponent nanovo
+  $effect(() => { tab = initial; });
   let reports = $state<api.Report[]>([]);
   let stats = $state<api.QStat[]>([]);
   let qLoaded = $state(false);
   let users = $state<Profile[]>([]);
   let attempts = $state<Attempt[]>([]);
   let loading = $state(true);
-  let sel = $state<string>('');
+  const sel = $derived(child);
   let msg = $state('');
   let err = $state('');
   let nu = $state({ username: '', display_name: '', password: '' });
@@ -34,14 +47,22 @@
     const all = attempts.filter((a) => a.user_id === u.id);
     const at = all.filter((a) => !a.excluded); // štatistika bez vyradených testov
     const totalSec = at.reduce((s, a) => s + (a.duration_sec || 0), 0);
-    const avg = at.length ? Math.round(at.reduce((s, a) => s + (a.score / a.max_score) * 100, 0) / at.length) : null;
+    const avg = average(at);
     const counts: Record<number, number> = {};
     at.forEach((a) => (counts[a.mode] = (counts[a.mode] ?? 0) + 1));
     const cats: Partial<Record<Cat, [number, number]>> = {};
     at.forEach((a) => Object.entries(a.cat_scores ?? {}).forEach(([c, v]) => { const x = (cats[c as Cat] ??= [0, 0]); x[0] += v![0]; x[1] += v![1]; }));
-    return { u, all, at, avg, counts, cats, totalSec, last: at[0]?.started_at };
+    const weakest = CAT_ORDER.filter((c) => cats[c]?.[1]).sort((a, b) => cats[a]![0] / cats[a]![1] - cats[b]![0] / cats[b]![1])[0];
+    return { u, all, at, avg, counts, cats, totalSec, weakest, last: at[0] };
   }));
   const current = $derived(byUser.find((x) => x.u.id === sel));
+  const name = (u: Profile) => u.display_name || u.username;
+  const family = $derived(byUser.flatMap((x) => x.at).sort((a, b) => b.started_at.localeCompare(a.started_at)));
+  const names = $derived(new Map(byUser.map((x) => [x.u.id, name(x.u)])));
+  const trend = (list: Attempt[]) => list.slice(0, 12).reverse();
+  const weekMin = (list: Attempt[]) => Math.round(weekSec(list) / 60);
+  const active = $derived(byUser.filter((x) => weekSec(x.at) > 0).length);
+  const accOf = (c: Partial<Record<Cat, [number, number]>>) => Object.fromEntries(Object.entries(c).map(([k, v]) => [k, { ok: v![0], n: v![1] }]));
   // otázky a odpovede vybraného žiaka (pre graf a pokrytie)
   let hist = $state<{ uid: string; rows: Attempt[] } | null>(null);
   $effect(() => {
@@ -63,11 +84,7 @@
       invite = { username: u.username, name: u.display_name || u.username, password }; err = '';
     } catch (e) { err = (e as Error).message; }
   }
-  const fmtTotal = (sec: number) => {
-    const m = Math.round(sec / 60);
-    return m < 60 ? `${m} min` : `${Math.floor(m / 60)} h ${String(m % 60).padStart(2, '0')} min`;
-  };
-
+  
   // ---- vyradenie / vymazanie testu s dvojitým potvrdením ----
   let pending = $state<{ a: Attempt; action: 'exclude' | 'delete'; step: 1 | 2 } | null>(null);
   function ask(e: Event, a: Attempt, action: 'exclude' | 'delete') {
@@ -126,7 +143,7 @@
   }
   async function del(u: Profile) {
     if (!(await confirmTwice({ title: `Zmazať účet ${u.username}?`, text: 'Zmaže sa účet aj všetky jeho testy a štatistiky.', again: 'Naozaj? Toto sa NEDÁ vrátiť späť.', yes: 'Áno, zmazať účet', danger: true }))) return;
-    try { await api.adminDeleteUser(u.id); sel = ''; await load(); } catch (e) { err = (e as Error).message; }
+    try { await api.adminDeleteUser(u.id); await load(); } catch (e) { err = (e as Error).message; }
   }
   async function xlsx() { try { await exportProgress(users, attempts); } catch (e) { err = 'Export zlyhal: ' + (e as Error).message; } }
   const kindLabel = (a: Attempt) => (a.kind && a.kind !== 'test' ? KIND_NAMES[a.kind] + (a.area ? ` · ${CAT_NAMES[a.area]}` : '') : `Test ${a.mode} min`);
@@ -156,55 +173,92 @@
 </script>
 
 <div class="wrap wide">
-  <h1>Administrácia</h1>
+  {#if tab !== 'progress'}
+    <h1>Správa</h1>
+    <div class="tabs">
+      <button class:on={tab === 'users'} onclick={() => (tab = 'users')}>Používatelia</button>
+      <button class:on={tab === 'questions'} onclick={() => { tab = 'questions'; void loadQ(); }}>Podozrivé otázky{newReports ? ` (${newReports})` : ''}</button>
+    </div>
+  {:else if child}
+    <h1>{current ? name(current.u) : 'Dieťa'}</h1>
+  {/if}
   {#if !app.online}<div class="card" style="border-color:var(--warn)">📴 Administrácia potrebuje internet.</div>{/if}
-  <div class="tabs">
-    <button class:on={tab === 'progress'} onclick={() => (tab = 'progress')}>Pokrok žiakov</button>
-    <button class:on={tab === 'users'} onclick={() => (tab = 'users')}>Používatelia</button>
-    <button class:on={tab === 'questions'} onclick={() => { tab = 'questions'; void loadQ(); }}>Podozrivé otázky{newReports ? ` (${newReports})` : ''}</button>
-  </div>
   {#if err}<div class="err">{err}</div>{/if}
   {#if msg}<div class="card okmsg">{msg}</div>{/if}
-  <div class="row no-print" style="margin-bottom:10px"><button class="btn alt sm" onclick={xlsx} disabled={loading}>⬇ Export do Excelu</button><button class="btn alt sm" onclick={() => window.print()}>🖨️ Tlač / PDF</button></div>
   {#if loading}<p class="muted">Načítavam…</p>
 
   {:else if tab === 'progress'}
-    {#if !current}
-      <div class="card scroll">
-        <table>
-          <thead><tr><th>Používateľ</th><th>Testy</th><th>Priemer</th><th>Čas spolu</th><th>Posledný test</th></tr></thead>
-          <tbody>
-            {#each byUser as x}
-              <tr class="click" onclick={() => (sel = x.u.id)}>
-                <td><b>{x.u.display_name || x.u.username}</b><br /><span class="muted small">{x.u.username}</span></td>
-                <td>{x.at.length}</td><td>{x.avg === null ? '—' : x.avg + '%'}</td><td>{x.at.length ? fmtTotal(x.totalSec) : '—'}</td><td>{x.last ? fmtDate(x.last) : '—'}</td>
-              </tr>
-            {:else}<tr><td colspan="5" class="muted">Zatiaľ žiadni používatelia. Vytvor ich v záložke „Používatelia“.</td></tr>{/each}
-          </tbody>
-        </table>
-      </div>
-    {:else}
-      <button class="btn alt sm" onclick={() => (sel = '')}>← Všetci</button>
-      <h2>{current.u.display_name || current.u.username}</h2>
-      <div class="card row">
-        <div><div class="scorebig">{current.at.length}</div><span class="muted small">testov</span></div>
-        <div><div class="scorebig">{current.avg ?? '—'}{current.avg !== null ? '%' : ''}</div><span class="muted small">priemer</span></div>
-        <div><div class="scorebig">{fmtTotal(current.totalSec)}</div><span class="muted small">čas testovania spolu</span></div>
-        <div class="small">
-          {#each Object.entries(current.counts).sort((a, b) => +a[0] - +b[0]) as [m, n]}<span class="pill" style="margin-right:4px">{m} min × {n}</span>{/each}
+    {#if !child}
+      <div class="dash">
+        <Hero name={app.profile?.display_name || app.profile?.username || ''} items={trend(family)} {names} line={byUser.length ? `Prehľad pokroku: ${plural(byUser.length, 'dieťa', 'deti', 'detí')}, ${plural(family.length, 'odovzdaný test', 'odovzdané testy', 'odovzdaných testov')}.` : 'Začni pridaním účtu dieťaťa v Správe.'} />
+        <div class="card center">
+          <b>Priemer detí</b>
+          <Ring value={average(family) ?? 0} text={family.length ? '' : '—'} label="všetky testy" info={byUser.map((x) => `${name(x.u)}: ${x.avg === null ? 'bez testov' : `${x.avg} % (testov: ${x.at.length})`}`)} />
         </div>
+        <div class="card center">
+          <b>Tento týždeň</b>
+          <Ring warm value={byUser.length ? (active / byUser.length) * 100 : 0} text={String(weekMin(family))} label="minút" info={byUser.map((x) => `${name(x.u)}: ${weekMin(x.at)} min`)} />
+          <span class="small muted">testovalo {active} z {byUser.length}</span>
+        </div>
+        <div class="card wide"><h3>Aktivita detí v týždni</h3><WeekBars attempts={family} {names} /></div>
+        {#each byUser as x (x.u.id)}
+          <div class="card wide child">
+            <a class="childlink" href={'#/child/' + x.u.id}>
+              <div class="row sp"><b class="name">{name(x.u)}</b><span class="muted small">Detail →</span></div>
+              {#if x.at.length}
+                <div class="row stats">
+                  <Ring size={96} value={x.avg ?? 0} label="priemer" />
+                  <div><b>{x.at.length}</b><span class="muted small">{x.at.length === 1 ? 'test' : x.at.length >= 2 && x.at.length <= 4 ? 'testy' : 'testov'}</span></div>
+                  <div><b>{fmtMin(x.totalSec)}</b><span class="muted small">čas spolu</span></div>
+                  <div><b>{weekMin(x.at)}</b><span class="muted small">min v týždni</span></div>
+                </div>
+              {/if}
+            </a>
+            {#if x.at.length}
+              <Spark items={trend(x.at)} height={80} />
+              <div class="small muted">Posledný test {fmtDate(x.last!.started_at)}: {x.last!.score}/{x.last!.max_score} ({pctOf(x.last!)}%){#if x.weakest}<br />Najslabšia oblasť: {CAT_NAMES[x.weakest]}{/if}</div>
+            {:else}
+              <div class="small muted">Zatiaľ žiadny odovzdaný test.</div>
+            {/if}
+          </div>
+        {:else}
+          <div class="card muted wide">Zatiaľ žiadne účty detí. Vytvor ich v Správe.</div>
+        {/each}
+        {#if family.length}
+          <div class="card wide"><h3>Posledná aktivita</h3><Recent items={family.slice(0, 5).map((a) => ({ a, who: names.get(a.user_id ?? '') }))} /></div>
+        {/if}
+        <div class="card wide">
+          <h3>Skratky</h3>
+          <div class="shortcuts">
+            <a href="#/admin"><Icon name="users" />Správa</a>
+            <button onclick={xlsx}><Icon name="download" />Export Excel</button>
+            <a href="#/tests"><Icon name="test" />Testy</a>
+          </div>
+        </div>
+      </div>
+    {:else if !current}
+      <div class="card muted">Tento účet už neexistuje. <a href="#/">Späť na prehľad</a></div>
+    {:else}
+      <div class="row no-print" style="margin-bottom:10px"><button class="btn alt sm" onclick={() => window.print()}>🖨️ Tlač / PDF</button></div>
+      <div class="dash" style="margin-bottom:12px">
+        <div class="card center">
+          <b>Priemer</b>
+          <Ring value={current.avg ?? 0} text={current.avg === null ? '—' : ''} label="všetky testy" info={current.at.length ? [`Najlepší test: ${Math.max(...current.at.map(pctOf))} %`, `Najslabší test: ${Math.min(...current.at.map(pctOf))} %`, `Posledný test: ${pctOf(current.last!)} %`] : []} />
+          <span class="small muted">{plural(current.at.length, 'test', 'testy', 'testov')} · {fmtMin(current.totalSec)}</span>
+        </div>
+        <div class="card center">
+          <b>Tento týždeň</b>
+          <div class="big">{weekMin(current.at)} min</div>
+          <span class="small">{#each Object.entries(current.counts).sort((a, b) => +a[0] - +b[0]) as [m, n]}<span class="pill" style="margin:2px">{+m ? `${m} min` : 'tréning'} × {n}</span>{/each}</span>
+        </div>
+        <div class="card wide"><h3>Aktivita v týždni</h3><WeekBars attempts={current.at} /></div>
+        {#if current.at.length > 1}<div class="card wide"><h3>Vývoj úspešnosti</h3><Spark items={trend(current.at)} /></div>{/if}
       </div>
       {#if !validHist}<div class="card muted">Načítavam priebeh…</div>
       {:else if validHist.length}<Progress attempts={validHist} />{/if}
       <div class="card">
         <h3 style="margin-top:0">Úspešnosť podľa oblastí (spolu)</h3>
-        {#each CAT_ORDER as c}
-          {#if current.cats[c]}
-            {@const [ok, n] = current.cats[c]!}
-            <div style="margin:8px 0"><div class="row sp small"><span>{CAT_NAMES[c]}</span><b>{Math.round((ok / n) * 100)}% ({ok}/{n})</b></div>
-              <div class="bar"><i style="width:{(ok / n) * 100}%"></i></div></div>
-          {/if}
-        {/each}
+        <Categories acc={accOf(current.cats)} />
       </div>
       <div class="card scroll">
         <table>
@@ -304,6 +358,10 @@
 {/if}
 
 <style>
+  .childlink { display: block; }
+  .child .name { font-size: 1.15rem; }
+  .child .stats { gap: 20px; margin: 8px 0; }
+  .child .stats b { display: block; font-size: 1.35rem; }
   .user { display: grid; gap: 8px; padding: 10px 0; border-bottom: 1px solid var(--line); }
   .user:last-child { border-bottom: 0; }
   tr.excl td { opacity: .5; text-decoration: line-through; }

@@ -1,5 +1,14 @@
 # Zmeny
 
+## 1.9.0
+
+- **Nový vzhľad:** tmavý ako predvolený, voliteľne „Reliéf“, svetlý alebo podľa zariadenia (Nastavenia).
+- **Nové ovládanie:** spodná lišta a hore tlačidlá Späť, Pomocník a Nastavenia.
+- **Prehľady:** nová úvodná obrazovka žiaka aj administrátora, kruhové ukazovatele, týždenná aktivita, grafy s podrobnosťami po ťuknutí.
+- **Plán:** dá sa uložiť, ukazuje týždenný cieľ a dni do prijímačiek; každý účet má vlastný.
+- **Pomocník** s návodom, častými otázkami a informáciami o testoch a údajoch.
+- Opravené: pri teste dieťaťa sa už nepíše „tvoja odpoveď“; lišta testu sa na úzkom telefóne nerozpadá.
+
 ## 1.8.0
 
 - **Testy aj bez internetu:** appka sa po prvom prihlásení otvorí offline, funguje história, pokrok aj opakovanie chýb a výsledky sa po pripojení samy odošlú.
